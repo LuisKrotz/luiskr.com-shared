@@ -251,6 +251,24 @@ const mergeCaseCollisions = (nodes) => {
 }
 
 /**
+ * Canonical public form of one manifest-relative path. Directory segments
+ * lowercase so case-collided generated trees (`App/` vs `app/`) produce the
+ * same route on case-sensitive Linux checkouts and case-folding Windows
+ * checkouts; the file segment keeps its publishable spelling. The file `id`
+ * remains the physical path so resolveFileId can still read the payload.
+ * @param {string} rel Manifest-root-relative filesystem path.
+ * @param {boolean} isFile Whether the final segment names a file.
+ * @returns {string} Canonical public manifest path.
+ */
+const canonicalPublicPath = (rel, isFile) =>
+  rel
+    .split('/')
+    .map((segment, index, parts) =>
+      isFile && index === parts.length - 1 ? segment : segment.toLowerCase()
+    )
+    .join('/')
+
+/**
  * Recursively scans one directory into manifest nodes. Hidden entries and
  * SKIP_DIRS are dropped before descent; files are sorted dirs-first, then
  * alphabetically, matching the site-wide recursive-traversal convention.
@@ -284,7 +302,7 @@ const scanDir = (absDir, baseDir, root, topSkip) => {
         dirs.push({
           type: 'dir',
           name: entry.name,
-          path: `${root}/${path.relative(baseDir, abs).replaceAll(path.sep, '/')}`,
+          path: `${root}/${canonicalPublicPath(path.relative(baseDir, abs).replaceAll(path.sep, '/'), false)}`,
           children,
         })
       }
@@ -298,7 +316,7 @@ const scanDir = (absDir, baseDir, root, topSkip) => {
       files.push({
         type: 'file',
         name: entry.name,
-        path: `${root}/${rel}`,
+        path: `${root}/${canonicalPublicPath(rel, true)}`,
         id: `${root}:${rel}`,
         format,
         size: stat.size,
