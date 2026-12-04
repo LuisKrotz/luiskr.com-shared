@@ -1585,10 +1585,12 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
   /**
    * Full rich-media graph for one project page — Article + media
    * ItemList (entries deep-link to the emitted /portfolio/<p>/<media>
-   * URLs; the SPA serves every labelled media slug) + one VideoObject
-   * per video. Mirrors runtime generateProjectSchema.
+   * URLs; the SPA serves every labelled media slug). Parent project
+   * pages deliberately declare no VideoObject because they are mixed-media
+   * case studies, not watch pages; only media deep links carry video
+   * markup. Mirrors runtime generateProjectSchema.
    */
-  const projectEntities = (loc, slug, exclude) => {
+  const projectEntities = (loc, slug) => {
     const project = t(loc, (x) => x.projects?.[slug])
 
     if (!project) return []
@@ -1631,17 +1633,6 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       },
     ]
 
-    // A media deep link (exclude set) is a watch page — it declares
-    // only its own VideoObject (emitted by the caller), never the
-    // project's cover or sibling clips, so the single-video purpose
-    // stays unambiguous to Google's classifier.
-    if (!exclude && project.cover?.isVideo && project.cover.src) {
-      entities.push({
-        ...videoEntity(folder, project.cover, title, description, mediaManifest, bcp, project.date),
-        ...mediaProvenanceOf(loc, undefined, undefined, title),
-      })
-    }
-
     const media = [...walkMedia(project.sections)]
     const slugSeen = new Map()
 
@@ -1679,15 +1670,6 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         '@type': 'ItemList',
         itemListElement: listItems,
       })
-    }
-
-    if (!exclude) {
-      for (const m of media.filter((x) => x.isVideo && x.src)) {
-        entities.push({
-          ...videoEntity(folder, m, title, description, mediaManifest, bcp, project.date),
-          ...mediaProvenanceOf(loc, undefined, undefined, title),
-        })
-      }
     }
 
     return entities
@@ -3719,7 +3701,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
                     },
                   ]
                 : []),
-            ...projectEntities(loc, slug, media),
+            ...projectEntities(loc, slug),
           ],
           crumbs: [{ name: pageName, url: projectUrl }],
           canonical: mediaUrl,

@@ -361,13 +361,12 @@ const NODE_BINS = {
 }
 
 /**
- * Runs the gate set for one scope and stamps the stored result. All checks
- * are independent read-only runs, so they execute CONCURRENTLY — the lint
- * trio (tsc/eslint/stylelint) plus the jest pair. When a scope runs both
- * jest pools, each gets half the RAM-derived worker budget via
- * JEST_MAX_WORKERS so the aggregate stays under the same ceiling a single
- * full-size pool would use. A failed check rejects; Promise.allSettled
- * lets the rest finish their buffered output before the error surfaces.
+ * Runs the gate set for one scope and stamps the stored result. The lint
+ * trio (tsc/eslint/stylelint) runs concurrently because those checks are
+ * deterministic static analysis. Jest suites then run one at a time: the
+ * governance suite contains wall-clock frame-budget measurements, and
+ * competing Jest workers can preempt a callback mid-measurement and turn
+ * CPU contention into a false performance failure.
  */
 const runScope = async (scope) => {
   const def = SCOPES[scope]
@@ -403,31 +402,25 @@ const runScope = async (scope) => {
     )
   }
 
+  const lintResults = await Promise.allSettled(tasks)
+  const lintFailed = lintResults.find((r) => r.status === 'rejected')
+
+  if (lintFailed) throw lintFailed.reason
+
   const runJest = exists(def.jest)
   const runGov = def.governance
 
-  // Two concurrent jest pools split the worker budget 50/50; a lone pool
-  // keeps the full share.
-  const jestShare = runJest && runGov ? 0.5 : 1
-
   if (runJest) {
     checks.push('jest')
-    tasks.push(
-      runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
-        JEST_MAX_WORKERS: jestWorkerShare(jestShare),
-      })
-    )
+    await runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
+      JEST_MAX_WORKERS: jestWorkerShare(1),
+    })
   }
 
   if (runGov) {
     checks.push('governance')
-    tasks.push(runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(jestShare) }))
+    await runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(1) })
   }
-
-  const results = await Promise.allSettled(tasks)
-  const failed = results.find((r) => r.status === 'rejected')
-
-  if (failed) throw failed.reason
 
   stamp(scope, checks)
 }
