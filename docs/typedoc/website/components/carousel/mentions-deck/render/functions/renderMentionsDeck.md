@@ -8,7 +8,7 @@
 function renderMentionsDeck(host): Element
 ```
 
-Defined in: website/components/carousel/mentions-deck/render.tsx:148
+Defined in: website/components/carousel/mentions-deck/render.tsx:149
 
 JSX template for the component's shadow DOM — the section title, the
 absolutely-positioned strip cards, then the hint + dot nav chrome. An

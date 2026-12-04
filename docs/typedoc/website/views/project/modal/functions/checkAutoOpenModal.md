@@ -8,7 +8,7 @@
 function checkAutoOpenModal(c): void
 ```
 
-Defined in: website/views/project/modal.ts:63
+Defined in: website/views/project/modal.ts:76
 
 Checks auto open modal.
 

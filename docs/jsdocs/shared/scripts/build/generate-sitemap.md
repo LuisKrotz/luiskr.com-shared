@@ -109,7 +109,7 @@ gates on; undated nodes omit it rather than inventing one.
 
 ### `projectPageTags`
 
-Aggregated media tags for a project page — cover + every item,
+Aggregated media tags for a project page — every rendered item,
 deduped by resolved asset URL. `loc` binds image:license to the
 locale's own license page.
 

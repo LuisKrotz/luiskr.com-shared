@@ -26,7 +26,6 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import zlib from 'node:zlib'
 import { execSync } from 'node:child_process'
 
 const ROOT = process.cwd()
@@ -349,44 +348,21 @@ const AUX_EXT = new Set(['.map', '.br', '.gz'])
 // artifacts, and this report itself get dedicated tables.
 const SWEEP_SKIP = new Set(['v', 'wasm', 'deploy-info'])
 
-// Compressed-size bound — files without .gz/.br siblings (root-level
-// js, docs scripts) are compressed on the fly up to this size; beyond
-// it the rollup reports 0 rather than burn build minutes on media.
-const COMPUTE_MAX_BYTES = 2 * 1024 * 1024
-
 /**
- * Sizes for one emitted file: raw bytes plus compressed bytes — the
- * build's precompressed .gz/.br siblings when they exist (vite's
- * compression emits them next to every bundled asset), computed via
- * zlib for smaller strays that ship uncompressed.
+ * Sizes for one emitted file: raw bytes plus the compressed sibling bytes
+ * actually emitted with it. Uncompressed strays report zero compressed
+ * bytes instead of paying a theoretical recompression pass over the
+ * ~80k generated content replicas — that serial zlib tail previously
+ * dominated the production build even though no compressed artifact
+ * ships for those files.
  * @param {string} file Emitted file path.
  * @returns {{bytes:number,gzip:number,brotli:number}} Size triple.
  */
-const fileSizes = (file) => {
-  const bytes = fileSize(file) || 0
-  let gzip = fileSize(`${file}.gz`) || 0
-  let brotli = fileSize(`${file}.br`) || 0
-
-  if ((!gzip || !brotli) && bytes && bytes <= COMPUTE_MAX_BYTES) {
-    // stat'd-then-vanished files (pending deletes, hardlink churn during
-    // the sibling fan-out) read as ENOENT here — a missing byte count in
-    // the report beats a dead build.
-    let buf = null
-
-    try {
-      buf = fs.readFileSync(file)
-    } catch {
-      // File vanished between stat and read — report zeros for it.
-    }
-
-    if (buf) {
-      if (!gzip) gzip = zlib.gzipSync(buf).length
-      if (!brotli) brotli = zlib.brotliCompressSync(buf).length
-    }
-  }
-
-  return { bytes, gzip, brotli }
-}
+const fileSizes = (file) => ({
+  bytes: fileSize(file) || 0,
+  gzip: fileSize(`${file}.gz`) || 0,
+  brotli: fileSize(`${file}.br`) || 0,
+})
 
 /** Blank file-type bucket — counts plus minified/unminified/compressed bytes. */
 const blank = () => ({ files: 0, bytes: 0, unminified: 0, gzip: 0, brotli: 0 })

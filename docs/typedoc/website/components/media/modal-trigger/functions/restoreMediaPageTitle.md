@@ -8,7 +8,7 @@
 function restoreMediaPageTitle(): void
 ```
 
-Defined in: website/components/media/modal-trigger.ts:58
+Defined in: website/components/media/modal-trigger.ts:84
 
 Hands the parked pre-modal title back to the document — the media
 slug leaves the URL on close, so the title reverts with it.

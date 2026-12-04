@@ -193,14 +193,22 @@ const main = async () => {
     let ndjson
 
     try {
-      // yarn audit exits non-zero when vulns exist — stdout still carries NDJSON
-      ndjson = execFileSync('yarn', ['audit', '--json'], {
+      // yarn audit exits non-zero when vulns exist — stdout still carries NDJSON.
+      // Lifecycle execution supplies npm_execpath (the corepack yarn.js); direct
+      // `yarn` is only an extensionless shell shim on Windows spawn().
+      const yarnEntry = process.env.npm_execpath
+      const yarnArgs = yarnEntry ? [yarnEntry, 'audit', '--json'] : ['audit', '--json']
+
+      ndjson = execFileSync(yarnEntry ? process.execPath : 'yarn', yarnArgs, {
         cwd: ROOT,
         encoding: 'utf-8',
         stdio: ['ignore', 'pipe', 'pipe'],
         maxBuffer: 32 * 1024 * 1024,
       })
     } catch (err) {
+      // Spawn failure is not an audit result — never mistake it for zero vulns.
+      if (err.code && err.status == null) throw err
+
       // The non-zero exit IS the report — take stdout from the error.
       ndjson = err.stdout?.toString?.() || ''
     }

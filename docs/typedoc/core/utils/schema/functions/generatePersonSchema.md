@@ -8,7 +8,7 @@
 function generatePersonSchema(): Record<string, unknown>
 ```
 
-Defined in: core/utils/schema.ts:169
+Defined in: core/utils/schema.ts:171
 
 Person entity — the site's sole author. Every page's graph carries it
 so Google consolidates `author`/`publisher`/`creator`/`uploader`

@@ -9,6 +9,10 @@ Data plumbing for &lt;view-project&gt;: slug resolution from the
 
 ## Members
 
+### `writeProjectTitle`
+
+Writes the project or media watch-page title and mirrors it into the social/DC head tags.
+
 ### `updateRobotsMeta`
 
 Toggles the noindex meta for draft/hidden projects — delegates to the
@@ -16,9 +20,11 @@ shared head authority in core/utils/schema so every surface agrees.
 
 ### `firstParagraph`
 
-Recursively finds the first paragraph string inside a project's nested
+Recursively flattens paragraph strings inside a project's nested
 `sections` payload (paragraphs and expandable media items are interleaved
-two levels deep — media objects are skipped, only text qualifies).
+two levels deep — media objects are skipped, only text qualifies). The
+meta compactor applies the SERP budget after aggregation, so short lead
+paragraphs no longer produce thin descriptions.
 
 ### `resolveProjectSlug`
 

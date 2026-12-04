@@ -24,9 +24,16 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { createRequire } from 'node:module'
+import puppeteer from 'puppeteer'
 import { fileURLToPath } from 'node:url'
 
 const require = createRequire(import.meta.url)
+
+// Windows does not register a system Chrome that chrome-launcher can
+// discover; Puppeteer's managed browser is already the repository's
+// headless-Chrome dependency, so expose it through chrome-launcher's
+// standard CHROME_PATH override unless the host provides its own.
+process.env.CHROME_PATH ||= await puppeteer.executablePath()
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const OUT_DIR = path.join(ROOT, '.lighthouseci')
 const LH_BIN = path.join(ROOT, 'node_modules', 'lighthouse', 'cli', 'index.js')

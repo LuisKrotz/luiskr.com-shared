@@ -5,10 +5,10 @@
 [luiskr.com](../../../../README.md) / [core/utils/schema](../README.md) / generateDocsSchema
 
 ```ts
-function generateDocsSchema(docsPath, node): Record<string, unknown>[]
+function generateDocsSchema(docsPath, node, description?): Record<string, unknown>[]
 ```
 
-Defined in: core/utils/schema.ts:1073
+Defined in: core/utils/schema.ts:1079
 
 Generates the docs-portal JSON-LD graph for a resolved docs path:
 a `BreadcrumbList` mirroring the on-page crumb trail plus one page
@@ -29,6 +29,12 @@ Manifest-relative path ('' → the portal root).
 `DocsSchemaNode` \| `null`
 
 Resolved manifest node (null at the root / on misses).
+
+### description?
+
+`string`
+
+Node-specific meta description mirrored onto the page entity.
 
 ## Returns
 

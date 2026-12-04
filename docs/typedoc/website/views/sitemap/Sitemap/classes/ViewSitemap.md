@@ -20,7 +20,7 @@ The ViewSitemap — sitemap page class.
 new ViewSitemap(): ViewSitemap;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:135
+Defined in: website/views/sitemap/Sitemap.tsx:138
 
 #### Returns
 
@@ -345,13 +345,25 @@ Host ResizeObserver driving repacks on real width changes.
 
 ---
 
+### \_roRaf
+
+```ts
+_roRaf: number = 0
+```
+
+Defined in: website/views/sitemap/Sitemap.tsx:131
+
+Pending rAF hop that keeps observer notifications write-free.
+
+---
+
 ### \_openBeforePrint
 
 ```ts
 _openBeforePrint: Set<string> | null = null;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:133
+Defined in: website/views/sitemap/Sitemap.tsx:136
 
 Pre-print `_openGroups` snapshot — afterprint restores the user's
 disclosure state so the print prep's expand-all doesn't leak into
@@ -4949,7 +4961,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:139
+Defined in: website/views/sitemap/Sitemap.tsx:142
 
 #### Returns
 
@@ -4967,7 +4979,7 @@ Defined in: website/views/sitemap/Sitemap.tsx:139
 onDestroy(): void;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:158
+Defined in: website/views/sitemap/Sitemap.tsx:171
 
 Lifecycle: releases the wall ResizeObserver + the print hooks.
 
@@ -4987,7 +4999,7 @@ Lifecycle: releases the wall ResizeObserver + the print hooks.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:203
+Defined in: website/views/sitemap/Sitemap.tsx:220
 
 Reloads the sitemap page node + projects on locale switch.
 
@@ -5007,7 +5019,7 @@ Reloads the sitemap page node + projects on locale switch.
 render(): Element;
 ```
 
-Defined in: website/views/sitemap/Sitemap.tsx:509
+Defined in: website/views/sitemap/Sitemap.tsx:526
 
 JSX template — h1 + intro, then the DOM link index: nested groups →
 pages → locale/media chips, every anchor SPA-routed on plain clicks.

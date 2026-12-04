@@ -13,7 +13,7 @@ function generateProjectArticleSchema(
 ): Record<string, unknown>[]
 ```
 
-Defined in: core/utils/schema.ts:367
+Defined in: core/utils/schema.ts:374
 
 Generates a NewsArticle and cover VideoObject graph for a project
 detail page. The NewsArticle `image` carries the real CDN asset — the

@@ -49,8 +49,8 @@ replicas and the runtime resolver agree.
 
 ### `mediaItemsOf`
 
-Media items of a project — mirrors `website/views/project/modal.ts`'s
-traversal exactly: sections → groups (arrays whose head is NOT a
+Media items of a project — mirrors the rendered figure order exactly:
+hero cover first, then sections → groups (arrays whose head is NOT a
 string — string-head groups are text blocks) → media objects. Every
 object with a `src` is a real asset on the page; items with a label
 additionally get their own `/portfolio/<slug>/<media>` deep-link URL.
@@ -60,13 +60,24 @@ malformed row cannot kill a whole build fan-out.
 - `@param` {object} project project record (`sections` payload)
 - `@returns` {object[]} flattened media objects in document order
 
+### `mediaSlugSeq`
+
+Allocates a media deep-link slug — byte-identical to mediaSlugSeq in
+core/utils/string.ts. Repeated captions gain `-2`, `-3`, … in document
+order, and every generated ordinal is reserved as a slug in its own
+right so a literal caption like "Tour 2" can never collide with the
+generated duplicate slug for "Tour".
+
+- `@param` {Map<string, number>} seen per-project slug allocation map
+- `@param` {string} label raw media caption
+- `@returns` {string} unique deep-link slug ('' when unslugifiable)
+
 ### `mediaRowsOf`
 
 Labelled-media deep links of a project — `[{ slug, label, media }]`.
-Distinct captions can collapse to the same slug, so occurrences after
-the first gain `-2`, `-3`, … in document order — byte-identical to
-mediaSlugSeq in core/utils/string.ts so every item keeps an indexable
-URL and emitted pages + the runtime resolver agree.
+Distinct captions can collapse to the same slug, so collision-safe
+ordinals keep every item uniquely addressable in lockstep with the
+runtime resolver.
 
 - `@param` {object} project project record (`sections` payload)
 - `@returns` {{slug: string, label: string, media: object}[]} deep-link rows

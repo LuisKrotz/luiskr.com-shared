@@ -71,6 +71,36 @@ meta-description-sized plain-text snippet (≤160 chars, cut at a word
 boundary). &nbsp; entities decode to regular spaces so the tag can sit
 in a content attribute.
 
+### `SEO_TITLE_MAX`
+
+SERP title budget — longer titles truncate in Google and trigger
+search-console length warnings.
+
+### `fitSeoMediaLabel`
+
+Middle-ellipsizes an over-budget media label, preserving both its
+subject-establishing head and distinguishing tail — documentary captions
+commonly share either edge, so single-edge truncation collides titles.
+
+### `SEO_TITLE_PROJECT_MAX`
+
+Project-context budget inside a truncated watch title — long enough
+to keep portfolio names recognizable while preserving most of the SERP
+budget for the unique asset caption.
+
+### `mediaLabelWithoutProject`
+
+Removes a redundant project-name prefix from a long media caption
+before truncation — CMS captions often repeat the project title,
+spending the SERP budget twice and hiding distinguishing words.
+
+### `mediaTitleOf`
+
+Media watch-page title — asset first (the query intent), project second,
+brand last only when the complete title fits. The previous brand-first
+composition spent the SERP budget before the unique asset name and pushed
+long captions well past Google's truncation threshold.
+
 ### `personEntity`
 
 Person entity — build-time twin of core/utils/schema.ts
@@ -337,14 +367,18 @@ Per-locale APP.skip text for the light-DOM skip link.
 
 ### `firstPara`
 
-Recursively finds the first paragraph string inside a nested sections payload.
+Recursively flattens paragraph strings inside a nested sections payload —
+the meta compactor applies the SERP budget after aggregation, so short
+lead paragraphs no longer produce thin descriptions.
 
 ### `projectEntities`
 
 Full rich-media graph for one project page — Article + media
 ItemList (entries deep-link to the emitted /portfolio/<p>/<media>
-URLs; the SPA serves every labelled media slug) + one VideoObject
-per video. Mirrors runtime generateProjectSchema.
+URLs; the SPA serves every labelled media slug). Parent project
+pages deliberately declare no VideoObject because they are mixed-media
+case studies, not watch pages; only media deep links carry video
+markup. Mirrors runtime generateProjectSchema.
 
 ### `projectImageOf`
 

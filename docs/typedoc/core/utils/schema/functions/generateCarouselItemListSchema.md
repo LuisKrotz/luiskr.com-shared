@@ -8,7 +8,7 @@
 function generateCarouselItemListSchema(items?, baseUrl?): Record<string, unknown> | null
 ```
 
-Defined in: core/utils/schema.ts:238
+Defined in: core/utils/schema.ts:240
 
 Generates an ItemList matching Google Carousel rich results guidelines —
 `position` is 1-based per the spec, and `image` is only emitted when the

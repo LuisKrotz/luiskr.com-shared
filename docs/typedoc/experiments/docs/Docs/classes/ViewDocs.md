@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../README.md) / [experiments/docs/Docs](../README.md) / ViewDocs
 
-Defined in: experiments/docs/Docs.tsx:61
+Defined in: experiments/docs/Docs.tsx:92
 
 The ViewDocs — docs portal route element.
 
@@ -20,7 +20,7 @@ The ViewDocs — docs portal route element.
 new ViewDocs(): ViewDocs;
 ```
 
-Defined in: experiments/docs/Docs.tsx:122
+Defined in: experiments/docs/Docs.tsx:153
 
 #### Returns
 
@@ -169,7 +169,7 @@ Reactive state bag — written only through setState() so updates always re-rend
 docsPath: string = CHAR_STRINGS.EMPTY
 ```
 
-Defined in: experiments/docs/Docs.tsx:63
+Defined in: experiments/docs/Docs.tsx:94
 
 Current '/docs/<path>' suffix from the route param.
 
@@ -181,7 +181,7 @@ Current '/docs/<path>' suffix from the route param.
 node: DocsNode | null = null;
 ```
 
-Defined in: experiments/docs/Docs.tsx:66
+Defined in: experiments/docs/Docs.tsx:97
 
 Resolved manifest node for docsPath (null at the portal root).
 
@@ -195,7 +195,7 @@ filePayload:
   | null = null;
 ```
 
-Defined in: experiments/docs/Docs.tsx:69
+Defined in: experiments/docs/Docs.tsx:100
 
 Open file payload state.
 
@@ -207,7 +207,7 @@ Open file payload state.
 fileLoading: boolean = false
 ```
 
-Defined in: experiments/docs/Docs.tsx:72
+Defined in: experiments/docs/Docs.tsx:103
 
 File fetch in flight.
 
@@ -219,7 +219,7 @@ File fetch in flight.
 navOpen: boolean = false
 ```
 
-Defined in: experiments/docs/Docs.tsx:78
+Defined in: experiments/docs/Docs.tsx:109
 
 Mobile nav-panel open state (the tree collapses under a toggle <1024).
 
@@ -231,7 +231,7 @@ Mobile nav-panel open state (the tree collapses under a toggle <1024).
 _docsReady: boolean = false
 ```
 
-Defined in: experiments/docs/Docs.tsx:116
+Defined in: experiments/docs/Docs.tsx:147
 
 Boot-loader lifecycle — the overlay stays up until the portal's first
 usable state: manifest resolved and any in-flight file payload
@@ -245,7 +245,7 @@ settled. Mirrors the space playground's `_earthReady` contract.
 _loaderMsg: string = DOCS_STRINGS.LOADER_MSG_INIT
 ```
 
-Defined in: experiments/docs/Docs.tsx:119
+Defined in: experiments/docs/Docs.tsx:150
 
 Current boot stage copy + percent rendered inside the loader.
 
@@ -257,7 +257,7 @@ Current boot stage copy + percent rendered inside the loader.
 _loaderPct: number = 0
 ```
 
-Defined in: experiments/docs/Docs.tsx:120
+Defined in: experiments/docs/Docs.tsx:151
 
 ---
 
@@ -4857,7 +4857,7 @@ Render result from render().
 rootsAsNodes(): DocsNode[];
 ```
 
-Defined in: experiments/docs/Docs.tsx:133
+Defined in: experiments/docs/Docs.tsx:164
 
 Manifest roots grouped under the four section nodes for the
 treeview and the portal-root grid.
@@ -4874,7 +4874,7 @@ treeview and the portal-root grid.
 generatedAt(): string;
 ```
 
-Defined in: experiments/docs/Docs.tsx:146
+Defined in: experiments/docs/Docs.tsx:177
 
 ISO generated stamp shown under the title.
 
@@ -4890,7 +4890,7 @@ ISO generated stamp shown under the title.
 isDirOpen(path): boolean;
 ```
 
-Defined in: experiments/docs/Docs.tsx:151
+Defined in: experiments/docs/Docs.tsx:182
 
 Whether a dir path is expanded in the treeview.
 
@@ -4912,7 +4912,7 @@ Whether a dir path is expanded in the treeview.
 treeTabIndex(path): string;
 ```
 
-Defined in: experiments/docs/Docs.tsx:161
+Defined in: experiments/docs/Docs.tsx:192
 
 Roving tabindex for a rendered tree row — '0' only on the current
 tab-stop path so the treeview exposes exactly one Tab entry per the
@@ -4938,7 +4938,7 @@ Manifest path of the row being rendered.
 treeFocusItem(path): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:172
+Defined in: experiments/docs/Docs.tsx:203
 
 Focus landed on a tree row (arrow move, click-focus, or the
 _focusPath restore): make it the widget's single tab stop by
@@ -4965,7 +4965,7 @@ Manifest path of the focused row.
 isProtectedView(): boolean;
 ```
 
-Defined in: experiments/docs/Docs.tsx:186
+Defined in: experiments/docs/Docs.tsx:217
 
 Whether the open file sits under a protected source-module root.
 
@@ -4981,7 +4981,7 @@ Whether the open file sits under a protected source-module root.
 navigateDocs(subPath): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:200
+Defined in: experiments/docs/Docs.tsx:231
 
 Navigates within the portal — a bare path resolves against /docs.
 
@@ -5005,7 +5005,7 @@ Manifest-relative path ('' → portal root).
 pickNode(node): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:211
+Defined in: experiments/docs/Docs.tsx:242
 
 Grid/tree click — dirs toggle expansion AND navigate so the grid lands
 on the folder; files navigate straight to their file route.
@@ -5029,7 +5029,7 @@ Section-group nodes have no route — they only toggle disclosure.
 pickTreeNode(node): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:229
+Defined in: experiments/docs/Docs.tsx:260
 
 Tree-row click — clicking an already-expanded dir collapses it (and,
 when the viewer sits inside that folder, navigates back to its parent
@@ -5054,7 +5054,7 @@ and navigates; files navigate.
 closeFile(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:257
+Defined in: experiments/docs/Docs.tsx:288
 
 Back button — navigates to the file's parent folder (or the root).
 A non-source index.html IS the folder's open state: its parent dir
@@ -5074,7 +5074,7 @@ same file. Under source roots index.html is a plain file: one level.
 toggleNav(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:271
+Defined in: experiments/docs/Docs.tsx:302
 
 Mobile "browse" toggle — shows/hides the tree panel on small screens.
 
@@ -5090,7 +5090,7 @@ Mobile "browse" toggle — shows/hides the tree panel on small screens.
 toggleDir(path): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:278
+Defined in: experiments/docs/Docs.tsx:309
 
 Expands or collapses a dir in place (keyboard left/right) without navigating.
 
@@ -5112,7 +5112,7 @@ Expands or collapses a dir in place (keyboard left/right) without navigating.
 onTreeKey(e): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:303
+Defined in: experiments/docs/Docs.tsx:334
 
 ARIA treeview keys on the nav: ↑/↓ move between visible rows, → opens
 a closed dir (or descends into an open one), ← closes an open dir (or
@@ -5138,7 +5138,7 @@ Space like buttons do.
 onGridKey(e): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:370
+Defined in: experiments/docs/Docs.tsx:401
 
 Arrow-key roving on the folder grid — ←/→/↑/↓ step between cards in
 DOM order (the grid's column count is layout-derived, so linear
@@ -5162,7 +5162,7 @@ traversal is the robust choice on every breakpoint).
 onViewKey(e): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:399
+Defined in: experiments/docs/Docs.tsx:430
 
 Host-level keys — Escape backs out of the open file (or closes the
 mobile nav panel) without leaving the portal.
@@ -5185,7 +5185,7 @@ mobile nav panel) without leaving the portal.
 onCrumbKey(e): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:415
+Defined in: experiments/docs/Docs.tsx:446
 
 Editable-breadcrumb commit — Enter navigates to the typed path,
 Escape restores the input to the live path.
@@ -5208,7 +5208,7 @@ Escape restores the input to the live path.
 onRouteParamChange(to?): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:435
+Defined in: experiments/docs/Docs.tsx:466
 
 Same-tag navigation (file → sibling): resolves the new path without
 tearing down GL/observability state.
@@ -5231,7 +5231,7 @@ tearing down GL/observability state.
 onMounted(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:440
+Defined in: experiments/docs/Docs.tsx:471
 
 Lifecycle: store sub + path resolution + guards.
 
@@ -5251,7 +5251,7 @@ Lifecycle: store sub + path resolution + guards.
 onUpdated(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:567
+Defined in: experiments/docs/Docs.tsx:598
 
 Lifecycle: (re)mounts the GL strip and viewer content.
 
@@ -5271,7 +5271,7 @@ Lifecycle: (re)mounts the GL strip and viewer content.
 _updateLoader(msg, pct): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:613
+Defined in: experiments/docs/Docs.tsx:644
 
 Mirrors a boot stage into the loader overlay (delegates to loader.ts).
 
@@ -5297,7 +5297,7 @@ Mirrors a boot stage into the loader overlay (delegates to loader.ts).
 _dismissLoader(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:618
+Defined in: experiments/docs/Docs.tsx:649
 
 Fades + removes the loader overlay (delegates to loader.ts).
 
@@ -5313,7 +5313,7 @@ Fades + removes the loader overlay (delegates to loader.ts).
 onDestroy(): void;
 ```
 
-Defined in: experiments/docs/Docs.tsx:646
+Defined in: experiments/docs/Docs.tsx:677
 
 Lifecycle: disposes guard + GL surfaces.
 
@@ -5333,7 +5333,7 @@ Lifecycle: disposes guard + GL surfaces.
 render(): HTMLElement;
 ```
 
-Defined in: experiments/docs/Docs.tsx:830
+Defined in: experiments/docs/Docs.tsx:865
 
 JSX template — lives in render.tsx.
 

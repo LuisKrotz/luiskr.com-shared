@@ -10,6 +10,12 @@ The project cover — like ProjectMediaItem but always present when the
 project has hero media; `size` [w,h] reserves the box so the skeleton shows the
 final aspect ratio before bytes arrive.
 
+## Indexable
+
+```ts
+[key: string]: unknown
+```
+
 ## Properties
 
 ### src

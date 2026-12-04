@@ -66,6 +66,16 @@ emitters omit the licence pair rather than misattribute the asset.
 - `@param` credit Raw registry credit string (e.g. 'NASA').
 - `@returns` Absolute licence URL, or undefined when the credit is unmapped.
 
+### `creditCreatorFor`
+
+Resolves the structured creator for a credited third-party asset — the
+originating agency/collection as an Organization entity. Unmapped credits
+still become an Organization under their raw credit label so a new source
+never loses authorship while its licence mapping is being added.
+
+- `@param` credit Raw registry credit string (e.g. 'NASA').
+- `@returns` Schema.org Organization reference for the asset creator.
+
 ### (module scope)
 
 Inputs for the shared media-provenance field bag.
@@ -84,6 +94,11 @@ credit for third-party ones.
 ### (module scope)
 
 Structured credit line — owner name or `creditTextFor` output.
+
+### (module scope)
+
+Schema.org creator entity — the site owner for owned assets, the
+originating agency/collection for credited third-party assets.
 
 ### `mediaProvenanceFields`
 
