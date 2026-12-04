@@ -52,6 +52,7 @@ import { SEARCH_THEMES_KEY } from '../../../core/tokens/data/search-themes.js'
 import { SCHEMA_STRINGS } from '../../../core/tokens/strings/schema.ts'
 import { CHAR_STRINGS } from '../../../core/tokens/strings/chars.ts'
 import {
+  creditCreatorFor,
   creditLicenseUrlFor,
   creditTextFor,
   mediaProvenanceFields,
@@ -269,6 +270,46 @@ const toDescription = (html, max = 160) => {
   const cut = text.slice(0, max)
 
   return cut.slice(0, Math.max(cut.lastIndexOf(' '), 0)).trim()
+}
+
+/** SERP title budget — longer titles truncate in Google and trigger
+ *  search-console length warnings. */
+const SEO_TITLE_MAX = 60
+
+/** Cuts text at a word boundary inside `max`, adding an ellipsis only
+ *  when characters were dropped. */
+const fitSeoText = (text, max) => {
+  const clean = String(text || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+  if (clean.length <= max) return clean
+
+  const cut = clean.slice(0, Math.max(1, max - 1))
+  const boundary = cut.lastIndexOf(' ')
+
+  return `${(boundary > 0 ? cut.slice(0, boundary) : cut).trim()}…`
+}
+
+/**
+ * Media watch-page title — asset first (the query intent), project second
+ * when it fits, brand last. The previous brand-first composition spent the
+ * SERP budget before the unique asset name and pushed long captions well
+ * past Google's truncation threshold.
+ */
+const mediaTitleOf = (projectName, label) => {
+  const brandSuffix = ` | ${BASE_TITLE}`
+  const full = `${label} | ${projectName}${brandSuffix}`
+
+  if (full.length <= SEO_TITLE_MAX) return full
+
+  const withProjectBudget = SEO_TITLE_MAX - brandSuffix.length - projectName.length - 3
+
+  if (withProjectBudget >= 24) {
+    return `${fitSeoText(label, withProjectBudget)} | ${projectName}${brandSuffix}`
+  }
+
+  return `${fitSeoText(label, SEO_TITLE_MAX - brandSuffix.length)}${brandSuffix}`
 }
 
 // ─── CDN media URL grammar — mirrors core/utils/media.ts buildMediaUrls ─────
@@ -1523,19 +1564,19 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     toDescription(t(loc, (x) => x.pages?.[pageKey]?.sections?.[0]?.content?.[0])) ||
     aboutDescOf(loc)
 
-  /** Recursively finds the first paragraph string inside a nested sections payload. */
+  /** Recursively flattens paragraph strings inside a nested sections payload —
+   *  the meta compactor applies the SERP budget after aggregation, so short
+   *  lead paragraphs no longer produce thin descriptions. */
   const firstPara = (node) => {
-    if (typeof node === 'string') return node
+    const collect = (value) => {
+      if (typeof value === 'string') return [value]
 
-    if (Array.isArray(node)) {
-      for (const item of node) {
-        const found = firstPara(item)
+      if (Array.isArray(value)) return value.flatMap((item) => collect(item))
 
-        if (found) return found
-      }
+      return []
     }
 
-    return ''
+    return collect(node).join(' ')
   }
 
   const projectDescOf = (loc, slug) =>
@@ -2313,6 +2354,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         name: v.caption || `${name} video`,
         description: `${name} — ${v.caption || body?.tagline || name}`,
         thumbnailUrl: [enc(posterUrl)],
+        ...(body?.meta?.acquired ? { uploadDate: body.meta.acquired } : {}),
         inLanguage: bcp,
         isFamilyFriendly: true,
         isAccessibleForFree: true,
@@ -2632,6 +2674,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         licenseUrl: creditLicenseUrlFor(credit),
         copyrightNotice: credit,
         creditText: creditTextFor(credit, subject || ''),
+        creator: creditCreatorFor(credit),
       })
     }
 
@@ -3600,7 +3643,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         // Watch-page description names the asset first — without the
         // label prefix hundreds of media pages would share the project
         // description verbatim.
-        const mediaDesc = toDescription(`${label} — ${description}`)
+        const mediaDesc = toDescription(description ? `${label} — ${description}` : label)
 
         const mediaDims =
           Array.isArray(media?.size) && media.size.length >= 2
@@ -3610,8 +3653,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         routes.push({
           path: `${prefix}portfolio/${slug}/${mediaSlug}`,
           emitAtPublicPath: loc !== 'en',
-          // Watch-page title names the asset, not just the project.
-          title: titleOf(`${pageName} | ${label}`),
+          // Watch-page title names the asset first and stays inside the
+          // SERP budget even for long editorial captions.
+          title: mediaTitleOf(pageName, label),
           pageName: label,
           description: mediaDesc,
           image: source ? (isVideo ? thumb : source) : undefined,
