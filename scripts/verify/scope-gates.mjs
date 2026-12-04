@@ -283,9 +283,9 @@ const JEST = [
  * the shared module's Jest config. Scopes flagged `a11y: false` (cms)
  * exclude the axe/contrast pair per the workspace contract.
  */
-const runGovernance = (scope, a11y, extraEnv = {}) => {
+const runGovernance = async (scope, a11y, extraEnv = {}) => {
   const dir = path.join(ROOT, GOVERNANCE_DIR)
-  if (!fs.existsSync(dir)) return Promise.resolve()
+  if (!fs.existsSync(dir)) return
 
   const files = fs
     .readdirSync(dir)
@@ -293,14 +293,32 @@ const runGovernance = (scope, a11y, extraEnv = {}) => {
     .filter((f) => a11y || !A11Y_SCANS.some((re) => re.test(f)))
     .map((f) => path.join(GOVERNANCE_DIR, f))
 
-  if (!files.length) return Promise.resolve()
+  if (!files.length) return
 
-  return runAsync(
-    `${scope} governance`,
-    'node',
-    [...JEST, '--config', 'shared/jest.config.mjs', ...files],
-    extraEnv
-  )
+  // Wall-clock frame budgets are invalid while sibling Jest workers compete
+  // for CPU — preemption inflates a callback's measured duration even when
+  // its own work is microseconds. Run that probe alone, then fan the
+  // deterministic scans back out in parallel.
+  const frameFiles = files.filter((f) => f.includes('animation-frame-budget'))
+  const scanFiles = files.filter((f) => !f.includes('animation-frame-budget'))
+
+  if (frameFiles.length) {
+    await runAsync(
+      `${scope} governance frame budget`,
+      'node',
+      [...JEST, '--config', 'shared/jest.config.mjs', ...frameFiles, '--runInBand'],
+      extraEnv
+    )
+  }
+
+  if (scanFiles.length) {
+    await runAsync(
+      `${scope} governance`,
+      'node',
+      [...JEST, '--config', 'shared/jest.config.mjs', ...scanFiles],
+      extraEnv
+    )
+  }
 }
 
 /**
