@@ -57,7 +57,7 @@ import {
   creditTextFor,
   mediaProvenanceFields,
 } from '../../../core/tokens/media/credits.ts'
-import { slugify, capSlug, mediaRowsOf, mediaItemsOf, llmTreePaths } from './route-media.mjs'
+import { mediaSlugSeq, mediaRowsOf, mediaItemsOf, llmTreePaths } from './route-media.mjs'
 import { GENERIC_DIMENSIONS } from '../../../core/tokens/media/dimensions.ts'
 import { MEDIA } from '../../../core/tokens/media/suffixes.ts'
 import { MEDIA_ATTRS } from '../../../core/tokens/attrs/media.ts'
@@ -294,6 +294,11 @@ const fitSeoMediaLabel = (text, max) => {
   return `${head}…${tail}`
 }
 
+/** Project-context budget inside a truncated watch title — long enough
+ *  to keep portfolio names recognizable while preserving most of the SERP
+ *  budget for the unique asset caption. */
+const SEO_TITLE_PROJECT_MAX = 24
+
 /** Removes a redundant project-name prefix from a long media caption
  *  before truncation — CMS captions often repeat the project title,
  *  spending the SERP budget twice and hiding distinguishing words. */
@@ -318,10 +323,10 @@ const mediaLabelWithoutProject = (label, projectName) => {
 }
 
 /**
- * Media watch-page title — asset first (the query intent), project second
- * when it fits, brand last. The previous brand-first composition spent the
- * SERP budget before the unique asset name and pushed long captions well
- * past Google's truncation threshold.
+ * Media watch-page title — asset first (the query intent), project second,
+ * brand last only when the complete title fits. The previous brand-first
+ * composition spent the SERP budget before the unique asset name and pushed
+ * long captions well past Google's truncation threshold.
  */
 const mediaTitleOf = (projectName, label) => {
   const brandSuffix = ` | ${BASE_TITLE}`
@@ -330,13 +335,15 @@ const mediaTitleOf = (projectName, label) => {
   if (full.length <= SEO_TITLE_MAX) return full
 
   const assetLabel = mediaLabelWithoutProject(label, projectName)
-  const projectVersion = `${assetLabel} | ${projectName}${brandSuffix}`
+  const projectVersion = `${assetLabel} | ${projectName}`
 
   if (projectVersion.length <= SEO_TITLE_MAX) return projectVersion
 
-  const labelBudget = SEO_TITLE_MAX - brandSuffix.length
+  const projectLabel = fitSeoMediaLabel(projectName, SEO_TITLE_PROJECT_MAX)
+  const projectSuffix = ` | ${projectLabel}`
+  const labelBudget = SEO_TITLE_MAX - projectSuffix.length
 
-  return `${fitSeoMediaLabel(assetLabel, labelBudget)}${brandSuffix}`
+  return `${fitSeoMediaLabel(assetLabel, labelBudget)}${projectSuffix}`
 }
 
 // ─── CDN media URL grammar — mirrors core/utils/media.ts buildMediaUrls ─────
@@ -1667,14 +1674,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       .map((m) => {
         let deepSlug = ''
 
-        if (m.src && m.label) {
-          const b = capSlug(slugify(m.label))
-          const ordinal = slugSeen.get(b) ?? 0
-
-          slugSeen.set(b, ordinal + 1)
-
-          deepSlug = ordinal ? `${b}-${ordinal + 1}` : b
-        }
+        if (m.src && m.label) deepSlug = mediaSlugSeq(slugSeen, m.label)
 
         return { m, deepSlug }
       })
@@ -2112,9 +2112,14 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       parts.push(`<p><time datetime="${esc(String(project.date))}">${esc(day)}</time></p>`)
     }
 
-    if (project.cover?.src) parts.push(mediaFigure(folder, project.cover, ''))
-
     const slugSeen = new Map()
+
+    if (project.cover?.src) {
+      const coverSlug = project.cover.label ? mediaSlugSeq(slugSeen, project.cover.label) : ''
+      const coverDeep = coverSlug ? `${prefix}/portfolio/${slug}/${coverSlug}` : ''
+
+      parts.push(mediaFigure(folder, project.cover, coverDeep))
+    }
 
     for (const section of project.sections || []) {
       for (const group of section) {
@@ -2132,14 +2137,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
           let deep = ''
 
           if (m.label) {
-            const base = capSlug(slugify(m.label))
-            const ordinal = slugSeen.get(base) ?? 0
+            const mediaSlug = mediaSlugSeq(slugSeen, m.label)
 
-            slugSeen.set(base, ordinal + 1)
-
-            const mediaSlug = ordinal ? `${base}-${ordinal + 1}` : base
-
-            if (base) deep = `${prefix}/portfolio/${slug}/${mediaSlug}`
+            if (mediaSlug) deep = `${prefix}/portfolio/${slug}/${mediaSlug}`
           }
 
           parts.push(mediaFigure(folder, m, deep))
@@ -2809,19 +2809,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     const slugIndexOf = (items) => {
       const seen = new Map()
 
-      return items.map((m) => {
-        if (!m.label) return ''
-
-        const base = capSlug(slugify(m.label))
-
-        if (!base) return ''
-
-        const n = seen.get(base) ?? 0
-
-        seen.set(base, n + 1)
-
-        return n ? `${base}-${n + 1}` : base
-      })
+      return items.map((m) => (m.label ? mediaSlugSeq(seen, m.label) : ''))
     }
 
     const media = Object.keys(t(loc, (x) => x.projects) || {})
