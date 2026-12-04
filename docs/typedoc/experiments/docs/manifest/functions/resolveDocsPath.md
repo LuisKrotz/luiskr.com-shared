@@ -8,10 +8,11 @@
 function resolveDocsPath(docsPath): DocsNode | null
 ```
 
-Defined in: experiments/docs/manifest.ts:269
+Defined in: experiments/docs/manifest.ts:282
 
 Resolves a docs sub-path ('docs/a/b.md' or bare 'a/b' against roots) to
-the manifest node. Case-sensitive — the tree mirrors the real fs layout.
+the manifest node. Directory segments use the canonical lowercase public
+route form while file names keep their publishable case.
 
 ## Parameters
 

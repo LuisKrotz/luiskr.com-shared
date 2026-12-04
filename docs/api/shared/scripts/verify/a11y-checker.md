@@ -11,6 +11,28 @@
 
 Levels that gate the run when not covered by the reviewed baseline.
 
+### `SHADOW_XPATH_MARKER`
+
+XPath fragment accessibility-checker emits for nodes inside a shadow root.
+
+### `SHADOW_UNRELIABLE_RULES`
+
+Rules whose computed paint walk is unreliable across shadow-root boundaries.
+
+### `isShadowUnreliableFinding`
+
+Whether one finding is a known shadow-DOM paint false positive. IBM's
+checker inherits foreground/background through the flattened light-DOM
+ancestry instead of the shadow host chain, so it reports dark-on-light
+shadow text as nearly invisible even when Chromium's computed style is
+high-contrast. Contrast remains independently gated by the mounted-surface
+axe scan and the compiled-token AAA contrast test; dropping these engine
+artifacts here keeps this report signal-only without weakening either of
+those gates. The XPath is the checker-emitted `path.dom` form.
+
+- `@param` {object} finding accessibility-checker finding
+- `@returns` {boolean} true when the finding cannot be trusted in shadow DOM
+
 ### `baselineRoute`
 
 Review granularity for one route's baseline entry: `{ruleId: count}` —

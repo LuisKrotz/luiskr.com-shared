@@ -70,6 +70,19 @@ Recursion handles collisions introduced inside the merged children.
 - `@param` {Array<object>} nodes Sibling manifest nodes in scan order.
 - `@returns` {Array<object>} Deduped nodes, scan order preserved.
 
+### `canonicalPublicPath`
+
+Canonical public form of one manifest-relative path. Directory segments
+lowercase so case-collided generated trees (`App/` vs `app/`) produce the
+same route on case-sensitive Linux checkouts and case-folding Windows
+checkouts; the file segment keeps its publishable spelling. The file `id`
+uses the same canonical public path as the payload URL, while
+resolveFileId maps that canonical id back to the physical source file.
+
+- `@param` {string} rel Manifest-root-relative filesystem path.
+- `@param` {boolean} isFile Whether the final segment names a file.
+- `@returns` {string} Canonical public manifest path.
+
 ### `scanDir`
 
 Recursively scans one directory into manifest nodes. Hidden entries and
@@ -92,6 +105,18 @@ Builds the complete docs-portal manifest.
 
 - `@param` {string} repoRoot Absolute repository root.
 - `@returns` {{generated: string, roots: Array<object>}} Manifest object.
+
+### `resolveCaseFoldedPath`
+
+Resolves a root-relative path case-insensitively, preferring exact casing
+at every segment but backtracking into case variants when a merged public
+route names children unique to another casing (`App/classes` beneath the
+canonical `app` route). Recursion keeps the search confined to directory
+children already inside the validated publishable root.
+
+- `@param` {string} baseDir Absolute publishable root directory.
+- `@param` {string} rel Root-relative canonical path.
+- `@returns` {string|null} Physical absolute path, or null when absent.
 
 ### `resolveFileId`
 

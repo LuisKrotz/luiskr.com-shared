@@ -161,6 +161,16 @@ so Article/VideoObject descriptions match the emitted page text. The
 compactor downstream applies the SERP character budget; aggregating the
 lead paragraphs prevents a one-sentence intro from becoming a thin snippet.
 
+### `projectDescriptionFor`
+
+Project description shared by Article and media watch entities. Media-only
+sections carry no paragraph text, so the fallback keeps crawlers from
+receiving an empty required description on an otherwise valid watch page.
+
+- `@param` project Localized project translation node.
+- `@param` title Plain-text project title.
+- `@returns` SERP-sized section copy, or a project-specific case-study summary.
+
 ### `videoObjectFor`
 
 VideoObject entity for one media descriptor — contentUrl points at

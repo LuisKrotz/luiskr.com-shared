@@ -8,7 +8,7 @@
 function generateDocsSchema(docsPath, node, description?): Record<string, unknown>[]
 ```
 
-Defined in: core/utils/schema.ts:1079
+Defined in: core/utils/schema.ts:1089
 
 Generates the docs-portal JSON-LD graph for a resolved docs path:
 a `BreadcrumbList` mirroring the on-page crumb trail plus one page

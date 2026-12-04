@@ -17,13 +17,6 @@ Runs a local Node build script with inherited terminal output.
 - `@param` {string[]} args optional script arguments
 - `@returns` {Buffer | string | null} child-process result
 
-### `runYarn`
-
-Runs a Yarn binary/script without passing through a shell.
-
-- `@param` {string[]} args Yarn command arguments
-- `@returns` {Buffer | string | null} child-process result
-
 ### `runAsync`
 
 Async variant of runNode — lets independent post-build steps overlap.
