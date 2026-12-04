@@ -347,6 +347,15 @@ const stamp = (scope, checks) => {
 }
 
 /**
+ * Yarn executable resolved for direct `spawn`/`execFile` calls. POSIX
+ * hook shells resolve the extensionless corepack shim themselves, while
+ * Windows `libuv` process spawning only resolves executable extensions —
+ * the `.cmd` suffix is required there even though the same `yarn` command
+ * works interactively in Git Bash.
+ */
+const YARN = process.platform === 'win32' ? 'yarn.cmd' : 'yarn'
+
+/**
  * Runs the gate set for one scope and stamps the stored result. All checks
  * are independent read-only runs, so they execute CONCURRENTLY — the lint
  * trio (tsc/eslint/stylelint) plus the jest pair. When a scope runs both
@@ -361,8 +370,8 @@ const runScope = async (scope) => {
   const checks = ['tsc', 'eslint']
 
   const tasks = [
-    runAsync(`${scope} tsc`, 'yarn', ['tsc', '-p', def.tsconfig, '--noEmit']),
-    runAsync(`${scope} eslint`, 'yarn', ['eslint', ...dirs, '--max-warnings=0']),
+    runAsync(`${scope} tsc`, YARN, ['tsc', '-p', def.tsconfig, '--noEmit']),
+    runAsync(`${scope} eslint`, YARN, ['eslint', ...dirs, '--max-warnings=0']),
   ]
 
   // Module dirs are their own repos — ls-files must run inside each one
@@ -381,7 +390,7 @@ const runScope = async (scope) => {
   if (hasScss) {
     checks.push('stylelint')
     tasks.push(
-      runAsync(`${scope} stylelint`, 'yarn', [
+      runAsync(`${scope} stylelint`, YARN, [
         'stylelint',
         ...dirs.map((d) => `${d}/**/*.scss`),
         '--max-warnings=0',
