@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/space/wiring](../README.md) / bindSpaceControls
 
 ```ts
-function bindSpaceControls(c): void;
+function bindSpaceControls(c): void
 ```
 
 Defined in: experiments/earth-playground/space/wiring.ts:56
@@ -21,7 +21,7 @@ a re-render doesn't lose handlers.
 
 ### c
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

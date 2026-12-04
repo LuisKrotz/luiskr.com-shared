@@ -16,7 +16,7 @@ Dot-nav click — jumps straight to the picked card.
 
 ### host
 
-[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
 
 ### idx
 

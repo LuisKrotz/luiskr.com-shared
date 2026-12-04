@@ -18,7 +18,7 @@ per entry) or an empty-state card prompting creation.
 
 ### host
 
-[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
 
 — the CmsPortfolioList hosting the items slice
 

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-media-threads](../README.md) / wasmMediaThreads
 
 ```ts
-const wasmMediaThreads: WASMMediaThreadManager;
+const wasmMediaThreads: WASMMediaThreadManager
 ```
 
 Defined in: core/utils/wasm/wasm-media-threads.ts:274

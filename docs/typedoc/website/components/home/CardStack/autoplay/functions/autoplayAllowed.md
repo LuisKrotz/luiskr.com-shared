@@ -20,7 +20,7 @@ stacked tier can never start the clock.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 The CardStack element.
 

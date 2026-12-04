@@ -24,6 +24,6 @@ The resolved body dossier.
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
 
 The facts `<dl>` element.

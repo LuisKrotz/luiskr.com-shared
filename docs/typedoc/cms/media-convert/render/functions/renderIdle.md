@@ -18,10 +18,10 @@ path + size per row) and the "Convert all" trigger.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 — the host component holding `queue`
 
 ## Returns
 
-[`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

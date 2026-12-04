@@ -20,7 +20,7 @@ hangs mid-fill exactly where the pause left it.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 The CardStack element.
 

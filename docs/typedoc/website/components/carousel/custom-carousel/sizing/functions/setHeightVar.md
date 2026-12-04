@@ -30,7 +30,7 @@ to the shortest portrait item.
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

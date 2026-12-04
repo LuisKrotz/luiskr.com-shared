@@ -17,7 +17,7 @@ untouched (body facts ship in the per-body JSONs, not the DB).
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

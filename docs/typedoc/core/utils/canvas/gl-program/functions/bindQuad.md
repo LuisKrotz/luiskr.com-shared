@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-program](../README.md) / bindQuad
 
 ```ts
-function bindQuad(
-   gl, 
-   quadBuffer, 
-   aPos
-): void;
+function bindQuad(gl, quadBuffer, aPos): void
 ```
 
 Defined in: core/utils/canvas/gl-program.ts:141

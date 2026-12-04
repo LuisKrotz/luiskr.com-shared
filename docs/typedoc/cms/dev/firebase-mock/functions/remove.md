@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/dev/firebase-mock](../README.md) / remove
 
 ```ts
-function remove(r): Promise<void>;
+function remove(r): Promise<void>
 ```
 
 Defined in: cms/dev/firebase-mock.ts:126

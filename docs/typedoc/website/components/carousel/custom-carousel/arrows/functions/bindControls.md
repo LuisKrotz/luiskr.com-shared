@@ -20,7 +20,7 @@ positions and never calls preventDefault.
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

@@ -20,7 +20,7 @@ len<3 where ring distance alone under-marks.
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

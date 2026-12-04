@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/media/draw-text/types](../README.md) / DrawChar
 
@@ -14,17 +14,17 @@ compute the per-char animation delay, `value` the printable character.
 ### ci
 
 ```ts
-ci: number;
+ci: number
 ```
 
 Defined in: website/components/media/draw-text/types.ts:11
 
-***
+---
 
 ### value
 
 ```ts
-value: string;
+value: string
 ```
 
 Defined in: website/components/media/draw-text/types.ts:12

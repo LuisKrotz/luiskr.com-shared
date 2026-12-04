@@ -17,7 +17,7 @@ and the reopen button's display (hidden while the panel is open).
 
 ### c
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

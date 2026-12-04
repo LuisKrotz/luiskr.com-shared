@@ -16,9 +16,9 @@ JSX template.
 
 ### host
 
-[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
 
 ## Returns
 
-\| [`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+\| [`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
 \| `null`

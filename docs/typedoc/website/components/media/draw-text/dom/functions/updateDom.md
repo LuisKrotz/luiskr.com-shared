@@ -16,7 +16,7 @@ Re-renders the shadow DOM for current props.
 
 ### host
 
-[`DrawText`](../../../DrawText/classes/DrawText.md)
+[`DrawText`](../../../drawtext/classes/DrawText.md)
 
 ## Returns
 

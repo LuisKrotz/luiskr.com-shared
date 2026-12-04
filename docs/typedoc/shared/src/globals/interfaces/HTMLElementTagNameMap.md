@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [shared/src/globals](../README.md) / HTMLElementTagNameMap
 
@@ -16,7 +16,7 @@ app-nav: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:47
 
-***
+---
 
 ### home-mosaic
 
@@ -26,7 +26,7 @@ home-mosaic: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:48
 
-***
+---
 
 ### awards-carousel
 
@@ -36,7 +36,7 @@ awards-carousel: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:49
 
-***
+---
 
 ### custom-carousel
 
@@ -46,7 +46,7 @@ custom-carousel: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:50
 
-***
+---
 
 ### media-figure
 
@@ -56,7 +56,7 @@ media-figure: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:51
 
-***
+---
 
 ### media-expanded
 
@@ -66,7 +66,7 @@ media-expanded: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:52
 
-***
+---
 
 ### draw-text
 
@@ -76,7 +76,7 @@ draw-text: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:53
 
-***
+---
 
 ### portfolio-related
 
@@ -86,7 +86,7 @@ portfolio-related: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:54
 
-***
+---
 
 ### about-section
 
@@ -96,7 +96,7 @@ about-section: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:55
 
-***
+---
 
 ### contact-section
 
@@ -106,7 +106,7 @@ contact-section: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:56
 
-***
+---
 
 ### awards-mentions
 
@@ -116,7 +116,7 @@ awards-mentions: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:57
 
-***
+---
 
 ### site-toast
 
@@ -126,7 +126,7 @@ site-toast: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:58
 
-***
+---
 
 ### preferences-modal
 
@@ -136,7 +136,7 @@ preferences-modal: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:59
 
-***
+---
 
 ### lang-dialog
 
@@ -146,7 +146,7 @@ lang-dialog: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:60
 
-***
+---
 
 ### expand-modal
 
@@ -156,7 +156,7 @@ expand-modal: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:61
 
-***
+---
 
 ### internal-footer
 
@@ -166,7 +166,7 @@ internal-footer: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:62
 
-***
+---
 
 ### view-admin-login
 
@@ -176,7 +176,7 @@ view-admin-login: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:63
 
-***
+---
 
 ### view-cms-dashboard
 
@@ -186,7 +186,7 @@ view-cms-dashboard: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:64
 
-***
+---
 
 ### cms-portfolio-list
 
@@ -196,7 +196,7 @@ cms-portfolio-list: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:65
 
-***
+---
 
 ### cms-projects-list
 
@@ -206,7 +206,7 @@ cms-projects-list: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:66
 
-***
+---
 
 ### cms-about-editor
 
@@ -216,7 +216,7 @@ cms-about-editor: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:67
 
-***
+---
 
 ### cms-footer-editor
 
@@ -226,7 +226,7 @@ cms-footer-editor: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:68
 
-***
+---
 
 ### cms-lang-editor
 
@@ -236,7 +236,7 @@ cms-lang-editor: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:69
 
-***
+---
 
 ### cms-playground-editor
 
@@ -246,7 +246,7 @@ cms-playground-editor: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:70
 
-***
+---
 
 ### cms-media-converter
 
@@ -256,7 +256,7 @@ cms-media-converter: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:71
 
-***
+---
 
 ### cms-deploy-info
 
@@ -266,1097 +266,1097 @@ cms-deploy-info: HTMLElement;
 
 Defined in: shared/src/globals.d.ts:72
 
-***
+---
 
 ### a
 
 ```ts
-a: HTMLAnchorElement;
+a: HTMLAnchorElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43100
 
-***
+---
 
 ### abbr
 
 ```ts
-abbr: HTMLElement;
+abbr: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43101
 
-***
+---
 
 ### address
 
 ```ts
-address: HTMLElement;
+address: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43102
 
-***
+---
 
 ### area
 
 ```ts
-area: HTMLAreaElement;
+area: HTMLAreaElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43103
 
-***
+---
 
 ### article
 
 ```ts
-article: HTMLElement;
+article: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43104
 
-***
+---
 
 ### aside
 
 ```ts
-aside: HTMLElement;
+aside: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43105
 
-***
+---
 
 ### audio
 
 ```ts
-audio: HTMLAudioElement;
+audio: HTMLAudioElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43106
 
-***
+---
 
 ### b
 
 ```ts
-b: HTMLElement;
+b: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43107
 
-***
+---
 
 ### base
 
 ```ts
-base: HTMLBaseElement;
+base: HTMLBaseElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43108
 
-***
+---
 
 ### bdi
 
 ```ts
-bdi: HTMLElement;
+bdi: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43109
 
-***
+---
 
 ### bdo
 
 ```ts
-bdo: HTMLElement;
+bdo: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43110
 
-***
+---
 
 ### blockquote
 
 ```ts
-blockquote: HTMLQuoteElement;
+blockquote: HTMLQuoteElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43111
 
-***
+---
 
 ### body
 
 ```ts
-body: HTMLBodyElement;
+body: HTMLBodyElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43112
 
-***
+---
 
 ### br
 
 ```ts
-br: HTMLBRElement;
+br: HTMLBRElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43113
 
-***
+---
 
 ### button
 
 ```ts
-button: HTMLButtonElement;
+button: HTMLButtonElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43114
 
-***
+---
 
 ### canvas
 
 ```ts
-canvas: HTMLCanvasElement;
+canvas: HTMLCanvasElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43115
 
-***
+---
 
 ### caption
 
 ```ts
-caption: HTMLTableCaptionElement;
+caption: HTMLTableCaptionElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43116
 
-***
+---
 
 ### cite
 
 ```ts
-cite: HTMLElement;
+cite: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43117
 
-***
+---
 
 ### code
 
 ```ts
-code: HTMLElement;
+code: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43118
 
-***
+---
 
 ### col
 
 ```ts
-col: HTMLTableColElement;
+col: HTMLTableColElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43119
 
-***
+---
 
 ### colgroup
 
 ```ts
-colgroup: HTMLTableColElement;
+colgroup: HTMLTableColElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43120
 
-***
+---
 
 ### data
 
 ```ts
-data: HTMLDataElement;
+data: HTMLDataElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43121
 
-***
+---
 
 ### datalist
 
 ```ts
-datalist: HTMLDataListElement;
+datalist: HTMLDataListElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43122
 
-***
+---
 
 ### dd
 
 ```ts
-dd: HTMLElement;
+dd: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43123
 
-***
+---
 
 ### del
 
 ```ts
-del: HTMLModElement;
+del: HTMLModElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43124
 
-***
+---
 
 ### details
 
 ```ts
-details: HTMLDetailsElement;
+details: HTMLDetailsElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43125
 
-***
+---
 
 ### dfn
 
 ```ts
-dfn: HTMLElement;
+dfn: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43126
 
-***
+---
 
 ### dialog
 
 ```ts
-dialog: HTMLDialogElement;
+dialog: HTMLDialogElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43127
 
-***
+---
 
 ### div
 
 ```ts
-div: HTMLDivElement;
+div: HTMLDivElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43128
 
-***
+---
 
 ### dl
 
 ```ts
-dl: HTMLDListElement;
+dl: HTMLDListElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43129
 
-***
+---
 
 ### dt
 
 ```ts
-dt: HTMLElement;
+dt: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43130
 
-***
+---
 
 ### em
 
 ```ts
-em: HTMLElement;
+em: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43131
 
-***
+---
 
 ### embed
 
 ```ts
-embed: HTMLEmbedElement;
+embed: HTMLEmbedElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43132
 
-***
+---
 
 ### fieldset
 
 ```ts
-fieldset: HTMLFieldSetElement;
+fieldset: HTMLFieldSetElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43133
 
-***
+---
 
 ### figcaption
 
 ```ts
-figcaption: HTMLElement;
+figcaption: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43134
 
-***
+---
 
 ### figure
 
 ```ts
-figure: HTMLElement;
+figure: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43135
 
-***
+---
 
 ### footer
 
 ```ts
-footer: HTMLElement;
+footer: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43136
 
-***
+---
 
 ### form
 
 ```ts
-form: HTMLFormElement;
+form: HTMLFormElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43137
 
-***
+---
 
 ### h1
 
 ```ts
-h1: HTMLHeadingElement;
+h1: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43138
 
-***
+---
 
 ### h2
 
 ```ts
-h2: HTMLHeadingElement;
+h2: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43139
 
-***
+---
 
 ### h3
 
 ```ts
-h3: HTMLHeadingElement;
+h3: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43140
 
-***
+---
 
 ### h4
 
 ```ts
-h4: HTMLHeadingElement;
+h4: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43141
 
-***
+---
 
 ### h5
 
 ```ts
-h5: HTMLHeadingElement;
+h5: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43142
 
-***
+---
 
 ### h6
 
 ```ts
-h6: HTMLHeadingElement;
+h6: HTMLHeadingElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43143
 
-***
+---
 
 ### head
 
 ```ts
-head: HTMLHeadElement;
+head: HTMLHeadElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43144
 
-***
+---
 
 ### header
 
 ```ts
-header: HTMLElement;
+header: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43145
 
-***
+---
 
 ### hgroup
 
 ```ts
-hgroup: HTMLElement;
+hgroup: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43146
 
-***
+---
 
 ### hr
 
 ```ts
-hr: HTMLHRElement;
+hr: HTMLHRElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43147
 
-***
+---
 
 ### html
 
 ```ts
-html: HTMLHtmlElement;
+html: HTMLHtmlElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43148
 
-***
+---
 
 ### i
 
 ```ts
-i: HTMLElement;
+i: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43149
 
-***
+---
 
 ### iframe
 
 ```ts
-iframe: HTMLIFrameElement;
+iframe: HTMLIFrameElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43150
 
-***
+---
 
 ### img
 
 ```ts
-img: HTMLImageElement;
+img: HTMLImageElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43151
 
-***
+---
 
 ### input
 
 ```ts
-input: HTMLInputElement;
+input: HTMLInputElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43152
 
-***
+---
 
 ### ins
 
 ```ts
-ins: HTMLModElement;
+ins: HTMLModElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43153
 
-***
+---
 
 ### kbd
 
 ```ts
-kbd: HTMLElement;
+kbd: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43154
 
-***
+---
 
 ### label
 
 ```ts
-label: HTMLLabelElement;
+label: HTMLLabelElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43155
 
-***
+---
 
 ### legend
 
 ```ts
-legend: HTMLLegendElement;
+legend: HTMLLegendElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43156
 
-***
+---
 
 ### li
 
 ```ts
-li: HTMLLIElement;
+li: HTMLLIElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43157
 
-***
+---
 
 ### link
 
 ```ts
-link: HTMLLinkElement;
+link: HTMLLinkElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43158
 
-***
+---
 
 ### main
 
 ```ts
-main: HTMLElement;
+main: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43159
 
-***
+---
 
 ### map
 
 ```ts
-map: HTMLMapElement;
+map: HTMLMapElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43160
 
-***
+---
 
 ### mark
 
 ```ts
-mark: HTMLElement;
+mark: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43161
 
-***
+---
 
 ### menu
 
 ```ts
-menu: HTMLMenuElement;
+menu: HTMLMenuElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43162
 
-***
+---
 
 ### meta
 
 ```ts
-meta: HTMLMetaElement;
+meta: HTMLMetaElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43163
 
-***
+---
 
 ### meter
 
 ```ts
-meter: HTMLMeterElement;
+meter: HTMLMeterElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43164
 
-***
+---
 
 ### nav
 
 ```ts
-nav: HTMLElement;
+nav: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43165
 
-***
+---
 
 ### noscript
 
 ```ts
-noscript: HTMLElement;
+noscript: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43166
 
-***
+---
 
 ### object
 
 ```ts
-object: HTMLObjectElement;
+object: HTMLObjectElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43167
 
-***
+---
 
 ### ol
 
 ```ts
-ol: HTMLOListElement;
+ol: HTMLOListElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43168
 
-***
+---
 
 ### optgroup
 
 ```ts
-optgroup: HTMLOptGroupElement;
+optgroup: HTMLOptGroupElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43169
 
-***
+---
 
 ### option
 
 ```ts
-option: HTMLOptionElement;
+option: HTMLOptionElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43170
 
-***
+---
 
 ### output
 
 ```ts
-output: HTMLOutputElement;
+output: HTMLOutputElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43171
 
-***
+---
 
 ### p
 
 ```ts
-p: HTMLParagraphElement;
+p: HTMLParagraphElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43172
 
-***
+---
 
 ### picture
 
 ```ts
-picture: HTMLPictureElement;
+picture: HTMLPictureElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43173
 
-***
+---
 
 ### pre
 
 ```ts
-pre: HTMLPreElement;
+pre: HTMLPreElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43174
 
-***
+---
 
 ### progress
 
 ```ts
-progress: HTMLProgressElement;
+progress: HTMLProgressElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43175
 
-***
+---
 
 ### q
 
 ```ts
-q: HTMLQuoteElement;
+q: HTMLQuoteElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43176
 
-***
+---
 
 ### rp
 
 ```ts
-rp: HTMLElement;
+rp: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43177
 
-***
+---
 
 ### rt
 
 ```ts
-rt: HTMLElement;
+rt: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43178
 
-***
+---
 
 ### ruby
 
 ```ts
-ruby: HTMLElement;
+ruby: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43179
 
-***
+---
 
 ### s
 
 ```ts
-s: HTMLElement;
+s: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43180
 
-***
+---
 
 ### samp
 
 ```ts
-samp: HTMLElement;
+samp: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43181
 
-***
+---
 
 ### script
 
 ```ts
-script: HTMLScriptElement;
+script: HTMLScriptElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43182
 
-***
+---
 
 ### search
 
 ```ts
-search: HTMLElement;
+search: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43183
 
-***
+---
 
 ### section
 
 ```ts
-section: HTMLElement;
+section: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43184
 
-***
+---
 
 ### select
 
 ```ts
-select: HTMLSelectElement;
+select: HTMLSelectElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43185
 
-***
+---
 
 ### slot
 
 ```ts
-slot: HTMLSlotElement;
+slot: HTMLSlotElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43186
 
-***
+---
 
 ### small
 
 ```ts
-small: HTMLElement;
+small: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43187
 
-***
+---
 
 ### source
 
 ```ts
-source: HTMLSourceElement;
+source: HTMLSourceElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43188
 
-***
+---
 
 ### span
 
 ```ts
-span: HTMLSpanElement;
+span: HTMLSpanElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43189
 
-***
+---
 
 ### strong
 
 ```ts
-strong: HTMLElement;
+strong: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43190
 
-***
+---
 
 ### style
 
 ```ts
-style: HTMLStyleElement;
+style: HTMLStyleElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43191
 
-***
+---
 
 ### sub
 
 ```ts
-sub: HTMLElement;
+sub: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43192
 
-***
+---
 
 ### summary
 
 ```ts
-summary: HTMLElement;
+summary: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43193
 
-***
+---
 
 ### sup
 
 ```ts
-sup: HTMLElement;
+sup: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43194
 
-***
+---
 
 ### table
 
 ```ts
-table: HTMLTableElement;
+table: HTMLTableElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43195
 
-***
+---
 
 ### tbody
 
 ```ts
-tbody: HTMLTableSectionElement;
+tbody: HTMLTableSectionElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43196
 
-***
+---
 
 ### td
 
 ```ts
-td: HTMLTableCellElement;
+td: HTMLTableCellElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43197
 
-***
+---
 
 ### template
 
 ```ts
-template: HTMLTemplateElement;
+template: HTMLTemplateElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43198
 
-***
+---
 
 ### textarea
 
 ```ts
-textarea: HTMLTextAreaElement;
+textarea: HTMLTextAreaElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43199
 
-***
+---
 
 ### tfoot
 
 ```ts
-tfoot: HTMLTableSectionElement;
+tfoot: HTMLTableSectionElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43200
 
-***
+---
 
 ### th
 
 ```ts
-th: HTMLTableCellElement;
+th: HTMLTableCellElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43201
 
-***
+---
 
 ### thead
 
 ```ts
-thead: HTMLTableSectionElement;
+thead: HTMLTableSectionElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43202
 
-***
+---
 
 ### time
 
 ```ts
-time: HTMLTimeElement;
+time: HTMLTimeElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43203
 
-***
+---
 
 ### title
 
 ```ts
-title: HTMLTitleElement;
+title: HTMLTitleElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43204
 
-***
+---
 
 ### tr
 
 ```ts
-tr: HTMLTableRowElement;
+tr: HTMLTableRowElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43205
 
-***
+---
 
 ### track
 
 ```ts
-track: HTMLTrackElement;
+track: HTMLTrackElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43206
 
-***
+---
 
 ### u
 
 ```ts
-u: HTMLElement;
+u: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43207
 
-***
+---
 
 ### ul
 
 ```ts
-ul: HTMLUListElement;
+ul: HTMLUListElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43208
 
-***
+---
 
 ### var
 
@@ -1366,22 +1366,22 @@ var: HTMLElement;
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43209
 
-***
+---
 
 ### video
 
 ```ts
-video: HTMLVideoElement;
+video: HTMLVideoElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43210
 
-***
+---
 
 ### wbr
 
 ```ts
-wbr: HTMLElement;
+wbr: HTMLElement
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:43211

@@ -18,7 +18,7 @@ Appends a placeholder portfolio item with sensible defaults —
 
 ### host
 
-[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
 
 — the host component holding `items`
 

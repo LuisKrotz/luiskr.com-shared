@@ -16,7 +16,7 @@ Store change → reload on locale switch, otherwise sync modal DOM.
 
 ### view
 
-[`ViewProject`](../../Project/classes/ViewProject.md)
+[`ViewProject`](../../project/classes/ViewProject.md)
 
 ## Returns
 

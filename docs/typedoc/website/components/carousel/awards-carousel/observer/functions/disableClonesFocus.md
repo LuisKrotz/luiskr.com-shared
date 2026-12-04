@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/carousel/awards-carousel/observer](../README.md) / disableClonesFocus
 
 ```ts
-function disableClonesFocus(host): void;
+function disableClonesFocus(host): void
 ```
 
 Defined in: website/components/carousel/awards-carousel/observer.ts:80
@@ -20,7 +20,7 @@ clones are re-created with the DOM.
 
 ### host
 
-[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

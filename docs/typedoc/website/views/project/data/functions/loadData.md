@@ -16,7 +16,7 @@ Fetches the project node for the route's slug via SWR (optionally deferred).
 
 ### view
 
-[`ViewProject`](../../Project/classes/ViewProject.md)
+[`ViewProject`](../../project/classes/ViewProject.md)
 
 ### wait?
 

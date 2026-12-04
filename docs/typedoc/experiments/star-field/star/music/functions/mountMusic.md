@@ -18,7 +18,7 @@ onUpdated so a locale swap re-labels the live element.
 
 ### host
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

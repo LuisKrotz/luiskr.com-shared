@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/earth/consts](../README.md) / SEG\_HIGH
 
 ```ts
-const SEG_HIGH: 128 = 128;
+const SEG_HIGH: 128 = 128
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:30

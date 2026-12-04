@@ -17,7 +17,7 @@ related-projects featured sync so the case-study footer flags agree.
 
 ### host
 
-[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
 
 — the host component holding `items` + `selectedLang`
 

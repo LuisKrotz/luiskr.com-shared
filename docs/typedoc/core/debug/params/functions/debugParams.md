@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/debug/params](../README.md) / debugParams
 
 ```ts
-function debugParams(): string[];
+function debugParams(): string[]
 ```
 
 Defined in: core/debug/params.ts:28

@@ -16,7 +16,7 @@ The docs template — assembled for ViewDocs.render().
 
 ### view
 
-[`ViewDocs`](../../Docs/classes/ViewDocs.md)
+[`ViewDocs`](../../docs/classes/ViewDocs.md)
 
 ## Returns
 

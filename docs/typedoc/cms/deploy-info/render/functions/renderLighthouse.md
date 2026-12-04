@@ -16,8 +16,8 @@ Renders the Lighthouse section (scores + failing audits).
 
 ### host
 
-[`CmsDeployInfo`](../../CmsDeployInfo/classes/CmsDeployInfo.md)
+[`CmsDeployInfo`](../../cmsdeployinfo/classes/CmsDeployInfo.md)
 
 ## Returns
 
-[`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

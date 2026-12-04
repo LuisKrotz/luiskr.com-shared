@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/selectors/cookies](../README.md) / COOKIE\_SELECTORS
 
 ```ts
 const COOKIE_SELECTORS: Readonly<{
-  COOKIES: ".cookies";
-  COOKIES_BUTTONS_ACCEPT: ".cookies-buttons-accept";
-  COOKIES_BUTTONS_REFUSE: ".cookies-buttons-refuse";
-}>;
+  COOKIES: '.cookies'
+  COOKIES_BUTTONS_ACCEPT: '.cookies-buttons-accept'
+  COOKIES_BUTTONS_REFUSE: '.cookies-buttons-refuse'
+}>
 ```
 
 Defined in: core/tokens/selectors/cookies.ts:13

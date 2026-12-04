@@ -2,9 +2,9 @@
 
 Boot-time `?debug=…` actions. Values:
 
-| | |
-|---|---|
-| **Source** | `src/core\debug\params.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\debug\params.ts`                                |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -14,11 +14,13 @@ Boot-time `?debug=…` actions. Values:
 All `debug` values on the current URL (empty outside a windowed context).
 `getAll` (not `get`) because the param is repeatable — `?debug=a&debug=b`
 must surface both flags.
+
 - `@returns` Every `?debug=` value in order.
 
 ### `hasDebugFlag`
 
 True when `flag` is present among the URL's `?debug=` values.
+
 - `@param` flag Debug flag token from DEBUG_PARAMS.
 - `@returns` Whether the flag is active.
 

@@ -18,7 +18,7 @@ away, so a fade would never be seen.
 
 ### component
 
-[`BaseComponent`](../../../../Component/classes/BaseComponent.md)
+[`BaseComponent`](../../../../component/classes/BaseComponent.md)
 
 The host component being unmounted.
 

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-program](../README.md) / getWebGLContext
 
 ```ts
-function getWebGLContext(canvas, attrs?): WebGLRenderingContext | null;
+function getWebGLContext(canvas, attrs?): WebGLRenderingContext | null
 ```
 
 Defined in: core/utils/canvas/gl-program.ts:20

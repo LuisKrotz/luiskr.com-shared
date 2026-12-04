@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/store/state](../README.md) / ActionTextMap
 
@@ -14,17 +14,17 @@ devices, 'Tap' on touch. Loaded per locale from APP.actions.
 ### click
 
 ```ts
-click: string;
+click: string
 ```
 
 Defined in: core/store/state.ts:25
 
-***
+---
 
 ### tap
 
 ```ts
-tap: string;
+tap: string
 ```
 
 Defined in: core/store/state.ts:26

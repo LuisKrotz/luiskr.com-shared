@@ -21,7 +21,7 @@ one-shot window-resize path.
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

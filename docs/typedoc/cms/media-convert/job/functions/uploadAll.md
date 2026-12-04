@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / uploadAll
 
 ```ts
-function uploadAll(host): Promise<void>;
+function uploadAll(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:49
@@ -18,7 +18,7 @@ after each file so the progress counter animates live.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

@@ -21,7 +21,7 @@ render is the intended lifecycle.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component exposing `addScopedListener` + `$`/`$$`
 

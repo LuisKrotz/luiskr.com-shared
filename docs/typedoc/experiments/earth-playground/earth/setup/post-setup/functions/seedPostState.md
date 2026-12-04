@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/setup/post-setup](../README.md) / seedPostState
 
 ```ts
-function seedPostState(s, TSL): void;
+function seedPostState(s, TSL): void
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:35

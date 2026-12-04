@@ -19,7 +19,7 @@ via goTo's ring normalization — no clone slides needed.
 
 ### host
 
-[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

@@ -20,7 +20,7 @@ an overlay closing must not revive a carousel that's offscreen.
 
 ### host
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 ## Returns
 

@@ -18,7 +18,7 @@ these at `translations/<locale>/slugs`.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
 
 ## Returns
 

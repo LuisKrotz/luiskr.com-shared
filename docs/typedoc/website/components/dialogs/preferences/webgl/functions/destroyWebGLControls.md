@@ -16,7 +16,7 @@ Tears down the mounted GL widgets.
 
 ### host
 
-[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
 
 ## Returns
 

@@ -2,9 +2,9 @@
 
 Bounded-concurrency precompressed-sibling writer.
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\build\compress-queue.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\build\compress-queue.mjs`           |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -38,6 +38,7 @@ NTFS Compressed attribute rejects open-for-truncate (O_TRUNC surfaces
 as UNKNOWN and never clears); replacing the file through a sibling
 temp name sidesteps the truncate entirely — and atomic-replaces, so a
 reader never sees a half-written document.
+
 - `@param` {string} file target path
 - `@param` {Buffer} buf payload
 
@@ -51,6 +52,7 @@ Writes `contents` to `file` synchronously, then queues async
 brotli-11 + gzip-9 siblings. The sync write keeps every caller's
 existing "file exists right after the call" assumption; only the
 compressed siblings defer to the pool.
+
 - `@param` {string} file absolute output path
 - `@param` {string | Buffer} contents document body
 
@@ -60,6 +62,7 @@ Compresses one queued task — brotli + gzip run concurrently per file
 (two threadpool slots) and each sibling write retries through
 withFsRetryAsync so a transient Windows share lock can't fail a
 multi-thousand-file drain.
+
 - `@param` {{file: string, buf: Buffer}} task queued work item
 - `@returns` {Promise<void>} resolves once both siblings are on disk
 
@@ -73,6 +76,7 @@ close and trips EMFILE on Windows. A fixed worker pool keeps at most
 DRAIN_CONCURRENCY×2 handles in flight. Tasks queued after this call
 would be missed, so callers must drain exactly once, after the emit
 loop.
+
 - `@returns` {Promise<number>} count of documents compressed
 
 ### `compressedWritesPending`

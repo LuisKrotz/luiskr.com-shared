@@ -19,7 +19,7 @@ the slide's midpoint sits on the track's midpoint.
 
 ### host
 
-[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

@@ -19,7 +19,7 @@ tab order and AT tree, and the text column's copy for the new front.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 The CardStack element.
 

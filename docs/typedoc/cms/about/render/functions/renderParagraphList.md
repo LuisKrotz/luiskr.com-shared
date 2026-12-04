@@ -20,7 +20,7 @@ for the left (`col1`) and right (`col2`) bio columns.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData`
 

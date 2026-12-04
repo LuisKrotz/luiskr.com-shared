@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/rand](../README.md) / lcg
 
 ```ts
-function lcg(seed): () => number;
+function lcg(seed): () => number
 ```
 
 Defined in: experiments/star-field/engine/rand.ts:15

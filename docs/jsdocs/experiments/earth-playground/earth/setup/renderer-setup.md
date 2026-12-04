@@ -2,10 +2,10 @@
 
 Renderer creation for the Earth engine: probes for a
 
-| | |
-|---|---|
-| **Source** | `src/experiments\earth-playground\earth\setup\renderer-setup.ts` |
-| **UX surface** | Boot surfaces: what the user sees first on each bundle. |
+|                |                                                                  |
+| -------------- | ---------------------------------------------------------------- |
+| **Source**     | `src/experiments\earth-playground\earth\setup\renderer-setup.ts` |
+| **UX surface** | Boot surfaces: what the user sees first on each bundle.          |
 
 ## Members
 

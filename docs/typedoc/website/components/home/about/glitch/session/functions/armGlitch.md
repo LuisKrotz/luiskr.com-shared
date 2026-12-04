@@ -23,7 +23,7 @@ Idempotent — returns true when a session is already running.
 
 ### host
 
-[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

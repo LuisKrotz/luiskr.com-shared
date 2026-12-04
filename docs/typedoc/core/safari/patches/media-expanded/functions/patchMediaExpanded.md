@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/safari/patches/media-expanded](../README.md) / patchMediaExpanded
 
 ```ts
-function patchMediaExpanded(): void;
+function patchMediaExpanded(): void
 ```
 
 Defined in: core/safari/patches/media-expanded.ts:25

@@ -1,8 +1,8 @@
 # `shared\build\jsx-in-js.mjs`
 
-| | |
-|---|---|
-| **Source** | `src/shared\build\jsx-in-js.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\build\jsx-in-js.mjs`                        |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

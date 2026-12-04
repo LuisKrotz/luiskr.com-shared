@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/theme/arrows](../README.md) / ARROW\_GLYPHS
 
 ```ts
 const ARROW_GLYPHS: Readonly<{
-  PREV: "←";
-  NEXT: "→";
-}>;
+  PREV: '←'
+  NEXT: '→'
+}>
 ```
 
 Defined in: core/tokens/theme/arrows.ts:18

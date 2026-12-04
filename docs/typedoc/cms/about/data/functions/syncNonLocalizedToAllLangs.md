@@ -18,7 +18,7 @@ first so localized `title`/`col1`/`col2` survive the merge.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding the source `aboutData`
 

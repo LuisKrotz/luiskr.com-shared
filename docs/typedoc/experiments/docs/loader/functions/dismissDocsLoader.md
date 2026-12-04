@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [experiments/docs/loader](../README.md) / dismissDocsLoader
 
 ```ts
-function dismissDocsLoader(view): void;
+function dismissDocsLoader(view): void
 ```
 
 Defined in: experiments/docs/loader.ts:46
@@ -18,7 +18,7 @@ never would leave an invisible overlay intercepting pointer events.
 
 ### view
 
-[`ViewDocs`](../../Docs/classes/ViewDocs.md)
+[`ViewDocs`](../../docs/classes/ViewDocs.md)
 
 The ViewDocs element.
 

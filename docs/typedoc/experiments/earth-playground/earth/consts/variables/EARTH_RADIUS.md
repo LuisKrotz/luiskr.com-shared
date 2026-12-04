@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/earth/consts](../README.md) / EARTH\_RADIUS
 
 ```ts
-const EARTH_RADIUS: 10 = 10;
+const EARTH_RADIUS: 10 = 10
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:13

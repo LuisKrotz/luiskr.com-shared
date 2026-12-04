@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / updateEarthMaterial
 
 ```ts
-function updateEarthMaterial(s, __namedParameters?): void;
+function updateEarthMaterial(s, __namedParameters?): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:120
@@ -13,7 +13,7 @@ Defined in: experiments/earth-playground/earth/runtime/updates.ts:120
 Surface-shader uniforms: ocean PBR (specular mask drives the land/ocean
 blend), relief bump scale, and the fake terrain self-shadowing terms
 (see the offset-normal trick in buildEarthShells).
-  terrainShadowOffset - UV-space offset along the sun-projected tangent
+terrainShadowOffset - UV-space offset along the sun-projected tangent
 
 ## Parameters
 

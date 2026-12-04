@@ -17,7 +17,7 @@ out-of-bounds targets return early so the edge buttons are also safe.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 ### col
 

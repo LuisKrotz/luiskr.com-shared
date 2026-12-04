@@ -20,7 +20,7 @@ style writes in the same pass — no write→read reflow.
 
 ### host
 
-[`MediaMosaic`](../../../MediaMosaic/classes/MediaMosaic.md)
+[`MediaMosaic`](../../../mediamosaic/classes/MediaMosaic.md)
 
 The MediaMosaic element.
 

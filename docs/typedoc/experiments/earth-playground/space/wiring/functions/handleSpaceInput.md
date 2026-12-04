@@ -19,7 +19,7 @@ then persists the param so a reload restores it.
 
 ### c
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

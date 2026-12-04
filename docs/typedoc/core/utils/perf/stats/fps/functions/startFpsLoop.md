@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [core/utils/perf/stats/fps](../README.md) / startFpsLoop
 
 ```ts
-function startFpsLoop(engine): void;
+function startFpsLoop(engine): void
 ```
 
 Defined in: core/utils/perf/stats/fps.ts:10

@@ -18,10 +18,10 @@ empty item list emits the skeleton strip so the section keeps its box.
 
 ### host
 
-[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

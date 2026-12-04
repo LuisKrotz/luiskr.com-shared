@@ -22,7 +22,7 @@ leave a wrong promotion in place.
 
 ### c
 
-[`ViewProject`](../../Project/classes/ViewProject.md)
+[`ViewProject`](../../project/classes/ViewProject.md)
 
 The ViewProject instance.
 

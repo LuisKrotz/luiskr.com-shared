@@ -20,7 +20,7 @@ reflows to its final geometry. npuPredict warms the likely route
 
 ### host
 
-[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
 
 ### i
 

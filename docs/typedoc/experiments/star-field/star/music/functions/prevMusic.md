@@ -17,7 +17,7 @@ the previous transport button's handler.
 
 ### host
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

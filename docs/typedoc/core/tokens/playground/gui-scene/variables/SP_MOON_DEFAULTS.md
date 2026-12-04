@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-scene](../README.md) / SP\_MOON\_DEFAULTS
 
 ```ts
 const SP_MOON_DEFAULTS: Readonly<{
-  ENABLED: true;
-  SPEED: 0.0002;
-  DISTANCE: 50;
-  INCLINATION: 0;
-}>;
+  ENABLED: true
+  SPEED: 0.0002
+  DISTANCE: 50
+  INCLINATION: 0
+}>
 ```
 
 Defined in: core/tokens/playground/gui-scene.ts:13

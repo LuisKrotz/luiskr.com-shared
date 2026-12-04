@@ -18,7 +18,7 @@ rewrites indices, so the render+rebind pair refreshes every row's
 
 ### host
 
-[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
 
 — the host component holding `items`
 

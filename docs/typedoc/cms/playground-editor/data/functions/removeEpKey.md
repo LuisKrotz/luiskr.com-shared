@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/playground-editor/data](../README.md) / removeEpKey
 
 ```ts
-function removeEpKey(ed, key): void;
+function removeEpKey(ed, key): void
 ```
 
 Defined in: cms/playground-editor/data.ts:114
@@ -16,7 +16,7 @@ Removes a playground label key.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
 
 ### key
 

@@ -26,7 +26,7 @@ and already-tracked pointers are ignored.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 ### e
 

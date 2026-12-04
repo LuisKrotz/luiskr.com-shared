@@ -16,10 +16,10 @@ Renders media figure.
 
 ### c
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 — the component
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

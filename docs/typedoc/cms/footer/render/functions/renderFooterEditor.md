@@ -19,7 +19,7 @@ case-study footer (title, disclaimer note, socials).
 
 ### host
 
-[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
 
 — the CmsFooterEditor hosting the data slices
 

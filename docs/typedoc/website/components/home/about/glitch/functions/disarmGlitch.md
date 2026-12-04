@@ -16,7 +16,7 @@ Stops the loop and removes the overlay.
 
 ### host
 
-[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
 
 ## Returns
 

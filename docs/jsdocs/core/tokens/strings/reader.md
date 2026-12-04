@@ -2,9 +2,9 @@
 
 Reader-mode content string tokens — the accessible label
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\strings\reader.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\strings\reader.ts`                       |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

@@ -17,7 +17,7 @@ to localStorage — the single write point for panel state.
 
 ### c
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

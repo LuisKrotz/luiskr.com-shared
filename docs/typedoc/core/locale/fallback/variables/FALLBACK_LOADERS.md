@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/locale/fallback](../README.md) / FALLBACK\_LOADERS
 
 ```ts
-const FALLBACK_LOADERS: Record<string, LoaderCopy> = FALLBACK.loaderLocales;
+const FALLBACK_LOADERS: Record<string, LoaderCopy> = FALLBACK.loaderLocales
 ```
 
 Defined in: core/locale/fallback.ts:58

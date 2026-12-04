@@ -18,7 +18,7 @@ links/mentions re-render once the snapshot lands.
 
 ### \_el
 
-[`AwardsMentions`](../../../AwardsMentions/classes/AwardsMentions.md)
+[`AwardsMentions`](../../../awardsmentions/classes/AwardsMentions.md)
 
 The AwardsMentions element (unused — data flows via the store).
 

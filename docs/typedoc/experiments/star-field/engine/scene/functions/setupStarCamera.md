@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scene](../README.md) / setupStarCamera
 
 ```ts
-function setupStarCamera(
-   s, 
-   THREE, 
-   OrbitControls
-): void;
+function setupStarCamera(s, THREE, OrbitControls): void
 ```
 
 Defined in: experiments/star-field/engine/scene.ts:57
@@ -34,7 +30,7 @@ The three.js module.
 
 ### OrbitControls
 
-*typeof* `OrbitControls`
+_typeof_ `OrbitControls`
 
 The controls class.
 

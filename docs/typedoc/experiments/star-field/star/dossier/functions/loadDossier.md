@@ -18,7 +18,7 @@ second select must not have a slow first response overwrite it).
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

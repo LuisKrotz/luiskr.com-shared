@@ -21,7 +21,7 @@ because the .sf-music card is JSX and gets replaced wholesale.
 
 ### host
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

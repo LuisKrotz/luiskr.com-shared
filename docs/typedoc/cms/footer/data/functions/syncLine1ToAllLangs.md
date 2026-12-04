@@ -16,7 +16,7 @@ Propagates the source/credit line to every locale.
 
 ### host
 
-[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
 
 ## Returns
 

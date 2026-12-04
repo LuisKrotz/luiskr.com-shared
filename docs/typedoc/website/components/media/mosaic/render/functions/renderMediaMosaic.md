@@ -18,10 +18,10 @@ after mount. Desktop renders the skyline-packed wall.
 
 ### host
 
-[`MediaMosaic`](../../../MediaMosaic/classes/MediaMosaic.md)
+[`MediaMosaic`](../../../mediamosaic/classes/MediaMosaic.md)
 
 The MediaMosaic element.
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

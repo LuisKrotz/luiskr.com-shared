@@ -18,7 +18,7 @@ keeps autoplayRunning so resumeAutoplay can re-arm the ticker.
 
 ### host
 
-[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

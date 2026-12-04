@@ -16,7 +16,7 @@ Closes the index overlay — a no-op when already closed.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 ## Returns
 

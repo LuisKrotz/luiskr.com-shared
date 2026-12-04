@@ -16,7 +16,7 @@ Checks app scroll.
 
 ### c
 
-[`AppRoot`](../../../App/classes/AppRoot.md)
+[`AppRoot`](../../../app/classes/AppRoot.md)
 
 — the component
 

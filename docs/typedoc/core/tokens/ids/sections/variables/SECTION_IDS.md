@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/ids/sections](../README.md) / SECTION\_IDS
 
 ```ts
 const SECTION_IDS: Readonly<{
-  ABOUT: "about";
-  CONTACT: "contact";
-}>;
+  ABOUT: 'about'
+  CONTACT: 'contact'
+}>
 ```
 
 Defined in: core/tokens/ids/sections.ts:13

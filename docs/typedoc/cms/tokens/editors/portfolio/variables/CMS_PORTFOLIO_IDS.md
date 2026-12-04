@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [cms/tokens/editors/portfolio](../README.md) / CMS\_PORTFOLIO\_IDS
 
 ```ts
 const CMS_PORTFOLIO_IDS: Readonly<{
-  ADD_ITEM: "btn-add-item";
-  SYNC_ITEMS: "btn-sync-items";
-  SAVE_ITEMS: "btn-save-items";
-  SELECT_LANG: "select-lang";
-}>;
+  ADD_ITEM: 'btn-add-item'
+  SYNC_ITEMS: 'btn-sync-items'
+  SAVE_ITEMS: 'btn-save-items'
+  SELECT_LANG: 'select-lang'
+}>
 ```
 
 Defined in: cms/tokens/editors/portfolio.ts:48

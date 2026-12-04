@@ -18,7 +18,7 @@ never would leave an invisible overlay intercepting pointer events.
 
 ### c
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

@@ -2,9 +2,9 @@
 
 Firebase read/write for &lt;cms-playground-editor&gt;: loads the
 
-| | |
-|---|---|
-| **Source** | `src/cms\playground-editor\data.ts` |
+|                |                                                 |
+| -------------- | ----------------------------------------------- |
+| **Source**     | `src/cms\playground-editor\data.ts`             |
 | **UX surface** | Admin bundle — editors for every database node. |
 
 ## Members

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/webgl-mode](../README.md) / webglMode
 
 ```ts
-function webglMode(): WebGLMode;
+function webglMode(): WebGLMode
 ```
 
 Defined in: core/utils/canvas/webgl-mode.ts:32

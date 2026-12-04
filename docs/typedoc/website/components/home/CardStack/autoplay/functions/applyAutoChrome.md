@@ -21,7 +21,7 @@ applyIndexState.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 The CardStack element.
 

@@ -20,7 +20,7 @@ its plate without a fetch at all.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

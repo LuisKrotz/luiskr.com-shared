@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/about/types](../README.md) / SIZE\_PRESETS
 
 ```ts
-const SIZE_PRESETS: readonly number[];
+const SIZE_PRESETS: readonly number[]
 ```
 
 Defined in: cms/about/types.ts:10

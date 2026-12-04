@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/playground-editor/data](../README.md) / notify
 
 ```ts
-function notify(ed, msg): void;
+function notify(ed, msg): void
 ```
 
 Defined in: cms/playground-editor/data.ts:127
@@ -16,7 +16,7 @@ Fires a cms-notification toast.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
 
 ### msg
 

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/devlog](../README.md) / devInfo
 
 ```ts
-function devInfo(...parts): void;
+function devInfo(...parts): void
 ```
 
 Defined in: core/devlog.ts:58

@@ -16,7 +16,7 @@ The live picture wrapper inside the shadow root, if rendered.
 
 ### host
 
-[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
 
 ## Returns
 

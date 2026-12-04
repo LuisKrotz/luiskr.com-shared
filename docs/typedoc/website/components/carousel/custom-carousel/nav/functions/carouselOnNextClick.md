@@ -16,7 +16,7 @@ Next-arrow click — mirrors carouselOnPrevClick in the forward direction.
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

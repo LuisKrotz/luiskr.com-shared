@@ -17,7 +17,7 @@ text at the opacity trough and lets the transition carry them back in.
 
 ### host
 
-[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

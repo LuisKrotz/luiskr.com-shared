@@ -24,7 +24,7 @@ card and screen readers announced "no action".
 
 ### host
 
-[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
 
 ### item
 

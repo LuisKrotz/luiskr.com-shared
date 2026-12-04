@@ -16,7 +16,7 @@ Wires the active trigger mode (observer, hover, manual).
 
 ### host
 
-[`DrawText`](../../../DrawText/classes/DrawText.md)
+[`DrawText`](../../../drawtext/classes/DrawText.md)
 
 ## Returns
 

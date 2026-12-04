@@ -19,7 +19,7 @@ lists delegated to `renderSection` (one call per section index).
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

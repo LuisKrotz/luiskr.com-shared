@@ -22,7 +22,7 @@ sync re-runs and autoplay+visible videos resume.
 
 ### fig
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 ## Returns
 

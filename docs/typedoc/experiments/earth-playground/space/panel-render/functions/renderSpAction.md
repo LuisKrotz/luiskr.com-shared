@@ -27,4 +27,4 @@ line naming the dispatched action token.
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

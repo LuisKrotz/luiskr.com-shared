@@ -2,9 +2,9 @@
 
 Site toast notification class tokens — grouped subset of
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\classes\toast.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\classes\toast.ts`                        |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

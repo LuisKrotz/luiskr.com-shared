@@ -2,9 +2,9 @@
 
 Unions the raw coverage maps each module's Jest run wrote to
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\test\merge-coverage.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\test\merge-coverage.mjs`            |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

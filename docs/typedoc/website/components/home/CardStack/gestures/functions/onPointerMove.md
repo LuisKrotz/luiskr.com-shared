@@ -19,7 +19,7 @@ scroll; after it, `_dragX` updates and ONE rAF writes the fan.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 ### e
 

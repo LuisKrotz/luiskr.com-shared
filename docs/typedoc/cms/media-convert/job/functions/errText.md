@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / errText
 
 ```ts
-function errText(res, fallback): Promise<string>;
+function errText(res, fallback): Promise<string>
 ```
 
 Defined in: cms/media-convert/job.ts:200

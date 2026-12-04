@@ -18,7 +18,7 @@ instantly, new locales fetch just the one body's file.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField component.
 

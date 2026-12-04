@@ -18,7 +18,7 @@ tuple before a `data-tidx`/`data-midx` write lands on it.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

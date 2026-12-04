@@ -20,10 +20,10 @@ the two in-flight phases.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 — the host component exposing `phase` + per-phase renders
 
 ## Returns
 
-[`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

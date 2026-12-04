@@ -20,7 +20,7 @@ delegates to _flipToView for the swap.
 
 ### c
 
-[`AppRoot`](../../../App/classes/AppRoot.md)
+[`AppRoot`](../../../app/classes/AppRoot.md)
 
 The AppRoot element.
 

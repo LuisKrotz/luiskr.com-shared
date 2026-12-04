@@ -34,4 +34,4 @@ aria-describedby technical line (param id + bounds).
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

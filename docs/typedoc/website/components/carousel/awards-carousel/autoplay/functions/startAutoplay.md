@@ -21,7 +21,7 @@ Re-bases the clock on each start so a fresh cycle always gets a full dwell.
 
 ### host
 
-[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

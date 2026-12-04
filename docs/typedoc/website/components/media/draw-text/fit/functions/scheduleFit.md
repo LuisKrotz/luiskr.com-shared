@@ -20,7 +20,7 @@ a stable layout (and for the test suite's deterministic asserts).
 
 ### host
 
-[`DrawText`](../../../DrawText/classes/DrawText.md)
+[`DrawText`](../../../drawtext/classes/DrawText.md)
 
 — the draw-text element
 

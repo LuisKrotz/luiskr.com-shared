@@ -19,7 +19,7 @@ delegated change/remove handlers in `events.ts`.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
 
 ## Returns
 

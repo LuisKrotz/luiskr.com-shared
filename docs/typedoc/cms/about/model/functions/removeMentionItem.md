@@ -16,7 +16,7 @@ Drops the mention at `idx` from the awards list and re-renders.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData.mention_items`
 

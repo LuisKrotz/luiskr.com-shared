@@ -21,7 +21,7 @@ server job after a short grace period.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 — the host component exposing `addScopedListener` + `$`/`$$`
 

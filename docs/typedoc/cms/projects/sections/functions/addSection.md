@@ -17,7 +17,7 @@ the card opens with an editable row instead of blank space.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

@@ -16,7 +16,7 @@ Releases the loading shimmer and removes a broken video poster.
 
 ### c
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 Media figure whose loading state changes.
 

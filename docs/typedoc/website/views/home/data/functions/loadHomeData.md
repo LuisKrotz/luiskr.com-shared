@@ -16,7 +16,7 @@ Loads the three home data sources in parallel via SWR.
 
 ### view
 
-[`ViewHome`](../../Home/classes/ViewHome.md)
+[`ViewHome`](../../home/classes/ViewHome.md)
 
 ## Returns
 

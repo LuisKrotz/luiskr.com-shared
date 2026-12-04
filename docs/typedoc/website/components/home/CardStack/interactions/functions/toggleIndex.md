@@ -16,7 +16,7 @@ Toggles the all-projects index overlay; the view-all interaction kills autoplay.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 ## Returns
 

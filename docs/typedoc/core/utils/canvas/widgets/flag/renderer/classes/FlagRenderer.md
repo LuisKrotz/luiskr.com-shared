@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/flag/renderer](../README.md) / FlagRenderer
 
@@ -34,7 +34,7 @@ gl: WebGLRenderingContext | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:24
 
-***
+---
 
 ### canvas
 
@@ -44,7 +44,7 @@ canvas: HTMLCanvasElement | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:25
 
-***
+---
 
 ### program
 
@@ -54,7 +54,7 @@ program: WebGLProgram | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:26
 
-***
+---
 
 ### quadBuffer
 
@@ -64,81 +64,81 @@ quadBuffer: WebGLBuffer | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:27
 
-***
+---
 
 ### textures
 
 ```ts
-textures: Map<string, WebGLTexture>;
+textures: Map<string, WebGLTexture>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:28
 
-***
+---
 
 ### images
 
 ```ts
-images: Map<string, HTMLImageElement>;
+images: Map<string, HTMLImageElement>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:29
 
-***
+---
 
 ### bitmaps
 
 ```ts
-bitmaps: Map<string, ImageBitmap>;
+bitmaps: Map<string, ImageBitmap>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:31
 
 Worker-decoded flag bitmaps (WASM pool) — preferred texImage2D source.
 
-***
+---
 
 ### \_bitmapPending
 
 ```ts
-_bitmapPending: Set<string>;
+_bitmapPending: Set<string>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:33
 
 Country codes with an in-flight worker decode — dedupes kickWasmDecode.
 
-***
+---
 
 ### refs
 
 ```ts
-refs: number = 0;
+refs: number = 0
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:34
 
-***
+---
 
 ### lost
 
 ```ts
-lost: boolean = false;
+lost: boolean = false
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:35
 
-***
+---
 
 ### aPos
 
 ```ts
-aPos: number = 0;
+aPos: number = 0
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:36
 
-***
+---
 
 ### uResolution
 
@@ -148,7 +148,7 @@ uResolution: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:37
 
-***
+---
 
 ### uTime
 
@@ -158,7 +158,7 @@ uTime: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:38
 
-***
+---
 
 ### uHover
 
@@ -168,7 +168,7 @@ uHover: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:39
 
-***
+---
 
 ### uAnimType
 
@@ -178,7 +178,7 @@ uAnimType: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:40
 
-***
+---
 
 ### uIsSplit
 
@@ -188,7 +188,7 @@ uIsSplit: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:41
 
-***
+---
 
 ### uSplitX
 
@@ -198,7 +198,7 @@ uSplitX: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:42
 
-***
+---
 
 ### uTex1
 
@@ -208,7 +208,7 @@ uTex1: WebGLUniformLocation | null = null;
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:43
 
-***
+---
 
 ### uTex2
 
@@ -234,7 +234,7 @@ Borrows (and lazily creates) the shared GL context.
 
 `FlagRenderer` \| `null`
 
-***
+---
 
 ### release()
 
@@ -250,7 +250,7 @@ Returns the shared context to the pool, disposing when refcount hits zero.
 
 `void`
 
-***
+---
 
 ### \_init()
 
@@ -266,7 +266,7 @@ Creates the GL context, flag shaders and textures.
 
 `void`
 
-***
+---
 
 ### \_dispose()
 
@@ -282,7 +282,7 @@ Frees GL program, textures and buffers.
 
 `void`
 
-***
+---
 
 ### image()
 
@@ -306,7 +306,7 @@ circle for split-locale flags) baked into one source image.
 
 `HTMLImageElement`
 
-***
+---
 
 ### texture()
 
@@ -328,7 +328,7 @@ Builds/caches the GL texture for the flag image.
 
 `WebGLTexture` \| `null`
 
-***
+---
 
 ### draw()
 
@@ -356,7 +356,7 @@ the result to the flag's own 2D canvas at time t.
 
 `boolean`
 
-***
+---
 
 ### \_initProgram()
 

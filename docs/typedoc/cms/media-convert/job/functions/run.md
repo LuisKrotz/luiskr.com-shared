@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / run
 
 ```ts
-function run(host): Promise<void>;
+function run(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:263
@@ -18,7 +18,7 @@ phase with the server's message so the UI shows the real failure.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

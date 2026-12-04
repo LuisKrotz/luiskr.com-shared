@@ -22,7 +22,7 @@ had fallen back to the source original.
 
 ### fig
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 The mounted media figure.
 

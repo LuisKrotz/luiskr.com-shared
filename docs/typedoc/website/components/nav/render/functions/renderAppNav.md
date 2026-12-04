@@ -20,13 +20,13 @@ related on project routes) mirrors the menu item order.
 
 ### nav
 
-[`AppNav`](../../AppNav/classes/AppNav.md)
+[`AppNav`](../../appnav/classes/AppNav.md)
 
 AppNav instance — reads its getters/state, calls delegates.
 
 ## Returns
 
 \| `""`
-\| [`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+\| [`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
 
 JSX tree, or '' while a modal owns the screen.

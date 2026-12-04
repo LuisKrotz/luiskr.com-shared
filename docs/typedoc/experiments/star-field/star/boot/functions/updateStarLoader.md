@@ -18,7 +18,7 @@ so a partial render can't throw mid-boot.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField element.
 

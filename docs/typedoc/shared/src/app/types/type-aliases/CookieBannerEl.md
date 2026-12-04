@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/types](../README.md) / CookieBannerEl
 
 ```ts
-type CookieBannerEl = HTMLElement & object;
+type CookieBannerEl = HTMLElement & object
 ```
 
 Defined in: shared/src/app/types.ts:27
@@ -17,5 +17,5 @@ Defined in: shared/src/app/types.ts:27
 ### translations
 
 ```ts
-translations: AppTranslations | null;
+translations: AppTranslations | null
 ```

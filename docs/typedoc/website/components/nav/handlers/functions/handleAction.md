@@ -18,7 +18,7 @@ localized home route; otherwise it scrolls to the contact slug/footer.
 
 ### host
 
-[`AppNav`](../../AppNav/classes/AppNav.md)
+[`AppNav`](../../appnav/classes/AppNav.md)
 
 ### e?
 

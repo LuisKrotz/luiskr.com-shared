@@ -1,20 +1,20 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/selectors/nav](../README.md) / NAV\_SELECTORS
 
 ```ts
 const NAV_SELECTORS: Readonly<{
-  NAV_MENU_MODAL: ".nav-menu-modal";
-  NAV_MENU_MODAL_FALLBACK: ".nav-menu-modal-fallback";
-  NAV_LOGO_BTN: ".nav-logo-btn";
-  NAV_ABOUT_BTN: ".nav-about-btn";
-  NAV_ACTION_BTN: ".nav-action-btn";
-  NAV_PREF_BTN: ".nav-pref-btn";
-  NAV_LANG_OPEN_BTN: ".nav-lang-open-btn";
-  NAV_LINK: ".nav-link";
-}>;
+  NAV_MENU_MODAL: '.nav-menu-modal'
+  NAV_MENU_MODAL_FALLBACK: '.nav-menu-modal-fallback'
+  NAV_LOGO_BTN: '.nav-logo-btn'
+  NAV_ABOUT_BTN: '.nav-about-btn'
+  NAV_ACTION_BTN: '.nav-action-btn'
+  NAV_PREF_BTN: '.nav-pref-btn'
+  NAV_LANG_OPEN_BTN: '.nav-lang-open-btn'
+  NAV_LINK: '.nav-link'
+}>
 ```
 
 Defined in: core/tokens/selectors/nav.ts:13

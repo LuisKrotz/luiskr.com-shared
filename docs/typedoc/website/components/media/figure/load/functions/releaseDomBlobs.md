@@ -19,7 +19,7 @@ only blocks new fetches), so painted layers are unaffected.
 
 ### fig
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 The figure being torn down.
 

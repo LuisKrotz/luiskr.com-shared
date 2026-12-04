@@ -19,7 +19,7 @@ getBoundingClientRect, not offsetLeft.
 
 ### host
 
-[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

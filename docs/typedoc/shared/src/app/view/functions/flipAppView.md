@@ -29,7 +29,7 @@ params and skips the swap — never a double mount.
 
 ### c
 
-[`AppRoot`](../../../App/classes/AppRoot.md)
+[`AppRoot`](../../../app/classes/AppRoot.md)
 
 The AppRoot element.
 

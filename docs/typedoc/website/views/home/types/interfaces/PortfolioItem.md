@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [website/views/home/types](../README.md) / PortfolioItem
 
@@ -26,7 +26,7 @@ optional link?: string;
 
 Defined in: website/views/home/types.ts:14
 
-***
+---
 
 ### featured?
 

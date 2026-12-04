@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / reset
 
 ```ts
-function reset(host): void;
+function reset(host): void
 ```
 
 Defined in: cms/media-convert/job.ts:291
@@ -17,7 +17,7 @@ the remote job, clears queue/status/counters, and re-renders IDLE.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

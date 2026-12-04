@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/effects](../README.md) / DISTORT\_CLASSES
 
 ```ts
 const DISTORT_CLASSES: Readonly<{
-  IMAGE_DISTORT: "image-distort";
-  IMAGE_DISTORT_CANVAS: "image-distort-canvas";
-}>;
+  IMAGE_DISTORT: 'image-distort'
+  IMAGE_DISTORT_CANVAS: 'image-distort-canvas'
+}>
 ```
 
 Defined in: core/tokens/classes/effects.ts:36

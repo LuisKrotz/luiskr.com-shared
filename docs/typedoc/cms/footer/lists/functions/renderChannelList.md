@@ -29,7 +29,7 @@ to that property (contact line-1 'caption').
 
 ### host
 
-[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
 
 ### arr
 

@@ -17,7 +17,7 @@ in the two-up layout, so they force the carousel into scroll mode.
 
 ### c
 
-[`ViewProject`](../../Project/classes/ViewProject.md)
+[`ViewProject`](../../project/classes/ViewProject.md)
 
 The ViewProject instance (unused — facade signature).
 

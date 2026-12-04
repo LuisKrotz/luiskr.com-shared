@@ -1,13 +1,13 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/legal](../README.md) / LEGAL\_CLASSES
 
 ```ts
 const LEGAL_CLASSES: Readonly<{
-  LEGAL: "legal";
-}>;
+  LEGAL: 'legal'
+}>
 ```
 
 Defined in: core/tokens/classes/legal.ts:14

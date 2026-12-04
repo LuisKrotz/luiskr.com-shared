@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/strings/wasm](../README.md) / WASM\_STRINGS
 
 ```ts
 const WASM_STRINGS: Readonly<{
-  BATCH_LAYOUT: "BATCH_LAYOUT";
-  MOSAIC_CARD: "mosaic_card";
-  SCROLL_TARGET: "scroll_target";
-}>;
+  BATCH_LAYOUT: 'BATCH_LAYOUT'
+  MOSAIC_CARD: 'mosaic_card'
+  SCROLL_TARGET: 'scroll_target'
+}>
 ```
 
 Defined in: core/tokens/strings/wasm.ts:11

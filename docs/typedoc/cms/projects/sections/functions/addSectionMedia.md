@@ -17,7 +17,7 @@ dimensions, image type) into the media half (`[1]`) of a section.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

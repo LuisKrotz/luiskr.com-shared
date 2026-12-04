@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-image-decoder](../README.md) / wasmImageDecoder
 
 ```ts
-const wasmImageDecoder: WASMImageDecoder;
+const wasmImageDecoder: WASMImageDecoder
 ```
 
 Defined in: core/utils/wasm/wasm-image-decoder.ts:212

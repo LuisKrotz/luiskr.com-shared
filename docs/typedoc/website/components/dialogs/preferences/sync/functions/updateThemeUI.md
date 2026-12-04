@@ -16,7 +16,7 @@ Syncs the theme option buttons + the slider canvas's value ARIA with the store's
 
 ### host
 
-[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
 
 ## Returns
 

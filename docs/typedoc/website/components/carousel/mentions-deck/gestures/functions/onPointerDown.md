@@ -26,7 +26,7 @@ buttons and already-tracked pointers are ignored.
 
 ### host
 
-[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

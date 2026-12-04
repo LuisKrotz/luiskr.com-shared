@@ -17,7 +17,7 @@ immediately; `done` does NOT run (the caller keeps control).
 
 ### el
 
-[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
 
 The <media-expanded> element.
 

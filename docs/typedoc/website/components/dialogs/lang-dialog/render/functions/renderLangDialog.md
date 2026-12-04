@@ -16,9 +16,9 @@ JSX template.
 
 ### host
 
-[`LangDialog`](../../../LangDialog/classes/LangDialog.md)
+[`LangDialog`](../../../langdialog/classes/LangDialog.md)
 
 ## Returns
 
-\| [`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+\| [`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
 \| `null`

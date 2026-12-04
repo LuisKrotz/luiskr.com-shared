@@ -18,7 +18,7 @@ through to the /search href (real navigation for SEO/new-tab).
 
 ### host
 
-[`AppNav`](../../AppNav/classes/AppNav.md)
+[`AppNav`](../../appnav/classes/AppNav.md)
 
 ### e?
 

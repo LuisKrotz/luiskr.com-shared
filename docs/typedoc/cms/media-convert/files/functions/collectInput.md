@@ -18,7 +18,7 @@ otherwise the bare filename is the rel path. Same `isMediaPath` filter.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 — the host component whose `queue` receives the items
 

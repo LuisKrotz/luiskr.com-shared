@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-css](../README.md) / wasmCSS
 
 ```ts
-const wasmCSS: WASMCSSManager;
+const wasmCSS: WASMCSSManager
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:145

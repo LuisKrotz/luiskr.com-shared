@@ -17,7 +17,7 @@ Moves an item one slot later — splice-remove + splice-insert at
 
 ### host
 
-[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
 
 — the host component holding `items`
 

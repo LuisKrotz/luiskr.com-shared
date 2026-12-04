@@ -19,7 +19,7 @@ disarmGlitch for normal teardown.
 
 ### host
 
-[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
 
 The component the session was parked on.
 

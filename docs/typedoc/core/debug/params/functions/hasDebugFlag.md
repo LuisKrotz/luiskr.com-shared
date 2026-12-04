@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/debug/params](../README.md) / hasDebugFlag
 
 ```ts
-function hasDebugFlag(flag): boolean;
+function hasDebugFlag(flag): boolean
 ```
 
 Defined in: core/debug/params.ts:39

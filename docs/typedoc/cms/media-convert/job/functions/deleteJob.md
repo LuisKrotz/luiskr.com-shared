@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / deleteJob
 
 ```ts
-function deleteJob(host): Promise<void>;
+function deleteJob(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:182
@@ -17,7 +17,7 @@ clears host.jobId — a missing job is tolerated (idempotent teardown).
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

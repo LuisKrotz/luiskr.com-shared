@@ -29,7 +29,7 @@ min(MEDIA_MIN_WIDTH, naturalW); each item adds its breakpoint padding
 
 ### c
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_FILM\_GRAIN\_DEFAULTS
 
 ```ts
 const SP_FILM_GRAIN_DEFAULTS: Readonly<{
-  ENABLED: false;
-  INTENSITY: 0.25;
-}>;
+  ENABLED: false
+  INTENSITY: 0.25
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:84

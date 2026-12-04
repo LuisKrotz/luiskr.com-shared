@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/browser/browsers](../README.md) / BrowserSpec
 
@@ -13,27 +13,27 @@ One row of the detection table — UA regex source plus its quirks.
 ### name
 
 ```ts
-name: string;
+name: string
 ```
 
 Defined in: core/browser/browsers.ts:24
 
-***
+---
 
 ### pattern
 
 ```ts
-pattern: string;
+pattern: string
 ```
 
 Defined in: core/browser/browsers.ts:25
 
-***
+---
 
 ### quirks
 
 ```ts
-quirks: BrowserQuirks;
+quirks: BrowserQuirks
 ```
 
 Defined in: core/browser/browsers.ts:26

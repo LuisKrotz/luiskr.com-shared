@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / stopPolling
 
 ```ts
-function stopPolling(host): void;
+function stopPolling(host): void
 ```
 
 Defined in: cms/media-convert/job.ts:22
@@ -17,7 +17,7 @@ and on reset so only one timer is ever armed.
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

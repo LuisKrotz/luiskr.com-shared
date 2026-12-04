@@ -1,6 +1,6 @@
 [**luiskr.com**](../../README.md)
 
-***
+---
 
 [luiskr.com](../../README.md) / experiments/earth-playground
 
@@ -8,4 +8,4 @@
 
 ### SpacePlayground
 
-Re-exports [SpacePlayground](SpacePlayground/classes/SpacePlayground.md)
+Re-exports [SpacePlayground](spaceplayground/classes/SpacePlayground.md)

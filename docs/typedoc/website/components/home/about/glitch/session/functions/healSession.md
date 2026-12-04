@@ -18,7 +18,7 @@ geometry + channel ghosts are rebuilt against the new image node.
 
 ### host
 
-[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
 
 ### s
 

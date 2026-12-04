@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/data/db](../README.md) / DbSnapshot
 
@@ -13,7 +13,7 @@ Minimal Firebase-style snapshot shape callers consume.
 ### exists
 
 ```ts
-exists: () => boolean;
+exists: () => boolean
 ```
 
 Defined in: core/utils/data/db.ts:21
@@ -22,12 +22,12 @@ Defined in: core/utils/data/db.ts:21
 
 `boolean`
 
-***
+---
 
 ### val
 
 ```ts
-val: () => unknown;
+val: () => unknown
 ```
 
 Defined in: core/utils/data/db.ts:22

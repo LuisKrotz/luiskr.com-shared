@@ -22,7 +22,7 @@ instead of pinning the stale list until the next mount.
 
 ### host
 
-[`PortfolioRelated`](../../../Related/classes/PortfolioRelated.md)
+[`PortfolioRelated`](../../../related/classes/PortfolioRelated.md)
 
 ## Returns
 

@@ -19,7 +19,7 @@ list so the selector lands on a valid entry.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `selectedProjectKey`
 

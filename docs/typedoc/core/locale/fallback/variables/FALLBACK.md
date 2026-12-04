@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/locale/fallback](../README.md) / FALLBACK
 
 ```ts
-const FALLBACK: Readonly<FallbackSnapshot>;
+const FALLBACK: Readonly<FallbackSnapshot>
 ```
 
 Defined in: core/locale/fallback.ts:45

@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-scene](../README.md) / SP\_OCEAN\_DEFAULTS
 
 ```ts
 const SP_OCEAN_DEFAULTS: Readonly<{
-  ROUGHNESS: 0;
-  METALNESS: 0;
-}>;
+  ROUGHNESS: 0
+  METALNESS: 0
+}>
 ```
 
 Defined in: core/tokens/playground/gui-scene.ts:50

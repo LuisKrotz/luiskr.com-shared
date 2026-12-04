@@ -21,7 +21,7 @@ delegated handlers in `events.ts` write back to the right slot.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component (folder prefix for `gcs` thumbnails)
 

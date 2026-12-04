@@ -18,7 +18,7 @@ the matchMedia false edge) may fire for one job.
 
 ### host
 
-[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
 
 The AboutSection element.
 

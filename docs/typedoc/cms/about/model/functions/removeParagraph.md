@@ -16,7 +16,7 @@ Drops the paragraph at `idx` from a bio column and re-renders the list.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData`
 

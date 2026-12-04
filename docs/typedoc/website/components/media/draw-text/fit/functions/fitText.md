@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/media/draw-text/fit](../README.md) / fitText
 
 ```ts
-function fitText(host): void;
+function fitText(host): void
 ```
 
 Defined in: website/components/media/draw-text/fit.ts:81
@@ -20,7 +20,7 @@ measurable box, or when the text already fits.
 
 ### host
 
-[`DrawText`](../../../DrawText/classes/DrawText.md)
+[`DrawText`](../../../drawtext/classes/DrawText.md)
 
 — the draw-text element
 

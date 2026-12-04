@@ -20,7 +20,7 @@ catalog data does, at zero extra network cost once cached.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The view.
 

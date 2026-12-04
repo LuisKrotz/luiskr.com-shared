@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/effects](../README.md) / FLUID\_BG\_CLASSES
 
 ```ts
 const FLUID_BG_CLASSES: Readonly<{
-  FLUID_BG: "fluid-background";
-  FLUID_BG_CANVAS: "fluid-background-canvas";
-}>;
+  FLUID_BG: 'fluid-background'
+  FLUID_BG_CANVAS: 'fluid-background-canvas'
+}>
 ```
 
 Defined in: core/tokens/classes/effects.ts:14

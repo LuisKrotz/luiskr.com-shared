@@ -16,7 +16,7 @@ Logo click: navigates home, or scrolls top when already on home.
 
 ### host
 
-[`AppNav`](../../AppNav/classes/AppNav.md)
+[`AppNav`](../../appnav/classes/AppNav.md)
 
 ### e?
 

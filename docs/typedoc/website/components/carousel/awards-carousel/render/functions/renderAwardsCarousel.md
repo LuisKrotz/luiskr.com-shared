@@ -19,10 +19,10 @@ emits the root wrapper so the element keeps its box for layout.
 
 ### host
 
-[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

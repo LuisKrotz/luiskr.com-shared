@@ -20,7 +20,7 @@ sub-pixel reports under FIT_EPS_PX are dropped to avoid a re-fit storm.
 
 ### host
 
-[`MediaMosaic`](../../../MediaMosaic/classes/MediaMosaic.md)
+[`MediaMosaic`](../../../mediamosaic/classes/MediaMosaic.md)
 
 The MediaMosaic element.
 

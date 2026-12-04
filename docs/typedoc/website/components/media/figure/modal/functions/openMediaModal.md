@@ -16,13 +16,13 @@ Opens media modal.
 
 ### c
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 — the component
 
 ### originFigure?
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 — optional figure the genie measures instead of
 `c`: a clone-click opens the REAL twin's modal (clones are inert,

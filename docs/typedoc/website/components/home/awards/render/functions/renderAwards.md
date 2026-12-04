@@ -16,10 +16,10 @@ Renders awards.
 
 ### el
 
-[`AwardsMentions`](../../../AwardsMentions/classes/AwardsMentions.md)
+[`AwardsMentions`](../../../awardsmentions/classes/AwardsMentions.md)
 
 — the element
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

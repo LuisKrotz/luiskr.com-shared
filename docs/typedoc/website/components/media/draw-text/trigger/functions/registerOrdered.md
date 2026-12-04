@@ -17,7 +17,7 @@ setupTrigger re-runs on text/attr changes, the Set dedups.
 
 ### host
 
-[`DrawText`](../../../DrawText/classes/DrawText.md)
+[`DrawText`](../../../drawtext/classes/DrawText.md)
 
 The draw-text host element.
 

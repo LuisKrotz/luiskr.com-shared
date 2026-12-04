@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [shared/src/globals](../README.md) / Window
 
@@ -22,5 +22,5 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41172
 ### prototype
 
 ```ts
-prototype: Window;
+prototype: Window
 ```

@@ -18,7 +18,7 @@ on the host so onDestroy can drop the resize observer.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField element.
 

@@ -17,7 +17,7 @@ the origin figure.
 
 ### el
 
-[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
 
 The <media-expanded> element.
 

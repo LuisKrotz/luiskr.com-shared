@@ -1,12 +1,12 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / shared/src/globals
 
 ## Namespaces
 
-- [JSX](namespaces/JSX/README.md)
+- [JSX](namespaces/jsx/README.md)
 
 ## Interfaces
 

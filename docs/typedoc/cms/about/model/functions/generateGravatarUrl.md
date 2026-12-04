@@ -18,7 +18,7 @@ with the current size so the preview matches what the site serves.
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding `emailInput`/`gravatarSize`
 

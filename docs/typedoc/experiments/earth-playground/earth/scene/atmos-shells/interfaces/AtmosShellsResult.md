@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/scene/atmos-shells](../README.md) / AtmosShellsResult
 
@@ -13,19 +13,19 @@ The two atmosphere meshes — outer scattering shell + inner fresnel rim.
 ### atmosMesh
 
 ```ts
-atmosMesh: Mesh;
+atmosMesh: Mesh
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:30
 
 BackSide additive scattering shell (ATMOS_RADIUS).
 
-***
+---
 
 ### innerMesh
 
 ```ts
-innerMesh: Mesh;
+innerMesh: Mesh
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:32

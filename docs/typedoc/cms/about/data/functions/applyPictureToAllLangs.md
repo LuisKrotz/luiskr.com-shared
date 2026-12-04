@@ -18,7 +18,7 @@ Propagates just the `profilePicture` URL (already carrying the chosen
 
 ### host
 
-[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData.profilePicture`
 

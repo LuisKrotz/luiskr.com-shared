@@ -16,7 +16,7 @@ Sets the <source> src on a video element when it becomes playable.
 
 ### fig
 
-[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
 
 ### vid
 

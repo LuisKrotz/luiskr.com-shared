@@ -1,18 +1,18 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/strings/vendor](../README.md) / VENDOR\_STRINGS
 
 ```ts
 const VENDOR_STRINGS: Readonly<{
-  APPLE_VENDOR: "Apple Computer, Inc.";
-  GESTURE_EVENT: "GestureEvent";
-  ANONYMOUS: "anonymous";
-  OTHER: "other";
-  WEBKIT_OVERFLOW_SCROLLING: "-webkit-overflow-scrolling";
-  OVERFLOW_TOUCH: "touch";
-}>;
+  APPLE_VENDOR: 'Apple Computer, Inc.'
+  GESTURE_EVENT: 'GestureEvent'
+  ANONYMOUS: 'anonymous'
+  OTHER: 'other'
+  WEBKIT_OVERFLOW_SCROLLING: '-webkit-overflow-scrolling'
+  OVERFLOW_TOUCH: 'touch'
+}>
 ```
 
 Defined in: core/tokens/strings/vendor.ts:12

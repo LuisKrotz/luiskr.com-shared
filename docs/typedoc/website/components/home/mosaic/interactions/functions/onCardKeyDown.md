@@ -18,7 +18,7 @@ then expands it exactly like hover). Non-arrow keys pass through.
 
 ### host
 
-[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
 
 ### e
 

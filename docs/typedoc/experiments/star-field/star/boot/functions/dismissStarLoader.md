@@ -18,7 +18,7 @@ never would leave an invisible overlay intercepting pointer events.
 
 ### c
 
-[`StarField`](../../../StarField/classes/StarField.md)
+[`StarField`](../../../starfield/classes/StarField.md)
 
 The StarField element.
 

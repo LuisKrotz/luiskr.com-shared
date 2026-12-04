@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / fetchTools
 
 ```ts
-function fetchTools(host): Promise<void>;
+function fetchTools(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:216
@@ -19,7 +19,7 @@ endpoint just hides the panel (older dev server, preview off).
 
 ### host
 
-[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

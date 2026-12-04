@@ -2,9 +2,9 @@
 
 Home mosaic grid class tokens — token group.
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\classes\mosaic.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\classes\mosaic.ts`                       |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -18,12 +18,12 @@ the token contract immutable at runtime.
 ### `HOME_MOSAIC_ITEM_BURNING`
 
 Set on the card while its title burn session runs — silences the
- border sheen so only the combustion reads as the hover effect.
+border sheen so only the combustion reads as the hover effect.
 
 ### `HOME_MOSAIC_IMG_PLACEHOLDER`
 
 Progressive-cover layers — intrinsic-size SVG reserves the painted
- box, LQIP first paint, then the display ladder fades in over it.
+box, LQIP first paint, then the display ladder fades in over it.
 
 ### `HOME_MOSAIC_IMG_LOADED`
 

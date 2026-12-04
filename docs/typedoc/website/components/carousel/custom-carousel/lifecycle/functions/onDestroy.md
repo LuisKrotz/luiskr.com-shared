@@ -16,7 +16,7 @@ Teardown: autoplay clock, WebGL arrows, observers, timers — every async handle
 
 ### host
 
-[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
 
 ## Returns
 

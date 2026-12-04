@@ -16,7 +16,7 @@ Distributes loaded translations/items to the mosaic, about and contact children.
 
 ### view
 
-[`ViewHome`](../../Home/classes/ViewHome.md)
+[`ViewHome`](../../home/classes/ViewHome.md)
 
 ## Returns
 

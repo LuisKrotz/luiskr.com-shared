@@ -17,7 +17,7 @@ decoded enough to arm, then hands off to the session's own raf chain.
 
 ### host
 
-[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
+[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
 
 ## Returns
 

@@ -18,7 +18,7 @@ teardown.
 
 ### host
 
-[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
 
 The live SpacePlayground component.
 

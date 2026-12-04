@@ -19,7 +19,7 @@ the selection and render the "no projects" state.
 
 ### host
 
-[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
 
 — the host component holding `projectKeys`/`currentProject`
 

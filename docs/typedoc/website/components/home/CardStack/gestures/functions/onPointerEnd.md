@@ -19,7 +19,7 @@ so it can't fire navigation.
 
 ### host
 
-[`CardStack`](../../../CardStack/classes/CardStack.md)
+[`CardStack`](../../../cardstack/classes/CardStack.md)
 
 ### e
 

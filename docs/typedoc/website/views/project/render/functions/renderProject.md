@@ -16,10 +16,10 @@ Renders project.
 
 ### c
 
-[`ViewProject`](../../Project/classes/ViewProject.md)
+[`ViewProject`](../../project/classes/ViewProject.md)
 
 — the component
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)

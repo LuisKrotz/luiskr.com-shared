@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/data](../README.md) / loadAppData
 
 ```ts
-function loadAppData(c): void;
+function loadAppData(c): void
 ```
 
 Defined in: shared/src/app/data.ts:21
@@ -16,7 +16,7 @@ Loads app data.
 
 ### c
 
-[`AppRoot`](../../../App/classes/AppRoot.md)
+[`AppRoot`](../../../app/classes/AppRoot.md)
 
 — the component
 

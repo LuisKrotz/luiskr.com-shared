@@ -16,7 +16,7 @@ Propagates the social-channel list to every locale.
 
 ### host
 
-[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
 
 ## Returns
 
