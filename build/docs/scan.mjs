@@ -255,7 +255,8 @@ const mergeCaseCollisions = (nodes) => {
  * lowercase so case-collided generated trees (`App/` vs `app/`) produce the
  * same route on case-sensitive Linux checkouts and case-folding Windows
  * checkouts; the file segment keeps its publishable spelling. The file `id`
- * remains the physical path so resolveFileId can still read the payload.
+ * uses the same canonical public path as the payload URL, while
+ * resolveFileId maps that canonical id back to the physical source file.
  * @param {string} rel Manifest-root-relative filesystem path.
  * @param {boolean} isFile Whether the final segment names a file.
  * @returns {string} Canonical public manifest path.
