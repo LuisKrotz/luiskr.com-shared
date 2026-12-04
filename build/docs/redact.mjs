@@ -8,7 +8,7 @@
  * fine to show but literal key-shaped strings must never reach the browser.
  * `redactSource` masks credential-shaped tokens in place; `shouldExcludeFile`
  * drops whole files that can never be published at all (database.json,
- * env files, private key material).
+ * env files, private key material, binary model/bytecode payloads).
  */
 
 /**
@@ -24,7 +24,7 @@ export const shouldExcludeFile = (name) =>
   name.endsWith('.min.js') ||
   name.endsWith('.min.css') ||
   name === 'firebase-debug.log' ||
-  /\.(pem|key|p12|pfx)$/u.test(name)
+  /\.(pem|key|p12|pfx|wasm|onnx)$/u.test(name)
 
 /**
  * Credential-shaped literal patterns. Each is replaced with a fixed-width
