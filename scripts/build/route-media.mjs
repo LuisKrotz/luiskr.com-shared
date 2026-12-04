@@ -98,8 +98,8 @@ export const capSlug = (base) =>
     : base
 
 /**
- * Media items of a project — mirrors `website/views/project/modal.ts`'s
- * traversal exactly: sections → groups (arrays whose head is NOT a
+ * Media items of a project — mirrors the rendered figure order exactly:
+ * hero cover first, then sections → groups (arrays whose head is NOT a
  * string — string-head groups are text blocks) → media objects. Every
  * object with a `src` is a real asset on the page; items with a label
  * additionally get their own `/portfolio/<slug>/<media>` deep-link URL.
@@ -110,6 +110,11 @@ export const capSlug = (base) =>
  */
 export const mediaItemsOf = (project) => {
   const items = []
+
+  // The hero cover is the first <media-figure> in document order, before
+  // section assets — include it so its label receives the first canonical
+  // deep-link slot exactly as the runtime figure walk does.
+  if (project?.cover?.src) items.push(project.cover)
 
   for (const section of project?.sections || []) {
     for (const group of Array.isArray(section) ? section : [section]) {

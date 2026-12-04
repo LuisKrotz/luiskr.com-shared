@@ -618,7 +618,7 @@ async function run() {
     ]
   }
 
-  /** Aggregated media tags for a project page — cover + every item,
+  /** Aggregated media tags for a project page — every rendered item,
    * deduped by resolved asset URL. `loc` binds image:license to the
    * locale's own license page. */
   const projectPageTags = (folder, projectData, projectTitle, loc = 'en') => {
@@ -636,8 +636,6 @@ async function run() {
         ...mediaTagXml(folder, m, label || m?.label, projectTitle, themes, loc, projectData?.date)
       )
     }
-
-    if (projectData?.cover) pushMediaTag(projectData.cover)
 
     for (const m of mediaItemsOf(projectData)) pushMediaTag(m)
 

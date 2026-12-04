@@ -276,19 +276,45 @@ const toDescription = (html, max = 160) => {
  *  search-console length warnings. */
 const SEO_TITLE_MAX = 60
 
-/** Cuts text at a word boundary inside `max`, adding an ellipsis only
- *  when characters were dropped. */
-const fitSeoText = (text, max) => {
+/** Middle-ellipsizes an over-budget media label, preserving both its
+ *  subject-establishing head and distinguishing tail — documentary captions
+ *  commonly share either edge, so single-edge truncation collides titles. */
+const fitSeoMediaLabel = (text, max) => {
   const clean = String(text || '')
     .replace(/\s+/g, ' ')
     .trim()
 
   if (clean.length <= max) return clean
 
-  const cut = clean.slice(0, Math.max(1, max - 1))
-  const boundary = cut.lastIndexOf(' ')
+  const headMax = Math.ceil((max - 1) * 0.6)
+  const tailMax = max - 1 - headMax
+  const head = clean.slice(0, headMax).trim()
+  const tail = tailMax ? clean.slice(clean.length - tailMax).trim() : ''
 
-  return `${(boundary > 0 ? cut.slice(0, boundary) : cut).trim()}…`
+  return `${head}…${tail}`
+}
+
+/** Removes a redundant project-name prefix from a long media caption
+ *  before truncation — CMS captions often repeat the project title,
+ *  spending the SERP budget twice and hiding distinguishing words. */
+const mediaLabelWithoutProject = (label, projectName) => {
+  const cleanLabel = String(label || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  const cleanProject = String(projectName || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+  if (!cleanProject || !cleanLabel.toLowerCase().startsWith(cleanProject.toLowerCase())) {
+    return cleanLabel
+  }
+
+  return (
+    cleanLabel
+      .slice(cleanProject.length)
+      .replace(/^[\s:;,–—|_-]+/, '')
+      .trim() || cleanLabel
+  )
 }
 
 /**
@@ -303,13 +329,14 @@ const mediaTitleOf = (projectName, label) => {
 
   if (full.length <= SEO_TITLE_MAX) return full
 
-  const withProjectBudget = SEO_TITLE_MAX - brandSuffix.length - projectName.length - 3
+  const assetLabel = mediaLabelWithoutProject(label, projectName)
+  const projectVersion = `${assetLabel} | ${projectName}${brandSuffix}`
 
-  if (withProjectBudget >= 24) {
-    return `${fitSeoText(label, withProjectBudget)} | ${projectName}${brandSuffix}`
-  }
+  if (projectVersion.length <= SEO_TITLE_MAX) return projectVersion
 
-  return `${fitSeoText(label, SEO_TITLE_MAX - brandSuffix.length)}${brandSuffix}`
+  const labelBudget = SEO_TITLE_MAX - brandSuffix.length
+
+  return `${fitSeoMediaLabel(assetLabel, labelBudget)}${brandSuffix}`
 }
 
 // ─── CDN media URL grammar — mirrors core/utils/media.ts buildMediaUrls ─────
@@ -1633,7 +1660,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       },
     ]
 
-    const media = [...walkMedia(project.sections)]
+    const media = [...(project.cover?.src ? [project.cover] : []), ...walkMedia(project.sections)]
     const slugSeen = new Map()
 
     const listItems = media
@@ -2779,11 +2806,11 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     // translated labels — the same mediaSlugSeq convention the XML
     // sitemap and the runtime modal use); non-addressable rows fall
     // back to the localized project page.
-    const slugIndexOf = (items, coverCount) => {
+    const slugIndexOf = (items) => {
       const seen = new Map()
 
-      return items.map((m, i) => {
-        if (i < coverCount || !m.label) return ''
+      return items.map((m) => {
+        if (!m.label) return ''
 
         const base = capSlug(slugify(m.label))
 
@@ -2801,8 +2828,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       .flatMap((slug) => {
         const title = t(loc, (x) => x.projects?.[slug]?.title) || slug
         const project = t(loc, (x) => x.projects?.[slug]) || {}
-        const coverCount = project.cover?.src ? 1 : 0
-        const items = [...(coverCount ? [project.cover] : []), ...mediaItemsOf(project)]
+        const items = mediaItemsOf(project)
 
         // Per-locale aligned lists + slug indexes — index-aligned to
         // `items`, src-verified so a drifting locale falls back to the
@@ -2810,10 +2836,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         const byLocale = new Map(
           VALID_LANGS.map((l) => {
             const lp = t(l, (x) => x.projects?.[slug]) || {}
-            const lCover = lp.cover?.src ? 1 : 0
-            const lAll = [...(lCover ? [lp.cover] : []), ...mediaItemsOf(lp)]
+            const lAll = mediaItemsOf(lp)
 
-            return [l, { all: lAll, slugs: slugIndexOf(lAll, lCover) }]
+            return [l, { all: lAll, slugs: slugIndexOf(lAll) }]
           })
         )
 
