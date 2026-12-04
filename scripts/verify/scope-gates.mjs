@@ -347,13 +347,18 @@ const stamp = (scope, checks) => {
 }
 
 /**
- * Yarn executable resolved for direct `spawn`/`execFile` calls. POSIX
- * hook shells resolve the extensionless corepack shim themselves, while
- * Windows `libuv` process spawning only resolves executable extensions —
- * the `.cmd` suffix is required there even though the same `yarn` command
- * works interactively in Git Bash.
+ * Package binary entrypoints invoked through `node` directly. Hooks run on
+ * POSIX and Windows Git Bash; neither platform can `spawn` Yarn's shell/cmd
+ * shim consistently without a shell, while these package entrypoints are
+ * plain JavaScript and keep invocation shell-free on both. This mirrors the
+ * direct Jest binary invocation below — Yarn still owns installation and
+ * dependency resolution; the gate only executes its installed artifacts.
  */
-const YARN = process.platform === 'win32' ? 'yarn.cmd' : 'yarn'
+const NODE_BINS = {
+  TSC: 'node_modules/typescript/bin/tsc',
+  ESLINT: 'node_modules/eslint/bin/eslint.js',
+  STYLELINT: 'node_modules/stylelint/bin/stylelint.mjs',
+}
 
 /**
  * Runs the gate set for one scope and stamps the stored result. All checks
@@ -370,8 +375,8 @@ const runScope = async (scope) => {
   const checks = ['tsc', 'eslint']
 
   const tasks = [
-    runAsync(`${scope} tsc`, YARN, ['tsc', '-p', def.tsconfig, '--noEmit']),
-    runAsync(`${scope} eslint`, YARN, ['eslint', ...dirs, '--max-warnings=0']),
+    runAsync(`${scope} tsc`, 'node', [NODE_BINS.TSC, '-p', def.tsconfig, '--noEmit']),
+    runAsync(`${scope} eslint`, 'node', [NODE_BINS.ESLINT, ...dirs, '--max-warnings=0']),
   ]
 
   // Module dirs are their own repos — ls-files must run inside each one
@@ -390,8 +395,8 @@ const runScope = async (scope) => {
   if (hasScss) {
     checks.push('stylelint')
     tasks.push(
-      runAsync(`${scope} stylelint`, YARN, [
-        'stylelint',
+      runAsync(`${scope} stylelint`, 'node', [
+        NODE_BINS.STYLELINT,
         ...dirs.map((d) => `${d}/**/*.scss`),
         '--max-warnings=0',
       ])
