@@ -4093,13 +4093,20 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         ? path.join(distDir, 'docs', rel)
         : path.join(distDir, 'docs', rel, 'index.html')
 
+      let drainNeeded = false
+
       try {
         withFsRetry(() => fs.mkdirSync(path.dirname(file), { recursive: true }))
-        if (writeCompressed(file, out)) await drainCompressionBatch()
+        drainNeeded = writeCompressed(file, out)
         written++
       } catch (err) {
         console.warn(`[locale-pages] docs page skipped ${urlPath}:`, err?.message || err)
       }
+
+      // Compression failure is a build failure, not a skippable docs-page
+      // write: the queue has already dropped the failed task, so hiding the
+      // error here would leave a stale sibling in a preserved dist.
+      if (drainNeeded) await drainCompressionBatch()
     }
 
     const dirList = (children) =>
