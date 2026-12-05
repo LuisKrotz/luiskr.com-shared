@@ -5,8 +5,11 @@
  */
 import { Window } from 'happy-dom'
 
-/** Parser document shared by build-time conversions; no scripts are executed. */
+/** Parser factory shared by build-time conversions; no scripts are executed. */
 const window = new Window()
+
+/** HTML parser used instead of assigning untrusted markup through innerHTML. */
+const parser = new window.DOMParser()
 
 /** Elements whose contents are metadata/code rather than visible rich-text copy. */
 const NON_COPY_ELEMENTS = 'script,style'
@@ -29,10 +32,8 @@ const REPORT_KEY_ELEMENTS = '.docs-json-k'
  * @returns {string} Visible text with whitespace compacted.
  */
 export const htmlToPlainText = (html) => {
-  const document = window.document
-  const container = document.createElement('div')
-
-  container.innerHTML = String(html || '')
+  const document = parser.parseFromString(String(html || ''), 'text/html')
+  const container = document.body
 
   for (const element of container.querySelectorAll(NON_COPY_ELEMENTS)) element.remove()
 
