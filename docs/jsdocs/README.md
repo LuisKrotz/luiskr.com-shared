@@ -2173,6 +2173,7 @@ _Boot surfaces: what the user sees first on each bundle._
 | [`generate-llm-pages.mjs`](shared/scripts/build/generate-llm-pages.md)       | LLM/agent replica surface — emits a full-content Markdown        |
 | [`generate-search-index.mjs`](shared/scripts/build/generate-search-index.md) | —                                                                |
 | [`generate-sitemap.js`](shared/scripts/build/generate-sitemap.md)            | Emits the whole crawl surface under `website/public/meta/`:      |
+| [`html-text.mjs`](shared/scripts/build/html-text.md)                         | —                                                                |
 | [`media-manifest.mjs`](shared/scripts/build/media-manifest.md)               | CDN media inventory + best-variant resolution shared by the      |
 | [`minify-wasm-glue.mjs`](shared/scripts/build/minify-wasm-glue.md)           | Minifies the committed wasm-pack JS glue under                   |
 | [`playground-share.mjs`](shared/scripts/build/playground-share.md)           | Playground share-capture helpers shared by the build-time        |

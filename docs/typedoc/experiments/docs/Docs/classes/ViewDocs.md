@@ -5333,7 +5333,7 @@ Lifecycle: disposes guard + GL surfaces.
 render(): HTMLElement;
 ```
 
-Defined in: experiments/docs/Docs.tsx:865
+Defined in: experiments/docs/Docs.tsx:868
 
 JSX template — lives in render.tsx.
 

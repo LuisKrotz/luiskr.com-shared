@@ -157,9 +157,36 @@ const runGov = def.governance
 
 if (runJest) {
 checks.push('jest')
-await runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
-JEST_MAX_WORKERS: jestWorkerShare(1),
-})
+
+    if (scope === 'app') {
+      // Shared's module suite embeds the governance scans. Keep the
+      // wall-clock frame probe out of the parallel pool for the same reason
+      // runGovernance isolates it: sibling workers can preempt the measured
+      // callback and turn CPU contention into a false performance failure.
+      await runAsync(
+        `${scope} jest`,
+        'node',
+        [...JEST, '--config', def.jest, '--testPathIgnorePatterns=animation-frame-budget'],
+        { JEST_MAX_WORKERS: jestWorkerShare(1) }
+      )
+      await runAsync(
+        `${scope} jest frame budget`,
+        'node',
+        [
+          ...JEST,
+          '--config',
+          def.jest,
+          'shared/tests/governance/animation-frame-budget.test.js',
+          '--runInBand',
+        ],
+        { JEST_MAX_WORKERS: '1' }
+      )
+    } else {
+      await runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
+        JEST_MAX_WORKERS: jestWorkerShare(1),
+      })
+    }
+
 }
 
 if (runGov) {

@@ -19,7 +19,7 @@ XML namespaces emitted on every <urlset>.
 
 ### `escXml`
 
-Escapes text for XML element bodies (media titles/descriptions).
+Escapes text for XML element bodies and double-quoted attributes.
 
 ### `encLoc`
 
