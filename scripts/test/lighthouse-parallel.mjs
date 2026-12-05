@@ -21,6 +21,7 @@
 
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
+import net from 'node:net'
 import os from 'node:os'
 import path from 'node:path'
 import { createRequire } from 'node:module'
@@ -54,18 +55,32 @@ const chromeFlags = ['--headless', collect.settings?.chromeFlags].filter(Boolean
  * @returns {Promise<{child: import('node:child_process').ChildProcess|null}>}
  */
 const ensureServer = async () => {
-  const probe = async () => {
-    try {
-      // NODE_TLS_REJECT_UNAUTHORIZED=0 is set on this process below — the
-      // preview serves a self-signed localhost cert, same as lhci's
-      // --ignore-certificate-errors chrome flag.
-      const res = await fetch('https://localhost:4173/', { signal: AbortSignal.timeout(2000) })
+  const previewUrl = new URL(urls[0])
 
-      return res.ok
-    } catch {
-      return false
-    }
-  }
+  // Readiness only means the preview listener accepts TCP connections; the
+  // self-signed TLS handshake is intentionally left to Chrome, which already
+  // receives the narrowly scoped ignore-certificate-errors flag.
+  const probe = () =>
+    new Promise((resolve) => {
+      const socket = net.connect({
+        host: previewUrl.hostname,
+        port: Number(previewUrl.port) || 443,
+        timeout: 2000,
+      })
+
+      socket.once('connect', () => {
+        socket.destroy()
+        resolve(true)
+      })
+      socket.once('timeout', () => {
+        socket.destroy()
+        resolve(false)
+      })
+      socket.once('error', () => {
+        socket.destroy()
+        resolve(false)
+      })
+    })
 
   if (await probe()) return { child: null }
 
@@ -136,8 +151,6 @@ const runJobWithRetry = async (url, outPath, attempts = 3) => {
     }
   }
 }
-
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'
 
 const { child: server } = await ensureServer()
 

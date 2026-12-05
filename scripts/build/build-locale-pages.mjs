@@ -58,6 +58,7 @@ import {
   mediaProvenanceFields,
 } from '../../../core/tokens/media/credits.ts'
 import { mediaSlugSeq, mediaRowsOf, mediaItemsOf, llmTreePaths } from './route-media.mjs'
+import { htmlToPlainText } from './html-text.mjs'
 import { GENERIC_DIMENSIONS } from '../../../core/tokens/media/dimensions.ts'
 import { MEDIA } from '../../../core/tokens/media/suffixes.ts'
 import { MEDIA_ATTRS } from '../../../core/tokens/attrs/media.ts'
@@ -253,17 +254,7 @@ const MOBILE_MEDIA = '(max-width: 768px)'
  * in a content attribute.
  */
 const toDescription = (html, max = 160) => {
-  const text = String(html || '')
-    .replace(/<br\s*\/?>/gi, ' ')
-    .replace(/<[^>]+>/g, '')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/\s+/g, ' ')
-    .trim()
+  const text = htmlToPlainText(html)
 
   if (text.length <= max) return text
 
@@ -4089,9 +4080,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         }
 
         body = `<main>${doc.html || `<h1>${esc(node.name)}</h1>`}</main>`
-        description =
-          toDescription(String(doc.html || '').replace(/<[^>]+>/g, ' ')) ||
-          `${node.name} — documentation`
+        description = toDescription(doc.html) || `${node.name} — documentation`
       }
 
       const crumbItems = [
