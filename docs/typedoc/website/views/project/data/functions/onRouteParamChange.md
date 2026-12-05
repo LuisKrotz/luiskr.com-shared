@@ -8,7 +8,7 @@
 function onRouteParamChange(view, to): void
 ```
 
-Defined in: website/views/project/data.ts:171
+Defined in: website/views/project/data.ts:188
 
 Router hook — project→project navigations reload data without remounting.
 

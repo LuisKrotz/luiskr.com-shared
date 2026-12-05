@@ -9,6 +9,24 @@
 
 ## Members
 
+### `docsTitleFor`
+
+Document-title composition for a docs node — short file/folder names get
+the archive context instead of standing alone, and long source filenames
+cut inside the SERP budget before the brand suffix.
+
+- `@param` pageName Manifest node display name.
+- `@returns` Fitted document title.
+
+### `docsDescriptionFor`
+
+Meta description for a docs node — names the exact node and its archive
+path so generated directory/file pages never inherit a one-word snippet.
+
+- `@param` docsPath Manifest-relative route path.
+- `@param` pageName Manifest node display name.
+- `@returns` Plain-text description inside the SERP budget.
+
 ### `ViewDocs`
 
 The ViewDocs — docs portal route element.

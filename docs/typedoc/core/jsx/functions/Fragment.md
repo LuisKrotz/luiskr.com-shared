@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/jsx](../README.md) / Fragment
 
 ```ts
-function Fragment(props?): DocumentFragment;
+function Fragment(props?): DocumentFragment
 ```
 
 Defined in: core/jsx.ts:159
@@ -19,10 +19,10 @@ fragment's children are moved, not copied, into the insertion point).
 
 ### props?
 
-  \| \{
-  `children?`: `unknown`;
+\| \{
+`children?`: `unknown`;
 \}
-  \| `null`
+\| `null`
 
 `{ children }` bag emitted by the JSX transform.
 

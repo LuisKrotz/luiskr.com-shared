@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/footer/lists](../README.md) / addItem
 
 ```ts
-function addItem(
-   host, 
-   arr, 
-   item
-): void;
+function addItem(host, arr, item): void
 ```
 
 Defined in: cms/footer/lists.ts:19

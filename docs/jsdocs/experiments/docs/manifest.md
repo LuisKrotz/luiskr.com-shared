@@ -133,10 +133,22 @@ Extracts the root namespace from a manifest file id ('<root>:<rel>').
 - `@param` id Manifest file id.
 - `@returns` The root name, or '' when the id has no namespace.
 
+### `matchesPublicSegment`
+
+Whether one manifest node occupies a canonical public route segment.
+Directory names are case-folded because scanManifest canonicalizes every
+directory segment; file names stay case-sensitive because their canonical
+public spelling intentionally preserves the source file's casing.
+
+- `@param` node Candidate manifest node.
+- `@param` seg One URL route segment.
+- `@returns` True when the node is the public segment target.
+
 ### `resolveDocsPath`
 
 Resolves a docs sub-path ('docs/a/b.md' or bare 'a/b' against roots) to
-the manifest node. Case-sensitive — the tree mirrors the real fs layout.
+the manifest node. Directory segments match case-insensitively so source
+links keep their GitHub-valid casing, while file names stay case-sensitive.
 
 - `@param` docsPath Route param from /docs/<path>.
 - `@returns` The node, or null when the path doesn't resolve.

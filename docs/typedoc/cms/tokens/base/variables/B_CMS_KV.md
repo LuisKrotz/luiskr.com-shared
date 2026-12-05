@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/tokens/base](../README.md) / \_B\_CMS\_KV
 
 ```ts
-const _B_CMS_KV: "cms-kv";
+const _B_CMS_KV: 'cms-kv'
 ```
 
 Defined in: cms/tokens/base.ts:37

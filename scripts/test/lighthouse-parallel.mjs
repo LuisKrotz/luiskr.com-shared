@@ -21,12 +21,20 @@
 
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
+import net from 'node:net'
 import os from 'node:os'
 import path from 'node:path'
 import { createRequire } from 'node:module'
+import puppeteer from 'puppeteer'
 import { fileURLToPath } from 'node:url'
 
 const require = createRequire(import.meta.url)
+
+// Windows does not register a system Chrome that chrome-launcher can
+// discover; Puppeteer's managed browser is already the repository's
+// headless-Chrome dependency, so expose it through chrome-launcher's
+// standard CHROME_PATH override unless the host provides its own.
+process.env.CHROME_PATH ||= await puppeteer.executablePath()
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const OUT_DIR = path.join(ROOT, '.lighthouseci')
 const LH_BIN = path.join(ROOT, 'node_modules', 'lighthouse', 'cli', 'index.js')
@@ -47,18 +55,32 @@ const chromeFlags = ['--headless', collect.settings?.chromeFlags].filter(Boolean
  * @returns {Promise<{child: import('node:child_process').ChildProcess|null}>}
  */
 const ensureServer = async () => {
-  const probe = async () => {
-    try {
-      // NODE_TLS_REJECT_UNAUTHORIZED=0 is set on this process below — the
-      // preview serves a self-signed localhost cert, same as lhci's
-      // --ignore-certificate-errors chrome flag.
-      const res = await fetch('https://localhost:4173/', { signal: AbortSignal.timeout(2000) })
+  const previewUrl = new URL(urls[0])
 
-      return res.ok
-    } catch {
-      return false
-    }
-  }
+  // Readiness only means the preview listener accepts TCP connections; the
+  // self-signed TLS handshake is intentionally left to Chrome, which already
+  // receives the narrowly scoped ignore-certificate-errors flag.
+  const probe = () =>
+    new Promise((resolve) => {
+      const socket = net.connect({
+        host: previewUrl.hostname,
+        port: Number(previewUrl.port) || 443,
+        timeout: 2000,
+      })
+
+      socket.once('connect', () => {
+        socket.destroy()
+        resolve(true)
+      })
+      socket.once('timeout', () => {
+        socket.destroy()
+        resolve(false)
+      })
+      socket.once('error', () => {
+        socket.destroy()
+        resolve(false)
+      })
+    })
 
   if (await probe()) return { child: null }
 
@@ -100,14 +122,58 @@ const runJob = (url, outPath) =>
         `--output-path=${outPath}`,
         `--chrome-flags=${chromeFlags}`,
       ],
-      { cwd: ROOT, stdio: 'ignore', shell: false }
+      { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'], shell: false }
     )
 
+    let stdout = ''
+    let stderr = ''
+
+    const capture = (current, chunk) => `${current}${chunk}`.slice(-4096)
+
+    child.stdout.on('data', (chunk) => {
+      stdout = capture(stdout, chunk)
+    })
+    child.stderr.on('data', (chunk) => {
+      stderr = capture(stderr, chunk)
+    })
+
     child.on('error', reject)
-    child.on('exit', (code) =>
-      code === 0 ? resolve() : reject(new Error(`lighthouse ${url} exited ${code}`))
-    )
+    child.on('close', (code) => {
+      if (code === 0) {
+        resolve()
+
+        return
+      }
+
+      const detail = (stderr || stdout).trim().split('\n').slice(-12).join('\n')
+
+      reject(new Error(`lighthouse ${url} exited ${code}${detail ? `\n${detail}` : ''}`))
+    })
   })
+
+/** Lighthouse explanation emitted only when the robots resource cannot be fetched. */
+const ROBOTS_FETCH_EXPLANATION = 'Lighthouse was unable to download a robots.txt file'
+
+/**
+ * Detects a robots.txt probe failure in a completed Lighthouse report. The
+ * probe uses Chrome's `Network.loadNetworkResource` with a two-second cap;
+ * during the first cold parallel runs the preview can be compressing large
+ * sibling-less JSON payloads, so this is a retryable local-infrastructure
+ * flake rather than a page defect. A genuinely invalid robots file is not
+ * retried here: it reaches the configured assertion matrix unchanged.
+ * @param {string} outPath report destination
+ * @returns {boolean} true when the robots audit could not fetch the file
+ */
+const robotsFetchFailed = (outPath) => {
+  try {
+    const report = JSON.parse(fs.readFileSync(outPath, 'utf8'))
+    const audit = report.audits?.['robots-txt']
+
+    return audit?.score === 0 && audit?.explanation === ROBOTS_FETCH_EXPLANATION
+  } catch {
+    return false
+  }
+}
 
 /**
  * Parallel Chrome launches flake intermittently (NO_NAVSTART trace
@@ -123,14 +189,16 @@ const runJobWithRetry = async (url, outPath, attempts = 3) => {
     try {
       await runJob(url, outPath)
 
+      if (robotsFetchFailed(outPath)) {
+        throw new Error(`lighthouse ${url} could not fetch robots.txt`)
+      }
+
       return
     } catch (err) {
       if (i === attempts) throw err
     }
   }
 }
-
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'
 
 const { child: server } = await ensureServer()
 

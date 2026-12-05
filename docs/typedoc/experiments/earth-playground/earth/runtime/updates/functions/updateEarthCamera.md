@@ -1,20 +1,20 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / updateEarthCamera
 
 ```ts
-function updateEarthCamera(s, __namedParameters?): void;
+function updateEarthCamera(s, __namedParameters?): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:82
 
 Camera tweaks. `fov` needs updateProjectionMatrix() to rebuild the
 frustum; orbit flags write straight into OrbitControls.
-  fov             - vertical field of view in degrees
-  autoRotate      - slow turntable orbit
-  autoRotateSpeed - degrees/sec equivalent (three's scale: 2.0 ≈ 30s/rev)
+fov - vertical field of view in degrees
+autoRotate - slow turntable orbit
+autoRotateSpeed - degrees/sec equivalent (three's scale: 2.0 ≈ 30s/rev)
 
 ## Parameters
 

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/dev/firebase-mock](../README.md) / set
 
 ```ts
-function set(r, v): Promise<void>;
+function set(r, v): Promise<void>
 ```
 
 Defined in: cms/dev/firebase-mock.ts:119

@@ -52,11 +52,13 @@ import { SEARCH_THEMES_KEY } from '../../../core/tokens/data/search-themes.js'
 import { SCHEMA_STRINGS } from '../../../core/tokens/strings/schema.ts'
 import { CHAR_STRINGS } from '../../../core/tokens/strings/chars.ts'
 import {
+  creditCreatorFor,
   creditLicenseUrlFor,
   creditTextFor,
   mediaProvenanceFields,
 } from '../../../core/tokens/media/credits.ts'
-import { slugify, capSlug, mediaRowsOf, mediaItemsOf, llmTreePaths } from './route-media.mjs'
+import { mediaSlugSeq, mediaRowsOf, mediaItemsOf, llmTreePaths } from './route-media.mjs'
+import { htmlToPlainText } from './html-text.mjs'
 import { GENERIC_DIMENSIONS } from '../../../core/tokens/media/dimensions.ts'
 import { MEDIA } from '../../../core/tokens/media/suffixes.ts'
 import { MEDIA_ATTRS } from '../../../core/tokens/attrs/media.ts'
@@ -245,30 +247,100 @@ const dec = (u) => (u.includes('%') && !/%(?![0-9a-fA-F]{2})/.test(u) ? decodeUR
 // resolve, so the query is mirrored, not imported).
 const MOBILE_MEDIA = '(max-width: 768px)'
 
+/** Source markup needed to extract a ≤500-character description snippet. */
+const DESCRIPTION_SOURCE_MAX = 16384
+
 /**
  * Strips markup from a translated rich-text string and compacts it into a
  * meta-description-sized plain-text snippet (≤160 chars, cut at a word
- * boundary). &nbsp; entities decode to regular spaces so the tag can sit
- * in a content attribute.
+ * boundary). Only the leading markup is parsed: descriptions never need more
+ * than a few hundred visible characters, while docs payloads can be multi-
+ * megabyte machine-generated reports whose full DOM would exhaust the heap.
+ * &nbsp; entities decode to regular spaces so the tag can sit in a content
+ * attribute.
  */
 const toDescription = (html, max = 160) => {
-  const text = String(html || '')
-    .replace(/<br\s*\/?>/gi, ' ')
-    .replace(/<[^>]+>/g, '')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/\s+/g, ' ')
-    .trim()
+  const text = htmlToPlainText(String(html || '').slice(0, DESCRIPTION_SOURCE_MAX))
 
   if (text.length <= max) return text
 
   const cut = text.slice(0, max)
 
   return cut.slice(0, Math.max(cut.lastIndexOf(' '), 0)).trim()
+}
+
+/** SERP title budget — longer titles truncate in Google and trigger
+ *  search-console length warnings. */
+const SEO_TITLE_MAX = 60
+
+/** Middle-ellipsizes an over-budget media label, preserving both its
+ *  subject-establishing head and distinguishing tail — documentary captions
+ *  commonly share either edge, so single-edge truncation collides titles. */
+const fitSeoMediaLabel = (text, max) => {
+  const clean = String(text || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+  if (clean.length <= max) return clean
+
+  const headMax = Math.ceil((max - 1) * 0.6)
+  const tailMax = max - 1 - headMax
+  const head = clean.slice(0, headMax).trim()
+  const tail = tailMax ? clean.slice(clean.length - tailMax).trim() : ''
+
+  return `${head}…${tail}`
+}
+
+/** Project-context budget inside a truncated watch title — long enough
+ *  to keep portfolio names recognizable while preserving most of the SERP
+ *  budget for the unique asset caption. */
+const SEO_TITLE_PROJECT_MAX = 24
+
+/** Removes a redundant project-name prefix from a long media caption
+ *  before truncation — CMS captions often repeat the project title,
+ *  spending the SERP budget twice and hiding distinguishing words. */
+const mediaLabelWithoutProject = (label, projectName) => {
+  const cleanLabel = String(label || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  const cleanProject = String(projectName || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+  if (!cleanProject || !cleanLabel.toLowerCase().startsWith(cleanProject.toLowerCase())) {
+    return cleanLabel
+  }
+
+  return (
+    cleanLabel
+      .slice(cleanProject.length)
+      .replace(/^[\s:;,–—|_-]+/, '')
+      .trim() || cleanLabel
+  )
+}
+
+/**
+ * Media watch-page title — asset first (the query intent), project second,
+ * brand last only when the complete title fits. The previous brand-first
+ * composition spent the SERP budget before the unique asset name and pushed
+ * long captions well past Google's truncation threshold.
+ */
+const mediaTitleOf = (projectName, label) => {
+  const brandSuffix = ` | ${BASE_TITLE}`
+  const full = `${label} | ${projectName}${brandSuffix}`
+
+  if (full.length <= SEO_TITLE_MAX) return full
+
+  const assetLabel = mediaLabelWithoutProject(label, projectName)
+  const projectVersion = `${assetLabel} | ${projectName}`
+
+  if (projectVersion.length <= SEO_TITLE_MAX) return projectVersion
+
+  const projectLabel = fitSeoMediaLabel(projectName, SEO_TITLE_PROJECT_MAX)
+  const projectSuffix = ` | ${projectLabel}`
+  const labelBudget = SEO_TITLE_MAX - projectSuffix.length
+
+  return `${fitSeoMediaLabel(assetLabel, labelBudget)}${projectSuffix}`
 }
 
 // ─── CDN media URL grammar — mirrors core/utils/media.ts buildMediaUrls ─────
@@ -405,13 +477,56 @@ function* walkMedia(node) {
 }
 
 /**
- * Brotli + gzip siblings next to each emitted index.html (Firebase serves
- * them). The plain file lands synchronously; the compressed siblings go
- * through the shared queue so the emit loop never blocks on a ~30-60ms
- * brotli-11 pass per page — drainCompressedWrites() runs them across the
- * libuv threadpool at the end of the fan-out.
+ * Maximum uncompressed page payloads held before a parallel compression
+ * batch drains. The fan-out can emit tens of thousands of documents;
+ * unbounded buffering of every payload exceeds the default V8 heap.
  */
-const writeCompressed = (file, html) => queueCompressedWrite(file, html)
+const COMPRESS_BATCH_SIZE = 128
+
+/** Maximum uncompressed bytes held before a compression batch drains. */
+const COMPRESS_BATCH_BYTES = 64 * 1024 * 1024
+
+/** Compression count completed in batches before the final drain. */
+let compressedBatchCount = 0
+
+/** Queued writes since the most recent compression batch. */
+let writesSinceCompressDrain = 0
+
+/** Approximate uncompressed bytes queued since the most recent batch. */
+let bytesSinceCompressDrain = 0
+
+/**
+ * Drains one bounded compression batch.
+ * @returns {Promise<void>} resolves when the queued siblings are written
+ */
+const drainCompressionBatch = async () => {
+  compressedBatchCount += await drainCompressedWrites()
+  writesSinceCompressDrain = 0
+  bytesSinceCompressDrain = 0
+}
+
+/**
+ * Brotli + gzip siblings next to each emitted index.html (Firebase serves
+ * them). The plain file lands synchronously; compressed siblings go through
+ * the shared queue. Count-and-byte bounded batches keep compression parallel
+ * without retaining either many payloads or a few generated multi-megabyte
+ * documents at once. This helper deliberately stays synchronous: holding the
+ * HTML string across an await would duplicate the queue's buffer retention in
+ * the async continuation.
+ * @param {string} file absolute output path
+ * @param {string} html document body
+ * @returns {boolean} true when the caller should await drainCompressionBatch()
+ */
+const writeCompressed = (file, html) => {
+  queueCompressedWrite(file, html)
+  writesSinceCompressDrain++
+  bytesSinceCompressDrain += Buffer.byteLength(html)
+
+  return (
+    writesSinceCompressDrain >= COMPRESS_BATCH_SIZE ||
+    bytesSinceCompressDrain >= COMPRESS_BATCH_BYTES
+  )
+}
 
 /**
  * Largest fetched thumb payload worth inlining as a data URI. The old
@@ -1523,19 +1638,19 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     toDescription(t(loc, (x) => x.pages?.[pageKey]?.sections?.[0]?.content?.[0])) ||
     aboutDescOf(loc)
 
-  /** Recursively finds the first paragraph string inside a nested sections payload. */
+  /** Recursively flattens paragraph strings inside a nested sections payload —
+   *  the meta compactor applies the SERP budget after aggregation, so short
+   *  lead paragraphs no longer produce thin descriptions. */
   const firstPara = (node) => {
-    if (typeof node === 'string') return node
+    const collect = (value) => {
+      if (typeof value === 'string') return [value]
 
-    if (Array.isArray(node)) {
-      for (const item of node) {
-        const found = firstPara(item)
+      if (Array.isArray(value)) return value.flatMap((item) => collect(item))
 
-        if (found) return found
-      }
+      return []
     }
 
-    return ''
+    return collect(node).join(' ')
   }
 
   const projectDescOf = (loc, slug) =>
@@ -1544,10 +1659,12 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
   /**
    * Full rich-media graph for one project page — Article + media
    * ItemList (entries deep-link to the emitted /portfolio/<p>/<media>
-   * URLs; the SPA serves every labelled media slug) + one VideoObject
-   * per video. Mirrors runtime generateProjectSchema.
+   * URLs; the SPA serves every labelled media slug). Parent project
+   * pages deliberately declare no VideoObject because they are mixed-media
+   * case studies, not watch pages; only media deep links carry video
+   * markup. Mirrors runtime generateProjectSchema.
    */
-  const projectEntities = (loc, slug, exclude) => {
+  const projectEntities = (loc, slug) => {
     const project = t(loc, (x) => x.projects?.[slug])
 
     if (!project) return []
@@ -1590,32 +1707,14 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       },
     ]
 
-    // A media deep link (exclude set) is a watch page — it declares
-    // only its own VideoObject (emitted by the caller), never the
-    // project's cover or sibling clips, so the single-video purpose
-    // stays unambiguous to Google's classifier.
-    if (!exclude && project.cover?.isVideo && project.cover.src) {
-      entities.push({
-        ...videoEntity(folder, project.cover, title, description, mediaManifest, bcp, project.date),
-        ...mediaProvenanceOf(loc, undefined, undefined, title),
-      })
-    }
-
-    const media = [...walkMedia(project.sections)]
+    const media = [...(project.cover?.src ? [project.cover] : []), ...walkMedia(project.sections)]
     const slugSeen = new Map()
 
     const listItems = media
       .map((m) => {
         let deepSlug = ''
 
-        if (m.src && m.label) {
-          const b = capSlug(slugify(m.label))
-          const ordinal = slugSeen.get(b) ?? 0
-
-          slugSeen.set(b, ordinal + 1)
-
-          deepSlug = ordinal ? `${b}-${ordinal + 1}` : b
-        }
+        if (m.src && m.label) deepSlug = mediaSlugSeq(slugSeen, m.label)
 
         return { m, deepSlug }
       })
@@ -1638,15 +1737,6 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         '@type': 'ItemList',
         itemListElement: listItems,
       })
-    }
-
-    if (!exclude) {
-      for (const m of media.filter((x) => x.isVideo && x.src)) {
-        entities.push({
-          ...videoEntity(folder, m, title, description, mediaManifest, bcp, project.date),
-          ...mediaProvenanceOf(loc, undefined, undefined, title),
-        })
-      }
     }
 
     return entities
@@ -2062,9 +2152,14 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       parts.push(`<p><time datetime="${esc(String(project.date))}">${esc(day)}</time></p>`)
     }
 
-    if (project.cover?.src) parts.push(mediaFigure(folder, project.cover, ''))
-
     const slugSeen = new Map()
+
+    if (project.cover?.src) {
+      const coverSlug = project.cover.label ? mediaSlugSeq(slugSeen, project.cover.label) : ''
+      const coverDeep = coverSlug ? `${prefix}/portfolio/${slug}/${coverSlug}` : ''
+
+      parts.push(mediaFigure(folder, project.cover, coverDeep))
+    }
 
     for (const section of project.sections || []) {
       for (const group of section) {
@@ -2082,14 +2177,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
           let deep = ''
 
           if (m.label) {
-            const base = capSlug(slugify(m.label))
-            const ordinal = slugSeen.get(base) ?? 0
+            const mediaSlug = mediaSlugSeq(slugSeen, m.label)
 
-            slugSeen.set(base, ordinal + 1)
-
-            const mediaSlug = ordinal ? `${base}-${ordinal + 1}` : base
-
-            if (base) deep = `${prefix}/portfolio/${slug}/${mediaSlug}`
+            if (mediaSlug) deep = `${prefix}/portfolio/${slug}/${mediaSlug}`
           }
 
           parts.push(mediaFigure(folder, m, deep))
@@ -2313,6 +2403,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         name: v.caption || `${name} video`,
         description: `${name} — ${v.caption || body?.tagline || name}`,
         thumbnailUrl: [enc(posterUrl)],
+        ...(body?.meta?.acquired ? { uploadDate: body.meta.acquired } : {}),
         inLanguage: bcp,
         isFamilyFriendly: true,
         isAccessibleForFree: true,
@@ -2632,6 +2723,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         licenseUrl: creditLicenseUrlFor(credit),
         copyrightNotice: credit,
         creditText: creditTextFor(credit, subject || ''),
+        creator: creditCreatorFor(credit),
       })
     }
 
@@ -2754,30 +2846,17 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     // translated labels — the same mediaSlugSeq convention the XML
     // sitemap and the runtime modal use); non-addressable rows fall
     // back to the localized project page.
-    const slugIndexOf = (items, coverCount) => {
+    const slugIndexOf = (items) => {
       const seen = new Map()
 
-      return items.map((m, i) => {
-        if (i < coverCount || !m.label) return ''
-
-        const base = capSlug(slugify(m.label))
-
-        if (!base) return ''
-
-        const n = seen.get(base) ?? 0
-
-        seen.set(base, n + 1)
-
-        return n ? `${base}-${n + 1}` : base
-      })
+      return items.map((m) => (m.label ? mediaSlugSeq(seen, m.label) : ''))
     }
 
     const media = Object.keys(t(loc, (x) => x.projects) || {})
       .flatMap((slug) => {
         const title = t(loc, (x) => x.projects?.[slug]?.title) || slug
         const project = t(loc, (x) => x.projects?.[slug]) || {}
-        const coverCount = project.cover?.src ? 1 : 0
-        const items = [...(coverCount ? [project.cover] : []), ...mediaItemsOf(project)]
+        const items = mediaItemsOf(project)
 
         // Per-locale aligned lists + slug indexes — index-aligned to
         // `items`, src-verified so a drifting locale falls back to the
@@ -2785,10 +2864,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         const byLocale = new Map(
           VALID_LANGS.map((l) => {
             const lp = t(l, (x) => x.projects?.[slug]) || {}
-            const lCover = lp.cover?.src ? 1 : 0
-            const lAll = [...(lCover ? [lp.cover] : []), ...mediaItemsOf(lp)]
+            const lAll = mediaItemsOf(lp)
 
-            return [l, { all: lAll, slugs: slugIndexOf(lAll, lCover) }]
+            return [l, { all: lAll, slugs: slugIndexOf(lAll) }]
           })
         )
 
@@ -3600,7 +3678,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         // Watch-page description names the asset first — without the
         // label prefix hundreds of media pages would share the project
         // description verbatim.
-        const mediaDesc = toDescription(`${label} — ${description}`)
+        const mediaDesc = toDescription(description ? `${label} — ${description}` : label)
 
         const mediaDims =
           Array.isArray(media?.size) && media.size.length >= 2
@@ -3610,8 +3688,9 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         routes.push({
           path: `${prefix}portfolio/${slug}/${mediaSlug}`,
           emitAtPublicPath: loc !== 'en',
-          // Watch-page title names the asset, not just the project.
-          title: titleOf(`${pageName} | ${label}`),
+          // Watch-page title names the asset first and stays inside the
+          // SERP budget even for long editorial captions.
+          title: mediaTitleOf(pageName, label),
           pageName: label,
           description: mediaDesc,
           image: source ? (isVideo ? thumb : source) : undefined,
@@ -3675,7 +3754,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
                     },
                   ]
                 : []),
-            ...projectEntities(loc, slug, media),
+            ...projectEntities(loc, slug),
           ],
           crumbs: [{ name: pageName, url: projectUrl }],
           canonical: mediaUrl,
@@ -3942,14 +4021,14 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       const publicFile = path.join(distDir, route.path, 'index.html')
 
       withFsRetry(() => fs.mkdirSync(path.dirname(publicFile), { recursive: true }))
-      writeCompressed(publicFile, out)
+      if (writeCompressed(publicFile, out)) await drainCompressionBatch()
       written++
 
       if (loc !== 'en' && !route.emitAtPublicPath) {
         const langsFile = path.join(distDir, 'langs', route.path, 'index.html')
 
         withFsRetry(() => fs.mkdirSync(path.dirname(langsFile), { recursive: true }))
-        writeCompressed(langsFile, out)
+        if (writeCompressed(langsFile, out)) await drainCompressionBatch()
         written++
       }
     }
@@ -4014,13 +4093,20 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         ? path.join(distDir, 'docs', rel)
         : path.join(distDir, 'docs', rel, 'index.html')
 
+      let drainNeeded = false
+
       try {
         withFsRetry(() => fs.mkdirSync(path.dirname(file), { recursive: true }))
-        writeCompressed(file, out)
+        drainNeeded = writeCompressed(file, out)
         written++
       } catch (err) {
         console.warn(`[locale-pages] docs page skipped ${urlPath}:`, err?.message || err)
       }
+
+      // Compression failure is a build failure, not a skippable docs-page
+      // write: the queue has already dropped the failed task, so hiding the
+      // error here would leave a stale sibling in a preserved dist.
+      if (drainNeeded) await drainCompressionBatch()
     }
 
     const dirList = (children) =>
@@ -4050,9 +4136,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         }
 
         body = `<main>${doc.html || `<h1>${esc(node.name)}</h1>`}</main>`
-        description =
-          toDescription(String(doc.html || '').replace(/<[^>]+>/g, ' ')) ||
-          `${node.name} — documentation`
+        description = toDescription(doc.html) || `${node.name} — documentation`
       }
 
       const crumbItems = [
@@ -4120,9 +4204,13 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
 
   syncFirebaseRewrites()
 
-  // Every queued .br/.gz sibling resolves across the libuv threadpool here
-  // — ~19k brotli-11 passes previously ran serially on this thread.
-  const compressed = await drainCompressedWrites()
+  // Remaining queued .br/.gz siblings resolve across the libuv threadpool
+  // here; earlier bounded batches already kept peak memory below the heap.
+  const compressed = compressedBatchCount + (await drainCompressedWrites())
+
+  compressedBatchCount = 0
+  writesSinceCompressDrain = 0
+  bytesSinceCompressDrain = 0
 
   return { html: rootHtml, written, locales: VALID_LANGS.length - 1, compressed }
 }
@@ -4352,7 +4440,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
 
   const { html, written, locales } = await buildLocalePages(DIST)
 
-  writeCompressed(indexPath, html)
+  if (writeCompressed(indexPath, html)) await drainCompressionBatch()
 
   const swPath = path.join(DIST, 'service-worker.js')
 
@@ -4365,7 +4453,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       /\{url:"index\.html",revision:"[^"]+"\}/,
       `{url:"index.html",revision:"${htmlHash}"}`
     )
-    writeCompressed(swPath, sw)
+    if (writeCompressed(swPath, sw)) await drainCompressionBatch()
   }
 
   // Root/sw siblings queue after buildLocalePages' internal drain — flush

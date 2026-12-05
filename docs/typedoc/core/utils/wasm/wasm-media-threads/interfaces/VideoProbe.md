@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-media-threads](../README.md) / VideoProbe
 
@@ -28,7 +28,7 @@ Defined in: core/utils/wasm/wasm-media-threads.ts:36
 
 Detected codec string (e.g. 'avc1.42E01E'), when parseable.
 
-***
+---
 
 ### size?
 
@@ -40,7 +40,7 @@ Defined in: core/utils/wasm/wasm-media-threads.ts:38
 
 Total byte size, when the server reports Content-Length/ranges.
 
-***
+---
 
 ### rangeSupported?
 

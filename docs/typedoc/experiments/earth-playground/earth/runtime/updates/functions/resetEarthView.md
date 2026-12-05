@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / resetEarthView
 
 ```ts
-function resetEarthView(s): void;
+function resetEarthView(s): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:255

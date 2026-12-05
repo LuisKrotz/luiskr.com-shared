@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/params](../README.md) / SP\_CAMERA\_PARAMS
 
 ```ts
 const SP_CAMERA_PARAMS: Readonly<{
-  FOV: "fov";
-  ROTATE_SPEED: "rotate-speed";
-  AUTO_ROTATE: "auto-rotate";
-}>;
+  FOV: 'fov'
+  ROTATE_SPEED: 'rotate-speed'
+  AUTO_ROTATE: 'auto-rotate'
+}>
 ```
 
 Defined in: core/tokens/playground/params.ts:14

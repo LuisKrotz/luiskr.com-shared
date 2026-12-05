@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/carousel/awards-carousel/observer](../README.md) / setupObserver
 
 ```ts
-function setupObserver(host): void;
+function setupObserver(host): void
 ```
 
 Defined in: website/components/carousel/awards-carousel/observer.ts:22

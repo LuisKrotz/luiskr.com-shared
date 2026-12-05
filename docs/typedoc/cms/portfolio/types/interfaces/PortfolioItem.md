@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/portfolio/types](../README.md) / PortfolioItem
 
@@ -26,7 +26,7 @@ optional label?: string;
 
 Defined in: cms/portfolio/types.ts:12
 
-***
+---
 
 ### link?
 
@@ -36,7 +36,7 @@ optional link?: string;
 
 Defined in: cms/portfolio/types.ts:13
 
-***
+---
 
 ### image?
 
@@ -46,7 +46,7 @@ optional image?: string;
 
 Defined in: cms/portfolio/types.ts:14
 
-***
+---
 
 ### description?
 
@@ -56,7 +56,7 @@ optional description?: string;
 
 Defined in: cms/portfolio/types.ts:15
 
-***
+---
 
 ### featured?
 
@@ -66,7 +66,7 @@ optional featured?: boolean;
 
 Defined in: cms/portfolio/types.ts:16
 
-***
+---
 
 ### width?
 
@@ -76,7 +76,7 @@ optional width?: string[];
 
 Defined in: cms/portfolio/types.ts:17
 
-***
+---
 
 ### height?
 

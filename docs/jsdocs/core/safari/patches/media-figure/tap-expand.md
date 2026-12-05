@@ -2,9 +2,9 @@
 
 Tap-vs-scroll disambiguation for the expand gesture on
 
-| | |
-|---|---|
-| **Source** | `src/core\safari\patches\media-figure\tap-expand.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\safari\patches\media-figure\tap-expand.ts`      |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

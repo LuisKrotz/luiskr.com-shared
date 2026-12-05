@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/router/router](../README.md) / Router
 
@@ -36,7 +36,7 @@ Defined in: core/router/router.ts:32
 
 Static route table — unused; resolution is imperative in parsePath.
 
-***
+---
 
 ### currentRoute
 
@@ -48,19 +48,19 @@ Defined in: core/router/router.ts:35
 
 Last resolved route descriptor {name, view, lang, path, meta, params}.
 
-***
+---
 
 ### listeners
 
 ```ts
-listeners: Set<RouteListener>;
+listeners: Set<RouteListener>
 ```
 
 Defined in: core/router/router.ts:38
 
 Subscriber callbacks fired by notify() on every successful nav.
 
-***
+---
 
 ### beforeHooks
 
@@ -72,7 +72,7 @@ Defined in: core/router/router.ts:41
 
 Navigation guards; each may return a redirect path/{path}.
 
-***
+---
 
 ### afterHooks
 
@@ -106,7 +106,7 @@ Registers a navigation guard; a hook may return a redirect path/object.
 
 `void`
 
-***
+---
 
 ### afterEach()
 
@@ -128,7 +128,7 @@ Registers a post-navigation hook (analytics, side effects).
 
 `void`
 
-***
+---
 
 ### subscribe()
 
@@ -154,7 +154,7 @@ unsubscribe function
 
 () => `void`
 
-***
+---
 
 ### notify()
 
@@ -185,7 +185,7 @@ Origin descriptor — null on first navigation.
 
 `void`
 
-***
+---
 
 ### parsePath()
 
@@ -212,7 +212,7 @@ Raw URL pathname (+search/hash tolerated).
 
 The matched descriptor (404-shaped when nothing matches).
 
-***
+---
 
 ### resolve()
 
@@ -234,7 +234,7 @@ Public alias of parsePath kept for API compatibility.
 
 [`RouteDescriptor`](../../types/interfaces/RouteDescriptor.md)
 
-***
+---
 
 ### match()
 
@@ -256,7 +256,7 @@ Public alias of parsePath kept for API compatibility.
 
 [`RouteDescriptor`](../../types/interfaces/RouteDescriptor.md)
 
-***
+---
 
 ### handleNavigation()
 
@@ -287,7 +287,7 @@ When true, replace the current history entry instead of pushing.
 
 `Promise`\<`void`\>
 
-***
+---
 
 ### push()
 
@@ -309,7 +309,7 @@ Navigates forward, pushing a history entry.
 
 `Promise`\<`void`\>
 
-***
+---
 
 ### replace()
 
@@ -331,7 +331,7 @@ Navigates without adding a history entry (redirects, boot).
 
 `Promise`\<`void`\>
 
-***
+---
 
 ### init()
 

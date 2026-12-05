@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/jsx](../README.md) / JSXChildValue
 
 ```ts
-type JSXChildValue = unknown;
+type JSXChildValue = unknown
 ```
 
 Defined in: core/jsx.ts:23

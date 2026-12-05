@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/types](../README.md) / PrefModalEl
 
 ```ts
-type PrefModalEl = HTMLElement & object;
+type PrefModalEl = HTMLElement & object
 ```
 
 Defined in: shared/src/app/types.ts:30
@@ -17,11 +17,11 @@ Defined in: shared/src/app/types.ts:30
 ### pref
 
 ```ts
-pref: unknown;
+pref: unknown
 ```
 
 ### open
 
 ```ts
-open: boolean;
+open: boolean
 ```

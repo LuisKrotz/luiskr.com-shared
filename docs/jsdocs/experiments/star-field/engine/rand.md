@@ -2,9 +2,9 @@
 
 Deterministic seeded RNG for the star-field engine — the
 
-| | |
-|---|---|
-| **Source** | `src/experiments\star-field\engine\rand.ts` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\star-field\engine\rand.ts`             |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -13,4 +13,5 @@ Deterministic seeded RNG for the star-field engine — the
 
 Seeds the LCG from a string — FNV-1a hash so every body id scatters
 differently but reproducibly.
+
 - `@param` id Body id string.

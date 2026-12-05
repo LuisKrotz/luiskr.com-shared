@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/store](../README.md) / store
 
 ```ts
-const store: Store;
+const store: Store
 ```
 
 Defined in: core/store.ts:106

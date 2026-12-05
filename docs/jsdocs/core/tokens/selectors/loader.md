@@ -2,9 +2,9 @@
 
 Intro loader selector tokens — grouped subset of
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\selectors\loader.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\selectors\loader.ts`                     |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

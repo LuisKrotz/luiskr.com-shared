@@ -2,9 +2,9 @@
 
 Post-processing chain for the star-field engine —
 
-| | |
-|---|---|
-| **Source** | `src/experiments\star-field\engine\post.ts` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\star-field\engine\post.ts`             |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -33,10 +33,11 @@ Film grain node.
 ### `buildStarPostPipeline`
 
 Assembles the RenderPipeline post chain (screen-space, in order):
-  scene → +bloom → vignette → film grain
+scene → +bloom → vignette → film grain
 Bloom sits first so the vignette shapes the halos too, and grain lands
 last so it dithers the final frame. On any failure the pipeline is
 torn down and `s.pipeline` stays null — the frame loop then renders
 the scene directly with no post.
+
 - `@param` s Engine state (renderer/scene/camera must be live).
 - `@param` deps Lazy-loaded TSL/post dependencies.

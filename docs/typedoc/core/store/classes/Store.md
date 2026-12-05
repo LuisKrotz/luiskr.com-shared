@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/store](../README.md) / Store
 
@@ -29,43 +29,43 @@ Defined in: core/store.ts:42
 ### subscribers
 
 ```ts
-subscribers: Set<Subscriber>;
+subscribers: Set<Subscriber>
 ```
 
 Defined in: core/store.ts:31
 
 Live subscriber callbacks; invoked in insertion order by notify().
 
-***
+---
 
 ### state
 
 ```ts
-state: StoreState;
+state: StoreState
 ```
 
 Defined in: core/store.ts:34
 
 The single mutable state bag — replaced by mutations, read via getters.
 
-***
+---
 
 ### mutations
 
 ```ts
-mutations: MutationMap;
+mutations: MutationMap
 ```
 
 Defined in: core/store.ts:37
 
 name → mutator map built by createMutations(this) at construction.
 
-***
+---
 
 ### getters
 
 ```ts
-getters: StoreGetters;
+getters: StoreGetters
 ```
 
 Defined in: core/store.ts:40
@@ -105,7 +105,7 @@ Optional value forwarded to the mutator.
 
 `void`
 
-***
+---
 
 ### subscribe()
 
@@ -131,7 +131,7 @@ unsubscribe function
 
 () => `boolean`
 
-***
+---
 
 ### notify()
 

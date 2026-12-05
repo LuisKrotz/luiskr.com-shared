@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/gpu/gpu-info](../README.md) / GPUInfo
 
@@ -13,79 +13,79 @@ Classified GPU probe result — frozen so consumers can't mutate the cache.
 ### renderer
 
 ```ts
-renderer: string;
+renderer: string
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:24
 
 Unmasked renderer string ('ANGLE (NVIDIA…)', 'Apple M1', 'SwiftShader', …).
 
-***
+---
 
 ### dedicated
 
 ```ts
-dedicated: boolean;
+dedicated: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:26
 
 Discrete-card class detected (NVIDIA/AMD/Radeon Pro).
 
-***
+---
 
 ### apple
 
 ```ts
-apple: boolean;
+apple: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:28
 
 Apple Silicon detected — unified memory but GPU-class performance.
 
-***
+---
 
 ### integrated
 
 ```ts
-integrated: boolean;
+integrated: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:30
 
 Integrated GPU detected (Intel UHD/Iris, basic ANGLE adapters).
 
-***
+---
 
 ### software
 
 ```ts
-software: boolean;
+software: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:32
 
 Software rasterizer (SwiftShader/llvmpipe) — GPU work falls back to CSS.
 
-***
+---
 
 ### mobile
 
 ```ts
-mobile: boolean;
+mobile: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:34
 
 Mobile-class user agent — deprioritizes GPU pinning regardless of chip.
 
-***
+---
 
 ### capable
 
 ```ts
-capable: boolean;
+capable: boolean
 ```
 
 Defined in: core/utils/gpu/gpu-info.ts:36

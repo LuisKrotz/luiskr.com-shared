@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/space/wiring](../README.md) / bindSpaceControls
 
 ```ts
-function bindSpaceControls(c): void;
+function bindSpaceControls(c): void
 ```
 
 Defined in: experiments/earth-playground/space/wiring.ts:56

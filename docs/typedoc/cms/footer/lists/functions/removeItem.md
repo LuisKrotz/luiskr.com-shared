@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/footer/lists](../README.md) / removeItem
 
 ```ts
-function removeItem(
-   host, 
-   arr, 
-   idx
-): void;
+function removeItem(host, arr, idx): void
 ```
 
 Defined in: cms/footer/lists.ts:26

@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/events/dom](../README.md) / TOUCH\_EVENTS
 
 ```ts
 const TOUCH_EVENTS: Readonly<{
-  TOUCHSTART: "touchstart";
-  TOUCHEND: "touchend";
-  TOUCHMOVE: "touchmove";
-}>;
+  TOUCHSTART: 'touchstart'
+  TOUCHEND: 'touchend'
+  TOUCHMOVE: 'touchmove'
+}>
 ```
 
 Defined in: core/tokens/events/dom.ts:31

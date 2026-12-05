@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/params](../README.md) / SP\_GRADE\_PARAMS
 
 ```ts
 const SP_GRADE_PARAMS: Readonly<{
-  CONTRAST: "contrast";
-  SATURATION: "saturation";
-  BLACK_LEVEL: "black-level";
-}>;
+  CONTRAST: 'contrast'
+  SATURATION: 'saturation'
+  BLACK_LEVEL: 'black-level'
+}>
 ```
 
 Defined in: core/tokens/playground/params.ts:57

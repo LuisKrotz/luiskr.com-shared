@@ -8,7 +8,7 @@
 function syncTitleMarquee(c): void
 ```
 
-Defined in: website/views/project/layout.ts:266
+Defined in: website/views/project/layout.ts:274
 
 Title-marquee fit + duration sync. Measures one "TITLE |" unit and
 repeats it ceil(viewportW ÷ unitW) + SAFETY_REPEAT times per half, so

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scale](../README.md) / sfChartDist
 
 ```ts
-function sfChartDist(ly): number;
+function sfChartDist(ly): number
 ```
 
 Defined in: experiments/star-field/engine/scale.ts:36

@@ -2,7 +2,7 @@
 
 The centralized BEM class-name registry — every CSS class a
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\classes.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\classes.ts`                              |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |

@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/selectors/draw-text](../README.md) / DRAW\_TEXT\_SELECTORS
 
 ```ts
 const DRAW_TEXT_SELECTORS: Readonly<{
-  DRAW_TEXT: ".draw-text";
-  DRAW_TEXT_WORD: ".draw-text__word";
-  DRAW_TEXT_CHAR: ".draw-text__char";
-  DRAW_TEXT_SPACE: ".draw-text__space";
-}>;
+  DRAW_TEXT: '.draw-text'
+  DRAW_TEXT_WORD: '.draw-text__word'
+  DRAW_TEXT_CHAR: '.draw-text__char'
+  DRAW_TEXT_SPACE: '.draw-text__space'
+}>
 ```
 
 Defined in: core/tokens/selectors/draw-text.ts:14

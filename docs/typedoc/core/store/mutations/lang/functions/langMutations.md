@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/store/mutations/lang](../README.md) / langMutations
 
 ```ts
-function langMutations(store): MutationMap;
+function langMutations(store): MutationMap
 ```
 
 Defined in: core/store/mutations/lang.ts:15

@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_LENS\_FLARE\_DEFAULTS
 
 ```ts
 const SP_LENS_FLARE_DEFAULTS: Readonly<{
-  ENABLED: true;
-  INTENSITY: 0.15;
-}>;
+  ENABLED: true
+  INTENSITY: 0.15
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:25

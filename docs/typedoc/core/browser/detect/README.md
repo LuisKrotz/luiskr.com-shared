@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / core/browser/detect
 
@@ -20,7 +20,7 @@
 
 Re-exports [BROWSERS](../browsers/variables/BROWSERS.md)
 
-***
+---
 
 ### BrowserQuirks
 

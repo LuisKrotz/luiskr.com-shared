@@ -23,13 +23,6 @@ const inherited = { cwd: process.cwd(), stdio: 'inherit' }
 const runNode = (script, args = []) => execFileSync(process.execPath, [script, ...args], inherited)
 
 /**
- * Runs a Yarn binary/script without passing through a shell.
- * @param {string[]} args Yarn command arguments
- * @returns {Buffer | string | null} child-process result
- */
-const runYarn = (args) => execFileSync('yarn', args, inherited)
-
-/**
  * Async variant of runNode — lets independent post-build steps overlap.
  * @param {string[]} argv executable + arguments
  * @returns {Promise<void>} resolves on exit 0
@@ -52,13 +45,13 @@ runNode('shared/scripts/build/stamp-version.mjs', ['--bump'])
 // each other, so they run concurrently.
 await Promise.all([
   runAsync([process.execPath, 'shared/scripts/build/deploy-info.mjs']),
-  runAsync(['yarn', 'docs:jsdocs']),
+  runAsync([process.execPath, 'shared/scripts/docs/gen-docs.mjs', '--out', 'shared/docs/jsdocs']),
 ])
 
 if (verifyLighthouse) {
   // Parallel collect across all routes × runs (lhci autorun is serial);
   // lhci assert then applies the configured gates to the fresh LHRs.
   runNode('shared/scripts/test/lighthouse-parallel.mjs')
-  runYarn(['lhci', 'assert'])
+  runNode('node_modules/@lhci/cli/src/cli.js', ['assert'])
   runNode('shared/scripts/build/deploy-info.mjs')
 }

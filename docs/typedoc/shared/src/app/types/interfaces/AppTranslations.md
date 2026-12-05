@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/types](../README.md) / AppTranslations
 
@@ -36,7 +36,7 @@ optional click?: string;
 optional tap?: string;
 ```
 
-***
+---
 
 ### pref?
 
@@ -46,7 +46,7 @@ optional pref?: Record<string, unknown>;
 
 Defined in: shared/src/app/types.ts:14
 
-***
+---
 
 ### carousel?
 
@@ -56,7 +56,7 @@ optional carousel?: Record<string, unknown>;
 
 Defined in: shared/src/app/types.ts:15
 
-***
+---
 
 ### statsHud?
 

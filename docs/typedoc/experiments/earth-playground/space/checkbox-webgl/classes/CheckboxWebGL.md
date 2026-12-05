@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/space/checkbox-webgl](../README.md) / CheckboxWebGL
 
@@ -14,8 +14,8 @@ Canvas-2D checkbox widget — see file header for the render/loop design.
 
 ```ts
 new CheckboxWebGL(
-   canvas, 
-   initialChecked?, 
+   canvas,
+   initialChecked?,
    onToggle?
 ): CheckboxWebGL;
 ```
@@ -45,22 +45,22 @@ Defined in: experiments/earth-playground/space/checkbox-webgl.ts:28
 ### canvas
 
 ```ts
-canvas: HTMLCanvasElement | null;
+canvas: HTMLCanvasElement | null
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:17
 
-***
+---
 
 ### isChecked
 
 ```ts
-isChecked: boolean;
+isChecked: boolean
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:18
 
-***
+---
 
 ### onToggle
 
@@ -70,57 +70,57 @@ onToggle: ((_checked) => void) | null;
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:19
 
-***
+---
 
 ### animId
 
 ```ts
-animId: number | null;
+animId: number | null
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:20
 
-***
+---
 
 ### progress
 
 ```ts
-progress: number;
+progress: number
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:21
 
-***
+---
 
 ### targetP
 
 ```ts
-targetP: number;
+targetP: number
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:22
 
-***
+---
 
 ### startTime
 
 ```ts
-startTime: number;
+startTime: number
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:23
 
-***
+---
 
 ### pulseTime
 
 ```ts
-pulseTime: number = 0;
+pulseTime: number = 0
 ```
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:24
 
-***
+---
 
 ### ctx2d
 
@@ -130,7 +130,7 @@ ctx2d: CanvasRenderingContext2D | null = null;
 
 Defined in: experiments/earth-playground/space/checkbox-webgl.ts:25
 
-***
+---
 
 ### \_ink
 
@@ -162,7 +162,7 @@ Sets the checked state (animates the transition).
 
 `void`
 
-***
+---
 
 ### init()
 
@@ -181,7 +181,7 @@ the label still communicates state.
 
 `void`
 
-***
+---
 
 ### destroy()
 

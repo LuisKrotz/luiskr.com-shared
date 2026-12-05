@@ -1,20 +1,20 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/jsx/props](../README.md) / JSX\_PROPS
 
 ```ts
 const JSX_PROPS: Readonly<{
-  CLASS_NAME: "className";
-  CLASS: "class";
-  STYLE: "style";
-  REF: "ref";
-  DANGEROUSLY_SET_INNER_HTML: "dangerouslySetInnerHTML";
-  PLAYS_INLINE: "playsInline";
-  PLAYSINLINE_ATTR: "playsinline";
-  ON_PREFIX: "on";
-}>;
+  CLASS_NAME: 'className'
+  CLASS: 'class'
+  STYLE: 'style'
+  REF: 'ref'
+  DANGEROUSLY_SET_INNER_HTML: 'dangerouslySetInnerHTML'
+  PLAYS_INLINE: 'playsInline'
+  PLAYSINLINE_ATTR: 'playsinline'
+  ON_PREFIX: 'on'
+}>
 ```
 
 Defined in: core/tokens/jsx/props.ts:68

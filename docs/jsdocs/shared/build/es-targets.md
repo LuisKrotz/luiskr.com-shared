@@ -2,9 +2,9 @@
 
 The multi-engine build matrix: every ES tier the site ships,
 
-| | |
-|---|---|
-| **Source** | `src/shared\build\es-targets.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\build\es-targets.mjs`                       |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

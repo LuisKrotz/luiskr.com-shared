@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-image-decoder](../README.md) / DecodeItem
 
@@ -13,14 +13,14 @@ One queued decode request — URL plus optional GPU resize hints.
 ### url
 
 ```ts
-url: string;
+url: string
 ```
 
 Defined in: core/utils/wasm/wasm-image-decoder.ts:22
 
 CDN URL of the source image.
 
-***
+---
 
 ### width?
 
@@ -32,7 +32,7 @@ Defined in: core/utils/wasm/wasm-image-decoder.ts:24
 
 Target display width — passed to createImageBitmap as a resize hint.
 
-***
+---
 
 ### height?
 

@@ -1,17 +1,17 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [cms/tokens/shell/card](../README.md) / CMS\_CARD\_CLASSES
 
 ```ts
 const CMS_CARD_CLASSES: Readonly<{
-  CMS_CARD: "cms-card";
-  CMS_CARD_TITLE: "cms-card-title";
-  CMS_CARD_SUBTITLE: "cms-card-subtitle";
-  CMS_SECTION_HEADER: "cms-section-header";
-  CMS_SECTION_TITLE: "cms-section-title";
-}>;
+  CMS_CARD: 'cms-card'
+  CMS_CARD_TITLE: 'cms-card-title'
+  CMS_CARD_SUBTITLE: 'cms-card-subtitle'
+  CMS_SECTION_HEADER: 'cms-section-header'
+  CMS_SECTION_TITLE: 'cms-section-title'
+}>
 ```
 
 Defined in: cms/tokens/shell/card.ts:14

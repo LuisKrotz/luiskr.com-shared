@@ -1,22 +1,22 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [cms/tokens/shell/admin](../README.md) / CMS\_ADMIN\_CLASSES
 
 ```ts
 const CMS_ADMIN_CLASSES: Readonly<{
-  ADMIN_LOGIN_WRAPPER: "admin-login-wrapper";
-  ADMIN_LOGIN_CARD: "admin-login-card";
-  ADMIN_LOGIN_TITLE: "admin-login-title";
-  ADMIN_LOGIN_BTN: "admin-login-btn";
-  ADMIN_TITLE: "admin-title";
-  ADMIN_SUBTITLE: "admin-subtitle";
-  GOOGLE_AUTH_BTN: "google-auth-btn";
-  GOOGLE_ICON: "google-icon";
-  ADMIN_ERROR_MSG: "admin-error-msg";
-  TOAST_TEXT: "toast-text";
-}>;
+  ADMIN_LOGIN_WRAPPER: 'admin-login-wrapper'
+  ADMIN_LOGIN_CARD: 'admin-login-card'
+  ADMIN_LOGIN_TITLE: 'admin-login-title'
+  ADMIN_LOGIN_BTN: 'admin-login-btn'
+  ADMIN_TITLE: 'admin-title'
+  ADMIN_SUBTITLE: 'admin-subtitle'
+  GOOGLE_AUTH_BTN: 'google-auth-btn'
+  GOOGLE_ICON: 'google-icon'
+  ADMIN_ERROR_MSG: 'admin-error-msg'
+  TOAST_TEXT: 'toast-text'
+}>
 ```
 
 Defined in: cms/tokens/shell/admin.ts:14

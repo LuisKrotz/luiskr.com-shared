@@ -47,6 +47,7 @@ import { genOnnxModels } from './gen-onnx-models.mjs'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..', '..', '..')
 const DIST = path.join(ROOT, 'dist')
+const VITE_BIN = path.join(ROOT, 'node_modules', 'vite', 'bin', 'vite.js')
 
 /**
  * Spawns a build step with inherited stdio and a 30s heartbeat on stderr —
@@ -133,9 +134,11 @@ const buildTier = (t, i, first) => {
   // below could pick the old index-*.js, pointing visitors at dead code.
   withFsRetry(() => fs.rmSync(path.join(DIST, 'v', t.name), { recursive: true, force: true }))
 
+  // Windows has no `yarn` executable on spawn()'s direct-exec path — only
+  // corepack shims — so invoke vite's own node entrypoint instead.
   return run(
-    'yarn',
-    ['vite', 'build'],
+    process.execPath,
+    [VITE_BIN, 'build'],
     {
       LK_TARGET: t.name,
       LK_EMPTY_OUTDIR: first && !process.env.LK_KEEP_DIST ? '1' : '0',

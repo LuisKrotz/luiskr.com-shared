@@ -1,22 +1,22 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/params](../README.md) / SP\_POST\_PARAMS
 
 ```ts
 const SP_POST_PARAMS: Readonly<{
-  BLOOM: "bloom";
-  BLOOM_STRENGTH: "bloom-strength";
-  BLOOM_RADIUS: "bloom-radius";
-  BLOOM_THRESHOLD: "bloom-threshold";
-  VIGNETTE: "vignette";
-  VIGNETTE_DARKNESS: "vignette-darkness";
-  VIGNETTE_OFFSET: "vignette-offset";
-  CHROMATIC: "chromatic";
-  CA_STRENGTH: "ca-strength";
-  FILM_GRAIN: "film-grain";
-}>;
+  BLOOM: 'bloom'
+  BLOOM_STRENGTH: 'bloom-strength'
+  BLOOM_RADIUS: 'bloom-radius'
+  BLOOM_THRESHOLD: 'bloom-threshold'
+  VIGNETTE: 'vignette'
+  VIGNETTE_DARKNESS: 'vignette-darkness'
+  VIGNETTE_OFFSET: 'vignette-offset'
+  CHROMATIC: 'chromatic'
+  CA_STRENGTH: 'ca-strength'
+  FILM_GRAIN: 'film-grain'
+}>
 ```
 
 Defined in: core/tokens/playground/params.ts:39

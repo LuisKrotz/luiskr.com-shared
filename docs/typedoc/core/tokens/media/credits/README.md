@@ -19,4 +19,5 @@
 
 - [creditTextFor](functions/creditTextFor.md)
 - [creditLicenseUrlFor](functions/creditLicenseUrlFor.md)
+- [creditCreatorFor](functions/creditCreatorFor.md)
 - [mediaProvenanceFields](functions/mediaProvenanceFields.md)

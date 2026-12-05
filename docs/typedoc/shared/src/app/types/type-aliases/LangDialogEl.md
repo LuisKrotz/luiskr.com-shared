@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/types](../README.md) / LangDialogEl
 
 ```ts
-type LangDialogEl = HTMLElement & object;
+type LangDialogEl = HTMLElement & object
 ```
 
 Defined in: shared/src/app/types.ts:33
@@ -17,5 +17,5 @@ Defined in: shared/src/app/types.ts:33
 ### open
 
 ```ts
-open: boolean;
+open: boolean
 ```

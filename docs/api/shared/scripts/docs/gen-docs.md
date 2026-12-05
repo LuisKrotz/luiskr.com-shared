@@ -40,3 +40,7 @@ Escapes angle brackets so <element-name> isn't swallowed as raw HTML.
 ### `areaMeta`
 
 Longest-prefix AREA_META lookup so deeper module dirs inherit their parent's UX note.
+
+### `portablePath`
+
+Converts host filesystem separators to the portable URL/markdown form.

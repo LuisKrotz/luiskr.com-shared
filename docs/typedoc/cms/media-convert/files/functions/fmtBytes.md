@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/files](../README.md) / fmtBytes
 
 ```ts
-function fmtBytes(n): string;
+function fmtBytes(n): string
 ```
 
 Defined in: cms/media-convert/files.ts:38

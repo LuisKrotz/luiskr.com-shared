@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / updateEarthBloom
 
 ```ts
-function updateEarthBloom(s, __namedParameters?): void;
+function updateEarthBloom(s, __namedParameters?): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:18

@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/ids/dialogs](../README.md) / DIALOG\_IDS
 
 ```ts
 const DIALOG_IDS: Readonly<{
-  LANG_DIALOG_TITLE: "lang-dialog-title";
-  PREF_TITLE: "pref-title";
-}>;
+  LANG_DIALOG_TITLE: 'lang-dialog-title'
+  PREF_TITLE: 'pref-title'
+}>
 ```
 
 Defined in: core/tokens/ids/dialogs.ts:14

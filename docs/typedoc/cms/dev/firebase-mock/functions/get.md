@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/dev/firebase-mock](../README.md) / get
 
 ```ts
 function get(r): Promise<{
-  exists: () => boolean;
-  val: () => unknown;
-}>;
+  exists: () => boolean
+  val: () => unknown
+}>
 ```
 
 Defined in: cms/dev/firebase-mock.ts:107
@@ -27,8 +27,8 @@ The ref to read.
 ## Returns
 
 `Promise`\<\{
-  `exists`: () => `boolean`;
-  `val`: () => `unknown`;
+`exists`: () => `boolean`;
+`val`: () => `unknown`;
 \}\>
 
 A snapshot-shaped promise.

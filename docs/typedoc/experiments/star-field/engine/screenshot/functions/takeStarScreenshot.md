@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/screenshot](../README.md) / takeStarScreenshot
 
 ```ts
-function takeStarScreenshot(s): Promise<void>;
+function takeStarScreenshot(s): Promise<void>
 ```
 
 Defined in: experiments/star-field/engine/screenshot.ts:23

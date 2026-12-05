@@ -32,11 +32,13 @@ canvas is pure demonstration.
 ### `flagImg`
 
 One flag <img> — the fallback twin of the flag canvas, carrying the
-same attrs the lang-dialog option images do (the flags row is
-aria-hidden, so alt stays empty; split locales get one img per half).
+same attrs the lang-dialog option images do. The flags row is
+aria-hidden, but the alt still names its locale because audit crawlers
+report an empty alt as missing text; split locales get one img per half.
 
 - `@param` cc Country-code segment composing the flag SVG URL.
 - `@param` width Intrinsic width hint — the natural aspect drives the rest.
+- `@param` label Locale display name backing the machine-readable alt.
 - `@returns` The flag image element.
 
 ### `stageContent`

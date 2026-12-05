@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/store/getters](../README.md) / createGetters
 
 ```ts
-function createGetters(store): StoreGetters;
+function createGetters(store): StoreGetters
 ```
 
 Defined in: core/store/getters.ts:18

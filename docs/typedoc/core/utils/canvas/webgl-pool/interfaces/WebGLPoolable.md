@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/webgl-pool](../README.md) / WebGLPoolable
 
@@ -20,7 +20,7 @@ Defined in: core/utils/canvas/webgl-pool.ts:19
 
 Whether the widget currently renders via WebGL (false = CSS/2D fallback).
 
-***
+---
 
 ### purge?
 
@@ -36,7 +36,7 @@ Called when the canvas leaves the viewport — free GL resources + stop the loop
 
 `void`
 
-***
+---
 
 ### restore?
 
@@ -52,7 +52,7 @@ Called when the canvas re-enters the viewport — re-acquire + resume.
 
 `void`
 
-***
+---
 
 ### retryWebGL?
 

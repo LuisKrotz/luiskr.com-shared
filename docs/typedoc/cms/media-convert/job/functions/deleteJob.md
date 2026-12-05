@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / deleteJob
 
 ```ts
-function deleteJob(host): Promise<void>;
+function deleteJob(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:182

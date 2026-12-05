@@ -2,10 +2,10 @@
 
 Coverage tail for the CDN warm-up path — warmFirstRung's
 
-| | |
-|---|---|
-| **Source** | `src/website\tests\coverage\components\media\media-figure-warm-tails.test.js` |
-| **UX surface** | Boot surfaces: what the user sees first on each bundle. |
+|                |                                                                               |
+| -------------- | ----------------------------------------------------------------------------- |
+| **Source**     | `src/website\tests\coverage\components\media\media-figure-warm-tails.test.js` |
+| **UX surface** | Boot surfaces: what the user sees first on each bundle.                       |
 
 ## Members
 

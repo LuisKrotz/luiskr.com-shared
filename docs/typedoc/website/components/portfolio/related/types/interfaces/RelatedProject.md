@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/portfolio/related/types](../README.md) / RelatedProject
 
@@ -20,7 +20,7 @@ optional link?: string;
 
 Defined in: website/components/portfolio/related/types.ts:14
 
-***
+---
 
 ### page?
 
@@ -30,7 +30,7 @@ optional page?: string;
 
 Defined in: website/components/portfolio/related/types.ts:15
 
-***
+---
 
 ### title?
 
@@ -40,7 +40,7 @@ optional title?: string;
 
 Defined in: website/components/portfolio/related/types.ts:16
 
-***
+---
 
 ### featured?
 
@@ -50,7 +50,7 @@ optional featured?: boolean;
 
 Defined in: website/components/portfolio/related/types.ts:17
 
-***
+---
 
 ### image?
 
@@ -60,7 +60,7 @@ optional image?: string;
 
 Defined in: website/components/portfolio/related/types.ts:18
 
-***
+---
 
 ### description?
 

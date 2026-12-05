@@ -4,9 +4,11 @@
  * accessibility-checker pass over every emitted page in dist/.
  *
  * The checker drives real headless Chrome via puppeteer, so custom
- * elements render and shadow DOM is fully evaluated — this is the
- * production-DOM complement to the happy-dom axe governance suite
- * (shared/tests/governance/axe-scan.test.js).
+ * elements render in the production DOM — the runtime complement to the
+ * happy-dom axe governance suite (shared/tests/governance/axe-scan.test.js).
+ * Its paint engine is not reliable across shadow-root boundaries, so the
+ * one affected color-contrast rule is filtered there and left to the axe
+ * and compiled-token contrast gates.
  *
  * Flow: walks dist for index.html files → serves dist on a loopback
  * port (file:// can't execute module scripts or fetch in headless
@@ -45,16 +47,13 @@
  * potentialviolation (needs human verification), and recommendation /
  * manual (informational). Recommendations gate too — accepted ones are
  * baselined like potentials. Some potentials are unfixable-by-design —
- * the engine cannot resolve colors across shadow boundaries (every
- * shadow-DOM text node reports "both detected as #000000"), asks for
- * visible labels on intentionally icon-only controls, or asks to verify
- * captions on muted ambient videos. Those are reviewed once and recorded
- * in experiments/docs/reports/a11y-baseline.json (per-route
- * ruleId+path-shape+ordinal fingerprints). The gate still fails on
+ * the engine asks for visible labels on intentionally icon-only controls
+ * or asks to verify captions on muted ambient videos. Those are reviewed
+ * once and recorded in experiments/docs/reports/a11y-baseline.json as
+ * per-route rule sets (DOM ordinals shift under the media ladder, so
+ * element-path fingerprints cannot be stable). The gate still fails on
  * every finding that is NOT in the baseline — so any new violation OR
- * new potential blocks, and nothing is silently suppressed: removing a
- * baselined element leaves a stale fingerprint that is flagged in the
- * report for cleanup but does not fail the run.
+ * new potential rule blocks, and nothing is silently suppressed.
  */
 
 import fs from 'node:fs'
@@ -79,6 +78,29 @@ const ARTIFACT_DIR = path.join(ROOT, 'reports', 'accessibility')
 
 /** Levels that gate the run when not covered by the reviewed baseline. */
 const GATING_LEVELS = new Set(['violation', 'potentialviolation', 'recommendation'])
+
+/** XPath fragment accessibility-checker emits for nodes inside a shadow root. */
+const SHADOW_XPATH_MARKER = '#document-fragment'
+
+/** Rules whose computed paint walk is unreliable across shadow-root boundaries. */
+const SHADOW_UNRELIABLE_RULES = new Set(['text_contrast_sufficient'])
+
+/**
+ * Whether one finding is a known shadow-DOM paint false positive. IBM's
+ * checker inherits foreground/background through the flattened light-DOM
+ * ancestry instead of the shadow host chain, so it reports dark-on-light
+ * shadow text as nearly invisible even when Chromium's computed style is
+ * high-contrast. Contrast remains independently gated by the mounted-surface
+ * axe scan and the compiled-token AAA contrast test; dropping these engine
+ * artifacts here keeps this report signal-only without weakening either of
+ * those gates. The XPath is the checker-emitted `path.dom` form.
+ * @param {object} finding accessibility-checker finding
+ * @returns {boolean} true when the finding cannot be trusted in shadow DOM
+ */
+const isShadowUnreliableFinding = (finding) =>
+  finding?.ruleId &&
+  SHADOW_UNRELIABLE_RULES.has(finding.ruleId) &&
+  String(finding.path?.dom || finding.xpath || '').includes(SHADOW_XPATH_MARKER)
 
 /**
  * Review granularity for one route's baseline entry: `{ruleId: count}` —
@@ -593,8 +615,16 @@ const main = async () => {
         }
 
         const { report } = await getCompliance(page, label)
-        const results = report?.results || []
-        const counts = { violation: 0, potentialviolation: 0, recommendation: 0, manual: 0 }
+        const rawResults = report?.results || []
+        const unreliable = rawResults.filter(isShadowUnreliableFinding)
+        const results = rawResults.filter((finding) => !isShadowUnreliableFinding(finding))
+        const counts = {
+          violation: 0,
+          potentialviolation: 0,
+          recommendation: 0,
+          manual: 0,
+          unreliable: unreliable.length,
+        }
         const reviewed = baselineRoute(baseline[route])
 
         for (const r of results) {
@@ -653,7 +683,15 @@ const main = async () => {
 
       return t
     },
-    { violation: 0, potentialviolation: 0, recommendation: 0, manual: 0, gated: 0, errors: 0 }
+    {
+      violation: 0,
+      potentialviolation: 0,
+      recommendation: 0,
+      manual: 0,
+      unreliable: 0,
+      gated: 0,
+      errors: 0,
+    }
   )
 
   totals.errors = pages.filter((p) => p.error).length

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/fallback-stars](../README.md) / bindStarFallback
 
 ```ts
-function bindStarFallback(canvas): (() => void) | null;
+function bindStarFallback(canvas): (() => void) | null
 ```
 
 Defined in: experiments/star-field/engine/fallback-stars.ts:111

@@ -2,7 +2,7 @@
 
 Split from webgl-fallback.test.js — covers the "WebGL Fallback Mechanism — Android Chrome Compatibility" describe.
 
-| | |
-|---|---|
-| **Source** | `src/website\tests\components\canvas\fallback\webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.js` |
-| **UX surface** | Boot surfaces: what the user sees first on each bundle. |
+|                |                                                                                                                             |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Source**     | `src/website\tests\components\canvas\fallback\webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.js` |
+| **UX surface** | Boot surfaces: what the user sees first on each bundle.                                                                     |

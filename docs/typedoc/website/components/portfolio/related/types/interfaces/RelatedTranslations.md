@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/portfolio/related/types](../README.md) / RelatedTranslations
 
@@ -20,19 +20,19 @@ optional title?: string;
 
 Defined in: website/components/portfolio/related/types.ts:37
 
-***
+---
 
 ### projects?
 
 ```ts
-optional projects?: 
+optional projects?:
   | Record<string, RelatedProject>
   | RelatedProject[];
 ```
 
 Defined in: website/components/portfolio/related/types.ts:38
 
-***
+---
 
 ### path?
 
@@ -42,19 +42,19 @@ optional path?: string;
 
 Defined in: website/components/portfolio/related/types.ts:39
 
-***
+---
 
 ### socials?
 
 ```ts
-optional socials?: 
+optional socials?:
   | Record<string, RelatedSocial>
   | RelatedSocial[];
 ```
 
 Defined in: website/components/portfolio/related/types.ts:40
 
-***
+---
 
 ### note?
 

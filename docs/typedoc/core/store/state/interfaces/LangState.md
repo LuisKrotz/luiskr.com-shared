@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/store/state](../README.md) / LangState
 
@@ -16,87 +16,87 @@ readers must treat falsy as "load pending", never as "empty".
 ### components
 
 ```ts
-components: unknown;
+components: unknown
 ```
 
 Defined in: core/store/state.ts:36
 
-***
+---
 
 ### app
 
 ```ts
-app: Record<string, unknown> | null;
+app: Record<string, unknown> | null
 ```
 
 Defined in: core/store/state.ts:37
 
-***
+---
 
 ### slugs
 
 ```ts
-slugs: Record<string, unknown> | null;
+slugs: Record<string, unknown> | null
 ```
 
 Defined in: core/store/state.ts:38
 
-***
+---
 
 ### carousel
 
 ```ts
-carousel: Record<string, unknown>;
+carousel: Record<string, unknown>
 ```
 
 Defined in: core/store/state.ts:39
 
-***
+---
 
 ### statsHud
 
 ```ts
-statsHud: Record<string, unknown>;
+statsHud: Record<string, unknown>
 ```
 
 Defined in: core/store/state.ts:40
 
-***
+---
 
 ### database
 
 ```ts
-database: string;
+database: string
 ```
 
 Defined in: core/store/state.ts:41
 
-***
+---
 
 ### locale
 
 ```ts
-locale: string;
+locale: string
 ```
 
 Defined in: core/store/state.ts:42
 
-***
+---
 
 ### pagesPath
 
 ```ts
-pagesPath: string;
+pagesPath: string
 ```
 
 Defined in: core/store/state.ts:43
 
-***
+---
 
 ### projectPath
 
 ```ts
-projectPath: string;
+projectPath: string
 ```
 
 Defined in: core/store/state.ts:44

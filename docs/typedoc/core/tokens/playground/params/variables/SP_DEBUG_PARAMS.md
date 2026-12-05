@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/params](../README.md) / SP\_DEBUG\_PARAMS
 
 ```ts
 const SP_DEBUG_PARAMS: Readonly<{
-  RES_SCALE: "res-scale";
-  SHOW_STATS: "show-stats";
-}>;
+  RES_SCALE: 'res-scale'
+  SHOW_STATS: 'show-stats'
+}>
 ```
 
 Defined in: core/tokens/playground/params.ts:68

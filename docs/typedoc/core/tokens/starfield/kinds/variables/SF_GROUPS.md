@@ -1,18 +1,18 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/starfield/kinds](../README.md) / SF\_GROUPS
 
 ```ts
 const SF_GROUPS: Readonly<{
-  SOLAR: "solar";
-  MILKY_WAY: "milkyWay";
-  NEBULAE: "nebulae";
-  GALAXIES: "galaxies";
-  LOCAL_GROUP: "localGroup";
-  HIERARCHY: "hierarchy";
-}>;
+  SOLAR: 'solar'
+  MILKY_WAY: 'milkyWay'
+  NEBULAE: 'nebulae'
+  GALAXIES: 'galaxies'
+  LOCAL_GROUP: 'localGroup'
+  HIERARCHY: 'hierarchy'
+}>
 ```
 
 Defined in: core/tokens/starfield/kinds.ts:14

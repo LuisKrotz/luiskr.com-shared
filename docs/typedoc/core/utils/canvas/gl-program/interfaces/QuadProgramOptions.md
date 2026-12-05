@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-program](../README.md) / QuadProgramOptions
 
@@ -21,9 +21,9 @@ optional verts?: Float32Array<ArrayBufferLike>;
 Defined in: core/utils/canvas/gl-program.ts:58
 
 Quad vertex layout — defaults to the 6-vertex TRIANGLES quad;
- TRIANGLE_STRIP callers pass their 4-vertex ordering instead.
+TRIANGLE_STRIP callers pass their 4-vertex ordering instead.
 
-***
+---
 
 ### warn?
 
@@ -49,7 +49,7 @@ Custom warn sink — stage is 'VS' | 'FS' | 'Link' | 'fallback'.
 
 `void`
 
-***
+---
 
 ### premultiplied?
 
@@ -60,4 +60,4 @@ optional premultiplied?: boolean;
 Defined in: core/utils/canvas/gl-program.ts:63
 
 Blend factors — default premultiplied (ONE, ONE_MINUS_SRC_ALPHA);
- false gives straight-alpha (SRC_ALPHA, ONE_MINUS_SRC_ALPHA).
+false gives straight-alpha (SRC_ALPHA, ONE_MINUS_SRC_ALPHA).

@@ -19,7 +19,7 @@ XML namespaces emitted on every <urlset>.
 
 ### `escXml`
 
-Escapes text for XML element bodies (media titles/descriptions).
+Escapes text for XML element bodies and double-quoted attributes.
 
 ### `encLoc`
 
@@ -102,11 +102,14 @@ prefix) ride the same per-locale vocabulary.
 XML media tags for one media item — image:image or video:video.
 `themes` is the parent page's localized searchThemes list: images
 get it as <image:caption>, videos as <video:tag> elements. `loc`
-resolves the license page the <image:license> badge links.
+resolves the license page the <image:license> badge links. `date`
+carries the project's git-derived publication stamp onto
+<video:publication_date> — the field Google's video index report
+gates on; undated nodes omit it rather than inventing one.
 
 ### `projectPageTags`
 
-Aggregated media tags for a project page — cover + every item,
+Aggregated media tags for a project page — every rendered item,
 deduped by resolved asset URL. `loc` binds image:license to the
 locale's own license page.
 

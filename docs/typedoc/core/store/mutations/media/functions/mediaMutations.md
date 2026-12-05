@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/store/mutations/media](../README.md) / mediaMutations
 
 ```ts
-function mediaMutations(store): MutationMap;
+function mediaMutations(store): MutationMap
 ```
 
 Defined in: core/store/mutations/media.ts:36

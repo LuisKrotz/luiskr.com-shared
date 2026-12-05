@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-media-threads](../README.md) / PrefetchResult
 
@@ -28,7 +28,7 @@ Defined in: core/utils/wasm/wasm-media-threads.ts:48
 
 Variant the worker judged best (first byte-range to arrive / quality).
 
-***
+---
 
 ### poster?
 

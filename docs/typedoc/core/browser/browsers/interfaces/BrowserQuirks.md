@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/browser/browsers](../README.md) / BrowserQuirks
 
@@ -24,7 +24,7 @@ Defined in: core/browser/browsers.ts:17
 
 navigator.gpu absent/flag-gated — the app skips the WebGPU init path.
 
-***
+---
 
 ### lowGpu?
 

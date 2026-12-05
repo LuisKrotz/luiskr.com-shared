@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/switch-slider/paint-2d](../README.md) / paintSwitchSlider2D
 
 ```ts
-function paintSwitchSlider2D(
-   ctx, 
-   state, 
-   now
-): void;
+function paintSwitchSlider2D(ctx, state, now): void
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:25

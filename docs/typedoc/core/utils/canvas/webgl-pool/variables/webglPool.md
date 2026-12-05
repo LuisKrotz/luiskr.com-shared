@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/webgl-pool](../README.md) / webglPool
 
 ```ts
-const webglPool: WebGLPoolManager;
+const webglPool: WebGLPoolManager
 ```
 
 Defined in: core/utils/canvas/webgl-pool.ts:241

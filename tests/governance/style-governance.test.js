@@ -523,7 +523,7 @@ describe('Style Governance & Zero-Hardcoding Enforcement', () => {
     )
 
     expect(buildSrc.lastIndexOf('lighthouse-parallel.mjs')).toBeLessThan(
-      buildSrc.lastIndexOf("['lhci', 'assert']")
+      buildSrc.lastIndexOf("['assert']")
     )
 
     const preCommit = fs.readFileSync(

@@ -98,8 +98,8 @@ export const capSlug = (base) =>
     : base
 
 /**
- * Media items of a project — mirrors `website/views/project/modal.ts`'s
- * traversal exactly: sections → groups (arrays whose head is NOT a
+ * Media items of a project — mirrors the rendered figure order exactly:
+ * hero cover first, then sections → groups (arrays whose head is NOT a
  * string — string-head groups are text blocks) → media objects. Every
  * object with a `src` is a real asset on the page; items with a label
  * additionally get their own `/portfolio/<slug>/<media>` deep-link URL.
@@ -110,6 +110,11 @@ export const capSlug = (base) =>
  */
 export const mediaItemsOf = (project) => {
   const items = []
+
+  // The hero cover is the first <media-figure> in document order, before
+  // section assets — include it so its label receives the first canonical
+  // deep-link slot exactly as the runtime figure walk does.
+  if (project?.cover?.src) items.push(project.cover)
 
   for (const section of project?.sections || []) {
     for (const group of Array.isArray(section) ? section : [section]) {
@@ -125,36 +130,57 @@ export const mediaItemsOf = (project) => {
 }
 
 /**
+ * Allocates a media deep-link slug — byte-identical to mediaSlugSeq in
+ * core/utils/string.ts. Repeated captions gain `-2`, `-3`, … in document
+ * order, and every generated ordinal is reserved as a slug in its own
+ * right so a literal caption like "Tour 2" can never collide with the
+ * generated duplicate slug for "Tour".
+ * @param {Map<string, number>} seen per-project slug allocation map
+ * @param {string} label raw media caption
+ * @returns {string} unique deep-link slug ('' when unslugifiable)
+ */
+export const mediaSlugSeq = (seen, label) => {
+  const base = capSlug(slugify(label))
+
+  if (!base) return ''
+
+  let ordinal = seen.get(base) ?? 0
+  let candidate
+
+  do {
+    ordinal += 1
+    candidate = ordinal === 1 ? base : `${base}-${ordinal}`
+  } while (seen.has(candidate))
+
+  seen.set(base, ordinal)
+
+  if (candidate !== base) seen.set(candidate, 1)
+
+  return candidate
+}
+
+/**
  * Labelled-media deep links of a project — `[{ slug, label, media }]`.
- * Distinct captions can collapse to the same slug, so occurrences after
- * the first gain `-2`, `-3`, … in document order — byte-identical to
- * mediaSlugSeq in core/utils/string.ts so every item keeps an indexable
- * URL and emitted pages + the runtime resolver agree.
+ * Distinct captions can collapse to the same slug, so collision-safe
+ * ordinals keep every item uniquely addressable in lockstep with the
+ * runtime resolver.
  * @param {object} project project record (`sections` payload)
  * @returns {{slug: string, label: string, media: object}[]} deep-link rows
  */
 export const mediaRowsOf = (project) => {
   const rows = []
-
-  // base slug → occurrence count — the dedupe counter for -2/-3
-  // suffixes (document order decides which occurrence keeps base).
   const seen = new Map()
 
   for (const m of mediaItemsOf(project)) {
     // Unlabelled media gets no deep link — captions are the URL source.
     if (!m.label) continue
 
-    const base = capSlug(slugify(m.label))
+    const slug = mediaSlugSeq(seen, m.label)
 
     // A label that slugifies to nothing (punctuation-only) drops out.
-    if (!base) continue
+    if (!slug) continue
 
-    const ordinal = seen.get(base) ?? 0
-
-    seen.set(base, ordinal + 1)
-
-    // First occurrence keeps the bare slug; repeats gain -2, -3, …
-    rows.push({ slug: ordinal ? `${base}-${ordinal + 1}` : base, label: m.label, media: m })
+    rows.push({ slug, label: m.label, media: m })
   }
 
   return rows

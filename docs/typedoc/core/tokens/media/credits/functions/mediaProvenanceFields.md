@@ -8,7 +8,7 @@
 function mediaProvenanceFields(fields): Record<string, unknown>
 ```
 
-Defined in: core/tokens/media/credits.ts:132
+Defined in: core/tokens/media/credits.ts:148
 
 Assembles the Schema.org provenance properties every media entity
 (ImageObject/VideoObject) carries — `license` + `acquireLicensePage`

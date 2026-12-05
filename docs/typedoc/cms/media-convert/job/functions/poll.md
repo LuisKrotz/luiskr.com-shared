@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / poll
 
 ```ts
-function poll(host): Promise<void>;
+function poll(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:93

@@ -12,7 +12,7 @@ const DOCS_LOADER_PCT: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/strings/docs.ts:97
+Defined in: core/tokens/strings/docs.ts:104
 
 Staged boot-loader progress marks — the manifest is inlined at build
 time so real fetch percentages don't exist; discrete stage numbers

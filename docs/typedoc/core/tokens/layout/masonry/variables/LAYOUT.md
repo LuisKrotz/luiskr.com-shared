@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/layout/masonry](../README.md) / LAYOUT
 
 ```ts
 const LAYOUT: Readonly<{
-  FEAT_MULT: 0.48;
-  COMP_MULTS: readonly number[];
-  GAP: 16;
-}>;
+  FEAT_MULT: 0.48
+  COMP_MULTS: readonly number[]
+  GAP: 16
+}>
 ```
 
 Defined in: core/tokens/layout/masonry.ts:13

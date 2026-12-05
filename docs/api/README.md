@@ -31,12 +31,12 @@ _Admin bundle — editors for every database node._
 
 | File                                                | What it does                                          |
 | --------------------------------------------------- | ----------------------------------------------------- |
-| [`CmsAboutEditor.tsx`](cms\about/CmsAboutEditor.md) | CMS about-page editor: bio paragraphs per column, the |
-| [`data.ts`](cms\about/data.md)                      | —                                                     |
-| [`events.ts`](cms\about/events.md)                  | —                                                     |
-| [`model.ts`](cms\about/model.md)                    | —                                                     |
-| [`render.tsx`](cms\about/render.md)                 | —                                                     |
-| [`types.ts`](cms\about/types.md)                    | —                                                     |
+| [`CmsAboutEditor.tsx`](cms/about/CmsAboutEditor.md) | CMS about-page editor: bio paragraphs per column, the |
+| [`data.ts`](cms/about/data.md)                      | —                                                     |
+| [`events.ts`](cms/about/events.md)                  | —                                                     |
+| [`model.ts`](cms/about/model.md)                    | —                                                     |
+| [`render.tsx`](cms/about/render.md)                 | —                                                     |
+| [`types.ts`](cms/about/types.md)                    | —                                                     |
 
 ## CMS
 
@@ -44,10 +44,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                    | What it does                                         |
 | ------------------------------------------------------- | ---------------------------------------------------- |
-| [`CmsDeployInfo.tsx`](cms\deploy-info/CmsDeployInfo.md) | &lt;cms-deploy-info&gt; — the Build tab: renders the |
-| [`data.ts`](cms\deploy-info/data.md)                    | —                                                    |
-| [`render.tsx`](cms\deploy-info/render.md)               | —                                                    |
-| [`types.ts`](cms\deploy-info/types.md)                  | —                                                    |
+| [`CmsDeployInfo.tsx`](cms/deploy-info/CmsDeployInfo.md) | &lt;cms-deploy-info&gt; — the Build tab: renders the |
+| [`data.ts`](cms/deploy-info/data.md)                    | —                                                    |
+| [`render.tsx`](cms/deploy-info/render.md)               | —                                                    |
+| [`types.ts`](cms/deploy-info/types.md)                  | —                                                    |
 
 ## CMS
 
@@ -55,7 +55,7 @@ _Admin bundle — editors for every database node._
 
 | File                                           | What it does                                   |
 | ---------------------------------------------- | ---------------------------------------------- |
-| [`firebase-mock.ts`](cms\dev/firebase-mock.md) | Dev-only offline stub for Firebase Auth + RTDB |
+| [`firebase-mock.ts`](cms/dev/firebase-mock.md) | Dev-only offline stub for Firebase Auth + RTDB |
 
 ## CMS
 
@@ -63,12 +63,12 @@ _Admin bundle — editors for every database node._
 
 | File                                                   | What it does                                                |
 | ------------------------------------------------------ | ----------------------------------------------------------- |
-| [`CmsFooterEditor.tsx`](cms\footer/CmsFooterEditor.md) | CMS footer editor: credit/source lines and the social/other |
-| [`data.ts`](cms\footer/data.md)                        | —                                                           |
-| [`events.ts`](cms\footer/events.md)                    | —                                                           |
-| [`lists.ts`](cms\footer/lists.md)                      | —                                                           |
-| [`render.tsx`](cms\footer/render.md)                   | —                                                           |
-| [`types.ts`](cms\footer/types.md)                      | —                                                           |
+| [`CmsFooterEditor.tsx`](cms/footer/CmsFooterEditor.md) | CMS footer editor: credit/source lines and the social/other |
+| [`data.ts`](cms/footer/data.md)                        | —                                                           |
+| [`events.ts`](cms/footer/events.md)                    | —                                                           |
+| [`lists.ts`](cms/footer/lists.md)                      | —                                                           |
+| [`render.tsx`](cms/footer/render.md)                   | —                                                           |
+| [`types.ts`](cms/footer/types.md)                      | —                                                           |
 
 ## CMS
 
@@ -88,7 +88,7 @@ _Admin bundle — editors for every database node._
 
 | File                                             | What it does                                              |
 | ------------------------------------------------ | --------------------------------------------------------- |
-| [`CmsLangEditor.tsx`](cms\lang/CmsLangEditor.md) | &lt;cms-lang-editor&gt; — raw JSON dictionary editor: any |
+| [`CmsLangEditor.tsx`](cms/lang/CmsLangEditor.md) | &lt;cms-lang-editor&gt; — raw JSON dictionary editor: any |
 
 ## CMS
 
@@ -96,13 +96,13 @@ _Admin bundle — editors for every database node._
 
 | File                                                              | What it does                                             |
 | ----------------------------------------------------------------- | -------------------------------------------------------- |
-| [`CmsMediaConverter.tsx`](cms\media-convert/CmsMediaConverter.md) | &lt;cms-media-converter&gt; — localhost-only batch media |
-| [`consts.ts`](cms\media-convert/consts.md)                        | —                                                        |
-| [`events.ts`](cms\media-convert/events.md)                        | —                                                        |
-| [`exts.ts`](cms\media-convert/exts.md)                            | —                                                        |
-| [`files.ts`](cms\media-convert/files.md)                          | —                                                        |
-| [`job.ts`](cms\media-convert/job.md)                              | —                                                        |
-| [`render.tsx`](cms\media-convert/render.md)                       | —                                                        |
+| [`CmsMediaConverter.tsx`](cms/media-convert/CmsMediaConverter.md) | &lt;cms-media-converter&gt; — localhost-only batch media |
+| [`consts.ts`](cms/media-convert/consts.md)                        | —                                                        |
+| [`events.ts`](cms/media-convert/events.md)                        | —                                                        |
+| [`exts.ts`](cms/media-convert/exts.md)                            | —                                                        |
+| [`files.ts`](cms/media-convert/files.md)                          | —                                                        |
+| [`job.ts`](cms/media-convert/job.md)                              | —                                                        |
+| [`render.tsx`](cms/media-convert/render.md)                       | —                                                        |
 
 ## CMS
 
@@ -110,10 +110,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                                      | What it does                                                     |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [`CmsPlaygroundEditor.tsx`](cms\playground-editor/CmsPlaygroundEditor.md) | &lt;cms-playground-editor&gt; — playground + slugs editor:       |
-| [`data.ts`](cms\playground-editor/data.md)                                | Firebase read/write for &lt;cms-playground-editor&gt;: loads the |
-| [`events.ts`](cms\playground-editor/events.md)                            | Event wiring for &lt;cms-playground-editor&gt;: the save button, |
-| [`render.tsx`](cms\playground-editor/render.md)                           | JSX sections for &lt;cms-playground-editor&gt;: the playground   |
+| [`CmsPlaygroundEditor.tsx`](cms/playground-editor/CmsPlaygroundEditor.md) | &lt;cms-playground-editor&gt; — playground + slugs editor:       |
+| [`data.ts`](cms/playground-editor/data.md)                                | Firebase read/write for &lt;cms-playground-editor&gt;: loads the |
+| [`events.ts`](cms/playground-editor/events.md)                            | Event wiring for &lt;cms-playground-editor&gt;: the save button, |
+| [`render.tsx`](cms/playground-editor/render.md)                           | JSX sections for &lt;cms-playground-editor&gt;: the playground   |
 
 ## CMS
 
@@ -121,12 +121,12 @@ _Admin bundle — editors for every database node._
 
 | File                                                        | What it does                                               |
 | ----------------------------------------------------------- | ---------------------------------------------------------- |
-| [`CmsPortfolioList.tsx`](cms\portfolio/CmsPortfolioList.md) | CMS portfolio-list editor: the home page's ordered project |
-| [`data.ts`](cms\portfolio/data.md)                          | —                                                          |
-| [`events.ts`](cms\portfolio/events.md)                      | —                                                          |
-| [`model.ts`](cms\portfolio/model.md)                        | —                                                          |
-| [`render.tsx`](cms\portfolio/render.md)                     | —                                                          |
-| [`types.ts`](cms\portfolio/types.md)                        | —                                                          |
+| [`CmsPortfolioList.tsx`](cms/portfolio/CmsPortfolioList.md) | CMS portfolio-list editor: the home page's ordered project |
+| [`data.ts`](cms/portfolio/data.md)                          | —                                                          |
+| [`events.ts`](cms/portfolio/events.md)                      | —                                                          |
+| [`model.ts`](cms/portfolio/model.md)                        | —                                                          |
+| [`render.tsx`](cms/portfolio/render.md)                     | —                                                          |
+| [`types.ts`](cms/portfolio/types.md)                        | —                                                          |
 
 ## CMS
 
@@ -134,13 +134,13 @@ _Admin bundle — editors for every database node._
 
 | File                                                     | What it does                                           |
 | -------------------------------------------------------- | ------------------------------------------------------ |
-| [`CmsProjectsList.tsx`](cms\projects/CmsProjectsList.md) | CMS projects editor: full case-study editing — project |
-| [`data.ts`](cms\projects/data.md)                        | —                                                      |
-| [`events.ts`](cms\projects/events.md)                    | —                                                      |
-| [`render.tsx`](cms\projects/render.md)                   | —                                                      |
-| [`section-render.tsx`](cms\projects/section-render.md)   | —                                                      |
-| [`sections.ts`](cms\projects/sections.md)                | —                                                      |
-| [`types.ts`](cms\projects/types.md)                      | —                                                      |
+| [`CmsProjectsList.tsx`](cms/projects/CmsProjectsList.md) | CMS projects editor: full case-study editing — project |
+| [`data.ts`](cms/projects/data.md)                        | —                                                      |
+| [`events.ts`](cms/projects/events.md)                    | —                                                      |
+| [`render.tsx`](cms/projects/render.md)                   | —                                                      |
+| [`section-render.tsx`](cms/projects/section-render.md)   | —                                                      |
+| [`sections.ts`](cms/projects/sections.md)                | —                                                      |
+| [`types.ts`](cms/projects/types.md)                      | —                                                      |
 
 ## CMS
 
@@ -148,9 +148,9 @@ _Admin bundle — editors for every database node._
 
 | File                                                              | What it does |
 | ----------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](cms\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](cms\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](cms\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](cms/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](cms/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](cms/reports/coverage/sorter.md)                     | —            |
 
 ## CMS
 
@@ -158,8 +158,8 @@ _Admin bundle — editors for every database node._
 
 | File                                             | What it does                                                     |
 | ------------------------------------------------ | ---------------------------------------------------------------- |
-| [`AdminLogin.tsx`](cms\routes/AdminLogin.md)     | &lt;view-admin-login&gt; — the CMS gate: a single Google OAuth   |
-| [`CmsDashboard.tsx`](cms\routes/CmsDashboard.md) | &lt;view-cms-dashboard&gt; — the authenticated CMS shell: header |
+| [`AdminLogin.tsx`](cms/routes/AdminLogin.md)     | &lt;view-admin-login&gt; — the CMS gate: a single Google OAuth   |
+| [`CmsDashboard.tsx`](cms/routes/CmsDashboard.md) | &lt;view-cms-dashboard&gt; — the authenticated CMS shell: header |
 
 ## CMS
 
@@ -167,12 +167,12 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                        | What it does                                                                 |
 | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`cms-components-cmsabouteditor.test.js`](cms\tests\components/cms-components-cmsabouteditor.test.md)       | Split from cms-components.test.js — covers the "CmsAboutEditor" describe.    |
-| [`cms-components-cmsdeployinfo.test.js`](cms\tests\components/cms-components-cmsdeployinfo.test.md)         | Split from cms-components.test.js — covers the "CmsDeployInfo" describe.     |
-| [`cms-components-cmsfootereditor.test.js`](cms\tests\components/cms-components-cmsfootereditor.test.md)     | Split from cms-components.test.js — covers the "CmsFooterEditor" describe.   |
-| [`cms-components-cmsmediaconverter.test.js`](cms\tests\components/cms-components-cmsmediaconverter.test.md) | Split from cms-components.test.js — covers the "CmsMediaConverter" describe. |
-| [`cms-components-cmsportfoliolist.test.js`](cms\tests\components/cms-components-cmsportfoliolist.test.md)   | Split from cms-components.test.js — covers the "CmsPortfolioList" describe.  |
-| [`cms-components-cmsprojectslist.test.js`](cms\tests\components/cms-components-cmsprojectslist.test.md)     | Split from cms-components.test.js — covers the "CmsProjectsList" describe.   |
+| [`cms-components-cmsabouteditor.test.js`](cms/tests/components/cms-components-cmsabouteditor.test.md)       | Split from cms-components.test.js — covers the "CmsAboutEditor" describe.    |
+| [`cms-components-cmsdeployinfo.test.js`](cms/tests/components/cms-components-cmsdeployinfo.test.md)         | Split from cms-components.test.js — covers the "CmsDeployInfo" describe.     |
+| [`cms-components-cmsfootereditor.test.js`](cms/tests/components/cms-components-cmsfootereditor.test.md)     | Split from cms-components.test.js — covers the "CmsFooterEditor" describe.   |
+| [`cms-components-cmsmediaconverter.test.js`](cms/tests/components/cms-components-cmsmediaconverter.test.md) | Split from cms-components.test.js — covers the "CmsMediaConverter" describe. |
+| [`cms-components-cmsportfoliolist.test.js`](cms/tests/components/cms-components-cmsportfoliolist.test.md)   | Split from cms-components.test.js — covers the "CmsPortfolioList" describe.  |
+| [`cms-components-cmsprojectslist.test.js`](cms/tests/components/cms-components-cmsprojectslist.test.md)     | Split from cms-components.test.js — covers the "CmsProjectsList" describe.   |
 
 ## CMS
 
@@ -180,13 +180,13 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                                                | What it does                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [`cms-deep-coverage-cmsdashboard-branches.test.js`](cms\tests\coverage\app/cms-deep-coverage-cmsdashboard-branches.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsDashboard branches" describe.     |
-| [`cms-deep-coverage-cmsdashboard-registration.test.js`](cms\tests\coverage\app/cms-deep-coverage-cmsdashboard-registration.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsDashboard registration" describe. |
-| [`cms-main-auth-fail-tails.test.js`](cms\tests\coverage\app/cms-main-auth-fail-tails.test.md)                                       | Coverage tails for cms/main.ts — the boot catch arm: when                               |
-| [`cms-main-nulluser-tails.test.js`](cms\tests\coverage\app/cms-main-nulluser-tails.test.md)                                         | Coverage tail for cms/main.ts — the auth callback's                                     |
-| [`cms-main-prod-tails.test.js`](cms\tests\coverage\app/cms-main-prod-tails.test.md)                                                 | Coverage tails for cms/main.ts — the `env.PROD` arm: a                                  |
-| [`cms-main-watchdog-armed-tails.test.js`](cms\tests\coverage\app/cms-main-watchdog-armed-tails.test.md)                             | Coverage tails for cms/main.ts — the watchdog's disarmed                                |
-| [`cms-main-watchdog-idle-tails.test.js`](cms\tests\coverage\app/cms-main-watchdog-idle-tails.test.md)                               | Coverage tails for cms/main.ts — the boot watchdog's armed                              |
+| [`cms-deep-coverage-cmsdashboard-branches.test.js`](cms/tests/coverage/app/cms-deep-coverage-cmsdashboard-branches.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsDashboard branches" describe.     |
+| [`cms-deep-coverage-cmsdashboard-registration.test.js`](cms/tests/coverage/app/cms-deep-coverage-cmsdashboard-registration.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsDashboard registration" describe. |
+| [`cms-main-auth-fail-tails.test.js`](cms/tests/coverage/app/cms-main-auth-fail-tails.test.md)                                       | Coverage tails for cms/main.ts — the boot catch arm: when                               |
+| [`cms-main-nulluser-tails.test.js`](cms/tests/coverage/app/cms-main-nulluser-tails.test.md)                                         | Coverage tail for cms/main.ts — the auth callback's                                     |
+| [`cms-main-prod-tails.test.js`](cms/tests/coverage/app/cms-main-prod-tails.test.md)                                                 | Coverage tails for cms/main.ts — the `env.PROD` arm: a                                  |
+| [`cms-main-watchdog-armed-tails.test.js`](cms/tests/coverage/app/cms-main-watchdog-armed-tails.test.md)                             | Coverage tails for cms/main.ts — the watchdog's disarmed                                |
+| [`cms-main-watchdog-idle-tails.test.js`](cms/tests/coverage/app/cms-main-watchdog-idle-tails.test.md)                               | Coverage tails for cms/main.ts — the boot watchdog's armed                              |
 
 ## CMS
 
@@ -194,10 +194,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                           | What it does                                                                              |
 | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [`cms-deep-coverage-cmsdeployinfo.test.js`](cms\tests\coverage\deploy/cms-deep-coverage-cmsdeployinfo.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsDeployInfo" describe.               |
-| [`cmsdeployinfo-delegate-tails.test.js`](cms\tests\coverage\deploy/cmsdeployinfo-delegate-tails.test.md)       | Split from coverage-tails-7.test.js — covers the "CmsDeployInfo delegate tails" describe. |
-| [`cmsdeployinfo-tails-2.test.js`](cms\tests\coverage\deploy/cmsdeployinfo-tails-2.test.md)                     | Split from coverage-tails-6.test.js — covers the "CmsDeployInfo tails 2" describe.        |
-| [`cmsdeployinfo-tails.test.js`](cms\tests\coverage\deploy/cmsdeployinfo-tails.test.md)                         | Split from coverage-tails-3.test.js — covers the "CmsDeployInfo tails" describe.          |
+| [`cms-deep-coverage-cmsdeployinfo.test.js`](cms/tests/coverage/deploy/cms-deep-coverage-cmsdeployinfo.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsDeployInfo" describe.               |
+| [`cmsdeployinfo-delegate-tails.test.js`](cms/tests/coverage/deploy/cmsdeployinfo-delegate-tails.test.md)       | Split from coverage-tails-7.test.js — covers the "CmsDeployInfo delegate tails" describe. |
+| [`cmsdeployinfo-tails-2.test.js`](cms/tests/coverage/deploy/cmsdeployinfo-tails-2.test.md)                     | Split from coverage-tails-6.test.js — covers the "CmsDeployInfo tails 2" describe.        |
+| [`cmsdeployinfo-tails.test.js`](cms/tests/coverage/deploy/cmsdeployinfo-tails.test.md)                         | Split from coverage-tails-3.test.js — covers the "CmsDeployInfo tails" describe.          |
 
 ## CMS
 
@@ -205,28 +205,28 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                                                              | What it does                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [`adminlogin-tails.test.js`](cms\tests\coverage\editors/adminlogin-tails.test.md)                                                                 | Split from coverage-tails.test.js — covers the "AdminLogin tails" describe.                      |
-| [`cms-deep-coverage-adminlogin-branches.test.js`](cms\tests\coverage\editors/cms-deep-coverage-adminlogin-branches.test.md)                       | Split from cms-deep-coverage.test.js — covers the "AdminLogin branches" describe.                |
-| [`cms-deep-coverage-cmsabouteditor-dom-events.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsabouteditor-dom-events.test.md)           | Split from cms-deep-coverage.test.js — covers the "CmsAboutEditor DOM events" describe.          |
-| [`cms-deep-coverage-cmsabouteditor.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsabouteditor.test.md)                                 | Split from cms-deep-coverage.test.js — covers the "CmsAboutEditor" describe.                     |
-| [`cms-deep-coverage-cmsfootereditor-dom-events.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsfootereditor-dom-events.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsFooterEditor DOM events" describe.         |
-| [`cms-deep-coverage-cmsfootereditor.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsfootereditor.test.md)                               | Split from cms-deep-coverage.test.js — covers the "CmsFooterEditor" describe.                    |
-| [`cms-deep-coverage-cmslangeditor-branches.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmslangeditor-branches.test.md)                 | Split from cms-deep-coverage.test.js — covers the "CmsLangEditor branches" describe.             |
-| [`cms-deep-coverage-cmsplaygroundeditor-branches.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsplaygroundeditor-branches.test.md)     | Split from cms-deep-coverage.test.js — covers the "CmsPlaygroundEditor branches" describe.       |
-| [`cms-deep-coverage-cmsplaygroundeditor-dom-events.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsplaygroundeditor-dom-events.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsPlaygroundEditor DOM events" describe.     |
-| [`cms-deep-coverage-cmsportfoliolist-dom-events.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsportfoliolist-dom-events.test.md)       | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList DOM events" describe.        |
-| [`cms-deep-coverage-cmsportfoliolist-tails.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsportfoliolist-tails.test.md)                 | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList tails" describe.             |
-| [`cms-deep-coverage-cmsportfoliolist.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsportfoliolist.test.md)                             | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList" describe.                   |
-| [`cms-deep-coverage-cmsprojectslist-deep.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsprojectslist-deep.test.md)                     | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList deep" describe.               |
-| [`cms-deep-coverage-cmsprojectslist-dom-events.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsprojectslist-dom-events.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList DOM events" describe.         |
-| [`cms-deep-coverage-cmsprojectslist-tails.test.js`](cms\tests\coverage\editors/cms-deep-coverage-cmsprojectslist-tails.test.md)                   | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList tails" describe.              |
-| [`cms-editor-tails.test.js`](cms\tests\coverage\editors/cms-editor-tails.test.md)                                                                 | Split from coverage-tails-6.test.js — covers the "CMS editor tails" describe.                    |
-| [`cmsabouteditor-event-tails.test.js`](cms\tests\coverage\editors/cmsabouteditor-event-tails.test.md)                                             | Split from coverage-tails-7.test.js — covers the "CmsAboutEditor event tails" describe.          |
-| [`cmsfootereditor-list-tails.test.js`](cms\tests\coverage\editors/cmsfootereditor-list-tails.test.md)                                             | Split from coverage-tails-7.test.js — covers the "CmsFooterEditor list tails" describe.          |
-| [`cmslangeditor-tails.test.js`](cms\tests\coverage\editors/cmslangeditor-tails.test.md)                                                           | Split from coverage-tails-6.test.js — covers the "CmsLangEditor tails" describe.                 |
-| [`cmsplaygroundeditor-event-tails.test.js`](cms\tests\coverage\editors/cmsplaygroundeditor-event-tails.test.md)                                   | Split from coverage-tails-7.test.js — covers the "CmsPlaygroundEditor event tails" describe.     |
-| [`cmsportfoliolist-event-tails.test.js`](cms\tests\coverage\editors/cmsportfoliolist-event-tails.test.md)                                         | Split from coverage-tails-7.test.js — covers the "CmsPortfolioList event tails" describe.        |
-| [`cmsprojects-sections-events-tails.test.js`](cms\tests\coverage\editors/cmsprojects-sections-events-tails.test.md)                               | Split from coverage-tails-7.test.js — covers the "CmsProjects sections + events tails" describe. |
+| [`adminlogin-tails.test.js`](cms/tests/coverage/editors/adminlogin-tails.test.md)                                                                 | Split from coverage-tails.test.js — covers the "AdminLogin tails" describe.                      |
+| [`cms-deep-coverage-adminlogin-branches.test.js`](cms/tests/coverage/editors/cms-deep-coverage-adminlogin-branches.test.md)                       | Split from cms-deep-coverage.test.js — covers the "AdminLogin branches" describe.                |
+| [`cms-deep-coverage-cmsabouteditor-dom-events.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsabouteditor-dom-events.test.md)           | Split from cms-deep-coverage.test.js — covers the "CmsAboutEditor DOM events" describe.          |
+| [`cms-deep-coverage-cmsabouteditor.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsabouteditor.test.md)                                 | Split from cms-deep-coverage.test.js — covers the "CmsAboutEditor" describe.                     |
+| [`cms-deep-coverage-cmsfootereditor-dom-events.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsfootereditor-dom-events.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsFooterEditor DOM events" describe.         |
+| [`cms-deep-coverage-cmsfootereditor.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsfootereditor.test.md)                               | Split from cms-deep-coverage.test.js — covers the "CmsFooterEditor" describe.                    |
+| [`cms-deep-coverage-cmslangeditor-branches.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmslangeditor-branches.test.md)                 | Split from cms-deep-coverage.test.js — covers the "CmsLangEditor branches" describe.             |
+| [`cms-deep-coverage-cmsplaygroundeditor-branches.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsplaygroundeditor-branches.test.md)     | Split from cms-deep-coverage.test.js — covers the "CmsPlaygroundEditor branches" describe.       |
+| [`cms-deep-coverage-cmsplaygroundeditor-dom-events.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsplaygroundeditor-dom-events.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsPlaygroundEditor DOM events" describe.     |
+| [`cms-deep-coverage-cmsportfoliolist-dom-events.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsportfoliolist-dom-events.test.md)       | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList DOM events" describe.        |
+| [`cms-deep-coverage-cmsportfoliolist-tails.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsportfoliolist-tails.test.md)                 | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList tails" describe.             |
+| [`cms-deep-coverage-cmsportfoliolist.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsportfoliolist.test.md)                             | Split from cms-deep-coverage.test.js — covers the "CmsPortfolioList" describe.                   |
+| [`cms-deep-coverage-cmsprojectslist-deep.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsprojectslist-deep.test.md)                     | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList deep" describe.               |
+| [`cms-deep-coverage-cmsprojectslist-dom-events.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsprojectslist-dom-events.test.md)         | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList DOM events" describe.         |
+| [`cms-deep-coverage-cmsprojectslist-tails.test.js`](cms/tests/coverage/editors/cms-deep-coverage-cmsprojectslist-tails.test.md)                   | Split from cms-deep-coverage.test.js — covers the "CmsProjectsList tails" describe.              |
+| [`cms-editor-tails.test.js`](cms/tests/coverage/editors/cms-editor-tails.test.md)                                                                 | Split from coverage-tails-6.test.js — covers the "CMS editor tails" describe.                    |
+| [`cmsabouteditor-event-tails.test.js`](cms/tests/coverage/editors/cmsabouteditor-event-tails.test.md)                                             | Split from coverage-tails-7.test.js — covers the "CmsAboutEditor event tails" describe.          |
+| [`cmsfootereditor-list-tails.test.js`](cms/tests/coverage/editors/cmsfootereditor-list-tails.test.md)                                             | Split from coverage-tails-7.test.js — covers the "CmsFooterEditor list tails" describe.          |
+| [`cmslangeditor-tails.test.js`](cms/tests/coverage/editors/cmslangeditor-tails.test.md)                                                           | Split from coverage-tails-6.test.js — covers the "CmsLangEditor tails" describe.                 |
+| [`cmsplaygroundeditor-event-tails.test.js`](cms/tests/coverage/editors/cmsplaygroundeditor-event-tails.test.md)                                   | Split from coverage-tails-7.test.js — covers the "CmsPlaygroundEditor event tails" describe.     |
+| [`cmsportfoliolist-event-tails.test.js`](cms/tests/coverage/editors/cmsportfoliolist-event-tails.test.md)                                         | Split from coverage-tails-7.test.js — covers the "CmsPortfolioList event tails" describe.        |
+| [`cmsprojects-sections-events-tails.test.js`](cms/tests/coverage/editors/cmsprojects-sections-events-tails.test.md)                               | Split from coverage-tails-7.test.js — covers the "CmsProjects sections + events tails" describe. |
 
 ## CMS
 
@@ -234,8 +234,8 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                             | What it does                                                                          |
 | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| [`cms-facade-define-tails.test.js`](cms\tests\coverage\facade/cms-facade-define-tails.test.md)   | Split from coverage-tails-7.test.js — covers the "cms facade define tails" describe.  |
-| [`cms-facade-re-eval-tails.test.js`](cms\tests\coverage\facade/cms-facade-re-eval-tails.test.md) | Split from coverage-tails-7.test.js — covers the "cms facade re-eval tails" describe. |
+| [`cms-facade-define-tails.test.js`](cms/tests/coverage/facade/cms-facade-define-tails.test.md)   | Split from coverage-tails-7.test.js — covers the "cms facade define tails" describe.  |
+| [`cms-facade-re-eval-tails.test.js`](cms/tests/coverage/facade/cms-facade-re-eval-tails.test.md) | Split from coverage-tails-7.test.js — covers the "cms facade re-eval tails" describe. |
 
 ## CMS
 
@@ -243,10 +243,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                                                        | What it does                                                                               |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [`cms-deep-coverage-cmsmediaconverter-deep.test.js`](cms\tests\coverage\media/cms-deep-coverage-cmsmediaconverter-deep.test.md)             | Split from cms-deep-coverage.test.js — covers the "CmsMediaConverter deep" describe.       |
-| [`cms-deep-coverage-cmsmediaconverter-dom-events.test.js`](cms\tests\coverage\media/cms-deep-coverage-cmsmediaconverter-dom-events.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsMediaConverter DOM events" describe. |
-| [`cmsmediaconverter-offhost-tails.test.js`](cms\tests\coverage\media/cmsmediaconverter-offhost-tails.test.md)                               | Coverage tails for the non-localhost arm — the module is                                   |
-| [`cmsmediaconverter-tools-tails.test.js`](cms\tests\coverage\media/cmsmediaconverter-tools-tails.test.md)                                   | Coverage tails for the media-converter guided toolchain                                    |
+| [`cms-deep-coverage-cmsmediaconverter-deep.test.js`](cms/tests/coverage/media/cms-deep-coverage-cmsmediaconverter-deep.test.md)             | Split from cms-deep-coverage.test.js — covers the "CmsMediaConverter deep" describe.       |
+| [`cms-deep-coverage-cmsmediaconverter-dom-events.test.js`](cms/tests/coverage/media/cms-deep-coverage-cmsmediaconverter-dom-events.test.md) | Split from cms-deep-coverage.test.js — covers the "CmsMediaConverter DOM events" describe. |
+| [`cmsmediaconverter-offhost-tails.test.js`](cms/tests/coverage/media/cmsmediaconverter-offhost-tails.test.md)                               | Coverage tails for the non-localhost arm — the module is                                   |
+| [`cmsmediaconverter-tools-tails.test.js`](cms/tests/coverage/media/cmsmediaconverter-tools-tails.test.md)                                   | Coverage tails for the media-converter guided toolchain                                    |
 
 ## CMS
 
@@ -254,10 +254,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                               | What it does                                                              |
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [`cms-editors-cmsfootereditor.test.js`](cms\tests\editors/cms-editors-cmsfootereditor.test.md)     | Split from cms-editors.test.js — covers the "CmsFooterEditor" describe.   |
-| [`cms-editors-cmsmediaconverter.test.js`](cms\tests\editors/cms-editors-cmsmediaconverter.test.md) | Split from cms-editors.test.js — covers the "CmsMediaConverter" describe. |
-| [`cms-editors-cmsportfoliolist.test.js`](cms\tests\editors/cms-editors-cmsportfoliolist.test.md)   | Split from cms-editors.test.js — covers the "CmsPortfolioList" describe.  |
-| [`cms-editors-cmsprojectslist.test.js`](cms\tests\editors/cms-editors-cmsprojectslist.test.md)     | Split from cms-editors.test.js — covers the "CmsProjectsList" describe.   |
+| [`cms-editors-cmsfootereditor.test.js`](cms/tests/editors/cms-editors-cmsfootereditor.test.md)     | Split from cms-editors.test.js — covers the "CmsFooterEditor" describe.   |
+| [`cms-editors-cmsmediaconverter.test.js`](cms/tests/editors/cms-editors-cmsmediaconverter.test.md) | Split from cms-editors.test.js — covers the "CmsMediaConverter" describe. |
+| [`cms-editors-cmsportfoliolist.test.js`](cms/tests/editors/cms-editors-cmsportfoliolist.test.md)   | Split from cms-editors.test.js — covers the "CmsPortfolioList" describe.  |
+| [`cms-editors-cmsprojectslist.test.js`](cms/tests/editors/cms-editors-cmsprojectslist.test.md)     | Split from cms-editors.test.js — covers the "CmsProjectsList" describe.   |
 
 ## CMS
 
@@ -265,10 +265,10 @@ _Admin bundle — editors for every database node._
 
 | File                                                                                                | What it does                                                               |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [`cms-routes-cmslangeditor.test.js`](cms\tests\routes/cms-routes-cmslangeditor.test.md)             | Split from cms-routes.test.js — covers the "CmsLangEditor" describe.       |
-| [`cms-routes-cmsplaygroundeditor.test.js`](cms\tests\routes/cms-routes-cmsplaygroundeditor.test.md) | Split from cms-routes.test.js — covers the "CmsPlaygroundEditor" describe. |
-| [`cms-routes-viewadminlogin.test.js`](cms\tests\routes/cms-routes-viewadminlogin.test.md)           | Split from cms-routes.test.js — covers the "ViewAdminLogin" describe.      |
-| [`cms-routes-viewcmsdashboard.test.js`](cms\tests\routes/cms-routes-viewcmsdashboard.test.md)       | Split from cms-routes.test.js — covers the "ViewCmsDashboard" describe.    |
+| [`cms-routes-cmslangeditor.test.js`](cms/tests/routes/cms-routes-cmslangeditor.test.md)             | Split from cms-routes.test.js — covers the "CmsLangEditor" describe.       |
+| [`cms-routes-cmsplaygroundeditor.test.js`](cms/tests/routes/cms-routes-cmsplaygroundeditor.test.md) | Split from cms-routes.test.js — covers the "CmsPlaygroundEditor" describe. |
+| [`cms-routes-viewadminlogin.test.js`](cms/tests/routes/cms-routes-viewadminlogin.test.md)           | Split from cms-routes.test.js — covers the "ViewAdminLogin" describe.      |
+| [`cms-routes-viewcmsdashboard.test.js`](cms/tests/routes/cms-routes-viewcmsdashboard.test.md)       | Split from cms-routes.test.js — covers the "ViewCmsDashboard" describe.    |
 
 ## CMS
 
@@ -276,7 +276,7 @@ _Admin bundle — editors for every database node._
 
 | File                            | What it does                                             |
 | ------------------------------- | -------------------------------------------------------- |
-| [`base.ts`](cms\tokens/base.md) | CMS-private BEM block names — the shared fragments every |
+| [`base.ts`](cms/tokens/base.md) | CMS-private BEM block names — the shared fragments every |
 
 ## CMS
 
@@ -284,10 +284,10 @@ _Admin bundle — editors for every database node._
 
 | File                                              | What it does                                                |
 | ------------------------------------------------- | ----------------------------------------------------------- |
-| [`about.ts`](cms\tokens\editors/about.md)         | About-editor classes + control IDs — paragraph lists,       |
-| [`deploy.ts`](cms\tokens\editors/deploy.md)       | Deploy-info classes — score badges and deploy report table. |
-| [`portfolio.ts`](cms\tokens\editors/portfolio.md) | Portfolio-list editor classes + control IDs — item cards,   |
-| [`projects.ts`](cms\tokens\editors/projects.md)   | Projects-editor classes + control IDs — section cards,      |
+| [`about.ts`](cms/tokens/editors/about.md)         | About-editor classes + control IDs — paragraph lists,       |
+| [`deploy.ts`](cms/tokens/editors/deploy.md)       | Deploy-info classes — score badges and deploy report table. |
+| [`portfolio.ts`](cms/tokens/editors/portfolio.md) | Portfolio-list editor classes + control IDs — item cards,   |
+| [`projects.ts`](cms/tokens/editors/projects.md)   | Projects-editor classes + control IDs — section cards,      |
 
 ## CMS
 
@@ -295,10 +295,10 @@ _Admin bundle — editors for every database node._
 
 | File                                         | What it does                                                 |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| [`buttons.ts`](cms\tokens\fields/buttons.md) | Button classes — base, groups and the primary/danger/        |
-| [`form.ts`](cms\tokens\fields/form.md)       | Form-field classes — field groups/rows, subsections, labels, |
-| [`items.ts`](cms\tokens\fields/items.md)     | List-item classes — item controls, paragraph items, media    |
-| [`media.ts`](cms\tokens\fields/media.md)     | Media-converter classes + control IDs — dropzone state,      |
+| [`buttons.ts`](cms/tokens/fields/buttons.md) | Button classes — base, groups and the primary/danger/        |
+| [`form.ts`](cms/tokens/fields/form.md)       | Form-field classes — field groups/rows, subsections, labels, |
+| [`items.ts`](cms/tokens/fields/items.md)     | List-item classes — item controls, paragraph items, media    |
+| [`media.ts`](cms/tokens/fields/media.md)     | Media-converter classes + control IDs — dropzone state,      |
 
 ## CMS
 
@@ -306,9 +306,9 @@ _Admin bundle — editors for every database node._
 
 | File                                            | What it does                                             |
 | ----------------------------------------------- | -------------------------------------------------------- |
-| [`admin.ts`](cms\tokens\shell/admin.md)         | Admin/login classes — login wrapper/card, Google auth    |
-| [`card.ts`](cms\tokens\shell/card.md)           | Card and section-shell classes — card blocks, section    |
-| [`dashboard.ts`](cms\tokens\shell/dashboard.md) | Dashboard chrome classes — header, brand, user info, nav |
+| [`admin.ts`](cms/tokens/shell/admin.md)         | Admin/login classes — login wrapper/card, Google auth    |
+| [`card.ts`](cms/tokens/shell/card.md)           | Card and section-shell classes — card blocks, section    |
+| [`dashboard.ts`](cms/tokens/shell/dashboard.md) | Dashboard chrome classes — header, brand, user info, nav |
 
 ## Core engine
 
@@ -334,8 +334,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                      | What it does                                               |
 | ----------------------------------------- | ---------------------------------------------------------- |
-| [`browsers.ts`](core\browser/browsers.md) | Zero-dependency UA detection table — shared by the runtime |
-| [`detect.ts`](core\browser/detect.md)     | Single source of truth for engine identification           |
+| [`browsers.ts`](core/browser/browsers.md) | Zero-dependency UA detection table — shared by the runtime |
+| [`detect.ts`](core/browser/detect.md)     | Single source of truth for engine identification           |
 
 ## Core engine
 
@@ -343,7 +343,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                | What it does                 |
 | ----------------------------------- | ---------------------------- |
-| [`params.ts`](core\debug/params.md) | Boot-time `?debug=…` actions |
+| [`params.ts`](core/debug/params.md) | Boot-time `?debug=…` actions |
 
 ## Core engine
 
@@ -351,14 +351,14 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                         | What it does                                                 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [`cssvars.ts`](core\legacy-polyfills/cssvars.md)             | CSS custom-properties ponyfill for IE11 / old EdgeHTML —     |
-| [`dom.ts`](core\legacy-polyfills/dom.md)                     | Small DOM/runtime shims for pre-2019 engines, hand-rolled so |
-| [`es-core.ts`](core\legacy-polyfills/es-core.md)             | Full ES shim layer for pre-ES2019 engines: core-js-bundle    |
-| [`fetch.ts`](core\legacy-polyfills/fetch.md)                 | window.fetch polyfill (whatwg-fetch) for pre-fetch engines — |
-| [`io.ts`](core\legacy-polyfills/io.md)                       | IntersectionObserver polyfill (W3C spec implementation) —    |
-| [`polyfills.ts`](core\legacy-polyfills/polyfills.md)         | Critical polyfills for iOS Safari 14.x – 15.3 compatibility. |
-| [`ro.ts`](core\legacy-polyfills/ro.md)                       | ResizeObserver polyfill — the mosaic layout, media figures   |
-| [`webcomponents.ts`](core\legacy-polyfills/webcomponents.md) | Web Components suite (custom elements v1, Shadow DOM via     |
+| [`cssvars.ts`](core/legacy-polyfills/cssvars.md)             | CSS custom-properties ponyfill for IE11 / old EdgeHTML —     |
+| [`dom.ts`](core/legacy-polyfills/dom.md)                     | Small DOM/runtime shims for pre-2019 engines, hand-rolled so |
+| [`es-core.ts`](core/legacy-polyfills/es-core.md)             | Full ES shim layer for pre-ES2019 engines: core-js-bundle    |
+| [`fetch.ts`](core/legacy-polyfills/fetch.md)                 | window.fetch polyfill (whatwg-fetch) for pre-fetch engines — |
+| [`io.ts`](core/legacy-polyfills/io.md)                       | IntersectionObserver polyfill (W3C spec implementation) —    |
+| [`polyfills.ts`](core/legacy-polyfills/polyfills.md)         | Critical polyfills for iOS Safari 14.x – 15.3 compatibility. |
+| [`ro.ts`](core/legacy-polyfills/ro.md)                       | ResizeObserver polyfill — the mosaic layout, media figures   |
+| [`webcomponents.ts`](core/legacy-polyfills/webcomponents.md) | Web Components suite (custom elements v1, Shadow DOM via     |
 
 ## Core engine
 
@@ -366,13 +366,13 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                   | What it does                                                |
 | ------------------------------------------------------ | ----------------------------------------------------------- |
-| [`cyrillic-font.ts`](core\locale/cyrillic-font.md)     | Cyrillic font plumbing — Russian (`ru`) renders in Fira     |
-| [`fallback.ts`](core\locale/fallback.md)               | Build-time English translation snapshot                     |
-| [`lang-slugs.ts`](core\locale/lang-slugs.md)           | Canonical localized route-slug table — the per-locale path  |
-| [`portfolio-word.ts`](core\locale/portfolio-word.md)   | The print title-cover's second line — the single display    |
-| [`reader-content.ts`](core\locale/reader-content.md)   | Keeps the reader-content &lt;article&gt; in sync with SPA   |
-| [`starfield-names.ts`](core\locale/starfield-names.md) | Star-field body-name tables — fetches                       |
-| [`ui-text.ts`](core\locale/ui-text.md)                 | Runtime translation accessors: resolve a dotted key against |
+| [`cyrillic-font.ts`](core/locale/cyrillic-font.md)     | Cyrillic font plumbing — Russian (`ru`) renders in Fira     |
+| [`fallback.ts`](core/locale/fallback.md)               | Build-time English translation snapshot                     |
+| [`lang-slugs.ts`](core/locale/lang-slugs.md)           | Canonical localized route-slug table — the per-locale path  |
+| [`portfolio-word.ts`](core/locale/portfolio-word.md)   | The print title-cover's second line — the single display    |
+| [`reader-content.ts`](core/locale/reader-content.md)   | Keeps the reader-content &lt;article&gt; in sync with SPA   |
+| [`starfield-names.ts`](core/locale/starfield-names.md) | Star-field body-name tables — fetches                       |
+| [`ui-text.ts`](core/locale/ui-text.md)                 | Runtime translation accessors: resolve a dotted key against |
 
 ## Core engine
 
@@ -380,28 +380,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                       | What it does                                             |
 | -------------------------------------------------------------------------- | -------------------------------------------------------- |
-| [`gpu-render-worker.js`](core\public\scripts\workers/gpu-render-worker.md) | —                                                        |
-| [`wasm-worker.js`](core\public\scripts\workers/wasm-worker.md)             | Batch-compute worker for the wasm pool: instantiates the |
-
-## Core engine
-
-_Shared primitives every surface builds on — no direct UI._
-
-| File                                                                   | What it does |
-| ---------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](core\reports\coverage-run/block-navigation.md) | —            |
-| [`prettify.js`](core\reports\coverage-run/prettify.md)                 | —            |
-| [`sorter.js`](core\reports\coverage-run/sorter.md)                     | —            |
-
-## Core engine
-
-_Shared primitives every surface builds on — no direct UI._
-
-| File                                                                               | What it does |
-| ---------------------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](core\reports\coverage-run\lcov-report/block-navigation.md) | —            |
-| [`prettify.js`](core\reports\coverage-run\lcov-report/prettify.md)                 | —            |
-| [`sorter.js`](core\reports\coverage-run\lcov-report/sorter.md)                     | —            |
+| [`gpu-render-worker.js`](core/public/scripts/workers/gpu-render-worker.md) | —                                                        |
+| [`wasm-worker.js`](core/public/scripts/workers/wasm-worker.md)             | Batch-compute worker for the wasm pool: instantiates the |
 
 ## Core engine
 
@@ -409,9 +389,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                               | What it does |
 | ------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](core\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](core\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](core\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](core/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](core/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](core/reports/coverage/sorter.md)                     | —            |
 
 ## Core engine
 
@@ -419,11 +399,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                         | What it does                                              |
 | -------------------------------------------- | --------------------------------------------------------- |
-| [`navigate.ts`](core\router/navigate.md)     | —                                                         |
-| [`parse-path.ts`](core\router/parse-path.md) | —                                                         |
-| [`playground.ts`](core\router/playground.md) | Playground-experiment route predicates — earth-playground |
-| [`router.ts`](core\router/router.md)         | History-API SPA router for the public site.               |
-| [`types.ts`](core\router/types.md)           | —                                                         |
+| [`navigate.ts`](core/router/navigate.md)     | —                                                         |
+| [`parse-path.ts`](core/router/parse-path.md) | —                                                         |
+| [`playground.ts`](core/router/playground.md) | Playground-experiment route predicates — earth-playground |
+| [`router.ts`](core/router/router.md)         | History-API SPA router for the public site.               |
+| [`types.ts`](core/router/types.md)           | —                                                         |
 
 ## Core engine
 
@@ -431,9 +411,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                 | What it does                                             |
 | ------------------------------------ | -------------------------------------------------------- |
-| [`loader.ts`](core\safari/loader.md) | Safari/iOS compatibility bundle entry — imports the      |
-| [`patch.ts`](core\safari/patch.md)   | Runtime Safari/iOS workaround layer, loaded via          |
-| [`types.ts`](core\safari/types.md)   | Shared structural types for the Safari runtime patches — |
+| [`loader.ts`](core/safari/loader.md) | Safari/iOS compatibility bundle entry — imports the      |
+| [`patch.ts`](core/safari/patch.md)   | Runtime Safari/iOS workaround layer, loaded via          |
+| [`types.ts`](core/safari/types.md)   | Shared structural types for the Safari runtime patches — |
 
 ## Core engine
 
@@ -441,11 +421,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                         | What it does                                                          |
 | ------------------------------------------------------------ | --------------------------------------------------------------------- |
-| [`carousel-media.ts`](core\safari\patches/carousel-media.md) | Carousel-hosted media overrides for iOS/Safari — WebKit               |
-| [`carousel.ts`](core\safari\patches/carousel.md)             | CustomCarousel patch: injects the safari-carousel stylesheet into the |
-| [`media-expanded.ts`](core\safari\patches/media-expanded.md) | MediaExpanded patch: explicit touchend close on every close target    |
-| [`media-figure.ts`](core\safari\patches/media-figure.md)     | MediaFigure patch orchestrator: safari-media styles,                  |
-| [`view-project.ts`](core\safari\patches/view-project.md)     | ViewProject patch: manual modal positioning — iOS doesn't layer       |
+| [`carousel-media.ts`](core/safari/patches/carousel-media.md) | Carousel-hosted media overrides for iOS/Safari — WebKit               |
+| [`carousel.ts`](core/safari/patches/carousel.md)             | CustomCarousel patch: injects the safari-carousel stylesheet into the |
+| [`media-expanded.ts`](core/safari/patches/media-expanded.md) | MediaExpanded patch: explicit touchend close on every close target    |
+| [`media-figure.ts`](core/safari/patches/media-figure.md)     | MediaFigure patch orchestrator: safari-media styles,                  |
+| [`view-project.ts`](core/safari/patches/view-project.md)     | ViewProject patch: manual modal positioning — iOS doesn't layer       |
 
 ## Core engine
 
@@ -453,9 +433,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                              | What it does                                           |
 | ----------------------------------------------------------------- | ------------------------------------------------------ |
-| [`image-load.ts`](core\safari\patches\media-figure/image-load.md) | Safari image-loading overrides for MediaFigure: a      |
-| [`tap-expand.ts`](core\safari\patches\media-figure/tap-expand.md) | Tap-vs-scroll disambiguation for the expand gesture on |
-| [`video.ts`](core\safari\patches\media-figure/video.md)           | Safari video block of the MediaFigure onMounted patch: |
+| [`image-load.ts`](core/safari/patches/media-figure/image-load.md) | Safari image-loading overrides for MediaFigure: a      |
+| [`tap-expand.ts`](core/safari/patches/media-figure/tap-expand.md) | Tap-vs-scroll disambiguation for the expand gesture on |
+| [`video.ts`](core/safari/patches/media-figure/video.md)           | Safari video block of the MediaFigure onMounted patch: |
 
 ## Core engine
 
@@ -463,9 +443,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                      | What it does                                             |
 | ----------------------------------------- | -------------------------------------------------------- |
-| [`getters.ts`](core\store/getters.md)     | Getter map factory — read-only accessors so the state    |
-| [`mutations.ts`](core\store/mutations.md) | Mutation map factory — every named mutation is a pure    |
-| [`state.ts`](core\store/state.md)         | StoreState shape + initial-state factory — locale nodes, |
+| [`getters.ts`](core/store/getters.md)     | Getter map factory — read-only accessors so the state    |
+| [`mutations.ts`](core/store/mutations.md) | Mutation map factory — every named mutation is a pure    |
+| [`state.ts`](core/store/state.md)         | StoreState shape + initial-state factory — locale nodes, |
 
 ## Core engine
 
@@ -473,11 +453,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                        | What it does                                               |
 | ------------------------------------------- | ---------------------------------------------------------- |
-| [`input.ts`](core\store\mutations/input.md) | Input/hover mutations: touch-vs-mouse input method (drives |
-| [`lang.ts`](core\store\mutations/lang.md)   | Locale + translation-dictionary mutations: setLang         |
-| [`media.ts`](core\store\mutations/media.md) | Media + debug-display mutations: stats-for-nerds, the      |
-| [`theme.ts`](core\store\mutations/theme.md) | Theme + reduced-motion mutations: stored preference        |
-| [`ui.ts`](core\store\mutations/ui.md)       | UI-state mutations: dialog open toggles, the genie-zoom    |
+| [`input.ts`](core/store/mutations/input.md) | Input/hover mutations: touch-vs-mouse input method (drives |
+| [`lang.ts`](core/store/mutations/lang.md)   | Locale + translation-dictionary mutations: setLang         |
+| [`media.ts`](core/store/mutations/media.md) | Media + debug-display mutations: stats-for-nerds, the      |
+| [`theme.ts`](core/store/mutations/theme.md) | Theme + reduced-motion mutations: stored preference        |
+| [`ui.ts`](core/store/mutations/ui.md)       | UI-state mutations: dialog open toggles, the genie-zoom    |
 
 ## Core engine
 
@@ -485,7 +465,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                      | What it does                                    |
 | ------------------------------------------------------------------------- | ----------------------------------------------- |
-| [`glsl-library.test.js`](core\tests\coverage\canvas/glsl-library.test.md) | Coverage tail for the shared GLSL chunk library |
+| [`glsl-library.test.js`](core/tests/coverage/canvas/glsl-library.test.md) | Coverage tail for the shared GLSL chunk library |
 
 ## Core engine
 
@@ -493,19 +473,19 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                      | What it does                                                                                    |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [`canvas-misc-tails.test.js`](core\tests\coverage\canvas\infra/canvas-misc-tails.test.md)                                                                 | Split from coverage-tails-7.test.js — covers the "canvas misc tails" describe.                  |
-| [`canvas-tails.test.js`](core\tests\coverage\canvas\infra/canvas-tails.test.md)                                                                           | Split from coverage-tails-7.test.js — covers the "canvas tails" describe.                       |
-| [`dom-font-tails.test.js`](core\tests\coverage\canvas\infra/dom-font-tails.test.md)                                                                       | Coverage tails for core/utils/canvas/dom-font.ts — the                                          |
-| [`flag-webgl-image-tails.test.js`](core\tests\coverage\canvas\infra/flag-webgl-image-tails.test.md)                                                       | Split from coverage-tails-7.test.js — covers the "flag-webgl image tails" describe.             |
-| [`gl-lifecycle-tails-lifecycle-leftover-arms.test.js`](core\tests\coverage\canvas\infra/gl-lifecycle-tails-lifecycle-leftover-arms.test.md)               | Split from gl-lifecycle-tails.test.js — covers the "lifecycle leftover arms" describe.          |
-| [`gl-lifecycle-tails-menubackgroundwebgl-lifecycle.test.js`](core\tests\coverage\canvas\infra/gl-lifecycle-tails-menubackgroundwebgl-lifecycle.test.md)   | Split from gl-lifecycle-tails.test.js — covers the "MenuBackgroundWebGL lifecycle" describe.    |
-| [`gl-lifecycle-tails-quad-widget-purge-restore.test.js`](core\tests\coverage\canvas\infra/gl-lifecycle-tails-quad-widget-purge-restore.test.md)           | Split from gl-lifecycle-tails.test.js — covers the "quad-widget purge/restore" describe.        |
-| [`gl-lifecycle-tails-shared-renderer-purge-restore.test.js`](core\tests\coverage\canvas\infra/gl-lifecycle-tails-shared-renderer-purge-restore.test.md)   | Split from gl-lifecycle-tails.test.js — covers the "shared-renderer purge/restore" describe.    |
-| [`gl-lifecycle-tails-watchcontextloss-releasequadgl.test.js`](core\tests\coverage\canvas\infra/gl-lifecycle-tails-watchcontextloss-releasequadgl.test.md) | Split from gl-lifecycle-tails.test.js — covers the "watchContextLoss / releaseQuadGL" describe. |
-| [`webgl-mode-tails.test.js`](core\tests\coverage\canvas\infra/webgl-mode-tails.test.md)                                                                   | Coverage tails for utils/canvas/webgl-mode.ts — the                                             |
-| [`webgl-pool-observer-repeat-tails.test.js`](core\tests\coverage\canvas\infra/webgl-pool-observer-repeat-tails.test.md)                                   | Coverage tails for utils/canvas/webgl-pool.ts — the                                             |
-| [`webgl-pool-tails-2.test.js`](core\tests\coverage\canvas\infra/webgl-pool-tails-2.test.md)                                                               | Split from coverage-tails-4.test.js — covers the "webgl-pool tails 2" describe.                 |
-| [`webgl-pool-tails.test.js`](core\tests\coverage\canvas\infra/webgl-pool-tails.test.md)                                                                   | Split from coverage-tails-2.test.js — covers the "webgl-pool tails" describe.                   |
+| [`canvas-misc-tails.test.js`](core/tests/coverage/canvas/infra/canvas-misc-tails.test.md)                                                                 | Split from coverage-tails-7.test.js — covers the "canvas misc tails" describe.                  |
+| [`canvas-tails.test.js`](core/tests/coverage/canvas/infra/canvas-tails.test.md)                                                                           | Split from coverage-tails-7.test.js — covers the "canvas tails" describe.                       |
+| [`dom-font-tails.test.js`](core/tests/coverage/canvas/infra/dom-font-tails.test.md)                                                                       | Coverage tails for core/utils/canvas/dom-font.ts — the                                          |
+| [`flag-webgl-image-tails.test.js`](core/tests/coverage/canvas/infra/flag-webgl-image-tails.test.md)                                                       | Split from coverage-tails-7.test.js — covers the "flag-webgl image tails" describe.             |
+| [`gl-lifecycle-tails-lifecycle-leftover-arms.test.js`](core/tests/coverage/canvas/infra/gl-lifecycle-tails-lifecycle-leftover-arms.test.md)               | Split from gl-lifecycle-tails.test.js — covers the "lifecycle leftover arms" describe.          |
+| [`gl-lifecycle-tails-menubackgroundwebgl-lifecycle.test.js`](core/tests/coverage/canvas/infra/gl-lifecycle-tails-menubackgroundwebgl-lifecycle.test.md)   | Split from gl-lifecycle-tails.test.js — covers the "MenuBackgroundWebGL lifecycle" describe.    |
+| [`gl-lifecycle-tails-quad-widget-purge-restore.test.js`](core/tests/coverage/canvas/infra/gl-lifecycle-tails-quad-widget-purge-restore.test.md)           | Split from gl-lifecycle-tails.test.js — covers the "quad-widget purge/restore" describe.        |
+| [`gl-lifecycle-tails-shared-renderer-purge-restore.test.js`](core/tests/coverage/canvas/infra/gl-lifecycle-tails-shared-renderer-purge-restore.test.md)   | Split from gl-lifecycle-tails.test.js — covers the "shared-renderer purge/restore" describe.    |
+| [`gl-lifecycle-tails-watchcontextloss-releasequadgl.test.js`](core/tests/coverage/canvas/infra/gl-lifecycle-tails-watchcontextloss-releasequadgl.test.md) | Split from gl-lifecycle-tails.test.js — covers the "watchContextLoss / releaseQuadGL" describe. |
+| [`webgl-mode-tails.test.js`](core/tests/coverage/canvas/infra/webgl-mode-tails.test.md)                                                                   | Coverage tails for utils/canvas/webgl-mode.ts — the                                             |
+| [`webgl-pool-observer-repeat-tails.test.js`](core/tests/coverage/canvas/infra/webgl-pool-observer-repeat-tails.test.md)                                   | Coverage tails for utils/canvas/webgl-pool.ts — the                                             |
+| [`webgl-pool-tails-2.test.js`](core/tests/coverage/canvas/infra/webgl-pool-tails-2.test.md)                                                               | Split from coverage-tails-4.test.js — covers the "webgl-pool tails 2" describe.                 |
+| [`webgl-pool-tails.test.js`](core/tests/coverage/canvas/infra/webgl-pool-tails.test.md)                                                                   | Split from coverage-tails-2.test.js — covers the "webgl-pool tails" describe.                   |
 
 ## Core engine
 
@@ -513,13 +493,13 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                              | What it does                                                                      |
 | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [`intro-loader-tails-2.test.js`](core\tests\coverage\canvas\loaders/intro-loader-tails-2.test.md)                 | Split from coverage-tails-4.test.js — covers the "intro-loader tails 2" describe. |
-| [`intro-loader-tails-3.test.js`](core\tests\coverage\canvas\loaders/intro-loader-tails-3.test.md)                 | Coverage tails for the intro-loader fallback arms: a loader                       |
-| [`intro-loader-tails-4.test.js`](core\tests\coverage\canvas\loaders/intro-loader-tails-4.test.md)                 | Covers the static-markup adoption paths — emitted pages                           |
-| [`intro-loader-tails.test.js`](core\tests\coverage\canvas\loaders/intro-loader-tails.test.md)                     | Split from coverage-tails-2.test.js — covers the "intro-loader tails" describe.   |
-| [`menu-background-wasm-tails.test.js`](core\tests\coverage\canvas\loaders/menu-background-wasm-tails.test.md)     | Coverage tail for the WebGPU/wasm menu-background path —                          |
-| [`menu-software-renderer-tails.test.js`](core\tests\coverage\canvas\loaders/menu-software-renderer-tails.test.md) | Coverage tail for the software-rasterizer rejection in                            |
-| [`page-backdrop-tails.test.js`](core\tests\coverage\canvas\loaders/page-backdrop-tails.test.md)                   | Coverage tail for the WebGL page backdrop — the facade's                          |
+| [`intro-loader-tails-2.test.js`](core/tests/coverage/canvas/loaders/intro-loader-tails-2.test.md)                 | Split from coverage-tails-4.test.js — covers the "intro-loader tails 2" describe. |
+| [`intro-loader-tails-3.test.js`](core/tests/coverage/canvas/loaders/intro-loader-tails-3.test.md)                 | Coverage tails for the intro-loader fallback arms: a loader                       |
+| [`intro-loader-tails-4.test.js`](core/tests/coverage/canvas/loaders/intro-loader-tails-4.test.md)                 | Covers the static-markup adoption paths — emitted pages                           |
+| [`intro-loader-tails.test.js`](core/tests/coverage/canvas/loaders/intro-loader-tails.test.md)                     | Split from coverage-tails-2.test.js — covers the "intro-loader tails" describe.   |
+| [`menu-background-wasm-tails.test.js`](core/tests/coverage/canvas/loaders/menu-background-wasm-tails.test.md)     | Coverage tail for the WebGPU/wasm menu-background path —                          |
+| [`menu-software-renderer-tails.test.js`](core/tests/coverage/canvas/loaders/menu-software-renderer-tails.test.md) | Coverage tail for the software-rasterizer rejection in                            |
+| [`page-backdrop-tails.test.js`](core/tests/coverage/canvas/loaders/page-backdrop-tails.test.md)                   | Coverage tail for the WebGL page backdrop — the facade's                          |
 
 ## Core engine
 
@@ -527,32 +507,32 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                                                            | What it does                                                                                                    |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`burger-button-tails.test.js`](core\tests\coverage\canvas\widgets/burger-button-tails.test.md)                                                                                                 | Split from coverage-tails-2.test.js — covers the "burger-button tails" describe.                                |
-| [`burger-liquid-tails.test.js`](core\tests\coverage\canvas\widgets/burger-liquid-tails.test.md)                                                                                                 | Coverage tail for the liquid burger icon — the                                                                  |
-| [`burger-settled-throttle-tails.test.js`](core\tests\coverage\canvas\widgets/burger-settled-throttle-tails.test.md)                                                                             | Coverage tail for the burger icon's settled-state throttle —                                                    |
-| [`burger-tails-2.test.js`](core\tests\coverage\canvas\widgets/burger-tails-2.test.md)                                                                                                           | Split from coverage-tails-5.test.js — covers the "burger tails 2" describe.                                     |
-| [`carousel-controls-tails.test.js`](core\tests\coverage\canvas\widgets/carousel-controls-tails.test.md)                                                                                         | Coverage tail for utils/canvas/widgets/carousel-controls.ts                                                     |
-| [`close-button-init-tails.test.js`](core\tests\coverage\canvas\widgets/close-button-init-tails.test.md)                                                                                         | Coverage tail for close-button/init.ts — the exported                                                           |
-| [`close-button-render-tails.test.js`](core\tests\coverage\canvas\widgets/close-button-render-tails.test.md)                                                                                     | Coverage tail for close-button/render.ts — the                                                                  |
-| [`close-button-wasm-tails.test.js`](core\tests\coverage\canvas\widgets/close-button-wasm-tails.test.md)                                                                                         | Coverage tail for the WebGPU/wasm close button path —                                                           |
-| [`flag-shaders-tails.test.js`](core\tests\coverage\canvas\widgets/flag-shaders-tails.test.md)                                                                                                   | Coverage tail for the FlagWebGL GLSL sources — importing                                                        |
-| [`flag-texture-wasm-tails.test.js`](core\tests\coverage\canvas\widgets/flag-texture-wasm-tails.test.md)                                                                                         | Coverage tails for the worker-decoded flag texture path:                                                        |
-| [`flag-wasm-tails.test.js`](core\tests\coverage\canvas\widgets/flag-wasm-tails.test.md)                                                                                                         | Coverage tail for the WebGPU/wasm flag path — init's                                                            |
-| [`paint-2d-palette-fallback-tails.test.js`](core\tests\coverage\canvas\widgets/paint-2d-palette-fallback-tails.test.md)                                                                         | Coverage tail for carousel-controls/paint-2d.ts — the                                                           |
-| [`switch-slider-init-tails.test.js`](core\tests\coverage\canvas\widgets/switch-slider-init-tails.test.md)                                                                                       | Coverage tail for switch-slider/init.ts — the exported                                                          |
-| [`switch-slider-render-tails.test.js`](core\tests\coverage\canvas\widgets/switch-slider-render-tails.test.md)                                                                                   | Coverage tail for switch-slider/render.ts — the spring                                                          |
-| [`switch-slider-wasm-tails.test.js`](core\tests\coverage\canvas\widgets/switch-slider-wasm-tails.test.md)                                                                                       | Coverage tail for the WebGPU/wasm switch slider path —                                                          |
-| [`theme-slider-events-tails.test.js`](core\tests\coverage\canvas\widgets/theme-slider-events-tails.test.md)                                                                                     | Coverage tail for theme-slider/events.ts — the bound                                                            |
-| [`theme-slider-init-tails.test.js`](core\tests\coverage\canvas\widgets/theme-slider-init-tails.test.md)                                                                                         | Coverage tail for theme-slider/init.ts — the exported                                                           |
-| [`theme-slider-render-tails.test.js`](core\tests\coverage\canvas\widgets/theme-slider-render-tails.test.md)                                                                                     | Coverage tail for theme-slider/render.ts — the spring                                                           |
-| [`theme-slider-wasm-tails.test.js`](core\tests\coverage\canvas\widgets/theme-slider-wasm-tails.test.md)                                                                                         | Coverage tail for the WebGPU/wasm theme slider path —                                                           |
-| [`widget-tails-burgerbuttonwebgl-program-failure-static-resize-guards.test.js`](core\tests\coverage\canvas\widgets/widget-tails-burgerbuttonwebgl-program-failure-static-resize-guards.test.md) | Split from widget-tails.test.js — covers the "BurgerButtonWebGL — program failure + static resize guards" desc… |
-| [`widget-tails-carouselarrowwebgl-unbind-else-arms.test.js`](core\tests\coverage\canvas\widgets/widget-tails-carouselarrowwebgl-unbind-else-arms.test.md)                                       | Split from widget-tails.test.js — covers the "CarouselArrowWebGL — unbind else-arms" describe.                  |
-| [`widget-tails-flag-texture-draw-creation-guards.test.js`](core\tests\coverage\canvas\widgets/widget-tails-flag-texture-draw-creation-guards.test.md)                                           | Split from widget-tails.test.js — covers the "flag texture/draw — creation guards" describe.                    |
-| [`widget-tails-flagwebgl-unbind-else-arms.test.js`](core\tests\coverage\canvas\widgets/widget-tails-flagwebgl-unbind-else-arms.test.md)                                                         | Split from widget-tails.test.js — covers the "FlagWebGL — unbind else-arms" describe.                           |
-| [`widget-tails-gl-program-quad-buffer-failure-arm.test.js`](core\tests\coverage\canvas\widgets/widget-tails-gl-program-quad-buffer-failure-arm.test.md)                                         | Split from widget-tails.test.js — covers the "gl-program — quad buffer failure arm" describe.                   |
-| [`widget-tails-menu-background-loop-missing-gl-arm.test.js`](core\tests\coverage\canvas\widgets/widget-tails-menu-background-loop-missing-gl-arm.test.md)                                       | Split from widget-tails.test.js — covers the "menu-background loop — missing gl arm" describe.                  |
-| [`widget-tails-paint-2d-helpers-null-ctx-guards.test.js`](core\tests\coverage\canvas\widgets/widget-tails-paint-2d-helpers-null-ctx-guards.test.md)                                             | Split from widget-tails.test.js — covers the "paint-2d helpers — null ctx guards" describe.                     |
+| [`burger-button-tails.test.js`](core/tests/coverage/canvas/widgets/burger-button-tails.test.md)                                                                                                 | Split from coverage-tails-2.test.js — covers the "burger-button tails" describe.                                |
+| [`burger-liquid-tails.test.js`](core/tests/coverage/canvas/widgets/burger-liquid-tails.test.md)                                                                                                 | Coverage tail for the liquid burger icon — the                                                                  |
+| [`burger-settled-throttle-tails.test.js`](core/tests/coverage/canvas/widgets/burger-settled-throttle-tails.test.md)                                                                             | Coverage tail for the burger icon's settled-state throttle —                                                    |
+| [`burger-tails-2.test.js`](core/tests/coverage/canvas/widgets/burger-tails-2.test.md)                                                                                                           | Split from coverage-tails-5.test.js — covers the "burger tails 2" describe.                                     |
+| [`carousel-controls-tails.test.js`](core/tests/coverage/canvas/widgets/carousel-controls-tails.test.md)                                                                                         | Coverage tail for utils/canvas/widgets/carousel-controls.ts                                                     |
+| [`close-button-init-tails.test.js`](core/tests/coverage/canvas/widgets/close-button-init-tails.test.md)                                                                                         | Coverage tail for close-button/init.ts — the exported                                                           |
+| [`close-button-render-tails.test.js`](core/tests/coverage/canvas/widgets/close-button-render-tails.test.md)                                                                                     | Coverage tail for close-button/render.ts — the                                                                  |
+| [`close-button-wasm-tails.test.js`](core/tests/coverage/canvas/widgets/close-button-wasm-tails.test.md)                                                                                         | Coverage tail for the WebGPU/wasm close button path —                                                           |
+| [`flag-shaders-tails.test.js`](core/tests/coverage/canvas/widgets/flag-shaders-tails.test.md)                                                                                                   | Coverage tail for the FlagWebGL GLSL sources — importing                                                        |
+| [`flag-texture-wasm-tails.test.js`](core/tests/coverage/canvas/widgets/flag-texture-wasm-tails.test.md)                                                                                         | Coverage tails for the worker-decoded flag texture path:                                                        |
+| [`flag-wasm-tails.test.js`](core/tests/coverage/canvas/widgets/flag-wasm-tails.test.md)                                                                                                         | Coverage tail for the WebGPU/wasm flag path — init's                                                            |
+| [`paint-2d-palette-fallback-tails.test.js`](core/tests/coverage/canvas/widgets/paint-2d-palette-fallback-tails.test.md)                                                                         | Coverage tail for carousel-controls/paint-2d.ts — the                                                           |
+| [`switch-slider-init-tails.test.js`](core/tests/coverage/canvas/widgets/switch-slider-init-tails.test.md)                                                                                       | Coverage tail for switch-slider/init.ts — the exported                                                          |
+| [`switch-slider-render-tails.test.js`](core/tests/coverage/canvas/widgets/switch-slider-render-tails.test.md)                                                                                   | Coverage tail for switch-slider/render.ts — the spring                                                          |
+| [`switch-slider-wasm-tails.test.js`](core/tests/coverage/canvas/widgets/switch-slider-wasm-tails.test.md)                                                                                       | Coverage tail for the WebGPU/wasm switch slider path —                                                          |
+| [`theme-slider-events-tails.test.js`](core/tests/coverage/canvas/widgets/theme-slider-events-tails.test.md)                                                                                     | Coverage tail for theme-slider/events.ts — the bound                                                            |
+| [`theme-slider-init-tails.test.js`](core/tests/coverage/canvas/widgets/theme-slider-init-tails.test.md)                                                                                         | Coverage tail for theme-slider/init.ts — the exported                                                           |
+| [`theme-slider-render-tails.test.js`](core/tests/coverage/canvas/widgets/theme-slider-render-tails.test.md)                                                                                     | Coverage tail for theme-slider/render.ts — the spring                                                           |
+| [`theme-slider-wasm-tails.test.js`](core/tests/coverage/canvas/widgets/theme-slider-wasm-tails.test.md)                                                                                         | Coverage tail for the WebGPU/wasm theme slider path —                                                           |
+| [`widget-tails-burgerbuttonwebgl-program-failure-static-resize-guards.test.js`](core/tests/coverage/canvas/widgets/widget-tails-burgerbuttonwebgl-program-failure-static-resize-guards.test.md) | Split from widget-tails.test.js — covers the "BurgerButtonWebGL — program failure + static resize guards" desc… |
+| [`widget-tails-carouselarrowwebgl-unbind-else-arms.test.js`](core/tests/coverage/canvas/widgets/widget-tails-carouselarrowwebgl-unbind-else-arms.test.md)                                       | Split from widget-tails.test.js — covers the "CarouselArrowWebGL — unbind else-arms" describe.                  |
+| [`widget-tails-flag-texture-draw-creation-guards.test.js`](core/tests/coverage/canvas/widgets/widget-tails-flag-texture-draw-creation-guards.test.md)                                           | Split from widget-tails.test.js — covers the "flag texture/draw — creation guards" describe.                    |
+| [`widget-tails-flagwebgl-unbind-else-arms.test.js`](core/tests/coverage/canvas/widgets/widget-tails-flagwebgl-unbind-else-arms.test.md)                                                         | Split from widget-tails.test.js — covers the "FlagWebGL — unbind else-arms" describe.                           |
+| [`widget-tails-gl-program-quad-buffer-failure-arm.test.js`](core/tests/coverage/canvas/widgets/widget-tails-gl-program-quad-buffer-failure-arm.test.md)                                         | Split from widget-tails.test.js — covers the "gl-program — quad buffer failure arm" describe.                   |
+| [`widget-tails-menu-background-loop-missing-gl-arm.test.js`](core/tests/coverage/canvas/widgets/widget-tails-menu-background-loop-missing-gl-arm.test.md)                                       | Split from widget-tails.test.js — covers the "menu-background loop — missing gl arm" describe.                  |
+| [`widget-tails-paint-2d-helpers-null-ctx-guards.test.js`](core/tests/coverage/canvas/widgets/widget-tails-paint-2d-helpers-null-ctx-guards.test.md)                                             | Split from widget-tails.test.js — covers the "paint-2d helpers — null ctx guards" describe.                     |
 
 ## Core engine
 
@@ -560,9 +540,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                           | What it does                                                                 |
 | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`component-tails-6.test.js`](core\tests\coverage\component/component-tails-6.test.md)                         | Split from coverage-tails-6.test.js — covers the "component tails" describe. |
-| [`component-tails.test.js`](core\tests\coverage\component/component-tails.test.md)                             | Split from coverage-tails-2.test.js — covers the "Component tails" describe. |
-| [`component-tiered-styles-tails.test.js`](core\tests\coverage\component/component-tiered-styles-tails.test.md) | Coverage tails for the `?tiers` adoption path in                             |
+| [`component-tails-6.test.js`](core/tests/coverage/component/component-tails-6.test.md)                         | Split from coverage-tails-6.test.js — covers the "component tails" describe. |
+| [`component-tails.test.js`](core/tests/coverage/component/component-tails.test.md)                             | Split from coverage-tails-2.test.js — covers the "Component tails" describe. |
+| [`component-tiered-styles-tails.test.js`](core/tests/coverage/component/component-tiered-styles-tails.test.md) | Coverage tails for the `?tiers` adoption path in                             |
 
 ## Core engine
 
@@ -570,7 +550,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                      | What it does                                         |
 | ------------------------------------------------------------------------- | ---------------------------------------------------- |
-| [`devlog-tails.test.js`](core\tests\coverage\devlog/devlog-tails.test.md) | Coverage tails for core/devlog.ts — the zero-console |
+| [`devlog-tails.test.js`](core/tests/coverage/devlog/devlog-tails.test.md) | Coverage tails for core/devlog.ts — the zero-console |
 
 ## Core engine
 
@@ -578,8 +558,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                 | What it does                                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [`env-guards-browser-detect-stamped-non-windowed-arms.test.js`](core\tests\coverage\env/env-guards-browser-detect-stamped-non-windowed-arms.test.md) | Split from env-guards.test.js — covers the "browser detect — stamped + non-windowed arms" describe. |
-| [`env-guards-debug-params-non-windowed-context.test.js`](core\tests\coverage\env/env-guards-debug-params-non-windowed-context.test.md)               | Split from env-guards.test.js — covers the "debug params — non-windowed context" describe.          |
+| [`env-guards-browser-detect-stamped-non-windowed-arms.test.js`](core/tests/coverage/env/env-guards-browser-detect-stamped-non-windowed-arms.test.md) | Split from env-guards.test.js — covers the "browser detect — stamped + non-windowed arms" describe. |
+| [`env-guards-debug-params-non-windowed-context.test.js`](core/tests/coverage/env/env-guards-debug-params-non-windowed-context.test.md)               | Split from env-guards.test.js — covers the "debug params — non-windowed context" describe.          |
 
 ## Core engine
 
@@ -587,12 +567,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                          | What it does                                                                     |
 | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [`firebase-auth-timeout-tails.test.js`](core\tests\coverage\firebase/firebase-auth-timeout-tails.test.md)     | Coverage tails for core/firebase.ts — the bounded                                |
-| [`firebase-mock-tails-test-js.test.js`](core\tests\coverage\firebase/firebase-mock-tails-test-js.test.md)     | Split from coverage-tails.test.js — covers the "firebase-mock tails" describe.   |
-| [`firebase-mock-tails.test.js`](core\tests\coverage\firebase/firebase-mock-tails.test.md)                     | Split from coverage-tails-4.test.js — covers the "firebase-mock tails" describe. |
-| [`firebase-redirect-error-tails.test.js`](core\tests\coverage\firebase/firebase-redirect-error-tails.test.md) | Coverage tails for core/firebase.ts — the REJECTED                               |
-| [`firebase-redirect-event-tails.test.js`](core\tests\coverage\firebase/firebase-redirect-event-tails.test.md) | Coverage tails for core/firebase.ts — the null-redirect-                         |
-| [`firebase-redirect-tails.test.js`](core\tests\coverage\firebase/firebase-redirect-tails.test.md)             | Coverage tails for core/firebase.ts — the completed-redirect                     |
+| [`firebase-auth-timeout-tails.test.js`](core/tests/coverage/firebase/firebase-auth-timeout-tails.test.md)     | Coverage tails for core/firebase.ts — the bounded                                |
+| [`firebase-mock-tails-test-js.test.js`](core/tests/coverage/firebase/firebase-mock-tails-test-js.test.md)     | Split from coverage-tails.test.js — covers the "firebase-mock tails" describe.   |
+| [`firebase-mock-tails.test.js`](core/tests/coverage/firebase/firebase-mock-tails.test.md)                     | Split from coverage-tails-4.test.js — covers the "firebase-mock tails" describe. |
+| [`firebase-redirect-error-tails.test.js`](core/tests/coverage/firebase/firebase-redirect-error-tails.test.md) | Coverage tails for core/firebase.ts — the REJECTED                               |
+| [`firebase-redirect-event-tails.test.js`](core/tests/coverage/firebase/firebase-redirect-event-tails.test.md) | Coverage tails for core/firebase.ts — the null-redirect-                         |
+| [`firebase-redirect-tails.test.js`](core/tests/coverage/firebase/firebase-redirect-tails.test.md)             | Coverage tails for core/firebase.ts — the completed-redirect                     |
 
 ## Core engine
 
@@ -600,8 +580,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                             | What it does                                                           |
 | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| [`jsx-tails-test-js.test.js`](core\tests\coverage\jsx/jsx-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "jsx tails" describe.   |
-| [`jsx-tails.test.js`](core\tests\coverage\jsx/jsx-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "jsx tails" describe. |
+| [`jsx-tails-test-js.test.js`](core/tests/coverage/jsx/jsx-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "jsx tails" describe.   |
+| [`jsx-tails.test.js`](core/tests/coverage/jsx/jsx-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "jsx tails" describe. |
 
 ## Core engine
 
@@ -609,8 +589,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                          | What it does                                                                           |
 | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [`legacy-dom-polyfill-tails.test.js`](core\tests\coverage\legacy-polyfills/legacy-dom-polyfill-tails.test.md) | Split from coverage-tails-2.test.js — covers the "legacy dom polyfill tails" describe. |
-| [`legacy-dom-tails-2.test.js`](core\tests\coverage\legacy-polyfills/legacy-dom-tails-2.test.md)               | Split from coverage-tails-5.test.js — covers the "legacy-dom tails 2" describe.        |
+| [`legacy-dom-polyfill-tails.test.js`](core/tests/coverage/legacy-polyfills/legacy-dom-polyfill-tails.test.md) | Split from coverage-tails-2.test.js — covers the "legacy dom polyfill tails" describe. |
+| [`legacy-dom-tails-2.test.js`](core/tests/coverage/legacy-polyfills/legacy-dom-tails-2.test.md)               | Split from coverage-tails-5.test.js — covers the "legacy-dom tails 2" describe.        |
 
 ## Core engine
 
@@ -618,9 +598,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                | What it does                                                                           |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [`predictive-loader-tails-2.test.js`](core\tests\coverage\loader/predictive-loader-tails-2.test.md) | Split from coverage-tails-6.test.js — covers the "predictive-loader tails 2" describe. |
-| [`predictive-loader-tails-4.test.js`](core\tests\coverage\loader/predictive-loader-tails-4.test.md) | Split from coverage-tails-4.test.js — covers the "predictive-loader tails" describe.   |
-| [`predictive-loader-tails.test.js`](core\tests\coverage\loader/predictive-loader-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "predictive-loader tails" describe.   |
+| [`predictive-loader-tails-2.test.js`](core/tests/coverage/loader/predictive-loader-tails-2.test.md) | Split from coverage-tails-6.test.js — covers the "predictive-loader tails 2" describe. |
+| [`predictive-loader-tails-4.test.js`](core/tests/coverage/loader/predictive-loader-tails-4.test.md) | Split from coverage-tails-4.test.js — covers the "predictive-loader tails" describe.   |
+| [`predictive-loader-tails.test.js`](core/tests/coverage/loader/predictive-loader-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "predictive-loader tails" describe.   |
 
 ## Core engine
 
@@ -628,12 +608,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                  | What it does                                                                    |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`playground-tails.test.js`](core\tests\coverage\router/playground-tails.test.md)     | —                                                                               |
-| [`route-tails.test.js`](core\tests\coverage\router/route-tails.test.md)               | —                                                                               |
-| [`route-warmer-tails.test.js`](core\tests\coverage\router/route-warmer-tails.test.md) | Split from coverage-tails-7.test.js — covers the "route-warmer tails" describe. |
-| [`router-tails-2.test.js`](core\tests\coverage\router/router-tails-2.test.md)         | Split from coverage-tails-5.test.js — covers the "router tails 2" describe.     |
-| [`router-tails.test.js`](core\tests\coverage\router/router-tails.test.md)             | Split from coverage-tails-3.test.js — covers the "router tails" describe.       |
-| [`routes-tails.test.js`](core\tests\coverage\router/routes-tails.test.md)             | Split from coverage-tails-7.test.js — covers the "routes tails" describe.       |
+| [`playground-tails.test.js`](core/tests/coverage/router/playground-tails.test.md)     | —                                                                               |
+| [`route-tails.test.js`](core/tests/coverage/router/route-tails.test.md)               | —                                                                               |
+| [`route-warmer-tails.test.js`](core/tests/coverage/router/route-warmer-tails.test.md) | Split from coverage-tails-7.test.js — covers the "route-warmer tails" describe. |
+| [`router-tails-2.test.js`](core/tests/coverage/router/router-tails-2.test.md)         | Split from coverage-tails-5.test.js — covers the "router tails 2" describe.     |
+| [`router-tails.test.js`](core/tests/coverage/router/router-tails.test.md)             | Split from coverage-tails-3.test.js — covers the "router tails" describe.       |
+| [`routes-tails.test.js`](core/tests/coverage/router/routes-tails.test.md)             | Split from coverage-tails-7.test.js — covers the "routes tails" describe.       |
 
 ## Core engine
 
@@ -641,9 +621,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                        | What it does                                                                          |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| [`media-figure-image-load-tails.test.js`](core\tests\coverage\safari/media-figure-image-load-tails.test.md) | Coverage tails for safari/patches/media-figure/image-load.ts —                        |
-| [`media-figure-video-src-tails.test.js`](core\tests\coverage\safari/media-figure-video-src-tails.test.md)   | Coverage tails for safari/patches/media-figure/video.ts —                             |
-| [`safari-patch-guard-tails.test.js`](core\tests\coverage\safari/safari-patch-guard-tails.test.md)           | Split from coverage-tails-7.test.js — covers the "safari patch guard tails" describe. |
+| [`media-figure-image-load-tails.test.js`](core/tests/coverage/safari/media-figure-image-load-tails.test.md) | Coverage tails for safari/patches/media-figure/image-load.ts —                        |
+| [`media-figure-video-src-tails.test.js`](core/tests/coverage/safari/media-figure-video-src-tails.test.md)   | Coverage tails for safari/patches/media-figure/video.ts —                             |
+| [`safari-patch-guard-tails.test.js`](core/tests/coverage/safari/safari-patch-guard-tails.test.md)           | Split from coverage-tails-7.test.js — covers the "safari patch guard tails" describe. |
 
 ## Core engine
 
@@ -651,12 +631,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                  | What it does                                                                   |
 | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`docs-schema-generatedocsschema.test.js`](core\tests\coverage\schema/docs-schema-generatedocsschema.test.md)         | Split from docs-schema.test.js — covers the "generateDocsSchema" describe.     |
-| [`docs-schema-updatejsonld-clear-arm.test.js`](core\tests\coverage\schema/docs-schema-updatejsonld-clear-arm.test.md) | Split from docs-schema.test.js — covers the "updateJsonLd clear arm" describe. |
-| [`schema-experiments-tails.test.js`](core\tests\coverage\schema/schema-experiments-tails.test.md)                     | Coverage tails for the experiment JSON-LD builders in                          |
-| [`schema-rich-results-tails.test.js`](core\tests\coverage\schema/schema-rich-results-tails.test.md)                   | Coverage tails for the rich-result fields added to                             |
-| [`schema-tails-test-js.test.js`](core\tests\coverage\schema/schema-tails-test-js.test.md)                             | Split from coverage-tails.test.js — covers the "schema tails" describe.        |
-| [`schema-tails.test.js`](core\tests\coverage\schema/schema-tails.test.md)                                             | Split from coverage-tails-4.test.js — covers the "schema tails" describe.      |
+| [`docs-schema-generatedocsschema.test.js`](core/tests/coverage/schema/docs-schema-generatedocsschema.test.md)         | Split from docs-schema.test.js — covers the "generateDocsSchema" describe.     |
+| [`docs-schema-updatejsonld-clear-arm.test.js`](core/tests/coverage/schema/docs-schema-updatejsonld-clear-arm.test.md) | Split from docs-schema.test.js — covers the "updateJsonLd clear arm" describe. |
+| [`schema-experiments-tails.test.js`](core/tests/coverage/schema/schema-experiments-tails.test.md)                     | Coverage tails for the experiment JSON-LD builders in                          |
+| [`schema-rich-results-tails.test.js`](core/tests/coverage/schema/schema-rich-results-tails.test.md)                   | Coverage tails for the rich-result fields added to                             |
+| [`schema-tails-test-js.test.js`](core/tests/coverage/schema/schema-tails-test-js.test.md)                             | Split from coverage-tails.test.js — covers the "schema tails" describe.        |
+| [`schema-tails.test.js`](core/tests/coverage/schema/schema-tails.test.md)                                             | Split from coverage-tails-4.test.js — covers the "schema tails" describe.      |
 
 ## Core engine
 
@@ -664,7 +644,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                   | What it does                                                             |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [`store-tails.test.js`](core\tests\coverage\store/store-tails.test.md) | Split from coverage-tails-2.test.js — covers the "store tails" describe. |
+| [`store-tails.test.js`](core/tests/coverage/store/store-tails.test.md) | Split from coverage-tails-2.test.js — covers the "store tails" describe. |
 
 ## Core engine
 
@@ -672,10 +652,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                   | What it does                                                |
 | -------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`last-arms-tails.test.js`](core\tests\coverage\sweep/last-arms-tails.test.md)         | Final coverage arms: nav-glyph's default loader/canvas-null |
-| [`misc-arms-tails.test.js`](core\tests\coverage\sweep/misc-arms-tails.test.md)         | Sweep coverage tails: ui.ts toggleSearchModal's             |
-| [`residual2-tails.test.js`](core\tests\coverage\sweep/residual2-tails.test.md)         | Residual branch arms: schema.ts carousel targetUrl          |
-| [`token-barrels-tails.test.js`](core\tests\coverage\sweep/token-barrels-tails.test.md) | Coverage tails for the barrel/shim token modules that       |
+| [`last-arms-tails.test.js`](core/tests/coverage/sweep/last-arms-tails.test.md)         | Final coverage arms: nav-glyph's default loader/canvas-null |
+| [`misc-arms-tails.test.js`](core/tests/coverage/sweep/misc-arms-tails.test.md)         | Sweep coverage tails: ui.ts toggleSearchModal's             |
+| [`residual2-tails.test.js`](core/tests/coverage/sweep/residual2-tails.test.md)         | Residual branch arms: schema.ts carousel targetUrl          |
+| [`token-barrels-tails.test.js`](core/tests/coverage/sweep/token-barrels-tails.test.md) | Coverage tails for the barrel/shim token modules that       |
 
 ## Core engine
 
@@ -683,12 +663,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                  | What it does                                                               |
 | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [`cyrillic-font-tails.test.js`](core\tests\coverage\ui/cyrillic-font-tails.test.md)                   | Covers core/locale/cyrillic-font.ts — the ru→Fira Sans                     |
-| [`reader-content-tails.test.js`](core\tests\coverage\ui/reader-content-tails.test.md)                 | Covers core/locale/reader-content.ts — holder creation and                 |
-| [`starfield-names-enfail-tails.test.js`](core\tests\coverage\ui/starfield-names-enfail-tails.test.md) | Coverage tail for core/locale/starfield-names — the                        |
-| [`starfield-names.test.js`](core\tests\coverage\ui/starfield-names.test.md)                           | Coverage for core/locale/starfield-names — the shared                      |
-| [`ui-text-tails-test-js.test.js`](core\tests\coverage\ui/ui-text-tails-test-js.test.md)               | Split from coverage-tails.test.js — covers the "ui-text tails" describe.   |
-| [`ui-text-tails.test.js`](core\tests\coverage\ui/ui-text-tails.test.md)                               | Split from coverage-tails-4.test.js — covers the "ui-text tails" describe. |
+| [`cyrillic-font-tails.test.js`](core/tests/coverage/ui/cyrillic-font-tails.test.md)                   | Covers core/locale/cyrillic-font.ts — the ru→Fira Sans                     |
+| [`reader-content-tails.test.js`](core/tests/coverage/ui/reader-content-tails.test.md)                 | Covers core/locale/reader-content.ts — holder creation and                 |
+| [`starfield-names-enfail-tails.test.js`](core/tests/coverage/ui/starfield-names-enfail-tails.test.md) | Coverage tail for core/locale/starfield-names — the                        |
+| [`starfield-names.test.js`](core/tests/coverage/ui/starfield-names.test.md)                           | Coverage for core/locale/starfield-names — the shared                      |
+| [`ui-text-tails-test-js.test.js`](core/tests/coverage/ui/ui-text-tails-test-js.test.md)               | Split from coverage-tails.test.js — covers the "ui-text tails" describe.   |
+| [`ui-text-tails.test.js`](core/tests/coverage/ui/ui-text-tails.test.md)                               | Split from coverage-tails-4.test.js — covers the "ui-text tails" describe. |
 
 ## Core engine
 
@@ -696,7 +676,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                          | What it does                                         |
 | --------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| [`animation-desc-tails.test.js`](core\tests\coverage\utils\a11y/animation-desc-tails.test.md) | Coverage for core/utils/a11y/animation-desc.ts — the |
+| [`animation-desc-tails.test.js`](core/tests/coverage/utils/a11y/animation-desc-tails.test.md) | Coverage for core/utils/a11y/animation-desc.ts — the |
 
 ## Core engine
 
@@ -704,22 +684,22 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                           | What it does                                                                 |
 | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`burn-types-tails.test.js`](core\tests\coverage\utils/burn-types-tails.test.md)                               | Coverage tail for utils/burn/types.ts — the shared                           |
-| [`dom-arm-guard-tails.test.js`](core\tests\coverage\utils/dom-arm-guard-tails.test.md)                         | Coverage tails for the residual-input guard in core/utils/dom.ts —           |
-| [`dom-utils-tails.test.js`](core\tests\coverage\utils/dom-utils-tails.test.md)                                 | Split from coverage-tails-5.test.js — covers the "dom-utils tails" describe. |
-| [`media-manifest-encode-tails.test.js`](core\tests\coverage\utils/media-manifest-encode-tails.test.md)         | Coverage tail for the percent-decoded lookup arm of                          |
-| [`media-manifest-failed-tails.test.js`](core\tests\coverage\utils/media-manifest-failed-tails.test.md)         | Coverage tail for the manifest fetch-failure arm — the                       |
-| [`media-manifest-onmanifest-tails.test.js`](core\tests\coverage\utils/media-manifest-onmanifest-tails.test.md) | Coverage tail for onMediaManifest — the arrival-subscription                 |
-| [`media-manifest-tails-2.test.js`](core\tests\coverage\utils/media-manifest-tails-2.test.md)                   | Second coverage tail for utils/media/manifest.ts — the                       |
-| [`media-manifest-tails-3.test.js`](core\tests\coverage\utils/media-manifest-tails-3.test.md)                   | Third coverage tail for utils/media/manifest.ts — the                        |
-| [`media-manifest-tails-4.test.js`](core\tests\coverage\utils/media-manifest-tails-4.test.md)                   | Fourth coverage tail for utils/media/manifest.ts —                           |
-| [`media-manifest-tails.test.js`](core\tests\coverage\utils/media-manifest-tails.test.md)                       | Coverage tail for utils/media/manifest.ts — the runtime gate                 |
-| [`media-tails.test.js`](core\tests\coverage\utils/media-tails.test.md)                                         | Split from coverage-tails-4.test.js — covers the "media tails" describe.     |
-| [`media-utils-tails.test.js`](core\tests\coverage\utils/media-utils-tails.test.md)                             | Split from coverage-tails.test.js — covers the "media utils tails" describe. |
-| [`responsive-css-tails.test.js`](core\tests\coverage\utils/responsive-css-tails.test.md)                       | Coverage tails for core/utils/responsive-css.ts — the                        |
-| [`service-worker-tails.test.js`](core\tests\coverage\utils/service-worker-tails.test.md)                       | Coverage tail for utils/service-worker.ts — the local                        |
-| [`share-gallery-tails.test.js`](core\tests\coverage\utils/share-gallery-tails.test.md)                         | Coverage for core/utils/share-gallery.ts — the playground                    |
-| [`string-tails.test.js`](core\tests\coverage\utils/string-tails.test.md)                                       | Coverage tails for core/utils/string.ts — iterated HTML                      |
+| [`burn-types-tails.test.js`](core/tests/coverage/utils/burn-types-tails.test.md)                               | Coverage tail for utils/burn/types.ts — the shared                           |
+| [`dom-arm-guard-tails.test.js`](core/tests/coverage/utils/dom-arm-guard-tails.test.md)                         | Coverage tails for the residual-input guard in core/utils/dom.ts —           |
+| [`dom-utils-tails.test.js`](core/tests/coverage/utils/dom-utils-tails.test.md)                                 | Split from coverage-tails-5.test.js — covers the "dom-utils tails" describe. |
+| [`media-manifest-encode-tails.test.js`](core/tests/coverage/utils/media-manifest-encode-tails.test.md)         | Coverage tail for the percent-decoded lookup arm of                          |
+| [`media-manifest-failed-tails.test.js`](core/tests/coverage/utils/media-manifest-failed-tails.test.md)         | Coverage tail for the manifest fetch-failure arm — the                       |
+| [`media-manifest-onmanifest-tails.test.js`](core/tests/coverage/utils/media-manifest-onmanifest-tails.test.md) | Coverage tail for onMediaManifest — the arrival-subscription                 |
+| [`media-manifest-tails-2.test.js`](core/tests/coverage/utils/media-manifest-tails-2.test.md)                   | Second coverage tail for utils/media/manifest.ts — the                       |
+| [`media-manifest-tails-3.test.js`](core/tests/coverage/utils/media-manifest-tails-3.test.md)                   | Third coverage tail for utils/media/manifest.ts — the                        |
+| [`media-manifest-tails-4.test.js`](core/tests/coverage/utils/media-manifest-tails-4.test.md)                   | Fourth coverage tail for utils/media/manifest.ts —                           |
+| [`media-manifest-tails.test.js`](core/tests/coverage/utils/media-manifest-tails.test.md)                       | Coverage tail for utils/media/manifest.ts — the runtime gate                 |
+| [`media-tails.test.js`](core/tests/coverage/utils/media-tails.test.md)                                         | Split from coverage-tails-4.test.js — covers the "media tails" describe.     |
+| [`media-utils-tails.test.js`](core/tests/coverage/utils/media-utils-tails.test.md)                             | Split from coverage-tails.test.js — covers the "media utils tails" describe. |
+| [`responsive-css-tails.test.js`](core/tests/coverage/utils/responsive-css-tails.test.md)                       | Coverage tails for core/utils/responsive-css.ts — the                        |
+| [`service-worker-tails.test.js`](core/tests/coverage/utils/service-worker-tails.test.md)                       | Coverage tail for utils/service-worker.ts — the local                        |
+| [`share-gallery-tails.test.js`](core/tests/coverage/utils/share-gallery-tails.test.md)                         | Coverage for core/utils/share-gallery.ts — the playground                    |
+| [`string-tails.test.js`](core/tests/coverage/utils/string-tails.test.md)                                       | Coverage tails for core/utils/string.ts — iterated HTML                      |
 
 ## Core engine
 
@@ -727,11 +707,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                              | What it does                                                                |
 | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [`db-tails-2.test.js`](core\tests\coverage\utils\data/db-tails-2.test.md)                         | Split from coverage-tails-4.test.js — covers the "db tails 2" describe.     |
-| [`db-tails.test.js`](core\tests\coverage\utils\data/db-tails.test.md)                             | Split from coverage-tails-2.test.js — covers the "db tails" describe.       |
-| [`legal-links-tails.test.js`](core\tests\coverage\utils\data/legal-links-tails.test.md)           | Coverage tails for utils/data/legal-links.ts —                              |
-| [`sanitize-tails-test-js.test.js`](core\tests\coverage\utils\data/sanitize-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "sanitize tails" describe.   |
-| [`sanitize-tails.test.js`](core\tests\coverage\utils\data/sanitize-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "sanitize tails" describe. |
+| [`db-tails-2.test.js`](core/tests/coverage/utils/data/db-tails-2.test.md)                         | Split from coverage-tails-4.test.js — covers the "db tails 2" describe.     |
+| [`db-tails.test.js`](core/tests/coverage/utils/data/db-tails.test.md)                             | Split from coverage-tails-2.test.js — covers the "db tails" describe.       |
+| [`legal-links-tails.test.js`](core/tests/coverage/utils/data/legal-links-tails.test.md)           | Coverage tails for utils/data/legal-links.ts —                              |
+| [`sanitize-tails-test-js.test.js`](core/tests/coverage/utils/data/sanitize-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "sanitize tails" describe.   |
+| [`sanitize-tails.test.js`](core/tests/coverage/utils/data/sanitize-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "sanitize tails" describe. |
 
 ## Core engine
 
@@ -739,9 +719,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                           | What it does                                               |
 | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`joust-tails.test.js`](core\tests\coverage\utils\dom/joust-tails.test.md)                     | Coverage for core/utils/dom/joust.ts — the click-to-reveal |
-| [`orphan-seps-tails.test.js`](core\tests\coverage\utils\dom/orphan-seps-tails.test.md)         | Coverage for core/utils/dom/orphan-seps.ts — the footer    |
-| [`shared-observer-tails.test.js`](core\tests\coverage\utils\dom/shared-observer-tails.test.md) | Core-side coverage for the pooled IntersectionObserver     |
+| [`joust-tails.test.js`](core/tests/coverage/utils/dom/joust-tails.test.md)                     | Coverage for core/utils/dom/joust.ts — the click-to-reveal |
+| [`orphan-seps-tails.test.js`](core/tests/coverage/utils/dom/orphan-seps-tails.test.md)         | Coverage for core/utils/dom/orphan-seps.ts — the footer    |
+| [`shared-observer-tails.test.js`](core/tests/coverage/utils/dom/shared-observer-tails.test.md) | Core-side coverage for the pooled IntersectionObserver     |
 
 ## Core engine
 
@@ -749,23 +729,23 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                     | What it does                                                                     |
 | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [`corner-brackets-tails.test.js`](core\tests\coverage\utils\gpu/corner-brackets-tails.test.md)           | Coverage tail for utils/gpu/corner-brackets.ts — the                             |
-| [`divider-sheen-tails.test.js`](core\tests\coverage\utils\gpu/divider-sheen-tails.test.md)               | Coverage tail for utils/gpu/divider-sheen.ts — the                               |
-| [`gpu-accel-tails-7.test.js`](core\tests\coverage\utils\gpu/gpu-accel-tails-7.test.md)                   | Split from coverage-tails-7.test.js — covers the "gpu-accel tails" describe.     |
-| [`gpu-accel-tails.test.js`](core\tests\coverage\utils\gpu/gpu-accel-tails.test.md)                       | Split from coverage-tails-5.test.js — covers the "gpu-accel tails" describe.     |
-| [`gpu-info-tails-test-js.test.js`](core\tests\coverage\utils\gpu/gpu-info-tails-test-js.test.md)         | Split from coverage-tails.test.js — covers the "gpu-info tails" describe.        |
-| [`gpu-info-tails.test.js`](core\tests\coverage\utils\gpu/gpu-info-tails.test.md)                         | Split from coverage-tails-4.test.js — covers the "gpu-info tails" describe.      |
-| [`gpu-widgets-tails.test.js`](core\tests\coverage\utils\gpu/gpu-widgets-tails.test.md)                   | Coverage tail for tokens/motion/gpu-widgets — the                                |
-| [`npu-predict-tails-2.test.js`](core\tests\coverage\utils\gpu/npu-predict-tails-2.test.md)               | Split from coverage-tails-4.test.js — covers the "npu-predict tails 2" describe. |
-| [`npu-predict-tails.test.js`](core\tests\coverage\utils\gpu/npu-predict-tails.test.md)                   | Split from coverage-tails-2.test.js — covers the "npu-predict tails" describe.   |
-| [`orbit-controller-tails.test.js`](core\tests\coverage\utils\gpu/orbit-controller-tails.test.md)         | Coverage tail for utils/gpu/orbit-controller.ts — the                            |
-| [`ring-fill-live-tails.test.js`](core\tests\coverage\utils\gpu/ring-fill-live-tails.test.md)             | Coverage tails for utils/gpu/ring-fill.ts — the live                             |
-| [`ring-fill-tails.test.js`](core\tests\coverage\utils\gpu/ring-fill-tails.test.md)                       | Coverage tail for utils/gpu/ring-fill.ts — the                                   |
-| [`ring-sheen-tails.test.js`](core\tests\coverage\utils\gpu/ring-sheen-tails.test.md)                     | Coverage tail for utils/gpu/ring-sheen.ts — the                                  |
-| [`scene3d-tails.test.js`](core\tests\coverage\utils\gpu/scene3d-tails.test.md)                           | Coverage tail for utils/gpu/scene3d.ts — the JS facade                           |
-| [`webgpu-widget-env-tails.test.js`](core\tests\coverage\utils\gpu/webgpu-widget-env-tails.test.md)       | Coverage tail for utils/gpu/webgpu-widget.ts arms that                           |
-| [`webgpu-widget-tails.test.js`](core\tests\coverage\utils\gpu/webgpu-widget-tails.test.md)               | Coverage tail for utils/gpu/webgpu-widget.ts — the                               |
-| [`webgpu-widget-worker-tails.test.js`](core\tests\coverage\utils\gpu/webgpu-widget-worker-tails.test.md) | Coverage tail for the render-worker route in                                     |
+| [`corner-brackets-tails.test.js`](core/tests/coverage/utils/gpu/corner-brackets-tails.test.md)           | Coverage tail for utils/gpu/corner-brackets.ts — the                             |
+| [`divider-sheen-tails.test.js`](core/tests/coverage/utils/gpu/divider-sheen-tails.test.md)               | Coverage tail for utils/gpu/divider-sheen.ts — the                               |
+| [`gpu-accel-tails-7.test.js`](core/tests/coverage/utils/gpu/gpu-accel-tails-7.test.md)                   | Split from coverage-tails-7.test.js — covers the "gpu-accel tails" describe.     |
+| [`gpu-accel-tails.test.js`](core/tests/coverage/utils/gpu/gpu-accel-tails.test.md)                       | Split from coverage-tails-5.test.js — covers the "gpu-accel tails" describe.     |
+| [`gpu-info-tails-test-js.test.js`](core/tests/coverage/utils/gpu/gpu-info-tails-test-js.test.md)         | Split from coverage-tails.test.js — covers the "gpu-info tails" describe.        |
+| [`gpu-info-tails.test.js`](core/tests/coverage/utils/gpu/gpu-info-tails.test.md)                         | Split from coverage-tails-4.test.js — covers the "gpu-info tails" describe.      |
+| [`gpu-widgets-tails.test.js`](core/tests/coverage/utils/gpu/gpu-widgets-tails.test.md)                   | Coverage tail for tokens/motion/gpu-widgets — the                                |
+| [`npu-predict-tails-2.test.js`](core/tests/coverage/utils/gpu/npu-predict-tails-2.test.md)               | Split from coverage-tails-4.test.js — covers the "npu-predict tails 2" describe. |
+| [`npu-predict-tails.test.js`](core/tests/coverage/utils/gpu/npu-predict-tails.test.md)                   | Split from coverage-tails-2.test.js — covers the "npu-predict tails" describe.   |
+| [`orbit-controller-tails.test.js`](core/tests/coverage/utils/gpu/orbit-controller-tails.test.md)         | Coverage tail for utils/gpu/orbit-controller.ts — the                            |
+| [`ring-fill-live-tails.test.js`](core/tests/coverage/utils/gpu/ring-fill-live-tails.test.md)             | Coverage tails for utils/gpu/ring-fill.ts — the live                             |
+| [`ring-fill-tails.test.js`](core/tests/coverage/utils/gpu/ring-fill-tails.test.md)                       | Coverage tail for utils/gpu/ring-fill.ts — the                                   |
+| [`ring-sheen-tails.test.js`](core/tests/coverage/utils/gpu/ring-sheen-tails.test.md)                     | Coverage tail for utils/gpu/ring-sheen.ts — the                                  |
+| [`scene3d-tails.test.js`](core/tests/coverage/utils/gpu/scene3d-tails.test.md)                           | Coverage tail for utils/gpu/scene3d.ts — the JS facade                           |
+| [`webgpu-widget-env-tails.test.js`](core/tests/coverage/utils/gpu/webgpu-widget-env-tails.test.md)       | Coverage tail for utils/gpu/webgpu-widget.ts arms that                           |
+| [`webgpu-widget-tails.test.js`](core/tests/coverage/utils/gpu/webgpu-widget-tails.test.md)               | Coverage tail for utils/gpu/webgpu-widget.ts — the                               |
+| [`webgpu-widget-worker-tails.test.js`](core/tests/coverage/utils/gpu/webgpu-widget-worker-tails.test.md) | Coverage tail for the render-worker route in                                     |
 
 ## Core engine
 
@@ -773,11 +753,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                     | What it does                                                                           |
 | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [`accessibility-tails.test.js`](core\tests\coverage\utils\media/accessibility-tails.test.md)             | Coverage for core/utils/media/accessibility.ts — the naming                            |
-| [`idle-prefetch-tails.test.js`](core\tests\coverage\utils\media/idle-prefetch-tails.test.md)             | Coverage tails for utils/media/idle-prefetch.ts — the                                  |
-| [`local-media-cache-tails-2.test.js`](core\tests\coverage\utils\media/local-media-cache-tails-2.test.md) | Split from coverage-tails-4.test.js — covers the "local-media-cache tails 2" describe. |
-| [`local-media-cache-tails.test.js`](core\tests\coverage\utils\media/local-media-cache-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "local-media-cache tails" describe.   |
-| [`media-policy-tails.test.js`](core\tests\coverage\utils\media/media-policy-tails.test.md)               | Coverage for core/utils/media/policy.ts — the connection- and                          |
+| [`accessibility-tails.test.js`](core/tests/coverage/utils/media/accessibility-tails.test.md)             | Coverage for core/utils/media/accessibility.ts — the naming                            |
+| [`idle-prefetch-tails.test.js`](core/tests/coverage/utils/media/idle-prefetch-tails.test.md)             | Coverage tails for utils/media/idle-prefetch.ts — the                                  |
+| [`local-media-cache-tails-2.test.js`](core/tests/coverage/utils/media/local-media-cache-tails-2.test.md) | Split from coverage-tails-4.test.js — covers the "local-media-cache tails 2" describe. |
+| [`local-media-cache-tails.test.js`](core/tests/coverage/utils/media/local-media-cache-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "local-media-cache tails" describe.   |
+| [`media-policy-tails.test.js`](core/tests/coverage/utils/media/media-policy-tails.test.md)               | Coverage for core/utils/media/policy.ts — the connection- and                          |
 
 ## Core engine
 
@@ -785,9 +765,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                    | What it does                                            |
 | ----------------------------------------------------------------------- | ------------------------------------------------------- |
-| [`frame-time.test.js`](core\tests\coverage\utils\ml/frame-time.test.md) | Coverage for core/utils/ml/frame-time.ts — the ring     |
-| [`ort-engine.test.js`](core\tests\coverage\utils\ml/ort-engine.test.md) | Coverage for core/utils/ml/ort-engine.ts — lazy runtime |
-| [`super-res.test.js`](core\tests\coverage\utils\ml/super-res.test.md)   | Coverage for core/utils/ml/super-res.ts — input gating, |
+| [`frame-time.test.js`](core/tests/coverage/utils/ml/frame-time.test.md) | Coverage for core/utils/ml/frame-time.ts — the ring     |
+| [`ort-engine.test.js`](core/tests/coverage/utils/ml/ort-engine.test.md) | Coverage for core/utils/ml/ort-engine.ts — lazy runtime |
+| [`super-res.test.js`](core/tests/coverage/utils/ml/super-res.test.md)   | Coverage for core/utils/ml/super-res.ts — input gating, |
 
 ## Core engine
 
@@ -795,16 +775,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                        | What it does                                                                    |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`bezier-tails.test.js`](core\tests\coverage\utils\motion/bezier-tails.test.md)                             | Coverage for core/utils/motion/bezier.ts — the                                  |
-| [`expand-spring-tails.test.js`](core\tests\coverage\utils\motion/expand-spring-tails.test.md)               | Coverage for core/utils/motion/expand-spring.ts — the                           |
-| [`frame-budget-tails.test.js`](core\tests\coverage\utils\motion/frame-budget-tails.test.md)                 | Coverage tails for core/tokens/motion/frame-budget.ts —                         |
-| [`frame-tails.test.js`](core\tests\coverage\utils\motion/frame-tails.test.md)                               | Coverage tails for the shared frame scheduler — the flush arm                   |
-| [`genie-tails.test.js`](core\tests\coverage\utils\motion/genie-tails.test.md)                               | Split from coverage-tails.test.js — covers the "genie tails" describe.          |
-| [`intent-tails.test.js`](core\tests\coverage\utils\motion/intent-tails.test.md)                             | Coverage tails for core/utils/motion/intent.ts — intent                         |
-| [`scroll-spring-tails.test.js`](core\tests\coverage\utils\motion/scroll-spring-tails.test.md)               | Coverage for core/utils/motion/scroll-spring.ts — the                           |
-| [`scroll-state-tails-test-js.test.js`](core\tests\coverage\utils\motion/scroll-state-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "scroll-state tails" describe.   |
-| [`scroll-state-tails.test.js`](core\tests\coverage\utils\motion/scroll-state-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "scroll-state tails" describe. |
-| [`skeleton-shimmer-tails.test.js`](core\tests\coverage\utils\motion/skeleton-shimmer-tails.test.md)         | Covers the "skeleton shimmer tails" describe — the CSS-only                     |
+| [`bezier-tails.test.js`](core/tests/coverage/utils/motion/bezier-tails.test.md)                             | Coverage for core/utils/motion/bezier.ts — the                                  |
+| [`expand-spring-tails.test.js`](core/tests/coverage/utils/motion/expand-spring-tails.test.md)               | Coverage for core/utils/motion/expand-spring.ts — the                           |
+| [`frame-budget-tails.test.js`](core/tests/coverage/utils/motion/frame-budget-tails.test.md)                 | Coverage tails for core/tokens/motion/frame-budget.ts —                         |
+| [`frame-tails.test.js`](core/tests/coverage/utils/motion/frame-tails.test.md)                               | Coverage tails for the shared frame scheduler — the flush arm                   |
+| [`genie-tails.test.js`](core/tests/coverage/utils/motion/genie-tails.test.md)                               | Split from coverage-tails.test.js — covers the "genie tails" describe.          |
+| [`intent-tails.test.js`](core/tests/coverage/utils/motion/intent-tails.test.md)                             | Coverage tails for core/utils/motion/intent.ts — intent                         |
+| [`scroll-spring-tails.test.js`](core/tests/coverage/utils/motion/scroll-spring-tails.test.md)               | Coverage for core/utils/motion/scroll-spring.ts — the                           |
+| [`scroll-state-tails-test-js.test.js`](core/tests/coverage/utils/motion/scroll-state-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "scroll-state tails" describe.   |
+| [`scroll-state-tails.test.js`](core/tests/coverage/utils/motion/scroll-state-tails.test.md)                 | Split from coverage-tails-4.test.js — covers the "scroll-state tails" describe. |
+| [`skeleton-shimmer-tails.test.js`](core/tests/coverage/utils/motion/skeleton-shimmer-tails.test.md)         | Covers the "skeleton shimmer tails" describe — the CSS-only                     |
 
 ## Core engine
 
@@ -812,9 +792,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                      | What it does                                                                    |
 | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`stats-engine-tails.test.js`](core\tests\coverage\utils\perf/stats-engine-tails.test.md) | Split from coverage-tails-5.test.js — covers the "stats-engine tails" describe. |
-| [`statshud-tails-2.test.js`](core\tests\coverage\utils\perf/statshud-tails-2.test.md)     | Split from coverage-tails-6.test.js — covers the "StatsHud tails 2" describe.   |
-| [`statshud-tails.test.js`](core\tests\coverage\utils\perf/statshud-tails.test.md)         | Split from coverage-tails-3.test.js — covers the "StatsHud tails" describe.     |
+| [`stats-engine-tails.test.js`](core/tests/coverage/utils/perf/stats-engine-tails.test.md) | Split from coverage-tails-5.test.js — covers the "stats-engine tails" describe. |
+| [`statshud-tails-2.test.js`](core/tests/coverage/utils/perf/statshud-tails-2.test.md)     | Split from coverage-tails-6.test.js — covers the "StatsHud tails 2" describe.   |
+| [`statshud-tails.test.js`](core/tests/coverage/utils/perf/statshud-tails.test.md)         | Split from coverage-tails-3.test.js — covers the "StatsHud tails" describe.     |
 
 ## Core engine
 
@@ -822,15 +802,15 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                 | What it does                                                   |
 | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| [`print-gate-noarm-tails.test.js`](core\tests\coverage\utils\print/print-gate-noarm-tails.test.md)   | Coverage for core/utils/print/print.ts — the install arm       |
-| [`print-gate-tails.test.js`](core\tests\coverage\utils\print/print-gate-tails.test.md)               | Coverage for core/utils/print/print.ts — the gated print       |
-| [`print-init-ssr-tails.test.js`](core\tests\coverage\utils\print/print-init-ssr-tails.test.md)       | Coverage for core/utils/print/print.ts — the document-less     |
-| [`print-init-tails.test.js`](core\tests\coverage\utils\print/print-init-tails.test.md)               | Coverage for core/utils/print/print.ts — initPrintSupport      |
-| [`print-oracle-tails.test.js`](core\tests\coverage\utils\print/print-oracle-tails.test.md)           | Coverage for core/utils/print/print.ts — the print-CSS         |
-| [`print-tails.test.js`](core\tests\coverage\utils\print/print-tails.test.md)                         | Coverage for core/utils/print/print.ts — the beforeprint/      |
-| [`print-video-cover-tails.test.js`](core\tests\coverage\utils\print/print-video-cover-tails.test.md) | Coverage for core/utils/print/print.ts video arms that the     |
-| [`print-wrapup-tails.test.js`](core\tests\coverage\utils\print/print-wrapup-tails.test.md)           | Coverage tail for core/utils/print/print.ts — the wrap-up      |
-| [`qr.test.js`](core\tests\coverage\utils\print/qr.test.md)                                           | Coverage for core/utils/print/qr.ts — the byte-mode level-M QR |
+| [`print-gate-noarm-tails.test.js`](core/tests/coverage/utils/print/print-gate-noarm-tails.test.md)   | Coverage for core/utils/print/print.ts — the install arm       |
+| [`print-gate-tails.test.js`](core/tests/coverage/utils/print/print-gate-tails.test.md)               | Coverage for core/utils/print/print.ts — the gated print       |
+| [`print-init-ssr-tails.test.js`](core/tests/coverage/utils/print/print-init-ssr-tails.test.md)       | Coverage for core/utils/print/print.ts — the document-less     |
+| [`print-init-tails.test.js`](core/tests/coverage/utils/print/print-init-tails.test.md)               | Coverage for core/utils/print/print.ts — initPrintSupport      |
+| [`print-oracle-tails.test.js`](core/tests/coverage/utils/print/print-oracle-tails.test.md)           | Coverage for core/utils/print/print.ts — the print-CSS         |
+| [`print-tails.test.js`](core/tests/coverage/utils/print/print-tails.test.md)                         | Coverage for core/utils/print/print.ts — the beforeprint/      |
+| [`print-video-cover-tails.test.js`](core/tests/coverage/utils/print/print-video-cover-tails.test.md) | Coverage for core/utils/print/print.ts video arms that the     |
+| [`print-wrapup-tails.test.js`](core/tests/coverage/utils/print/print-wrapup-tails.test.md)           | Coverage tail for core/utils/print/print.ts — the wrap-up      |
+| [`qr.test.js`](core/tests/coverage/utils/print/qr.test.md)                                           | Coverage for core/utils/print/qr.ts — the byte-mode level-M QR |
 
 ## Core engine
 
@@ -838,22 +818,22 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                  | What it does                                                                             |
 | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| [`nav-glyph-plain-tails.test.js`](core\tests\coverage\utils\wasm/nav-glyph-plain-tails.test.md)                       | Coverage tails for core/utils/wasm/nav-glyph.ts — the                                    |
-| [`nav-glyph-runtime-tails.test.js`](core\tests\coverage\utils\wasm/nav-glyph-runtime-tails.test.md)                   | Coverage tail for utils/wasm/nav-glyph.ts — the live                                     |
-| [`nav-glyph-tails.test.js`](core\tests\coverage\utils\wasm/nav-glyph-tails.test.md)                                   | Coverage tail for utils/wasm/nav-glyph.ts — the nav glyph                                |
-| [`wasm-css-tails-test-js.test.js`](core\tests\coverage\utils\wasm/wasm-css-tails-test-js.test.md)                     | Split from coverage-tails.test.js — covers the "wasm-css tails" describe.                |
-| [`wasm-css-tails.test.js`](core\tests\coverage\utils\wasm/wasm-css-tails.test.md)                                     | Split from coverage-tails-4.test.js — covers the "wasm-css tails" describe.              |
-| [`wasm-diagram-tails-2.test.js`](core\tests\coverage\utils\wasm/wasm-diagram-tails-2.test.md)                         | Coverage tails for core/utils/wasm/wasm-diagram.ts,                                      |
-| [`wasm-diagram-tails-3.test.js`](core\tests\coverage\utils\wasm/wasm-diagram-tails-3.test.md)                         | Coverage tails for core/utils/wasm/wasm-diagram.ts,                                      |
-| [`wasm-diagram-tails.test.js`](core\tests\coverage\utils\wasm/wasm-diagram-tails.test.md)                             | Coverage tails for core/utils/wasm/wasm-diagram.ts —                                     |
-| [`wasm-media-threads-tails-test-js.test.js`](core\tests\coverage\utils\wasm/wasm-media-threads-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "wasm-media-threads tails" describe.      |
-| [`wasm-media-threads-tails.test.js`](core\tests\coverage\utils\wasm/wasm-media-threads-tails.test.md)                 | Split from coverage-tails-5.test.js — covers the "wasm-media-threads tails" describe.    |
-| [`wasm-pool-env-tails.test.js`](core\tests\coverage\utils\wasm/wasm-pool-env-tails.test.md)                           | Coverage for core/utils/wasm/wasm-pool.ts module-evaluation                              |
-| [`wasm-pool-tails.test.js`](core\tests\coverage\utils\wasm/wasm-pool-tails.test.md)                                   | Coverage for core/utils/wasm/wasm-pool.ts — the worker                                   |
-| [`wasm-scroll-container-tails.test.js`](core\tests\coverage\utils\wasm/wasm-scroll-container-tails.test.md)           | Split from coverage-tails-5.test.js — covers the "wasm-scroll container tails" describe. |
-| [`wasm-scroll-tails-2.test.js`](core\tests\coverage\utils\wasm/wasm-scroll-tails-2.test.md)                           | Split from coverage-tails-5.test.js — covers the "wasm-scroll tails 2" describe.         |
-| [`wasm-scroll-tails.test.js`](core\tests\coverage\utils\wasm/wasm-scroll-tails.test.md)                               | Split from coverage-tails-2.test.js — covers the "wasm-scroll tails" describe.           |
-| [`wasm-search-tails.test.js`](core\tests\coverage\utils\wasm/wasm-search-tails.test.md)                               | Coverage tail for utils/wasm/wasm-search.ts — the                                        |
+| [`nav-glyph-plain-tails.test.js`](core/tests/coverage/utils/wasm/nav-glyph-plain-tails.test.md)                       | Coverage tails for core/utils/wasm/nav-glyph.ts — the                                    |
+| [`nav-glyph-runtime-tails.test.js`](core/tests/coverage/utils/wasm/nav-glyph-runtime-tails.test.md)                   | Coverage tail for utils/wasm/nav-glyph.ts — the live                                     |
+| [`nav-glyph-tails.test.js`](core/tests/coverage/utils/wasm/nav-glyph-tails.test.md)                                   | Coverage tail for utils/wasm/nav-glyph.ts — the nav glyph                                |
+| [`wasm-css-tails-test-js.test.js`](core/tests/coverage/utils/wasm/wasm-css-tails-test-js.test.md)                     | Split from coverage-tails.test.js — covers the "wasm-css tails" describe.                |
+| [`wasm-css-tails.test.js`](core/tests/coverage/utils/wasm/wasm-css-tails.test.md)                                     | Split from coverage-tails-4.test.js — covers the "wasm-css tails" describe.              |
+| [`wasm-diagram-tails-2.test.js`](core/tests/coverage/utils/wasm/wasm-diagram-tails-2.test.md)                         | Coverage tails for core/utils/wasm/wasm-diagram.ts,                                      |
+| [`wasm-diagram-tails-3.test.js`](core/tests/coverage/utils/wasm/wasm-diagram-tails-3.test.md)                         | Coverage tails for core/utils/wasm/wasm-diagram.ts,                                      |
+| [`wasm-diagram-tails.test.js`](core/tests/coverage/utils/wasm/wasm-diagram-tails.test.md)                             | Coverage tails for core/utils/wasm/wasm-diagram.ts —                                     |
+| [`wasm-media-threads-tails-test-js.test.js`](core/tests/coverage/utils/wasm/wasm-media-threads-tails-test-js.test.md) | Split from coverage-tails.test.js — covers the "wasm-media-threads tails" describe.      |
+| [`wasm-media-threads-tails.test.js`](core/tests/coverage/utils/wasm/wasm-media-threads-tails.test.md)                 | Split from coverage-tails-5.test.js — covers the "wasm-media-threads tails" describe.    |
+| [`wasm-pool-env-tails.test.js`](core/tests/coverage/utils/wasm/wasm-pool-env-tails.test.md)                           | Coverage for core/utils/wasm/wasm-pool.ts module-evaluation                              |
+| [`wasm-pool-tails.test.js`](core/tests/coverage/utils/wasm/wasm-pool-tails.test.md)                                   | Coverage for core/utils/wasm/wasm-pool.ts — the worker                                   |
+| [`wasm-scroll-container-tails.test.js`](core/tests/coverage/utils/wasm/wasm-scroll-container-tails.test.md)           | Split from coverage-tails-5.test.js — covers the "wasm-scroll container tails" describe. |
+| [`wasm-scroll-tails-2.test.js`](core/tests/coverage/utils/wasm/wasm-scroll-tails-2.test.md)                           | Split from coverage-tails-5.test.js — covers the "wasm-scroll tails 2" describe.         |
+| [`wasm-scroll-tails.test.js`](core/tests/coverage/utils/wasm/wasm-scroll-tails.test.md)                               | Split from coverage-tails-2.test.js — covers the "wasm-scroll tails" describe.           |
+| [`wasm-search-tails.test.js`](core/tests/coverage/utils/wasm/wasm-search-tails.test.md)                               | Coverage tail for utils/wasm/wasm-search.ts — the                                        |
 
 ## Core engine
 
@@ -861,11 +841,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                             | What it does                                                                                |
 | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [`firebase-firebase-appcheck-edges.test.js`](core\tests\data/firebase-firebase-appcheck-edges.test.md)                           | Covers ensureAppCheck() in core/firebase.ts — the                                           |
-| [`firebase-firebase-bootstrap-lazy-loaders.test.js`](core\tests\data/firebase-firebase-bootstrap-lazy-loaders.test.md)           | Split from firebase.test.js — covers the "firebase — bootstrap & lazy loaders" describe.    |
-| [`firebase-firebase-fetchfirebasedb-rest-reader.test.js`](core\tests\data/firebase-firebase-fetchfirebasedb-rest-reader.test.md) | Split from firebase.test.js — covers the "firebase — fetchFirebaseDb REST reader" describe. |
-| [`firebase-firebase-fresh-module-edges.test.js`](core\tests\data/firebase-firebase-fresh-module-edges.test.md)                   | Split from firebase.test.js — covers the "firebase — fresh module edges" describe.          |
-| [`portfolio-data.test.js`](core\tests\data/portfolio-data.test.md)                                                               | Tests for portfolio data structure, store integration, router                               |
+| [`firebase-firebase-appcheck-edges.test.js`](core/tests/data/firebase-firebase-appcheck-edges.test.md)                           | Covers ensureAppCheck() in core/firebase.ts — the                                           |
+| [`firebase-firebase-bootstrap-lazy-loaders.test.js`](core/tests/data/firebase-firebase-bootstrap-lazy-loaders.test.md)           | Split from firebase.test.js — covers the "firebase — bootstrap & lazy loaders" describe.    |
+| [`firebase-firebase-fetchfirebasedb-rest-reader.test.js`](core/tests/data/firebase-firebase-fetchfirebasedb-rest-reader.test.md) | Split from firebase.test.js — covers the "firebase — fetchFirebaseDb REST reader" describe. |
+| [`firebase-firebase-fresh-module-edges.test.js`](core/tests/data/firebase-firebase-fresh-module-edges.test.md)                   | Split from firebase.test.js — covers the "firebase — fresh module edges" describe.          |
+| [`portfolio-data.test.js`](core/tests/data/portfolio-data.test.md)                                                               | Tests for portfolio data structure, store integration, router                               |
 
 ## Core engine
 
@@ -873,9 +853,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                       | What it does                                                           |
 | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| [`router-meta.test.js`](core\tests\router/router-meta.test.md)             | Comprehensive tests for router route metadata — page titles,           |
-| [`router-navigation.test.js`](core\tests\router/router-navigation.test.md) | Tests the client-side router: path parsing, language prefix detection, |
-| [`router.test.js`](core\tests\router/router.test.md)                       | Covers core/router/router.js — path parsing across all 12              |
+| [`router-meta.test.js`](core/tests/router/router-meta.test.md)             | Comprehensive tests for router route metadata — page titles,           |
+| [`router-navigation.test.js`](core/tests/router/router-navigation.test.md) | Tests the client-side router: path parsing, language prefix detection, |
+| [`router.test.js`](core/tests/router/router.test.md)                       | Covers core/router/router.js — path parsing across all 12              |
 
 ## Core engine
 
@@ -883,20 +863,20 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                                                     | What it does                                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`browser-detect-browser-detect-stamped-runtime-reader.test.js`](core\tests\unit\browser/browser-detect-browser-detect-stamped-runtime-reader.test.md)                                   | Split from browser-detect.test.js — covers the "browser detect — stamped runtime reader" describe.              |
-| [`browser-detect-browser-detect-ua-table.test.js`](core\tests\unit\browser/browser-detect-browser-detect-ua-table.test.md)                                                               | Split from browser-detect.test.js — covers the "browser detect — UA table" describe.                            |
-| [`safari-patch-safari-patch-carouselmedia-patch.test.js`](core\tests\unit\browser/safari-patch-safari-patch-carouselmedia-patch.test.md)                                                 | Carousel-hosted media overrides — isCarouselHosted shadow-host                                                  |
-| [`safari-patch-safari-patch-customcarousel-patch.test.js`](core\tests\unit\browser/safari-patch-safari-patch-customcarousel-patch.test.md)                                               | Split from safari-patch.test.js — covers the "safari-patch — CustomCarousel patch" describe.                    |
-| [`safari-patch-safari-patch-mediaexpanded-fake-contexts.test.js`](core\tests\unit\browser/safari-patch-safari-patch-mediaexpanded-fake-contexts.test.md)                                 | Split from safari-patch.test.js — covers the "safari-patch — MediaExpanded fake contexts" describe.             |
-| [`safari-patch-safari-patch-mediaexpanded-onmounted-patch-real-elements.test.js`](core\tests\unit\browser/safari-patch-safari-patch-mediaexpanded-onmounted-patch-real-elements.test.md) | Split from safari-patch.test.js — covers the "safari-patch — MediaExpanded onMounted patch (real elements)" de… |
-| [`safari-patch-safari-patch-mediafigure-deep-branches.test.js`](core\tests\unit\browser/safari-patch-safari-patch-mediafigure-deep-branches.test.md)                                     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure deep branches" describe.               |
-| [`safari-patch-safari-patch-mediafigure-onmounted-patch-real-elements.test.js`](core\tests\unit\browser/safari-patch-safari-patch-mediafigure-onmounted-patch-real-elements.test.md)     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure onMounted patch (real elements)" desc… |
-| [`safari-patch-safari-patch-mediafigure-patch.test.js`](core\tests\unit\browser/safari-patch-safari-patch-mediafigure-patch.test.md)                                                     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure patch" describe.                       |
-| [`safari-patch-safari-patch-module-level-side-effects.test.js`](core\tests\unit\browser/safari-patch-safari-patch-module-level-side-effects.test.md)                                     | Split from safari-patch.test.js — covers the "safari-patch — module-level side effects" describe.               |
-| [`safari-patch-safari-patch-residual-arm-coverage.test.js`](core\tests\unit\browser/safari-patch-safari-patch-residual-arm-coverage.test.md)                                             | Split from safari-patch.test.js — covers the "safari-patch — residual arm coverage" describe.                   |
-| [`safari-patch-safari-patch-retroactive-cleanup.test.js`](core\tests\unit\browser/safari-patch-safari-patch-retroactive-cleanup.test.md)                                                 | Split from safari-patch.test.js — covers the "safari-patch — retroactive cleanup" describe.                     |
-| [`safari-patch-safari-patch-viewproject-modal-fallbacks.test.js`](core\tests\unit\browser/safari-patch-safari-patch-viewproject-modal-fallbacks.test.md)                                 | Split from safari-patch.test.js — covers the "safari-patch — ViewProject modal fallbacks" describe.             |
-| [`safari-patch-safari-patch-viewproject-updatemodaldom-patch.test.js`](core\tests\unit\browser/safari-patch-safari-patch-viewproject-updatemodaldom-patch.test.md)                       | Split from safari-patch.test.js — covers the "safari-patch — ViewProject _updateModalDOM patch" describe.       |
+| [`browser-detect-browser-detect-stamped-runtime-reader.test.js`](core/tests/unit/browser/browser-detect-browser-detect-stamped-runtime-reader.test.md)                                   | Split from browser-detect.test.js — covers the "browser detect — stamped runtime reader" describe.              |
+| [`browser-detect-browser-detect-ua-table.test.js`](core/tests/unit/browser/browser-detect-browser-detect-ua-table.test.md)                                                               | Split from browser-detect.test.js — covers the "browser detect — UA table" describe.                            |
+| [`safari-patch-safari-patch-carouselmedia-patch.test.js`](core/tests/unit/browser/safari-patch-safari-patch-carouselmedia-patch.test.md)                                                 | Carousel-hosted media overrides — isCarouselHosted shadow-host                                                  |
+| [`safari-patch-safari-patch-customcarousel-patch.test.js`](core/tests/unit/browser/safari-patch-safari-patch-customcarousel-patch.test.md)                                               | Split from safari-patch.test.js — covers the "safari-patch — CustomCarousel patch" describe.                    |
+| [`safari-patch-safari-patch-mediaexpanded-fake-contexts.test.js`](core/tests/unit/browser/safari-patch-safari-patch-mediaexpanded-fake-contexts.test.md)                                 | Split from safari-patch.test.js — covers the "safari-patch — MediaExpanded fake contexts" describe.             |
+| [`safari-patch-safari-patch-mediaexpanded-onmounted-patch-real-elements.test.js`](core/tests/unit/browser/safari-patch-safari-patch-mediaexpanded-onmounted-patch-real-elements.test.md) | Split from safari-patch.test.js — covers the "safari-patch — MediaExpanded onMounted patch (real elements)" de… |
+| [`safari-patch-safari-patch-mediafigure-deep-branches.test.js`](core/tests/unit/browser/safari-patch-safari-patch-mediafigure-deep-branches.test.md)                                     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure deep branches" describe.               |
+| [`safari-patch-safari-patch-mediafigure-onmounted-patch-real-elements.test.js`](core/tests/unit/browser/safari-patch-safari-patch-mediafigure-onmounted-patch-real-elements.test.md)     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure onMounted patch (real elements)" desc… |
+| [`safari-patch-safari-patch-mediafigure-patch.test.js`](core/tests/unit/browser/safari-patch-safari-patch-mediafigure-patch.test.md)                                                     | Split from safari-patch.test.js — covers the "safari-patch — MediaFigure patch" describe.                       |
+| [`safari-patch-safari-patch-module-level-side-effects.test.js`](core/tests/unit/browser/safari-patch-safari-patch-module-level-side-effects.test.md)                                     | Split from safari-patch.test.js — covers the "safari-patch — module-level side effects" describe.               |
+| [`safari-patch-safari-patch-residual-arm-coverage.test.js`](core/tests/unit/browser/safari-patch-safari-patch-residual-arm-coverage.test.md)                                             | Split from safari-patch.test.js — covers the "safari-patch — residual arm coverage" describe.                   |
+| [`safari-patch-safari-patch-retroactive-cleanup.test.js`](core/tests/unit/browser/safari-patch-safari-patch-retroactive-cleanup.test.md)                                                 | Split from safari-patch.test.js — covers the "safari-patch — retroactive cleanup" describe.                     |
+| [`safari-patch-safari-patch-viewproject-modal-fallbacks.test.js`](core/tests/unit/browser/safari-patch-safari-patch-viewproject-modal-fallbacks.test.md)                                 | Split from safari-patch.test.js — covers the "safari-patch — ViewProject modal fallbacks" describe.             |
+| [`safari-patch-safari-patch-viewproject-updatemodaldom-patch.test.js`](core/tests/unit/browser/safari-patch-safari-patch-viewproject-updatemodaldom-patch.test.md)                       | Split from safari-patch.test.js — covers the "safari-patch — ViewProject _updateModalDOM patch" describe.       |
 
 ## Core engine
 
@@ -904,8 +884,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                   | What it does                                                      |
 | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`component-base.test.js`](core\tests\unit\component/component-base.test.md)           | Tests the BaseComponent class: Shadow DOM setup, style injection, |
-| [`component-lifecycle.test.js`](core\tests\unit\component/component-lifecycle.test.md) | Tests the BaseComponent lifecycle, _updateDom style isolation,    |
+| [`component-base.test.js`](core/tests/unit/component/component-base.test.md)           | Tests the BaseComponent class: Shadow DOM setup, style injection, |
+| [`component-lifecycle.test.js`](core/tests/unit/component/component-lifecycle.test.md) | Tests the BaseComponent lifecycle, _updateDom style isolation,    |
 
 ## Core engine
 
@@ -913,9 +893,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                          | What it does                                                                                       |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| [`i18n-core-i18n-localization-architecture-60-tests.test.js`](core\tests\unit\i18n/i18n-core-i18n-localization-architecture-60-tests.test.md) | Split from i18n.test.js — covers the "Core i18n & Localization Architecture (60+ Tests)" describe. |
-| [`i18n-localepath-edge-arms.test.js`](core\tests\unit\i18n/i18n-localepath-edge-arms.test.md)                                                 | Split from i18n.test.js — covers the "localePath edge arms" describe.                              |
-| [`i18n-translations.test.js`](core\tests\unit\i18n/i18n-translations.test.md)                                                                 | Tests the i18n system: VALID_LANGS, LANG_SLUGS, detectLangFromPath,                                |
+| [`i18n-core-i18n-localization-architecture-60-tests.test.js`](core/tests/unit/i18n/i18n-core-i18n-localization-architecture-60-tests.test.md) | Split from i18n.test.js — covers the "Core i18n & Localization Architecture (60+ Tests)" describe. |
+| [`i18n-localepath-edge-arms.test.js`](core/tests/unit/i18n/i18n-localepath-edge-arms.test.md)                                                 | Split from i18n.test.js — covers the "localePath edge arms" describe.                              |
+| [`i18n-translations.test.js`](core/tests/unit/i18n/i18n-translations.test.md)                                                                 | Tests the i18n system: VALID_LANGS, LANG_SLUGS, detectLangFromPath,                                |
 
 ## Core engine
 
@@ -923,7 +903,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                             | What it does                                         |
 | ------------------------------------------------ | ---------------------------------------------------- |
-| [`jsx.test.js`](core\tests\unit\jsx/jsx.test.md) | Covers core/jsx.js — the VDOM-free h() factory: prop |
+| [`jsx.test.js`](core/tests/unit/jsx/jsx.test.md) | Covers core/jsx.js — the VDOM-free h() factory: prop |
 
 ## Core engine
 
@@ -931,16 +911,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                                                      | What it does                                                                                                    |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`debug-params-debug-params-notification-test-flag.test.js`](core\tests\unit\platform/debug-params-debug-params-notification-test-flag.test.md)                                           | Split from debug-params.test.js — covers the "debug params — notification test flag" describe.                  |
-| [`debug-params-debug-params-webglmode.test.js`](core\tests\unit\platform/debug-params-debug-params-webglmode.test.md)                                                                     | Split from debug-params.test.js — covers the "debug params — webGLMode" describe.                               |
-| [`misc-core-deepqueryselector.test.js`](core\tests\unit\platform/misc-core-deepqueryselector.test.md)                                                                                     | Split from misc-core.test.js — covers the "deepQuerySelector" describe.                                         |
-| [`misc-core-entry-shims.test.js`](core\tests\unit\platform/misc-core-entry-shims.test.md)                                                                                                 | Split from misc-core.test.js — covers the "entry shims" describe.                                               |
-| [`misc-core-re-export-barrels.test.js`](core\tests\unit\platform/misc-core-re-export-barrels.test.md)                                                                                     | Split from misc-core.test.js — covers the "re-export barrels" describe.                                         |
-| [`polyfill-coverage-core-legacy-polyfills-dom-js-shims.test.js`](core\tests\unit\platform/polyfill-coverage-core-legacy-polyfills-dom-js-shims.test.md)                                   | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills/dom.js shims" describe.                |
-| [`polyfill-coverage-core-legacy-polyfills-polyfills-js-guarded-installs.test.js`](core\tests\unit\platform/polyfill-coverage-core-legacy-polyfills-polyfills-js-guarded-installs.test.md) | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills/polyfills.js guarded installs" descri… |
-| [`polyfill-coverage-core-legacy-polyfills-wrappers.test.js`](core\tests\unit\platform/polyfill-coverage-core-legacy-polyfills-wrappers.test.md)                                           | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills wrappers" describe.                    |
-| [`polyfill-coverage-registerserviceworker.test.js`](core\tests\unit\platform/polyfill-coverage-registerserviceworker.test.md)                                                             | Split from polyfill-coverage.test.js — covers the "registerServiceWorker" describe.                             |
-| [`polyfill-coverage-route-warmer.test.js`](core\tests\unit\platform/polyfill-coverage-route-warmer.test.md)                                                                               | Split from polyfill-coverage.test.js — covers the "route-warmer" describe.                                      |
+| [`debug-params-debug-params-notification-test-flag.test.js`](core/tests/unit/platform/debug-params-debug-params-notification-test-flag.test.md)                                           | Split from debug-params.test.js — covers the "debug params — notification test flag" describe.                  |
+| [`debug-params-debug-params-webglmode.test.js`](core/tests/unit/platform/debug-params-debug-params-webglmode.test.md)                                                                     | Split from debug-params.test.js — covers the "debug params — webGLMode" describe.                               |
+| [`misc-core-deepqueryselector.test.js`](core/tests/unit/platform/misc-core-deepqueryselector.test.md)                                                                                     | Split from misc-core.test.js — covers the "deepQuerySelector" describe.                                         |
+| [`misc-core-entry-shims.test.js`](core/tests/unit/platform/misc-core-entry-shims.test.md)                                                                                                 | Split from misc-core.test.js — covers the "entry shims" describe.                                               |
+| [`misc-core-re-export-barrels.test.js`](core/tests/unit/platform/misc-core-re-export-barrels.test.md)                                                                                     | Split from misc-core.test.js — covers the "re-export barrels" describe.                                         |
+| [`polyfill-coverage-core-legacy-polyfills-dom-js-shims.test.js`](core/tests/unit/platform/polyfill-coverage-core-legacy-polyfills-dom-js-shims.test.md)                                   | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills/dom.js shims" describe.                |
+| [`polyfill-coverage-core-legacy-polyfills-polyfills-js-guarded-installs.test.js`](core/tests/unit/platform/polyfill-coverage-core-legacy-polyfills-polyfills-js-guarded-installs.test.md) | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills/polyfills.js guarded installs" descri… |
+| [`polyfill-coverage-core-legacy-polyfills-wrappers.test.js`](core/tests/unit/platform/polyfill-coverage-core-legacy-polyfills-wrappers.test.md)                                           | Split from polyfill-coverage.test.js — covers the "core/legacy-polyfills wrappers" describe.                    |
+| [`polyfill-coverage-registerserviceworker.test.js`](core/tests/unit/platform/polyfill-coverage-registerserviceworker.test.md)                                                             | Split from polyfill-coverage.test.js — covers the "registerServiceWorker" describe.                             |
+| [`polyfill-coverage-route-warmer.test.js`](core/tests/unit/platform/polyfill-coverage-route-warmer.test.md)                                                                               | Split from polyfill-coverage.test.js — covers the "route-warmer" describe.                                      |
 
 ## Core engine
 
@@ -948,12 +928,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                       | What it does                                                                                  |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
-| [`store-deep-coverage-store-missing-bom-else-arms.test.js`](core\tests\unit\store/store-deep-coverage-store-missing-bom-else-arms.test.md) | Split from store-deep-coverage.test.js — covers the "store — missing-BOM else arms" describe. |
-| [`store-deep-coverage-store-mutations.test.js`](core\tests\unit\store/store-deep-coverage-store-mutations.test.md)                         | Split from store-deep-coverage.test.js — covers the "store — mutations" describe.             |
-| [`store-deep-coverage-store-pub-sub.test.js`](core\tests\unit\store/store-deep-coverage-store-pub-sub.test.md)                             | Split from store-deep-coverage.test.js — covers the "store — pub/sub" describe.               |
-| [`store-mutations.test.js`](core\tests\unit\store/store-mutations.test.md)                                                                 | Comprehensive mutation-by-mutation tests for the custom                                       |
-| [`store-state.test.js`](core\tests\unit\store/store-state.test.md)                                                                         | Deep tests of the reactive store: state shape,                                                |
-| [`store.test.js`](core\tests\unit\store/store.test.md)                                                                                     | Covers core/store.js — the mutation/getter contract                                           |
+| [`store-deep-coverage-store-missing-bom-else-arms.test.js`](core/tests/unit/store/store-deep-coverage-store-missing-bom-else-arms.test.md) | Split from store-deep-coverage.test.js — covers the "store — missing-BOM else arms" describe. |
+| [`store-deep-coverage-store-mutations.test.js`](core/tests/unit/store/store-deep-coverage-store-mutations.test.md)                         | Split from store-deep-coverage.test.js — covers the "store — mutations" describe.             |
+| [`store-deep-coverage-store-pub-sub.test.js`](core/tests/unit/store/store-deep-coverage-store-pub-sub.test.md)                             | Split from store-deep-coverage.test.js — covers the "store — pub/sub" describe.               |
+| [`store-mutations.test.js`](core/tests/unit/store/store-mutations.test.md)                                                                 | Comprehensive mutation-by-mutation tests for the custom                                       |
+| [`store-state.test.js`](core/tests/unit/store/store-state.test.md)                                                                         | Deep tests of the reactive store: state shape,                                                |
+| [`store.test.js`](core/tests/unit/store/store.test.md)                                                                                     | Covers core/store.js — the mutation/getter contract                                           |
 
 ## Core engine
 
@@ -961,16 +941,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                      | What it does                                                               |
 | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [`constants.test.js`](core\tests\unit\tokens/constants.test.md)                                           | Verifies all values in core/constants.js match the original Vue source.    |
-| [`field-css-tokens.test.js`](core\tests\unit\tokens/field-css-tokens.test.md)                             | Coverage tail for core/tokens/css/field.ts — asserts the                   |
-| [`nav-css-tokens.test.js`](core\tests\unit\tokens/nav-css-tokens.test.md)                                 | Coverage tail for core/tokens/css/nav.ts — asserts the nav                 |
-| [`playground-control-groups.test.js`](core\tests\unit\tokens/playground-control-groups.test.md)           | Coverage tail for core/tokens/playground/control-groups.ts —               |
-| [`playground-share.test.js`](core\tests\unit\tokens/playground-share.test.md)                             | Coverage tail for core/tokens/playground/share.ts — the                    |
-| [`print-timing-tokens.test.js`](core\tests\unit\tokens/print-timing-tokens.test.md)                       | Coverage tail for core/tokens/motion/print.ts — asserts the                |
-| [`schema-shims-entry-shims.test.js`](core\tests\unit\tokens/schema-shims-entry-shims.test.md)             | Split from schema-shims.test.js — covers the "entry shims" describe.       |
-| [`schema-shims-polyfills.test.js`](core\tests\unit\tokens/schema-shims-polyfills.test.md)                 | Split from schema-shims.test.js — covers the "polyfills" describe.         |
-| [`schema-shims-schema-generators.test.js`](core\tests\unit\tokens/schema-shims-schema-generators.test.md) | Split from schema-shims.test.js — covers the "schema generators" describe. |
-| [`starfield-registry.test.js`](core\tests\unit\tokens/starfield-registry.test.md)                         | Coverage tail for core/tokens/starfield/registry.ts —                      |
+| [`constants.test.js`](core/tests/unit/tokens/constants.test.md)                                           | Verifies all values in core/constants.js match the original Vue source.    |
+| [`field-css-tokens.test.js`](core/tests/unit/tokens/field-css-tokens.test.md)                             | Coverage tail for core/tokens/css/field.ts — asserts the                   |
+| [`nav-css-tokens.test.js`](core/tests/unit/tokens/nav-css-tokens.test.md)                                 | Coverage tail for core/tokens/css/nav.ts — asserts the nav                 |
+| [`playground-control-groups.test.js`](core/tests/unit/tokens/playground-control-groups.test.md)           | Coverage tail for core/tokens/playground/control-groups.ts —               |
+| [`playground-share.test.js`](core/tests/unit/tokens/playground-share.test.md)                             | Coverage tail for core/tokens/playground/share.ts — the                    |
+| [`print-timing-tokens.test.js`](core/tests/unit/tokens/print-timing-tokens.test.md)                       | Coverage tail for core/tokens/motion/print.ts — asserts the                |
+| [`schema-shims-entry-shims.test.js`](core/tests/unit/tokens/schema-shims-entry-shims.test.md)             | Split from schema-shims.test.js — covers the "entry shims" describe.       |
+| [`schema-shims-polyfills.test.js`](core/tests/unit/tokens/schema-shims-polyfills.test.md)                 | Split from schema-shims.test.js — covers the "polyfills" describe.         |
+| [`schema-shims-schema-generators.test.js`](core/tests/unit/tokens/schema-shims-schema-generators.test.md) | Split from schema-shims.test.js — covers the "schema generators" describe. |
+| [`starfield-registry.test.js`](core/tests/unit/tokens/starfield-registry.test.md)                         | Coverage tail for core/tokens/starfield/registry.ts —                      |
 
 ## Core engine
 
@@ -978,19 +958,19 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                                                | What it does                                                                                    |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [`utils-deep-coverage-barrel-entry-smoke-imports.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-barrel-entry-smoke-imports.test.md)   | Split from utils-deep-coverage.test.js — covers the "barrel + entry smoke imports" describe.    |
-| [`utils-deep-coverage-fetchfirebasedb.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-fetchfirebasedb.test.md)                         | Split from utils-deep-coverage.test.js — covers the "fetchFirebaseDb" describe.                 |
-| [`utils-deep-coverage-gpuaccel-wasmcss-core-utils.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-gpuaccel-wasmcss-core-utils.test.md) | Split from utils-deep-coverage.test.js — covers the "gpuAccel + wasmCSS + core utils" describe. |
-| [`utils-deep-coverage-localmediacache.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-localmediacache.test.md)                         | Split from utils-deep-coverage.test.js — covers the "localMediaCache" describe.                 |
-| [`utils-deep-coverage-npupredict.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-npupredict.test.md)                                   | Split from utils-deep-coverage.test.js — covers the "npuPredict" describe.                      |
-| [`utils-deep-coverage-predictiveloader.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-predictiveloader.test.md)                       | Split from utils-deep-coverage.test.js — covers the "predictiveLoader" describe.                |
-| [`utils-deep-coverage-sanitizehtml.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-sanitizehtml.test.md)                               | Split from utils-deep-coverage.test.js — covers the "sanitizeHtml" describe.                    |
-| [`utils-deep-coverage-scroll-state.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-scroll-state.test.md)                               | Split from utils-deep-coverage.test.js — covers the "scroll-state" describe.                    |
-| [`utils-deep-coverage-statsengine.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-statsengine.test.md)                                 | Split from utils-deep-coverage.test.js — covers the "statsEngine" describe.                     |
-| [`utils-deep-coverage-wasm-layout.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-wasm-layout.test.md)                                 | Split from utils-deep-coverage.test.js — covers the "wasm-layout" describe.                     |
-| [`utils-deep-coverage-wasmimagedecoder.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-wasmimagedecoder.test.md)                       | Split from utils-deep-coverage.test.js — covers the "wasmImageDecoder" describe.                |
-| [`utils-deep-coverage-wasmmediathreads.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-wasmmediathreads.test.md)                       | Split from utils-deep-coverage.test.js — covers the "wasmMediaThreads" describe.                |
-| [`utils-deep-coverage-wasmpool.test.js`](core\tests\utils\deep-coverage/utils-deep-coverage-wasmpool.test.md)                                       | Split from utils-deep-coverage.test.js — covers the "wasmPool" describe.                        |
+| [`utils-deep-coverage-barrel-entry-smoke-imports.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-barrel-entry-smoke-imports.test.md)   | Split from utils-deep-coverage.test.js — covers the "barrel + entry smoke imports" describe.    |
+| [`utils-deep-coverage-fetchfirebasedb.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-fetchfirebasedb.test.md)                         | Split from utils-deep-coverage.test.js — covers the "fetchFirebaseDb" describe.                 |
+| [`utils-deep-coverage-gpuaccel-wasmcss-core-utils.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-gpuaccel-wasmcss-core-utils.test.md) | Split from utils-deep-coverage.test.js — covers the "gpuAccel + wasmCSS + core utils" describe. |
+| [`utils-deep-coverage-localmediacache.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-localmediacache.test.md)                         | Split from utils-deep-coverage.test.js — covers the "localMediaCache" describe.                 |
+| [`utils-deep-coverage-npupredict.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-npupredict.test.md)                                   | Split from utils-deep-coverage.test.js — covers the "npuPredict" describe.                      |
+| [`utils-deep-coverage-predictiveloader.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-predictiveloader.test.md)                       | Split from utils-deep-coverage.test.js — covers the "predictiveLoader" describe.                |
+| [`utils-deep-coverage-sanitizehtml.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-sanitizehtml.test.md)                               | Split from utils-deep-coverage.test.js — covers the "sanitizeHtml" describe.                    |
+| [`utils-deep-coverage-scroll-state.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-scroll-state.test.md)                               | Split from utils-deep-coverage.test.js — covers the "scroll-state" describe.                    |
+| [`utils-deep-coverage-statsengine.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-statsengine.test.md)                                 | Split from utils-deep-coverage.test.js — covers the "statsEngine" describe.                     |
+| [`utils-deep-coverage-wasm-layout.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-wasm-layout.test.md)                                 | Split from utils-deep-coverage.test.js — covers the "wasm-layout" describe.                     |
+| [`utils-deep-coverage-wasmimagedecoder.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-wasmimagedecoder.test.md)                       | Split from utils-deep-coverage.test.js — covers the "wasmImageDecoder" describe.                |
+| [`utils-deep-coverage-wasmmediathreads.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-wasmmediathreads.test.md)                       | Split from utils-deep-coverage.test.js — covers the "wasmMediaThreads" describe.                |
+| [`utils-deep-coverage-wasmpool.test.js`](core/tests/utils/deep-coverage/utils-deep-coverage-wasmpool.test.md)                                       | Split from utils-deep-coverage.test.js — covers the "wasmPool" describe.                        |
 
 ## Core engine
 
@@ -998,10 +978,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                               | What it does                                                            |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| [`utils-misc-calcaspectscaled.test.js`](core\tests\utils\misc/utils-misc-calcaspectscaled.test.md) | Split from utils-misc.test.js — covers the "calcAspectScaled" describe. |
-| [`utils-misc-localmediacache.test.js`](core\tests\utils\misc/utils-misc-localmediacache.test.md)   | Split from utils-misc.test.js — covers the "localMediaCache" describe.  |
-| [`utils-misc-predictiveloader.test.js`](core\tests\utils\misc/utils-misc-predictiveloader.test.md) | Split from utils-misc.test.js — covers the "predictiveLoader" describe. |
-| [`utils-misc-statsengine.test.js`](core\tests\utils\misc/utils-misc-statsengine.test.md)           | Split from utils-misc.test.js — covers the "statsEngine" describe.      |
+| [`utils-misc-calcaspectscaled.test.js`](core/tests/utils/misc/utils-misc-calcaspectscaled.test.md) | Split from utils-misc.test.js — covers the "calcAspectScaled" describe. |
+| [`utils-misc-localmediacache.test.js`](core/tests/utils/misc/utils-misc-localmediacache.test.md)   | Split from utils-misc.test.js — covers the "localMediaCache" describe.  |
+| [`utils-misc-predictiveloader.test.js`](core/tests/utils/misc/utils-misc-predictiveloader.test.md) | Split from utils-misc.test.js — covers the "predictiveLoader" describe. |
+| [`utils-misc-statsengine.test.js`](core/tests/utils/misc/utils-misc-statsengine.test.md)           | Split from utils-misc.test.js — covers the "statsEngine" describe.      |
 
 ## Core engine
 
@@ -1009,11 +989,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                                   | What it does                                                                     |
 | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [`frame.test.js`](core\tests\utils\motion/frame.test.md)                                                               | Shared frame scheduler (`utils/motion/frame.ts`) — pump                          |
-| [`scroll-and-predict-local-media-cache.test.js`](core\tests\utils\motion/scroll-and-predict-local-media-cache.test.md) | Split from scroll-and-predict.test.js — covers the "local-media-cache" describe. |
-| [`scroll-and-predict-npu-predict.test.js`](core\tests\utils\motion/scroll-and-predict-npu-predict.test.md)             | Split from scroll-and-predict.test.js — covers the "npu-predict" describe.       |
-| [`scroll-and-predict-route-warmer.test.js`](core\tests\utils\motion/scroll-and-predict-route-warmer.test.md)           | Split from scroll-and-predict.test.js — covers the "route-warmer" describe.      |
-| [`scroll-and-predict-scroll-state.test.js`](core\tests\utils\motion/scroll-and-predict-scroll-state.test.md)           | Split from scroll-and-predict.test.js — covers the "scroll-state" describe.      |
+| [`frame.test.js`](core/tests/utils/motion/frame.test.md)                                                               | Shared frame scheduler (`utils/motion/frame.ts`) — pump                          |
+| [`scroll-and-predict-local-media-cache.test.js`](core/tests/utils/motion/scroll-and-predict-local-media-cache.test.md) | Split from scroll-and-predict.test.js — covers the "local-media-cache" describe. |
+| [`scroll-and-predict-npu-predict.test.js`](core/tests/utils/motion/scroll-and-predict-npu-predict.test.md)             | Split from scroll-and-predict.test.js — covers the "npu-predict" describe.       |
+| [`scroll-and-predict-route-warmer.test.js`](core/tests/utils/motion/scroll-and-predict-route-warmer.test.md)           | Split from scroll-and-predict.test.js — covers the "route-warmer" describe.      |
+| [`scroll-and-predict-scroll-state.test.js`](core/tests/utils/motion/scroll-and-predict-scroll-state.test.md)           | Split from scroll-and-predict.test.js — covers the "scroll-state" describe.      |
 
 ## Core engine
 
@@ -1021,14 +1001,14 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                                                               | What it does                                                                    |
 | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [`wasm-performance.test.js`](core\tests\utils\wasm/wasm-performance.test.md)                                       | Covers the WASM/GPU compute path — responsive column and                        |
-| [`wasm-utils-gpu-accel.test.js`](core\tests\utils\wasm/wasm-utils-gpu-accel.test.md)                               | Split from wasm-utils.test.js — covers the "gpu-accel" describe.                |
-| [`wasm-utils-wasm-css.test.js`](core\tests\utils\wasm/wasm-utils-wasm-css.test.md)                                 | Split from wasm-utils.test.js — covers the "wasm-css" describe.                 |
-| [`wasm-utils-wasm-image-decoder.test.js`](core\tests\utils\wasm/wasm-utils-wasm-image-decoder.test.md)             | Split from wasm-utils.test.js — covers the "wasm-image-decoder" describe.       |
-| [`wasm-utils-wasm-layout-js-fallbacks.test.js`](core\tests\utils\wasm/wasm-utils-wasm-layout-js-fallbacks.test.md) | Split from wasm-utils.test.js — covers the "wasm-layout JS fallbacks" describe. |
-| [`wasm-utils-wasm-media-threads.test.js`](core\tests\utils\wasm/wasm-utils-wasm-media-threads.test.md)             | Split from wasm-utils.test.js — covers the "wasm-media-threads" describe.       |
-| [`wasm-utils-wasm-pool.test.js`](core\tests\utils\wasm/wasm-utils-wasm-pool.test.md)                               | Split from wasm-utils.test.js — covers the "wasm-pool" describe.                |
-| [`wasm-utils-wasm-scroll.test.js`](core\tests\utils\wasm/wasm-utils-wasm-scroll.test.md)                           | Split from wasm-utils.test.js — covers the "wasm-scroll" describe.              |
+| [`wasm-performance.test.js`](core/tests/utils/wasm/wasm-performance.test.md)                                       | Covers the WASM/GPU compute path — responsive column and                        |
+| [`wasm-utils-gpu-accel.test.js`](core/tests/utils/wasm/wasm-utils-gpu-accel.test.md)                               | Split from wasm-utils.test.js — covers the "gpu-accel" describe.                |
+| [`wasm-utils-wasm-css.test.js`](core/tests/utils/wasm/wasm-utils-wasm-css.test.md)                                 | Split from wasm-utils.test.js — covers the "wasm-css" describe.                 |
+| [`wasm-utils-wasm-image-decoder.test.js`](core/tests/utils/wasm/wasm-utils-wasm-image-decoder.test.md)             | Split from wasm-utils.test.js — covers the "wasm-image-decoder" describe.       |
+| [`wasm-utils-wasm-layout-js-fallbacks.test.js`](core/tests/utils/wasm/wasm-utils-wasm-layout-js-fallbacks.test.md) | Split from wasm-utils.test.js — covers the "wasm-layout JS fallbacks" describe. |
+| [`wasm-utils-wasm-media-threads.test.js`](core/tests/utils/wasm/wasm-utils-wasm-media-threads.test.md)             | Split from wasm-utils.test.js — covers the "wasm-media-threads" describe.       |
+| [`wasm-utils-wasm-pool.test.js`](core/tests/utils/wasm/wasm-utils-wasm-pool.test.md)                               | Split from wasm-utils.test.js — covers the "wasm-pool" describe.                |
+| [`wasm-utils-wasm-scroll.test.js`](core/tests/utils/wasm/wasm-utils-wasm-scroll.test.md)                           | Split from wasm-utils.test.js — covers the "wasm-scroll" describe.              |
 
 ## Core engine
 
@@ -1036,27 +1016,27 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                         | What it does                                                 |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| [`attrs.ts`](core\tokens/attrs.md)           | HTML attribute tokens — every `data-*` attribute, ARIA role, |
-| [`base.js`](core\tokens/base.md)             | Node-ESM resolution shim — `.ts` sources import `../base.js` |
-| [`base.ts`](core\tokens/base.md)             | Internal shared composites for the token modules — the       |
-| [`classes.ts`](core\tokens/classes.md)       | The centralized BEM class-name registry — every CSS class a  |
-| [`css.ts`](core\tokens/css.md)               | CSS custom-property names set or read from JS — keep the JS  |
-| [`data.ts`](core\tokens/data.md)             | Data-layer tokens — translation lookup paths (UI_KEYS,       |
-| [`elements.ts`](core\tokens/elements.md)     | DOM element tokens — custom-element tag names and native tag |
-| [`events.ts`](core\tokens/events.md)         | Event & state-mutation tokens — DOM event names, custom      |
-| [`ids.ts`](core\tokens/ids.md)               | Element id tokens — root mount points, dialog titles and the |
-| [`indexnow.ts`](core\tokens/indexnow.md)     | IndexNow protocol tokens — the Bing/IndexNow API key,        |
-| [`jsx.ts`](core\tokens/jsx.md)               | Centralized tokens and dictionaries for JSX compilation and  |
-| [`layout.ts`](core\tokens/layout.md)         | Spatial tokens — the Fibonacci spacing scale, responsive     |
-| [`locales.ts`](core\tokens/locales.md)       | Supported language locales for i18n routing and CMS data     |
-| [`media.ts`](core\tokens/media.md)           | Media pipeline tokens — asset filename suffixes, responsive  |
-| [`motion.ts`](core\tokens/motion.md)         | Animation & rendering tokens — easing curves, carousel       |
-| [`playground.ts`](core\tokens/playground.md) | Playground-scoped registries — Space/Earth Playground action |
-| [`primitives.ts`](core\tokens/primitives.md) | Primitive string tokens — typeof results, punctuation,       |
-| [`routes.ts`](core\tokens/routes.md)         | Routing tokens — URL path segments, route names, localized   |
-| [`selectors.ts`](core\tokens/selectors.md)   | Centralized DOM query selectors — every querySelector/       |
-| [`styles.ts`](core\tokens/styles.md)         | BASE_HOST_STYLES — a compiled-in stylesheet injected into    |
-| [`theme.ts`](core\tokens/theme.md)           | Theme & preference tokens — the dark/light/system registry,  |
+| [`attrs.ts`](core/tokens/attrs.md)           | HTML attribute tokens — every `data-*` attribute, ARIA role, |
+| [`base.js`](core/tokens/base.md)             | Node-ESM resolution shim — `.ts` sources import `../base.js` |
+| [`base.ts`](core/tokens/base.md)             | Internal shared composites for the token modules — the       |
+| [`classes.ts`](core/tokens/classes.md)       | The centralized BEM class-name registry — every CSS class a  |
+| [`css.ts`](core/tokens/css.md)               | CSS custom-property names set or read from JS — keep the JS  |
+| [`data.ts`](core/tokens/data.md)             | Data-layer tokens — translation lookup paths (UI_KEYS,       |
+| [`elements.ts`](core/tokens/elements.md)     | DOM element tokens — custom-element tag names and native tag |
+| [`events.ts`](core/tokens/events.md)         | Event & state-mutation tokens — DOM event names, custom      |
+| [`ids.ts`](core/tokens/ids.md)               | Element id tokens — root mount points, dialog titles and the |
+| [`indexnow.ts`](core/tokens/indexnow.md)     | IndexNow protocol tokens — the Bing/IndexNow API key,        |
+| [`jsx.ts`](core/tokens/jsx.md)               | Centralized tokens and dictionaries for JSX compilation and  |
+| [`layout.ts`](core/tokens/layout.md)         | Spatial tokens — the Fibonacci spacing scale, responsive     |
+| [`locales.ts`](core/tokens/locales.md)       | Supported language locales for i18n routing and CMS data     |
+| [`media.ts`](core/tokens/media.md)           | Media pipeline tokens — asset filename suffixes, responsive  |
+| [`motion.ts`](core/tokens/motion.md)         | Animation & rendering tokens — easing curves, carousel       |
+| [`playground.ts`](core/tokens/playground.md) | Playground-scoped registries — Space/Earth Playground action |
+| [`primitives.ts`](core/tokens/primitives.md) | Primitive string tokens — typeof results, punctuation,       |
+| [`routes.ts`](core/tokens/routes.md)         | Routing tokens — URL path segments, route names, localized   |
+| [`selectors.ts`](core/tokens/selectors.md)   | Centralized DOM query selectors — every querySelector/       |
+| [`styles.ts`](core/tokens/styles.md)         | BASE_HOST_STYLES — a compiled-in stylesheet injected into    |
+| [`theme.ts`](core/tokens/theme.md)           | Theme & preference tokens — the dark/light/system registry,  |
 
 ## Core engine
 
@@ -1064,15 +1044,15 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                             | What it does                                                |
 | ------------------------------------------------ | ----------------------------------------------------------- |
-| [`aria.ts`](core\tokens\attrs/aria.md)           | ARIA attribute + role-value tokens — token group.           |
-| [`common.ts`](core\tokens\attrs/common.md)       | Generic DOM attribute + attribute-value tokens — the        |
-| [`data.ts`](core\tokens\attrs/data.md)           | `data-*` attribute tokens — token group                     |
-| [`form.ts`](core\tokens\attrs/form.md)           | Form control attribute tokens — token group                 |
-| [`link.ts`](core\tokens\attrs/link.md)           | Anchor/link attribute tokens — token group                  |
-| [`media.ts`](core\tokens\attrs/media.md)         | Media element attribute + MIME-type tokens — grouped subset |
-| [`microdata.ts`](core\tokens\attrs/microdata.md) | HTML microdata attribute tokens (`itemscope`/`itemtype`/    |
-| [`svg.ts`](core\tokens\attrs/svg.md)             | SVG geometry attribute values — token group.                |
-| [`values.ts`](core\tokens\attrs/values.md)       | Generic attribute-value tokens — token group.               |
+| [`aria.ts`](core/tokens/attrs/aria.md)           | ARIA attribute + role-value tokens — token group.           |
+| [`common.ts`](core/tokens/attrs/common.md)       | Generic DOM attribute + attribute-value tokens — the        |
+| [`data.ts`](core/tokens/attrs/data.md)           | `data-*` attribute tokens — token group                     |
+| [`form.ts`](core/tokens/attrs/form.md)           | Form control attribute tokens — token group                 |
+| [`link.ts`](core/tokens/attrs/link.md)           | Anchor/link attribute tokens — token group                  |
+| [`media.ts`](core/tokens/attrs/media.md)         | Media element attribute + MIME-type tokens — grouped subset |
+| [`microdata.ts`](core/tokens/attrs/microdata.md) | HTML microdata attribute tokens (`itemscope`/`itemtype`/    |
+| [`svg.ts`](core/tokens/attrs/svg.md)             | SVG geometry attribute values — token group.                |
+| [`values.ts`](core/tokens/attrs/values.md)       | Generic attribute-value tokens — token group.               |
 
 ## Core engine
 
@@ -1080,7 +1060,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                      | What it does                                           |
 | ----------------------------------------- | ------------------------------------------------------ |
-| [`paint.ts`](core\tokens\canvas/paint.md) | Canvas/GLSL paint-color tokens — sole declaration site |
+| [`paint.ts`](core/tokens/canvas/paint.md) | Canvas/GLSL paint-color tokens — sole declaration site |
 
 ## Core engine
 
@@ -1088,49 +1068,49 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                           | What it does                                                      |
 | -------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`a11y.ts`](core\tokens\classes/a11y.md)                       | Accessibility-only class tokens — token group.                    |
-| [`about.ts`](core\tokens\classes/about.md)                     | About section class tokens — token group.                         |
-| [`admin.ts`](core\tokens\classes/admin.md)                     | Admin login view class tokens — token group.                      |
-| [`anim-demo.ts`](core\tokens\classes/anim-demo.md)             | Animations-demo stage class tokens — grouped subset of            |
-| [`animations.ts`](core\tokens\classes/animations.md)           | Animations-reference view class tokens — grouped subset of        |
-| [`app.ts`](core\tokens\classes/app.md)                         | App shell class tokens — progress bar + view outlet               |
-| [`awards-carousel.ts`](core\tokens\classes/awards-carousel.md) | Awards carousel (`aw-c-*` block) class tokens — grouped subset of |
-| [`awards.ts`](core\tokens\classes/awards.md)                   | Awards footer class tokens — token group.                         |
-| [`card-stack.ts`](core\tokens\classes/card-stack.md)           | Card-stack deck class tokens — token group.                       |
-| [`carousel.ts`](core\tokens\classes/carousel.md)               | Custom carousel class tokens (project/related carousels) —        |
-| [`cms.ts`](core\tokens\classes/cms.md)                         | CMS shell class tokens — token group.                             |
-| [`contact.ts`](core\tokens\classes/contact.md)                 | Contact section class tokens — token group.                       |
-| [`cookies.ts`](core\tokens\classes/cookies.md)                 | Cookie banner class tokens — token group.                         |
-| [`docs.ts`](core\tokens\classes/docs.md)                       | Docs-portal class tokens — BEM block `docs` + modifiers.          |
-| [`draw-text.ts`](core\tokens\classes/draw-text.md)             | DrawText word/char reveal class tokens — grouped subset of        |
-| [`effects.ts`](core\tokens\classes/effects.md)                 | Ambient effect canvas class tokens — fluid background,            |
-| [`flags.ts`](core\tokens\classes/flags.md)                     | Language flag class tokens — token group.                         |
-| [`footer.ts`](core\tokens\classes/footer.md)                   | Footer source-code row class tokens — grouped subset of           |
-| [`joust.ts`](core\tokens\classes/joust.md)                     | Joust class tokens — the shared click-to-reveal contract          |
-| [`lang.ts`](core\tokens\classes/lang.md)                       | Language dialog class tokens — token group.                       |
-| [`legal.ts`](core\tokens\classes/legal.md)                     | Legal pages + not-found view class tokens — grouped subset of     |
-| [`loader.ts`](core\tokens\classes/loader.md)                   | Intro loader class tokens — token group.                          |
-| [`media-mosaic.ts`](core\tokens\classes/media-mosaic.md)       | Internals media-mosaic wall class tokens — token group.           |
-| [`media.ts`](core\tokens\classes/media.md)                     | Media render/placeholder class tokens — grouped subset of         |
-| [`mentions-deck.ts`](core\tokens\classes/mentions-deck.md)     | Mentions-deck class tokens — token group.                         |
-| [`modal.ts`](core\tokens\classes/modal.md)                     | Generic modal + media expand-modal class tokens — grouped         |
-| [`mosaic.ts`](core\tokens\classes/mosaic.md)                   | Home mosaic grid class tokens — token group.                      |
-| [`nav.ts`](core\tokens\classes/nav.md)                         | Navigation class tokens — links, burger button and the            |
-| [`playground.ts`](core\tokens\classes/playground.md)           | Earth/Space playground class tokens (`sp-*` block) —              |
-| [`preferences.ts`](core\tokens\classes/preferences.md)         | Preferences modal class tokens — all composed from the `pref`     |
-| [`print.ts`](core\tokens\classes/print.md)                     | Print-mode class tokens — injected by core/utils/print/print.ts   |
-| [`project.ts`](core\tokens\classes/project.md)                 | Project/internal page class tokens (`internal-*` block) —         |
-| [`reader.ts`](core\tokens\classes/reader.md)                   | Reader-mode content class tokens — the prerendered article        |
-| [`related.ts`](core\tokens\classes/related.md)                 | Related-projects accordion-list class tokens — grouped            |
-| [`route-search.ts`](core\tokens\classes/route-search.md)       | Route-search (404 autocomplete) class tokens — grouped subset     |
-| [`router.ts`](core\tokens\classes/router.md)                   | Router active-link class tokens — token group.                    |
-| [`search-modal.ts`](core\tokens\classes/search-modal.md)       | BEM class tokens for &lt;search-modal&gt; — the nav search        |
-| [`sitemap.ts`](core\tokens\classes/sitemap.md)                 | Sitemap page class tokens — token group for the                   |
-| [`skeleton.ts`](core\tokens\classes/skeleton.md)               | Skeleton/shimmer placeholder class tokens — grouped subset of     |
-| [`starfield.ts`](core\tokens\classes/starfield.md)             | Star-field experiment class tokens (`sf-*` block) —               |
-| [`state.ts`](core\tokens\classes/state.md)                     | Global state modifier class tokens — grouped subset of            |
-| [`stats.ts`](core\tokens\classes/stats.md)                     | Stats HUD / autoplay toggle class tokens — grouped subset of      |
-| [`toast.ts`](core\tokens\classes/toast.md)                     | Site toast notification class tokens — grouped subset of          |
+| [`a11y.ts`](core/tokens/classes/a11y.md)                       | Accessibility-only class tokens — token group.                    |
+| [`about.ts`](core/tokens/classes/about.md)                     | About section class tokens — token group.                         |
+| [`admin.ts`](core/tokens/classes/admin.md)                     | Admin login view class tokens — token group.                      |
+| [`anim-demo.ts`](core/tokens/classes/anim-demo.md)             | Animations-demo stage class tokens — grouped subset of            |
+| [`animations.ts`](core/tokens/classes/animations.md)           | Animations-reference view class tokens — grouped subset of        |
+| [`app.ts`](core/tokens/classes/app.md)                         | App shell class tokens — progress bar + view outlet               |
+| [`awards-carousel.ts`](core/tokens/classes/awards-carousel.md) | Awards carousel (`aw-c-*` block) class tokens — grouped subset of |
+| [`awards.ts`](core/tokens/classes/awards.md)                   | Awards footer class tokens — token group.                         |
+| [`card-stack.ts`](core/tokens/classes/card-stack.md)           | Card-stack deck class tokens — token group.                       |
+| [`carousel.ts`](core/tokens/classes/carousel.md)               | Custom carousel class tokens (project/related carousels) —        |
+| [`cms.ts`](core/tokens/classes/cms.md)                         | CMS shell class tokens — token group.                             |
+| [`contact.ts`](core/tokens/classes/contact.md)                 | Contact section class tokens — token group.                       |
+| [`cookies.ts`](core/tokens/classes/cookies.md)                 | Cookie banner class tokens — token group.                         |
+| [`docs.ts`](core/tokens/classes/docs.md)                       | Docs-portal class tokens — BEM block `docs` + modifiers.          |
+| [`draw-text.ts`](core/tokens/classes/draw-text.md)             | DrawText word/char reveal class tokens — grouped subset of        |
+| [`effects.ts`](core/tokens/classes/effects.md)                 | Ambient effect canvas class tokens — fluid background,            |
+| [`flags.ts`](core/tokens/classes/flags.md)                     | Language flag class tokens — token group.                         |
+| [`footer.ts`](core/tokens/classes/footer.md)                   | Footer source-code row class tokens — grouped subset of           |
+| [`joust.ts`](core/tokens/classes/joust.md)                     | Joust class tokens — the shared click-to-reveal contract          |
+| [`lang.ts`](core/tokens/classes/lang.md)                       | Language dialog class tokens — token group.                       |
+| [`legal.ts`](core/tokens/classes/legal.md)                     | Legal pages + not-found view class tokens — grouped subset of     |
+| [`loader.ts`](core/tokens/classes/loader.md)                   | Intro loader class tokens — token group.                          |
+| [`media-mosaic.ts`](core/tokens/classes/media-mosaic.md)       | Internals media-mosaic wall class tokens — token group.           |
+| [`media.ts`](core/tokens/classes/media.md)                     | Media render/placeholder class tokens — grouped subset of         |
+| [`mentions-deck.ts`](core/tokens/classes/mentions-deck.md)     | Mentions-deck class tokens — token group.                         |
+| [`modal.ts`](core/tokens/classes/modal.md)                     | Generic modal + media expand-modal class tokens — grouped         |
+| [`mosaic.ts`](core/tokens/classes/mosaic.md)                   | Home mosaic grid class tokens — token group.                      |
+| [`nav.ts`](core/tokens/classes/nav.md)                         | Navigation class tokens — links, burger button and the            |
+| [`playground.ts`](core/tokens/classes/playground.md)           | Earth/Space playground class tokens (`sp-*` block) —              |
+| [`preferences.ts`](core/tokens/classes/preferences.md)         | Preferences modal class tokens — all composed from the `pref`     |
+| [`print.ts`](core/tokens/classes/print.md)                     | Print-mode class tokens — injected by core/utils/print/print.ts   |
+| [`project.ts`](core/tokens/classes/project.md)                 | Project/internal page class tokens (`internal-*` block) —         |
+| [`reader.ts`](core/tokens/classes/reader.md)                   | Reader-mode content class tokens — the prerendered article        |
+| [`related.ts`](core/tokens/classes/related.md)                 | Related-projects accordion-list class tokens — grouped            |
+| [`route-search.ts`](core/tokens/classes/route-search.md)       | Route-search (404 autocomplete) class tokens — grouped subset     |
+| [`router.ts`](core/tokens/classes/router.md)                   | Router active-link class tokens — token group.                    |
+| [`search-modal.ts`](core/tokens/classes/search-modal.md)       | BEM class tokens for &lt;search-modal&gt; — the nav search        |
+| [`sitemap.ts`](core/tokens/classes/sitemap.md)                 | Sitemap page class tokens — token group for the                   |
+| [`skeleton.ts`](core/tokens/classes/skeleton.md)               | Skeleton/shimmer placeholder class tokens — grouped subset of     |
+| [`starfield.ts`](core/tokens/classes/starfield.md)             | Star-field experiment class tokens (`sf-*` block) —               |
+| [`state.ts`](core/tokens/classes/state.md)                     | Global state modifier class tokens — grouped subset of            |
+| [`stats.ts`](core/tokens/classes/stats.md)                     | Stats HUD / autoplay toggle class tokens — grouped subset of      |
+| [`toast.ts`](core/tokens/classes/toast.md)                     | Site toast notification class tokens — grouped subset of          |
 
 ## Core engine
 
@@ -1138,19 +1118,19 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                 | What it does                                                |
 | ---------------------------------------------------- | ----------------------------------------------------------- |
-| [`about.ts`](core\tokens\css/about.md)               | About-section CSS custom-property names — grouped subset    |
-| [`card-stack.ts`](core\tokens\css/card-stack.md)     | Card-stack CSS custom-property names — grouped subset       |
-| [`carousel.ts`](core\tokens\css/carousel.md)         | Carousel-related CSS custom-property names — grouped subset |
-| [`cookies.ts`](core\tokens\css/cookies.md)           | Cookie-banner CSS custom-property names — grouped subset of |
-| [`field.ts`](core\tokens\css/field.md)               | Backdrop-field palette CSS custom-property names — the      |
-| [`genie.ts`](core\tokens\css/genie.md)               | Genie-transition origin CSS custom-property names — grouped |
-| [`menu.ts`](core\tokens\css/menu.md)                 | Menu ink CSS custom-property names — grouped subset of      |
-| [`mosaic.ts`](core\tokens\css/mosaic.md)             | Mosaic-related CSS custom-property names — grouped subset   |
-| [`nav.ts`](core\tokens\css/nav.md)                   | Nav strip glyph paint CSS custom-property names — the       |
-| [`route-search.ts`](core\tokens\css/route-search.md) | Route-search CSS custom-property names — the host-tunable   |
-| [`skeleton.ts`](core\tokens\css/skeleton.md)         | Skeleton-field palette CSS custom-property names — grouped  |
-| [`starfield.ts`](core\tokens\css/starfield.md)       | Star-field CSS custom-property names set from JS — grouped  |
-| [`theme.ts`](core\tokens\css/theme.md)               | Theme/ink CSS custom-property names — grouped subset of     |
+| [`about.ts`](core/tokens/css/about.md)               | About-section CSS custom-property names — grouped subset    |
+| [`card-stack.ts`](core/tokens/css/card-stack.md)     | Card-stack CSS custom-property names — grouped subset       |
+| [`carousel.ts`](core/tokens/css/carousel.md)         | Carousel-related CSS custom-property names — grouped subset |
+| [`cookies.ts`](core/tokens/css/cookies.md)           | Cookie-banner CSS custom-property names — grouped subset of |
+| [`field.ts`](core/tokens/css/field.md)               | Backdrop-field palette CSS custom-property names — the      |
+| [`genie.ts`](core/tokens/css/genie.md)               | Genie-transition origin CSS custom-property names — grouped |
+| [`menu.ts`](core/tokens/css/menu.md)                 | Menu ink CSS custom-property names — grouped subset of      |
+| [`mosaic.ts`](core/tokens/css/mosaic.md)             | Mosaic-related CSS custom-property names — grouped subset   |
+| [`nav.ts`](core/tokens/css/nav.md)                   | Nav strip glyph paint CSS custom-property names — the       |
+| [`route-search.ts`](core/tokens/css/route-search.md) | Route-search CSS custom-property names — the host-tunable   |
+| [`skeleton.ts`](core/tokens/css/skeleton.md)         | Skeleton-field palette CSS custom-property names — grouped  |
+| [`starfield.ts`](core/tokens/css/starfield.md)       | Star-field CSS custom-property names set from JS — grouped  |
+| [`theme.ts`](core/tokens/css/theme.md)               | Theme/ink CSS custom-property names — grouped subset of     |
 
 ## Core engine
 
@@ -1158,17 +1138,17 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                      | What it does                                                       |
 | --------------------------------------------------------- | ------------------------------------------------------------------ |
-| [`animation-ids.ts`](core\tokens\data/animation-ids.md)   | Animation registry — one stable id per distinct animated           |
-| [`cms-keys.ts`](core\tokens\data/cms-keys.md)             | CMS/Firebase node-key tokens — keys used to read the               |
-| [`component-keys.ts`](core\tokens\data/component-keys.md) | Dotted paths into translations/&lt;locale&gt;/components — grouped |
-| [`log.ts`](core\tokens\data/log.md)                       | Dev-log severity levels + the globalThis inspection key.           |
-| [`ml.ts`](core\tokens\data/ml.md)                         | ONNX Runtime Web / WebNN engine tokens — sole declaration          |
-| [`nav-glyph.ts`](core\tokens\data/nav-glyph.md)           | Nav glyph motion tokens — the wasm artifact URL, the emitter       |
-| [`notify.ts`](core\tokens\data/notify.md)                 | Toast severity levels — drives the `site-toast--&lt;type&gt;` BEM  |
-| [`search-themes.js`](core\tokens\data/search-themes.md)   | Shared CMS field key for localized search vocabulary.              |
-| [`storage.ts`](core\tokens\data/storage.md)               | localStorage/sessionStorage key tokens split by scope —            |
-| [`ui-keys.ts`](core\tokens\data/ui-keys.md)               | UI copy keys — dotted paths into translations/&lt;locale&gt;/APP,  |
-| [`wasm.ts`](core\tokens\data/wasm.md)                     | WASM worker action tokens — message `type` values understood       |
+| [`animation-ids.ts`](core/tokens/data/animation-ids.md)   | Animation registry — one stable id per distinct animated           |
+| [`cms-keys.ts`](core/tokens/data/cms-keys.md)             | CMS/Firebase node-key tokens — keys used to read the               |
+| [`component-keys.ts`](core/tokens/data/component-keys.md) | Dotted paths into translations/&lt;locale&gt;/components — grouped |
+| [`log.ts`](core/tokens/data/log.md)                       | Dev-log severity levels + the globalThis inspection key.           |
+| [`ml.ts`](core/tokens/data/ml.md)                         | ONNX Runtime Web / WebNN engine tokens — sole declaration          |
+| [`nav-glyph.ts`](core/tokens/data/nav-glyph.md)           | Nav glyph motion tokens — the wasm artifact URL, the emitter       |
+| [`notify.ts`](core/tokens/data/notify.md)                 | Toast severity levels — drives the `site-toast--&lt;type&gt;` BEM  |
+| [`search-themes.js`](core/tokens/data/search-themes.md)   | Shared CMS field key for localized search vocabulary.              |
+| [`storage.ts`](core/tokens/data/storage.md)               | localStorage/sessionStorage key tokens split by scope —            |
+| [`ui-keys.ts`](core/tokens/data/ui-keys.md)               | UI copy keys — dotted paths into translations/&lt;locale&gt;/APP,  |
+| [`wasm.ts`](core/tokens/data/wasm.md)                     | WASM worker action tokens — message `type` values understood       |
 
 ## Core engine
 
@@ -1176,10 +1156,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                  | What it does                                             |
 | ----------------------------------------------------- | -------------------------------------------------------- |
-| [`cms.ts`](core\tokens\elements/cms.md)               | CMS editor custom-element tag tokens — grouped subset of |
-| [`components.ts`](core\tokens\elements/components.md) | Component custom-element tag tokens — grouped subset of  |
-| [`html.ts`](core\tokens\elements/html.md)             | Native HTML tag-name tokens — token group.               |
-| [`views.ts`](core\tokens\elements/views.md)           | Route-view custom element tag tokens — grouped subset of |
+| [`cms.ts`](core/tokens/elements/cms.md)               | CMS editor custom-element tag tokens — grouped subset of |
+| [`components.ts`](core/tokens/elements/components.md) | Component custom-element tag tokens — grouped subset of  |
+| [`html.ts`](core/tokens/elements/html.md)             | Native HTML tag-name tokens — token group.               |
+| [`views.ts`](core/tokens/elements/views.md)           | Route-view custom element tag tokens — grouped subset of |
 
 ## Core engine
 
@@ -1187,9 +1167,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                              | What it does                                             |
 | ------------------------------------------------- | -------------------------------------------------------- |
-| [`app.ts`](core\tokens\events/app.md)             | Custom application event-name tokens — grouped subset of |
-| [`dom.ts`](core\tokens\events/dom.md)             | Native DOM event-name tokens split by input modality —   |
-| [`mutations.ts`](core\tokens\events/mutations.md) | Store mutation identifier tokens — grouped subsets of    |
+| [`app.ts`](core/tokens/events/app.md)             | Custom application event-name tokens — grouped subset of |
+| [`dom.ts`](core/tokens/events/dom.md)             | Native DOM event-name tokens split by input modality —   |
+| [`mutations.ts`](core/tokens/events/mutations.md) | Store mutation identifier tokens — grouped subsets of    |
 
 ## Core engine
 
@@ -1197,12 +1177,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                         | What it does                                               |
 | -------------------------------------------- | ---------------------------------------------------------- |
-| [`app.ts`](core\tokens\ids/app.md)           | App shell element id tokens — token group.                 |
-| [`assets.ts`](core\tokens\ids/assets.md)     | Dynamically-created element id tokens (critical CSS, WASM  |
-| [`cms.ts`](core\tokens\ids/cms.md)           | CMS root mount id token — token group.                     |
-| [`dialogs.ts`](core\tokens\ids/dialogs.md)   | Dialog title id tokens (aria-labelledby targets) — grouped |
-| [`docs.ts`](core\tokens\ids/docs.md)         | Docs-portal element id tokens — grouped subset of IDS.     |
-| [`sections.ts`](core\tokens\ids/sections.md) | Page-section anchor id tokens — token group.               |
+| [`app.ts`](core/tokens/ids/app.md)           | App shell element id tokens — token group.                 |
+| [`assets.ts`](core/tokens/ids/assets.md)     | Dynamically-created element id tokens (critical CSS, WASM  |
+| [`cms.ts`](core/tokens/ids/cms.md)           | CMS root mount id token — token group.                     |
+| [`dialogs.ts`](core/tokens/ids/dialogs.md)   | Dialog title id tokens (aria-labelledby targets) — grouped |
+| [`docs.ts`](core/tokens/ids/docs.md)         | Docs-portal element id tokens — grouped subset of IDS.     |
+| [`sections.ts`](core/tokens/ids/sections.md) | Page-section anchor id tokens — token group.               |
 
 ## Core engine
 
@@ -1210,8 +1190,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                   | What it does                                               |
 | -------------------------------------- | ---------------------------------------------------------- |
-| [`props.ts`](core\tokens\jsx/props.md) | JSX prop-application dictionaries — boolean-attribute set, |
-| [`svg.ts`](core\tokens\jsx/svg.md)     | SVG vocabulary tokens — the XML namespace plus the tag set |
+| [`props.ts`](core/tokens/jsx/props.md) | JSX prop-application dictionaries — boolean-attribute set, |
+| [`svg.ts`](core/tokens/jsx/svg.md)     | SVG vocabulary tokens — the XML namespace plus the tag set |
 
 ## Core engine
 
@@ -1219,11 +1199,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                  | What it does                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------- |
-| [`breakpoints.ts`](core\tokens\layout/breakpoints.md) | Responsive breakpoint registry (px).                          |
-| [`css-classes.ts`](core\tokens\layout/css-classes.md) | Width-class registry for breakpoint-scoped stylesheet         |
-| [`grid.ts`](core\tokens\layout/grid.md)               | Per-breakpoint grid padding (matches SASS $gap-* values) and  |
-| [`masonry.ts`](core\tokens\layout/masonry.md)         | Masonry layout constants                                      |
-| [`space.ts`](core\tokens\layout/space.md)             | Fibonacci spacing scale (unitless — use with to-rem() in SCSS |
+| [`breakpoints.ts`](core/tokens/layout/breakpoints.md) | Responsive breakpoint registry (px).                          |
+| [`css-classes.ts`](core/tokens/layout/css-classes.md) | Width-class registry for breakpoint-scoped stylesheet         |
+| [`grid.ts`](core/tokens/layout/grid.md)               | Per-breakpoint grid padding (matches SASS $gap-* values) and  |
+| [`masonry.ts`](core/tokens/layout/masonry.md)         | Masonry layout constants                                      |
+| [`space.ts`](core/tokens/layout/space.md)             | Fibonacci spacing scale (unitless — use with to-rem() in SCSS |
 
 ## Core engine
 
@@ -1231,14 +1211,14 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                   | What it does                                               |
 | ------------------------------------------------------ | ---------------------------------------------------------- |
-| [`budget.ts`](core\tokens\media/budget.md)             | Media spend-tier vocabulary — the values `mediaBudget()`   |
-| [`cache.ts`](core\tokens\media/cache.md)               | IndexedDB media disk-cache + network cache-mode tokens.    |
-| [`credits.ts`](core\tokens\media/credits.md)           | Explicit credit vocabulary for third-party dossier media   |
-| [`dimensions.ts`](core\tokens\media/dimensions.md)     | Canonical pixel dimensions + media timing tokens split per |
-| [`flag-texture.ts`](core\tokens\media/flag-texture.md) | Shared flag renderer texture-atlas size (power of two).    |
-| [`sizes.ts`](core\tokens\media/sizes.md)               | Responsive `sizes` attribute strings per media surface.    |
-| [`suffixes.ts`](core\tokens\media/suffixes.md)         | Media asset filename-suffix tokens                         |
-| [`urls.ts`](core\tokens\media/urls.md)                 | External base URLs split by function — grouped subsets of  |
+| [`budget.ts`](core/tokens/media/budget.md)             | Media spend-tier vocabulary — the values `mediaBudget()`   |
+| [`cache.ts`](core/tokens/media/cache.md)               | IndexedDB media disk-cache + network cache-mode tokens.    |
+| [`credits.ts`](core/tokens/media/credits.md)           | Explicit credit vocabulary for third-party dossier media   |
+| [`dimensions.ts`](core/tokens/media/dimensions.md)     | Canonical pixel dimensions + media timing tokens split per |
+| [`flag-texture.ts`](core/tokens/media/flag-texture.md) | Shared flag renderer texture-atlas size (power of two).    |
+| [`sizes.ts`](core/tokens/media/sizes.md)               | Responsive `sizes` attribute strings per media surface.    |
+| [`suffixes.ts`](core/tokens/media/suffixes.md)         | Media asset filename-suffix tokens                         |
+| [`urls.ts`](core/tokens/media/urls.md)                 | External base URLs split by function — grouped subsets of  |
 
 ## Core engine
 
@@ -1246,23 +1226,23 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                      | What it does                                                  |
 | --------------------------------------------------------- | ------------------------------------------------------------- |
-| [`animation.ts`](core\tokens\motion/animation.md)         | Easing curve + transition duration tokens — grouped subsets   |
-| [`card-stack.ts`](core\tokens\motion/card-stack.md)       | Card-stack coverflow geometry + timing tokens — grouped       |
-| [`carousel.ts`](core\tokens\motion/carousel.md)           | Carousel timing/geometry tokens — grouped subsets of          |
-| [`expand.ts`](core\tokens\motion/expand.md)               | Constants for the px-space expansion spring —                 |
-| [`frame-budget.ts`](core\tokens\motion/frame-budget.md)   | Animation frame-budget constants — the per-frame work         |
-| [`genie.ts`](core\tokens\motion/genie.md)                 | Expand-modal genie-warp tunables — the macOS-style liquid     |
-| [`gpu-widgets.ts`](core\tokens\motion/gpu-widgets.md)     | WebGPU widget discriminants + artifact registry — the         |
-| [`gpu.ts`](core\tokens\motion/gpu.md)                     | GPU detection & power-hint tokens — renderer-string           |
-| [`marquee.ts`](core\tokens\motion/marquee.md)             | Marquee motion tokens — the internals project-title ticker:   |
-| [`mentions-deck.ts`](core\tokens\motion/mentions-deck.md) | Mentions-deck strip geometry + timing tokens — grouped subset |
-| [`notify.ts`](core\tokens\motion/notify.md)               | Notification/toast runtime tuning tokens.                     |
-| [`page-backdrop.ts`](core\tokens\motion/page-backdrop.md) | Tuning tokens for the WebGL page backdrop — the grained       |
-| [`prefetch.ts`](core\tokens\motion/prefetch.md)           | Predictive-prefetch tuning tokens.                            |
-| [`print.ts`](core\tokens\motion/print.md)                 | Print-lifecycle timing tokens.                                |
-| [`related.ts`](core\tokens\motion/related.md)             | Related-projects accordion-list timing/geometry tokens —      |
-| [`skeleton.ts`](core\tokens\motion/skeleton.md)           | Skeleton-shimmer configuration tokens — grouped subsets       |
-| [`slider.ts`](core\tokens\motion/slider.md)               | —                                                             |
+| [`animation.ts`](core/tokens/motion/animation.md)         | Easing curve + transition duration tokens — grouped subsets   |
+| [`card-stack.ts`](core/tokens/motion/card-stack.md)       | Card-stack coverflow geometry + timing tokens — grouped       |
+| [`carousel.ts`](core/tokens/motion/carousel.md)           | Carousel timing/geometry tokens — grouped subsets of          |
+| [`expand.ts`](core/tokens/motion/expand.md)               | Constants for the px-space expansion spring —                 |
+| [`frame-budget.ts`](core/tokens/motion/frame-budget.md)   | Animation frame-budget constants — the per-frame work         |
+| [`genie.ts`](core/tokens/motion/genie.md)                 | Expand-modal genie-warp tunables — the macOS-style liquid     |
+| [`gpu-widgets.ts`](core/tokens/motion/gpu-widgets.md)     | WebGPU widget discriminants + artifact registry — the         |
+| [`gpu.ts`](core/tokens/motion/gpu.md)                     | GPU detection & power-hint tokens — renderer-string           |
+| [`marquee.ts`](core/tokens/motion/marquee.md)             | Marquee motion tokens — the internals project-title ticker:   |
+| [`mentions-deck.ts`](core/tokens/motion/mentions-deck.md) | Mentions-deck strip geometry + timing tokens — grouped subset |
+| [`notify.ts`](core/tokens/motion/notify.md)               | Notification/toast runtime tuning tokens.                     |
+| [`page-backdrop.ts`](core/tokens/motion/page-backdrop.md) | Tuning tokens for the WebGL page backdrop — the grained       |
+| [`prefetch.ts`](core/tokens/motion/prefetch.md)           | Predictive-prefetch tuning tokens.                            |
+| [`print.ts`](core/tokens/motion/print.md)                 | Print-lifecycle timing tokens.                                |
+| [`related.ts`](core/tokens/motion/related.md)             | Related-projects accordion-list timing/geometry tokens —      |
+| [`skeleton.ts`](core/tokens/motion/skeleton.md)           | Skeleton-shimmer configuration tokens — grouped subsets       |
+| [`slider.ts`](core/tokens/motion/slider.md)               | —                                                             |
 
 ## Core engine
 
@@ -1270,15 +1250,15 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                            | What it does                                                  |
 | --------------------------------------------------------------- | ------------------------------------------------------------- |
-| [`about.ts`](core\tokens\playground/about.md)                   | JSON-LD `about` anchors for the experiment pages — the        |
-| [`actions.ts`](core\tokens\playground/actions.md)               | Toolbar/panel action names dispatched by the playground UI.   |
-| [`control-groups.ts`](core\tokens\playground/control-groups.md) | Declarative control-panel schema for the Earth Playground —   |
-| [`gui-post.ts`](core\tokens\playground/gui-post.md)             | Post-processing start values for the Earth Playground —       |
-| [`gui-scene.ts`](core\tokens\playground/gui-scene.md)           | Scene-subsystem start values for the Earth Playground —       |
-| [`music.ts`](core\tokens\playground/music.md)                   | Ambient soundtrack for the Earth Playground — OGG first       |
-| [`params.ts`](core\tokens\playground/params.md)                 | `data-param` values on playground sliders/checkboxes split by |
-| [`share.ts`](core\tokens\playground/share.md)                   | Playground share-capture contract — the bucket key            |
-| [`textures.ts`](core\tokens\playground/textures.md)             | CDN URLs for the Earth Playground texture set — every map     |
+| [`about.ts`](core/tokens/playground/about.md)                   | JSON-LD `about` anchors for the experiment pages — the        |
+| [`actions.ts`](core/tokens/playground/actions.md)               | Toolbar/panel action names dispatched by the playground UI.   |
+| [`control-groups.ts`](core/tokens/playground/control-groups.md) | Declarative control-panel schema for the Earth Playground —   |
+| [`gui-post.ts`](core/tokens/playground/gui-post.md)             | Post-processing start values for the Earth Playground —       |
+| [`gui-scene.ts`](core/tokens/playground/gui-scene.md)           | Scene-subsystem start values for the Earth Playground —       |
+| [`music.ts`](core/tokens/playground/music.md)                   | Ambient soundtrack for the Earth Playground — OGG first       |
+| [`params.ts`](core/tokens/playground/params.md)                 | `data-param` values on playground sliders/checkboxes split by |
+| [`share.ts`](core/tokens/playground/share.md)                   | Playground share-capture contract — the bucket key            |
+| [`textures.ts`](core/tokens/playground/textures.md)             | CDN URLs for the Earth Playground texture set — every map     |
 
 ## Core engine
 
@@ -1286,11 +1266,11 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                            | What it does                                                  |
 | --------------------------------------------------------------- | ------------------------------------------------------------- |
-| [`aliases.ts`](core\tokens\routes/aliases.md)                   | Legacy project slug aliases — maps old URL slugs to canonical |
-| [`names.ts`](core\tokens\routes/names.md)                       | Route name + localized title-prefix tokens.                   |
-| [`paths.ts`](core\tokens\routes/paths.md)                       | Path tokens split by function — public URL routes, Firebase   |
-| [`search.ts`](core\tokens\routes/search.md)                     | Route-search vocabulary — the entry-kind discriminants the    |
-| [`translation-keys.ts`](core\tokens\routes/translation-keys.md) | Route meta translation keys — values used in                  |
+| [`aliases.ts`](core/tokens/routes/aliases.md)                   | Legacy project slug aliases — maps old URL slugs to canonical |
+| [`names.ts`](core/tokens/routes/names.md)                       | Route name + localized title-prefix tokens.                   |
+| [`paths.ts`](core/tokens/routes/paths.md)                       | Path tokens split by function — public URL routes, Firebase   |
+| [`search.ts`](core/tokens/routes/search.md)                     | Route-search vocabulary — the entry-kind discriminants the    |
+| [`translation-keys.ts`](core/tokens/routes/translation-keys.md) | Route meta translation keys — values used in                  |
 
 ## Core engine
 
@@ -1298,17 +1278,17 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                         | What it does                                             |
 | ------------------------------------------------------------ | -------------------------------------------------------- |
-| [`card-stack.ts`](core\tokens\selectors/card-stack.md)       | Card-stack deck selector tokens — token group.           |
-| [`carousel.ts`](core\tokens\selectors/carousel.md)           | Custom carousel selector tokens — grouped subset of      |
-| [`common.ts`](core\tokens\selectors/common.md)               | Generic/shared selector tokens — grouped subset of       |
-| [`cookies.ts`](core\tokens\selectors/cookies.md)             | Cookie banner selector tokens — token group.             |
-| [`docs.ts`](core\tokens\selectors/docs.md)                   | Docs-portal query-selector tokens — grouped subset of    |
-| [`draw-text.ts`](core\tokens\selectors/draw-text.md)         | DrawText selector tokens — token group.                  |
-| [`loader.ts`](core\tokens\selectors/loader.md)               | Intro loader selector tokens — grouped subset of         |
-| [`mentions-deck.ts`](core\tokens\selectors/mentions-deck.md) | Mentions-deck selector tokens — token group.             |
-| [`mosaic.ts`](core\tokens\selectors/mosaic.md)               | Home mosaic selector tokens — token group.               |
-| [`nav.ts`](core\tokens\selectors/nav.md)                     | Navigation selector tokens — token group.                |
-| [`skeleton.ts`](core\tokens\selectors/skeleton.md)           | Skeleton placeholder selector tokens — grouped subset of |
+| [`card-stack.ts`](core/tokens/selectors/card-stack.md)       | Card-stack deck selector tokens — token group.           |
+| [`carousel.ts`](core/tokens/selectors/carousel.md)           | Custom carousel selector tokens — grouped subset of      |
+| [`common.ts`](core/tokens/selectors/common.md)               | Generic/shared selector tokens — grouped subset of       |
+| [`cookies.ts`](core/tokens/selectors/cookies.md)             | Cookie banner selector tokens — token group.             |
+| [`docs.ts`](core/tokens/selectors/docs.md)                   | Docs-portal query-selector tokens — grouped subset of    |
+| [`draw-text.ts`](core/tokens/selectors/draw-text.md)         | DrawText selector tokens — token group.                  |
+| [`loader.ts`](core/tokens/selectors/loader.md)               | Intro loader selector tokens — grouped subset of         |
+| [`mentions-deck.ts`](core/tokens/selectors/mentions-deck.md) | Mentions-deck selector tokens — token group.             |
+| [`mosaic.ts`](core/tokens/selectors/mosaic.md)               | Home mosaic selector tokens — token group.               |
+| [`nav.ts`](core/tokens/selectors/nav.md)                     | Navigation selector tokens — token group.                |
+| [`skeleton.ts`](core/tokens/selectors/skeleton.md)           | Skeleton placeholder selector tokens — grouped subset of |
 
 ## Core engine
 
@@ -1316,12 +1296,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                               | What it does                                               |
 | -------------------------------------------------- | ---------------------------------------------------------- |
-| [`badge.ts`](core\tokens\starfield/badge.md)       | "Featured on Three.js Resources" showcase-badge tokens —   |
-| [`kinds.ts`](core\tokens\starfield/kinds.md)       | Star-field taxonomy + action tokens: the region groups the |
-| [`music.ts`](core\tokens\starfield/music.md)       | Ambient playlist for the Star Field experiment — the MP3   |
-| [`params.ts`](core\tokens\starfield/params.md)     | —                                                          |
-| [`registry.ts`](core\tokens\starfield/registry.md) | Deep-catalog registry vocabulary — the shard-directory     |
-| [`textures.ts`](core\tokens\starfield/textures.md) | CDN URLs for the Star Field experiment texture set —       |
+| [`badge.ts`](core/tokens/starfield/badge.md)       | "Featured on Three.js Resources" showcase-badge tokens —   |
+| [`kinds.ts`](core/tokens/starfield/kinds.md)       | Star-field taxonomy + action tokens: the region groups the |
+| [`music.ts`](core/tokens/starfield/music.md)       | Ambient playlist for the Star Field experiment — the MP3   |
+| [`params.ts`](core/tokens/starfield/params.md)     | —                                                          |
+| [`registry.ts`](core/tokens/starfield/registry.md) | Deep-catalog registry vocabulary — the shard-directory     |
+| [`textures.ts`](core/tokens/starfield/textures.md) | CDN URLs for the Star Field experiment texture set —       |
 
 ## Core engine
 
@@ -1329,15 +1309,15 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                    | What it does                                              |
 | ------------------------------------------------------- | --------------------------------------------------------- |
-| [`bodies.ts`](core\tokens\starfield\params/bodies.md)   | Per-body feature tuning — the Sgr A* black-hole composite |
-| [`camera.ts`](core\tokens\starfield\params/camera.md)   | Camera-rig and navigation parameters — field of view,     |
-| [`catalog.ts`](core\tokens\starfield\params/catalog.md) | Catalog-facing parameters — well-known body ids and the   |
-| [`post.ts`](core\tokens\starfield\params/post.md)       | Post-processing chain tuning for the star-field engine —  |
-| [`scale.ts`](core\tokens\starfield\params/scale.md)     | Astronomical-scale and hierarchy-structure parameters —   |
-| [`scene.ts`](core\tokens\starfield\params/scene.md)     | Scene-shell and fallback parameters — the skybox radius,  |
-| [`spiral.ts`](core\tokens\starfield\params/spiral.md)   | Procedural spiral-galaxy point-cloud parameters — the     |
-| [`weather.ts`](core\tokens\starfield\params/weather.md) | Living-planet parameters — the procedural weather field   |
-| [`worker.ts`](core\tokens\starfield\params/worker.md)   | Worker-dispatch and deep-field layer parameters — the     |
+| [`bodies.ts`](core/tokens/starfield/params/bodies.md)   | Per-body feature tuning — the Sgr A* black-hole composite |
+| [`camera.ts`](core/tokens/starfield/params/camera.md)   | Camera-rig and navigation parameters — field of view,     |
+| [`catalog.ts`](core/tokens/starfield/params/catalog.md) | Catalog-facing parameters — well-known body ids and the   |
+| [`post.ts`](core/tokens/starfield/params/post.md)       | Post-processing chain tuning for the star-field engine —  |
+| [`scale.ts`](core/tokens/starfield/params/scale.md)     | Astronomical-scale and hierarchy-structure parameters —   |
+| [`scene.ts`](core/tokens/starfield/params/scene.md)     | Scene-shell and fallback parameters — the skybox radius,  |
+| [`spiral.ts`](core/tokens/starfield/params/spiral.md)   | Procedural spiral-galaxy point-cloud parameters — the     |
+| [`weather.ts`](core/tokens/starfield/params/weather.md) | Living-planet parameters — the procedural weather field   |
+| [`worker.ts`](core/tokens/starfield/params/worker.md)   | Worker-dispatch and deep-field layer parameters — the     |
 
 ## Core engine
 
@@ -1345,27 +1325,27 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                           | What it does                                                  |
 | ---------------------------------------------- | ------------------------------------------------------------- |
-| [`auth.ts`](core\tokens\strings/auth.md)       | Firebase Auth error-code string tokens — token group.         |
-| [`canvas.ts`](core\tokens\strings/canvas.md)   | Canvas 2D composite-mode and channel-mask string tokens —     |
-| [`chars.ts`](core\tokens\strings/chars.md)     | Punctuation, unit and single-character string tokens —        |
-| [`css.ts`](core\tokens\strings/css.md)         | CSS-token string tokens (var() references, tokenizer kinds) — |
-| [`debug.ts`](core\tokens\strings/debug.md)     | URL `debug` parameter vocabulary                              |
-| [`docs.ts`](core\tokens\strings/docs.md)       | Docs-portal string tokens — English-only UI literals, the     |
-| [`dom.ts`](core\tokens\strings/dom.md)         | DOM property/markup string tokens — grouped subset of         |
-| [`input.ts`](core\tokens\strings/input.md)     | Input-modality string tokens (pointer types, touch event      |
-| [`langs.ts`](core\tokens\strings/langs.md)     | Locale code string tokens — token group.                      |
-| [`net.ts`](core\tokens\strings/net.md)         | Network/URL string tokens — token group.                      |
-| [`queries.ts`](core\tokens\strings/queries.md) | Selector/media-query/rootMargin string tokens — grouped       |
-| [`reader.ts`](core\tokens\strings/reader.md)   | Reader-mode content string tokens — the accessible label      |
-| [`routes.ts`](core\tokens\strings/routes.md)   | Route/CMS name string tokens — token group.                   |
-| [`schema.ts`](core\tokens\strings/schema.md)   | Schema.org / SEO JSON-LD string tokens — grouped subset of    |
-| [`state.ts`](core\tokens\strings/state.md)     | State/display value string tokens — grouped subset of         |
-| [`svg.ts`](core\tokens\strings/svg.md)         | SVG namespace/data-URI string tokens — grouped subset of      |
-| [`text.ts`](core\tokens\strings/text.md)       | Non-localized UI text tokens (units, dev-facing labels) —     |
-| [`types.ts`](core\tokens\strings/types.md)     | `typeof` result string tokens — token group.                  |
-| [`vendor.ts`](core\tokens\strings/vendor.md)   | Vendor fingerprint + platform string tokens — grouped subset  |
-| [`wasm.ts`](core\tokens\strings/wasm.md)       | WASM worker vocab string tokens — token group.                |
-| [`webgl.ts`](core\tokens\strings/webgl.md)     | WebGL context/extension/power-preference string tokens —      |
+| [`auth.ts`](core/tokens/strings/auth.md)       | Firebase Auth error-code string tokens — token group.         |
+| [`canvas.ts`](core/tokens/strings/canvas.md)   | Canvas 2D composite-mode and channel-mask string tokens —     |
+| [`chars.ts`](core/tokens/strings/chars.md)     | Punctuation, unit and single-character string tokens —        |
+| [`css.ts`](core/tokens/strings/css.md)         | CSS-token string tokens (var() references, tokenizer kinds) — |
+| [`debug.ts`](core/tokens/strings/debug.md)     | URL `debug` parameter vocabulary                              |
+| [`docs.ts`](core/tokens/strings/docs.md)       | Docs-portal string tokens — English-only UI literals, the     |
+| [`dom.ts`](core/tokens/strings/dom.md)         | DOM property/markup string tokens — grouped subset of         |
+| [`input.ts`](core/tokens/strings/input.md)     | Input-modality string tokens (pointer types, touch event      |
+| [`langs.ts`](core/tokens/strings/langs.md)     | Locale code string tokens — token group.                      |
+| [`net.ts`](core/tokens/strings/net.md)         | Network/URL string tokens — token group.                      |
+| [`queries.ts`](core/tokens/strings/queries.md) | Selector/media-query/rootMargin string tokens — grouped       |
+| [`reader.ts`](core/tokens/strings/reader.md)   | Reader-mode content string tokens — the accessible label      |
+| [`routes.ts`](core/tokens/strings/routes.md)   | Route/CMS name string tokens — token group.                   |
+| [`schema.ts`](core/tokens/strings/schema.md)   | Schema.org / SEO JSON-LD string tokens — grouped subset of    |
+| [`state.ts`](core/tokens/strings/state.md)     | State/display value string tokens — grouped subset of         |
+| [`svg.ts`](core/tokens/strings/svg.md)         | SVG namespace/data-URI string tokens — grouped subset of      |
+| [`text.ts`](core/tokens/strings/text.md)       | Non-localized UI text tokens (units, dev-facing labels) —     |
+| [`types.ts`](core/tokens/strings/types.md)     | `typeof` result string tokens — token group.                  |
+| [`vendor.ts`](core/tokens/strings/vendor.md)   | Vendor fingerprint + platform string tokens — grouped subset  |
+| [`wasm.ts`](core/tokens/strings/wasm.md)       | WASM worker vocab string tokens — token group.                |
+| [`webgl.ts`](core/tokens/strings/webgl.md)     | WebGL context/extension/power-preference string tokens —      |
 
 ## Core engine
 
@@ -1373,9 +1353,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                           | What it does                                                |
 | ---------------------------------------------- | ----------------------------------------------------------- |
-| [`arrows.ts`](core\tokens\theme/arrows.md)     | Carousel arrow button directions — shared by CustomCarousel |
-| [`switches.ts`](core\tokens\theme/switches.md) | Switch slider context types — `data-switch` values          |
-| [`theme.ts`](core\tokens\theme/theme.md)       | Theme value tokens — dark/light/system registry.            |
+| [`arrows.ts`](core/tokens/theme/arrows.md)     | Carousel arrow button directions — shared by CustomCarousel |
+| [`switches.ts`](core/tokens/theme/switches.md) | Switch slider context types — `data-switch` values          |
+| [`theme.ts`](core/tokens/theme/theme.md)       | Theme value tokens — dark/light/system registry.            |
 
 ## Core engine
 
@@ -1383,7 +1363,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                     | What it does                                         |
 | -------------------------------------------------------- | ---------------------------------------------------- |
-| [`animation-desc.ts`](core\utils\a11y/animation-desc.md) | Animated-element descriptions — places each animated |
+| [`animation-desc.ts`](core/utils/a11y/animation-desc.md) | Animated-element descriptions — places each animated |
 
 ## Core engine
 
@@ -1391,16 +1371,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                | What it does                                                |
 | --------------------------------------------------- | ----------------------------------------------------------- |
-| [`aspect.ts`](core\utils/aspect.md)                 | Aspect-ratio math shared by media layout code — keeps boxes |
-| [`dom.ts`](core\utils/dom.md)                       | Shadow-piercing DOM queries + the SVG placeholder helper.   |
-| [`index.ts`](core\utils/index.md)                   | Barrel export — one import surface for the shared core      |
-| [`media.ts`](core\utils/media.md)                   | Media-URL builders — the single place where CDN filename    |
-| [`notify.ts`](core\utils/notify.md)                 | User-facing notification service                            |
-| [`responsive-css.ts`](core\utils/responsive-css.md) | Runtime half of the breakpoint stylesheet split (?tiers).   |
-| [`schema.ts`](core\utils/schema.md)                 | JSON-LD structured-data builders (Schema.org entities for   |
-| [`service-worker.ts`](core\utils/service-worker.md) | —                                                           |
-| [`share-gallery.ts`](core\utils/share-gallery.md)   | Runtime playground share-capture rotation                   |
-| [`string.ts`](core\utils/string.md)                 | Small pure string transforms — HTML stripping for           |
+| [`aspect.ts`](core/utils/aspect.md)                 | Aspect-ratio math shared by media layout code — keeps boxes |
+| [`dom.ts`](core/utils/dom.md)                       | Shadow-piercing DOM queries + the SVG placeholder helper.   |
+| [`index.ts`](core/utils/index.md)                   | Barrel export — one import surface for the shared core      |
+| [`media.ts`](core/utils/media.md)                   | Media-URL builders — the single place where CDN filename    |
+| [`notify.ts`](core/utils/notify.md)                 | User-facing notification service                            |
+| [`responsive-css.ts`](core/utils/responsive-css.md) | Runtime half of the breakpoint stylesheet split (?tiers).   |
+| [`schema.ts`](core/utils/schema.md)                 | JSON-LD structured-data builders (Schema.org entities for   |
+| [`service-worker.ts`](core/utils/service-worker.md) | —                                                           |
+| [`share-gallery.ts`](core/utils/share-gallery.md)   | Runtime playground share-capture rotation                   |
+| [`string.ts`](core/utils/string.md)                 | Small pure string transforms — HTML stripping for           |
 
 ## Core engine
 
@@ -1408,16 +1388,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                           | What it does |
 | ---------------------------------------------- | ------------ |
-| [`burn.ts`](core\utils\burn/burn.md)           | —            |
-| [`front.ts`](core\utils\burn/front.md)         | —            |
-| [`loop.ts`](core\utils\burn/loop.md)           | —            |
-| [`mount.ts`](core\utils\burn/mount.md)         | —            |
-| [`paper-fx.ts`](core\utils\burn/paper-fx.md)   | —            |
-| [`paper.ts`](core\utils\burn/paper.md)         | —            |
-| [`particles.ts`](core\utils\burn/particles.md) | —            |
-| [`tuning.ts`](core\utils\burn/tuning.md)       | —            |
-| [`types.ts`](core\utils\burn/types.md)         | —            |
-| [`wasm.ts`](core\utils\burn/wasm.md)           | —            |
+| [`burn.ts`](core/utils/burn/burn.md)           | —            |
+| [`front.ts`](core/utils/burn/front.md)         | —            |
+| [`loop.ts`](core/utils/burn/loop.md)           | —            |
+| [`mount.ts`](core/utils/burn/mount.md)         | —            |
+| [`paper-fx.ts`](core/utils/burn/paper-fx.md)   | —            |
+| [`paper.ts`](core/utils/burn/paper.md)         | —            |
+| [`particles.ts`](core/utils/burn/particles.md) | —            |
+| [`tuning.ts`](core/utils/burn/tuning.md)       | —            |
+| [`types.ts`](core/utils/burn/types.md)         | —            |
+| [`wasm.ts`](core/utils/burn/wasm.md)           | —            |
 
 ## Core engine
 
@@ -1425,13 +1405,13 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                   | What it does                                                 |
 | ------------------------------------------------------ | ------------------------------------------------------------ |
-| [`css-color.ts`](core\utils\canvas/css-color.md)       | Shared CSS-color parser for the canvas widgets — converts    |
-| [`dom-font.ts`](core\utils\canvas/dom-font.md)         | DOM-faithful canvas font helpers shared by every effect that |
-| [`gl-lifecycle.ts`](core\utils\canvas/gl-lifecycle.md) | Shared context-loss + release plumbing for the quad-based    |
-| [`gl-program.ts`](core\utils\canvas/gl-program.md)     | Shared WebGL boilerplate for the canvas widgets — every      |
-| [`glsl.ts`](core\utils\canvas/glsl.md)                 | Shared GLSL chunk library for the canvas widget/loader       |
-| [`webgl-mode.ts`](core\utils\canvas/webgl-mode.md)     | Single choke point for WebGL availability                    |
-| [`webgl-pool.ts`](core\utils\canvas/webgl-pool.md)     | Lifecycle pool for the shared WebGL contexts: registers      |
+| [`css-color.ts`](core/utils/canvas/css-color.md)       | Shared CSS-color parser for the canvas widgets — converts    |
+| [`dom-font.ts`](core/utils/canvas/dom-font.md)         | DOM-faithful canvas font helpers shared by every effect that |
+| [`gl-lifecycle.ts`](core/utils/canvas/gl-lifecycle.md) | Shared context-loss + release plumbing for the quad-based    |
+| [`gl-program.ts`](core/utils/canvas/gl-program.md)     | Shared WebGL boilerplate for the canvas widgets — every      |
+| [`glsl.ts`](core/utils/canvas/glsl.md)                 | Shared GLSL chunk library for the canvas widget/loader       |
+| [`webgl-mode.ts`](core/utils/canvas/webgl-mode.md)     | Single choke point for WebGL availability                    |
+| [`webgl-pool.ts`](core/utils/canvas/webgl-pool.md)     | Lifecycle pool for the shared WebGL contexts: registers      |
 
 ## Core engine
 
@@ -1439,9 +1419,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                             | What it does                                                |
 | -------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`intro-loader.ts`](core\utils\canvas\loaders/intro-loader.md)                   | Boot loader overlay — same visual language as the           |
-| [`menu-background-webgl.ts`](core\utils\canvas\loaders/menu-background-webgl.md) | Fullscreen WebGL background for the nav menu overlay: an    |
-| [`page-backdrop-webgl.ts`](core\utils\canvas\loaders/page-backdrop-webgl.md)     | Fullscreen WebGL lobe-field backdrop behind every route — a |
+| [`intro-loader.ts`](core/utils/canvas/loaders/intro-loader.md)                   | Boot loader overlay — same visual language as the           |
+| [`menu-background-webgl.ts`](core/utils/canvas/loaders/menu-background-webgl.md) | Fullscreen WebGL background for the nav menu overlay: an    |
+| [`page-backdrop-webgl.ts`](core/utils/canvas/loaders/page-backdrop-webgl.md)     | Fullscreen WebGL lobe-field backdrop behind every route — a |
 
 ## Core engine
 
@@ -1449,10 +1429,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                 | What it does                                         |
 | -------------------------------------------------------------------- | ---------------------------------------------------- |
-| [`init.ts`](core\utils\canvas\loaders\menu-background/init.md)       | —                                                    |
-| [`loop.ts`](core\utils\canvas\loaders\menu-background/loop.md)       | —                                                    |
-| [`shaders.ts`](core\utils\canvas\loaders\menu-background/shaders.md) | GLSL sources for MenuBackgroundWebGL, extracted from |
-| [`theme.ts`](core\utils\canvas\loaders\menu-background/theme.md)     | —                                                    |
+| [`init.ts`](core/utils/canvas/loaders/menu-background/init.md)       | —                                                    |
+| [`loop.ts`](core/utils/canvas/loaders/menu-background/loop.md)       | —                                                    |
+| [`shaders.ts`](core/utils/canvas/loaders/menu-background/shaders.md) | GLSL sources for MenuBackgroundWebGL, extracted from |
+| [`theme.ts`](core/utils/canvas/loaders/menu-background/theme.md)     | —                                                    |
 
 ## Core engine
 
@@ -1460,10 +1440,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                               | What it does                                          |
 | ------------------------------------------------------------------ | ----------------------------------------------------- |
-| [`init.ts`](core\utils\canvas\loaders\page-backdrop/init.md)       | —                                                     |
-| [`loop.ts`](core\utils\canvas\loaders\page-backdrop/loop.md)       | —                                                     |
-| [`shaders.ts`](core\utils\canvas\loaders\page-backdrop/shaders.md) | GLSL sources for PageBackdropWebGL — the grained lobe |
-| [`theme.ts`](core\utils\canvas\loaders\page-backdrop/theme.md)     | —                                                     |
+| [`init.ts`](core/utils/canvas/loaders/page-backdrop/init.md)       | —                                                     |
+| [`loop.ts`](core/utils/canvas/loaders/page-backdrop/loop.md)       | —                                                     |
+| [`shaders.ts`](core/utils/canvas/loaders/page-backdrop/shaders.md) | GLSL sources for PageBackdropWebGL — the grained lobe |
+| [`theme.ts`](core/utils/canvas/loaders/page-backdrop/theme.md)     | —                                                     |
 
 ## Core engine
 
@@ -1471,12 +1451,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                         | What it does                                                |
 | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`burger-button-webgl.ts`](core\utils\canvas\widgets/burger-button-webgl.md) | WebGL menu icon for the nav burger button: four rounded     |
-| [`carousel-controls.ts`](core\utils\canvas\widgets/carousel-controls.md)     | WebGL control button for the awards carousel: a circular    |
-| [`close-button.ts`](core\utils\canvas\widgets/close-button.md)               | WebGL animated circular close (X) button used by the expand |
-| [`flag-webgl.ts`](core\utils\canvas\widgets/flag-webgl.md)                   | WebGL flag renderer for the language dialog: draws each     |
-| [`switch-slider.ts`](core\utils\canvas\widgets/switch-slider.md)             | WebGL toggle switch for preferences/stats contexts: a pill  |
-| [`theme-slider.ts`](core\utils\canvas\widgets/theme-slider.md)               | WebGL three-position theme slider (light / system / dark)   |
+| [`burger-button-webgl.ts`](core/utils/canvas/widgets/burger-button-webgl.md) | WebGL menu icon for the nav burger button: four rounded     |
+| [`carousel-controls.ts`](core/utils/canvas/widgets/carousel-controls.md)     | WebGL control button for the awards carousel: a circular    |
+| [`close-button.ts`](core/utils/canvas/widgets/close-button.md)               | WebGL animated circular close (X) button used by the expand |
+| [`flag-webgl.ts`](core/utils/canvas/widgets/flag-webgl.md)                   | WebGL flag renderer for the language dialog: draws each     |
+| [`switch-slider.ts`](core/utils/canvas/widgets/switch-slider.md)             | WebGL toggle switch for preferences/stats contexts: a pill  |
+| [`theme-slider.ts`](core/utils/canvas/widgets/theme-slider.md)               | WebGL three-position theme slider (light / system / dark)   |
 
 ## Core engine
 
@@ -1484,7 +1464,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                               | What it does                                       |
 | ------------------------------------------------------------------ | -------------------------------------------------- |
-| [`shaders.ts`](core\utils\canvas\widgets\burger-button/shaders.md) | GLSL sources for BurgerButtonWebGL, extracted from |
+| [`shaders.ts`](core/utils/canvas/widgets/burger-button/shaders.md) | GLSL sources for BurgerButtonWebGL, extracted from |
 
 ## Core engine
 
@@ -1492,7 +1472,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                     | What it does                                             |
 | ------------------------------------------------------------------------ | -------------------------------------------------------- |
-| [`paint-2d.ts`](core\utils\canvas\widgets\carousel-controls/paint-2d.md) | Canvas2D renderer for CarouselArrowWebGL, extracted from |
+| [`paint-2d.ts`](core/utils/canvas/widgets/carousel-controls/paint-2d.md) | Canvas2D renderer for CarouselArrowWebGL, extracted from |
 
 ## Core engine
 
@@ -1500,9 +1480,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                              | What it does                                      |
 | ----------------------------------------------------------------- | ------------------------------------------------- |
-| [`init.ts`](core\utils\canvas\widgets\close-button/init.md)       | —                                                 |
-| [`render.ts`](core\utils\canvas\widgets\close-button/render.md)   | —                                                 |
-| [`shaders.ts`](core\utils\canvas\widgets\close-button/shaders.md) | GLSL sources for CloseButtonWebGL, extracted from |
+| [`init.ts`](core/utils/canvas/widgets/close-button/init.md)       | —                                                 |
+| [`render.ts`](core/utils/canvas/widgets/close-button/render.md)   | —                                                 |
+| [`shaders.ts`](core/utils/canvas/widgets/close-button/shaders.md) | GLSL sources for CloseButtonWebGL, extracted from |
 
 ## Core engine
 
@@ -1510,13 +1490,13 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                        | What it does                                               |
 | ----------------------------------------------------------- | ---------------------------------------------------------- |
-| [`anim.ts`](core\utils\canvas\widgets\flag/anim.md)         | Flag geometry + animation-mode mapping for FlagWebGL:      |
-| [`draw.ts`](core\utils\canvas\widgets\flag/draw.md)         | Per-frame draw for the shared FlagRenderer: binds the wave |
-| [`gl.ts`](core\utils\canvas\widgets\flag/gl.md)             | GL lifecycle for the shared FlagRenderer: lazy context     |
-| [`loop.ts`](core\utils\canvas\widgets\flag/loop.md)         | Render loop + fallback transitions for FlagWebGL: the      |
-| [`renderer.ts`](core\utils\canvas\widgets\flag/renderer.md) | Shared WebGL renderer for FlagWebGL                        |
-| [`shaders.ts`](core\utils\canvas\widgets\flag/shaders.md)   | GLSL sources for the FlagWebGL flag renderer —             |
-| [`texture.ts`](core\utils\canvas\widgets\flag/texture.md)   | Flag asset caches for FlagRenderer: per-country-code       |
+| [`anim.ts`](core/utils/canvas/widgets/flag/anim.md)         | Flag geometry + animation-mode mapping for FlagWebGL:      |
+| [`draw.ts`](core/utils/canvas/widgets/flag/draw.md)         | Per-frame draw for the shared FlagRenderer: binds the wave |
+| [`gl.ts`](core/utils/canvas/widgets/flag/gl.md)             | GL lifecycle for the shared FlagRenderer: lazy context     |
+| [`loop.ts`](core/utils/canvas/widgets/flag/loop.md)         | Render loop + fallback transitions for FlagWebGL: the      |
+| [`renderer.ts`](core/utils/canvas/widgets/flag/renderer.md) | Shared WebGL renderer for FlagWebGL                        |
+| [`shaders.ts`](core/utils/canvas/widgets/flag/shaders.md)   | GLSL sources for the FlagWebGL flag renderer —             |
+| [`texture.ts`](core/utils/canvas/widgets/flag/texture.md)   | Flag asset caches for FlagRenderer: per-country-code       |
 
 ## Core engine
 
@@ -1524,10 +1504,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                 | What it does                                                |
 | -------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`init.ts`](core\utils\canvas\widgets\switch-slider/init.md)         | —                                                           |
-| [`paint-2d.ts`](core\utils\canvas\widgets\switch-slider/paint-2d.md) | Canvas2D renderer for SwitchSliderWebGL, extracted from     |
-| [`render.ts`](core\utils\canvas\widgets\switch-slider/render.md)     | —                                                           |
-| [`shaders.ts`](core\utils\canvas\widgets\switch-slider/shaders.md)   | GLSL sources for SwitchSliderWebGL's animated toggle scene, |
+| [`init.ts`](core/utils/canvas/widgets/switch-slider/init.md)         | —                                                           |
+| [`paint-2d.ts`](core/utils/canvas/widgets/switch-slider/paint-2d.md) | Canvas2D renderer for SwitchSliderWebGL, extracted from     |
+| [`render.ts`](core/utils/canvas/widgets/switch-slider/render.md)     | —                                                           |
+| [`shaders.ts`](core/utils/canvas/widgets/switch-slider/shaders.md)   | GLSL sources for SwitchSliderWebGL's animated toggle scene, |
 
 ## Core engine
 
@@ -1535,12 +1515,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                                | What it does                                               |
 | ------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`events.ts`](core\utils\canvas\widgets\theme-slider/events.md)     | Pointer/click/keyboard wiring for ThemeSliderWebGL,        |
-| [`init.ts`](core\utils\canvas\widgets\theme-slider/init.md)         | —                                                          |
-| [`math.ts`](core\utils\canvas\widgets\theme-slider/math.md)         | —                                                          |
-| [`paint-2d.ts`](core\utils\canvas\widgets\theme-slider/paint-2d.md) | Canvas2D fallback renderer for ThemeSliderWebGL, extracted |
-| [`render.ts`](core\utils\canvas\widgets\theme-slider/render.md)     | —                                                          |
-| [`shaders.ts`](core\utils\canvas\widgets\theme-slider/shaders.md)   | GLSL sources for ThemeSliderWebGL's day/night scene,       |
+| [`events.ts`](core/utils/canvas/widgets/theme-slider/events.md)     | Pointer/click/keyboard wiring for ThemeSliderWebGL,        |
+| [`init.ts`](core/utils/canvas/widgets/theme-slider/init.md)         | —                                                          |
+| [`math.ts`](core/utils/canvas/widgets/theme-slider/math.md)         | —                                                          |
+| [`paint-2d.ts`](core/utils/canvas/widgets/theme-slider/paint-2d.md) | Canvas2D fallback renderer for ThemeSliderWebGL, extracted |
+| [`render.ts`](core/utils/canvas/widgets/theme-slider/render.md)     | —                                                          |
+| [`shaders.ts`](core/utils/canvas/widgets/theme-slider/shaders.md)   | GLSL sources for ThemeSliderWebGL's day/night scene,       |
 
 ## Core engine
 
@@ -1548,10 +1528,10 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                 | What it does                                                |
 | ---------------------------------------------------- | ----------------------------------------------------------- |
-| [`db.ts`](core\utils\data/db.md)                     | SWR-style data layer over Firebase RTDB.                    |
-| [`footer-links.ts`](core\utils\data/footer-links.md) | Shared footer-link helpers — the locale RSS feed URL +      |
-| [`legal-links.ts`](core\utils\data/legal-links.md)   | Builds the bundled legal link list (home / privacy / GDPR / |
-| [`sanitize.ts`](core\utils\data/sanitize.md)         | —                                                           |
+| [`db.ts`](core/utils/data/db.md)                     | SWR-style data layer over Firebase RTDB.                    |
+| [`footer-links.ts`](core/utils/data/footer-links.md) | Shared footer-link helpers — the locale RSS feed URL +      |
+| [`legal-links.ts`](core/utils/data/legal-links.md)   | Builds the bundled legal link list (home / privacy / GDPR / |
+| [`sanitize.ts`](core/utils/data/sanitize.md)         | —                                                           |
 
 ## Core engine
 
@@ -1559,9 +1539,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                      | What it does                                          |
 | --------------------------------------------------------- | ----------------------------------------------------- |
-| [`joust.ts`](core\utils\dom/joust.md)                     | "Joust" — the click-to-reveal contract for round icon |
-| [`orphan-seps.ts`](core\utils\dom/orphan-seps.md)         | Footer-nav orphan-separator suppression               |
-| [`shared-observer.ts`](core\utils\dom/shared-observer.md) | Shared IntersectionObserver pool for media figures    |
+| [`joust.ts`](core/utils/dom/joust.md)                     | "Joust" — the click-to-reveal contract for round icon |
+| [`orphan-seps.ts`](core/utils/dom/orphan-seps.md)         | Footer-nav orphan-separator suppression               |
+| [`shared-observer.ts`](core/utils/dom/shared-observer.md) | Shared IntersectionObserver pool for media figures    |
 
 ## Core engine
 
@@ -1569,17 +1549,17 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                          | What it does                                                  |
 | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| [`corner-brackets.ts`](core\utils\gpu/corner-brackets.md)     | —                                                             |
-| [`divider-sheen.ts`](core\utils\gpu/divider-sheen.md)         | —                                                             |
-| [`gpu-accel-shaders.ts`](core\utils\gpu/gpu-accel-shaders.md) | GLSL sources for the GPUAccelerator passthrough program —     |
-| [`gpu-accel.ts`](core\utils\gpu/gpu-accel.md)                 | Hardware GPU acceleration singleton: a lazily-created         |
-| [`gpu-info.ts`](core\utils\gpu/gpu-info.md)                   | Shared GPU capability detection + WebGL context-option hints. |
-| [`npu-predict.ts`](core\utils\gpu/npu-predict.md)             | Hardware-tiered prefetch predictor: scores navigation         |
-| [`orbit-controller.ts`](core\utils\gpu/orbit-controller.md)   | —                                                             |
-| [`ring-fill.ts`](core\utils\gpu/ring-fill.md)                 | —                                                             |
-| [`ring-sheen.ts`](core\utils\gpu/ring-sheen.md)               | —                                                             |
-| [`scene3d.ts`](core\utils\gpu/scene3d.md)                     | —                                                             |
-| [`webgpu-widget.ts`](core\utils\gpu/webgpu-widget.md)         | Per-widget WebGPU/Rust bridge — the loader for the            |
+| [`corner-brackets.ts`](core/utils/gpu/corner-brackets.md)     | —                                                             |
+| [`divider-sheen.ts`](core/utils/gpu/divider-sheen.md)         | —                                                             |
+| [`gpu-accel-shaders.ts`](core/utils/gpu/gpu-accel-shaders.md) | GLSL sources for the GPUAccelerator passthrough program —     |
+| [`gpu-accel.ts`](core/utils/gpu/gpu-accel.md)                 | Hardware GPU acceleration singleton: a lazily-created         |
+| [`gpu-info.ts`](core/utils/gpu/gpu-info.md)                   | Shared GPU capability detection + WebGL context-option hints. |
+| [`npu-predict.ts`](core/utils/gpu/npu-predict.md)             | Hardware-tiered prefetch predictor: scores navigation         |
+| [`orbit-controller.ts`](core/utils/gpu/orbit-controller.md)   | —                                                             |
+| [`ring-fill.ts`](core/utils/gpu/ring-fill.md)                 | —                                                             |
+| [`ring-sheen.ts`](core/utils/gpu/ring-sheen.md)               | —                                                             |
+| [`scene3d.ts`](core/utils/gpu/scene3d.md)                     | —                                                             |
+| [`webgpu-widget.ts`](core/utils/gpu/webgpu-widget.md)         | Per-widget WebGPU/Rust bridge — the loader for the            |
 
 ## Core engine
 
@@ -1587,12 +1567,12 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                            | What it does                                                |
 | --------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`accessibility.ts`](core\utils\media/accessibility.md)         | Accessibility metadata URL builders — the single naming     |
-| [`group.ts`](core\utils\media/group.md)                         | Media-group shape predicates shared by the project view and |
-| [`idle-prefetch.ts`](core\utils\media/idle-prefetch.md)         | Background asset warming while the tab is hidden.           |
-| [`local-media-cache.ts`](core\utils\media/local-media-cache.md) | Three-tier media cache: in-memory Map (object URLs) →       |
-| [`manifest.ts`](core\utils\media/manifest.md)                   | Runtime knowledge of which CDN objects exist, backed by the |
-| [`policy.ts`](core\utils\media/policy.md)                       | Connection- and box-aware media budgets                     |
+| [`accessibility.ts`](core/utils/media/accessibility.md)         | Accessibility metadata URL builders — the single naming     |
+| [`group.ts`](core/utils/media/group.md)                         | Media-group shape predicates shared by the project view and |
+| [`idle-prefetch.ts`](core/utils/media/idle-prefetch.md)         | Background asset warming while the tab is hidden.           |
+| [`local-media-cache.ts`](core/utils/media/local-media-cache.md) | Three-tier media cache: in-memory Map (object URLs) →       |
+| [`manifest.ts`](core/utils/media/manifest.md)                   | Runtime knowledge of which CDN objects exist, backed by the |
+| [`policy.ts`](core/utils/media/policy.md)                       | Connection- and box-aware media budgets                     |
 
 ## Core engine
 
@@ -1600,9 +1580,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                           | What it does                                             |
 | ---------------------------------------------- | -------------------------------------------------------- |
-| [`frame-time.ts`](core\utils\ml/frame-time.md) | ML-driven adaptive render quality for the WebGL/three.js |
-| [`ort-engine.ts`](core\utils\ml/ort-engine.md) | Lazy ONNX Runtime Web engine — the single entry point    |
-| [`super-res.ts`](core\utils\ml/super-res.md)   | ML super-resolution — when the manifest's highest proven |
+| [`frame-time.ts`](core/utils/ml/frame-time.md) | ML-driven adaptive render quality for the WebGL/three.js |
+| [`ort-engine.ts`](core/utils/ml/ort-engine.md) | Lazy ONNX Runtime Web engine — the single entry point    |
+| [`super-res.ts`](core/utils/ml/super-res.md)   | ML super-resolution — when the manifest's highest proven |
 
 ## Core engine
 
@@ -1610,16 +1590,16 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                           | What it does                                                        |
 | -------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [`bezier.ts`](core\utils\motion/bezier.md)                     | Cubic-bezier easing evaluator — the CSS `cubic-bezier(x1,y1,x2,y2)` |
-| [`expand-spring.ts`](core\utils\motion/expand-spring.md)       | Height chase spring — drives an element's inline                    |
-| [`frame.ts`](core\utils\motion/frame.md)                       | Shared frame scheduler — one requestAnimationFrame pump             |
-| [`genie.ts`](core\utils\motion/genie.md)                       | "Genie" dialog transition shared by the preferences modal,          |
-| [`intent.ts`](core\utils\motion/intent.md)                     | User-intent gate for warm-path work                                 |
-| [`route-warmer.ts`](core\utils\motion/route-warmer.md)         | Post-load route-chunk warming.                                      |
-| [`scroll-spring.ts`](core\utils\motion/scroll-spring.md)       | Scroll-position chase spring — the shared driver both               |
-| [`scroll-state.ts`](core\utils\motion/scroll-state.md)         | Global "is the window currently scrolling" flag plus an             |
-| [`skeleton-shimmer.ts`](core\utils\motion/skeleton-shimmer.md) | Component-level skeleton-shimmer sync — the CSS-only                |
-| [`spring.ts`](core\utils\motion/spring.md)                     | Shared chase-spring integrator — a damped spring                    |
+| [`bezier.ts`](core/utils/motion/bezier.md)                     | Cubic-bezier easing evaluator — the CSS `cubic-bezier(x1,y1,x2,y2)` |
+| [`expand-spring.ts`](core/utils/motion/expand-spring.md)       | Height chase spring — drives an element's inline                    |
+| [`frame.ts`](core/utils/motion/frame.md)                       | Shared frame scheduler — one requestAnimationFrame pump             |
+| [`genie.ts`](core/utils/motion/genie.md)                       | "Genie" dialog transition shared by the preferences modal,          |
+| [`intent.ts`](core/utils/motion/intent.md)                     | User-intent gate for warm-path work                                 |
+| [`route-warmer.ts`](core/utils/motion/route-warmer.md)         | Post-load route-chunk warming.                                      |
+| [`scroll-spring.ts`](core/utils/motion/scroll-spring.md)       | Scroll-position chase spring — the shared driver both               |
+| [`scroll-state.ts`](core/utils/motion/scroll-state.md)         | Global "is the window currently scrolling" flag plus an             |
+| [`skeleton-shimmer.ts`](core/utils/motion/skeleton-shimmer.md) | Component-level skeleton-shimmer sync — the CSS-only                |
+| [`spring.ts`](core/utils/motion/spring.md)                     | Shared chase-spring integrator — a damped spring                    |
 
 ## Core engine
 
@@ -1627,7 +1607,7 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                 | What it does                                                  |
 | ---------------------------------------------------- | ------------------------------------------------------------- |
-| [`stats-engine.ts`](core\utils\perf/stats-engine.md) | Live performance-metrics collector behind the Stats-for-nerds |
+| [`stats-engine.ts`](core/utils/perf/stats-engine.md) | Live performance-metrics collector behind the Stats-for-nerds |
 
 ## Core engine
 
@@ -1635,9 +1615,9 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                             | What it does                                              |
 | ------------------------------------------------ | --------------------------------------------------------- |
-| [`flush.ts`](core\utils\perf\stats/flush.md)     | Flush interval for the stats engine: every INTERVAL_MS it |
-| [`fps.ts`](core\utils\perf\stats/fps.md)         | FPS sampler for the stats engine: counts rAF ticks and    |
-| [`network.ts`](core\utils\perf\stats/network.md) | Network sampler for the stats engine: a resource-timing   |
+| [`flush.ts`](core/utils/perf/stats/flush.md)     | Flush interval for the stats engine: every INTERVAL_MS it |
+| [`fps.ts`](core/utils/perf/stats/fps.md)         | FPS sampler for the stats engine: counts rAF ticks and    |
+| [`network.ts`](core/utils/perf/stats/network.md) | Network sampler for the stats engine: a resource-timing   |
 
 ## Core engine
 
@@ -1645,8 +1625,8 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                    | What it does                                                  |
 | --------------------------------------- | ------------------------------------------------------------- |
-| [`print.ts`](core\utils\print/print.md) | Print-mode DOM adapter                                        |
-| [`qr.ts`](core\utils\print/qr.md)       | Dependency-free QR encoder for the print surfaces — byte-mode |
+| [`print.ts`](core/utils/print/print.md) | Print-mode DOM adapter                                        |
+| [`qr.ts`](core/utils/print/qr.md)       | Dependency-free QR encoder for the print surfaces — byte-mode |
 
 ## Core engine
 
@@ -1654,15 +1634,15 @@ _Shared primitives every surface builds on — no direct UI._
 
 | File                                                             | What it does                                                              |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [`nav-glyph.ts`](core\utils\wasm/nav-glyph.md)                   | Bridge for the nav glyph hover motion                                     |
-| [`wasm-css.ts`](core\utils\wasm/wasm-css.md)                     | Dynamic-CSS injector: owns the single &lt;style id="wasm-dynamic-css"&gt; |
-| [`wasm-diagram.ts`](core\utils\wasm/wasm-diagram.md)             | Lazy loader for the `rust/diagram` wasm engine — the                      |
-| [`wasm-image-decoder.ts`](core\utils\wasm/wasm-image-decoder.md) | Image decode pipeline: fetch → worker-side createImageBitmap              |
-| [`wasm-layout.ts`](core\utils\wasm/wasm-layout.md)               | Layout/animation math with a WebAssembly fast path.                       |
-| [`wasm-media-threads.ts`](core\utils\wasm/wasm-media-threads.md) | Off-main-thread media pipeline built on the WASM worker pool:             |
-| [`wasm-pool.ts`](core\utils\wasm/wasm-pool.md)                   | Round-robin dispatcher over a lazily-spawned pool of                      |
-| [`wasm-scroll.ts`](core\utils\wasm/wasm-scroll.md)               | rAF-driven smooth scroller: animates window (or a container)              |
-| [`wasm-search.ts`](core\utils\wasm/wasm-search.md)               | Route-search scorer — the 404 autocomplete ranks its                      |
+| [`nav-glyph.ts`](core/utils/wasm/nav-glyph.md)                   | Bridge for the nav glyph hover motion                                     |
+| [`wasm-css.ts`](core/utils/wasm/wasm-css.md)                     | Dynamic-CSS injector: owns the single &lt;style id="wasm-dynamic-css"&gt; |
+| [`wasm-diagram.ts`](core/utils/wasm/wasm-diagram.md)             | Lazy loader for the `rust/diagram` wasm engine — the                      |
+| [`wasm-image-decoder.ts`](core/utils/wasm/wasm-image-decoder.md) | Image decode pipeline: fetch → worker-side createImageBitmap              |
+| [`wasm-layout.ts`](core/utils/wasm/wasm-layout.md)               | Layout/animation math with a WebAssembly fast path.                       |
+| [`wasm-media-threads.ts`](core/utils/wasm/wasm-media-threads.md) | Off-main-thread media pipeline built on the WASM worker pool:             |
+| [`wasm-pool.ts`](core/utils/wasm/wasm-pool.md)                   | Round-robin dispatcher over a lazily-spawned pool of                      |
+| [`wasm-scroll.ts`](core/utils/wasm/wasm-scroll.md)               | rAF-driven smooth scroller: animates window (or a container)              |
+| [`wasm-search.ts`](core/utils/wasm/wasm-search.md)               | Route-search scorer — the 404 autocomplete ranks its                      |
 
 ## Desktop shell
 
@@ -1680,46 +1660,20 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                  | What it does                                                    |
 | ----------------------------------------------------- | --------------------------------------------------------------- |
-| [`Docs.tsx`](experiments\docs/Docs.md)                | &lt;view-docs&gt; — the English-only docs portal route.         |
-| [`copy-guard.ts`](experiments\docs/copy-guard.md)     | Copy-protection layer for the docs source viewer.               |
-| [`coverage-nav.ts`](experiments\docs/coverage-nav.md) | Istanbul coverage-report interactivity for the docs viewer.     |
-| [`dev.ts`](experiments\docs/dev.md)                   | Standalone dev entry for the docs-portal experiment —           |
-| [`gl-strip.ts`](experiments\docs/gl-strip.md)         | WebGL thread-field backdrop for the docs navigation region.     |
-| [`index.ts`](experiments\docs/index.md)               | —                                                               |
-| [`jest.config.mjs`](experiments\docs/jest.config.md)  | —                                                               |
-| [`loader.ts`](experiments\docs/loader.md)             | Boot-loader lifecycle for &lt;view-docs&gt; — mirrors the space |
-| [`manifest.ts`](experiments\docs/manifest.md)         | Build-time docs manifest access + path resolution.              |
-| [`mermaid.ts`](experiments\docs/mermaid.md)           | Diagram rendering for docs payloads — markdown                  |
-| [`render.tsx`](experiments\docs/render.md)            | JSX template for &lt;view-docs&gt; — extracted from Docs.tsx.   |
-| [`telemetry.ts`](experiments\docs/telemetry.md)       | Copy-attempt telemetry for the docs source viewer.              |
-| [`tree-icon.tsx`](experiments\docs/tree-icon.md)      | Animated SVG row icons for the docs treeview — a real           |
-| [`vite.config.js`](experiments\docs/vite.config.md)   | Library build for the `docs` experiment — the in-app            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                                                                                                                     | What it does |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [`onnxruntime-web_webgpu.js`](experiments\docs\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-REoVBtYN.js`](experiments\docs\node_modules.vite\deps/three.core-REoVBtYN.md)                                                                               | —            |
-| [`three.js`](experiments\docs\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](experiments\docs\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](experiments\docs\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                               | What it does |
-| ---------------------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](experiments\docs\reports\coverage-run/block-navigation.md) | —            |
-| [`prettify.js`](experiments\docs\reports\coverage-run/prettify.md)                 | —            |
-| [`sorter.js`](experiments\docs\reports\coverage-run/sorter.md)                     | —            |
+| [`Docs.tsx`](experiments/docs/Docs.md)                | &lt;view-docs&gt; — the English-only docs portal route.         |
+| [`copy-guard.ts`](experiments/docs/copy-guard.md)     | Copy-protection layer for the docs source viewer.               |
+| [`coverage-nav.ts`](experiments/docs/coverage-nav.md) | Istanbul coverage-report interactivity for the docs viewer.     |
+| [`dev.ts`](experiments/docs/dev.md)                   | Standalone dev entry for the docs-portal experiment —           |
+| [`gl-strip.ts`](experiments/docs/gl-strip.md)         | WebGL thread-field backdrop for the docs navigation region.     |
+| [`index.ts`](experiments/docs/index.md)               | —                                                               |
+| [`jest.config.mjs`](experiments/docs/jest.config.md)  | —                                                               |
+| [`loader.ts`](experiments/docs/loader.md)             | Boot-loader lifecycle for &lt;view-docs&gt; — mirrors the space |
+| [`manifest.ts`](experiments/docs/manifest.md)         | Build-time docs manifest access + path resolution.              |
+| [`mermaid.ts`](experiments/docs/mermaid.md)           | Diagram rendering for docs payloads — markdown                  |
+| [`render.tsx`](experiments/docs/render.md)            | JSX template for &lt;view-docs&gt; — extracted from Docs.tsx.   |
+| [`telemetry.ts`](experiments/docs/telemetry.md)       | Copy-attempt telemetry for the docs source viewer.              |
+| [`tree-icon.tsx`](experiments/docs/tree-icon.md)      | Animated SVG row icons for the docs treeview — a real           |
+| [`vite.config.js`](experiments/docs/vite.config.md)   | Library build for the `docs` experiment — the in-app            |
 
 ## Entry points
 
@@ -1727,9 +1681,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                           | What it does |
 | ------------------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](experiments\docs\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](experiments\docs\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](experiments\docs\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](experiments/docs/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](experiments/docs/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](experiments/docs/reports/coverage/sorter.md)                     | —            |
 
 ## Entry points
 
@@ -1737,23 +1691,23 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                           | What it does                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [`coverage-nav.test.js`](experiments\docs\tests\coverage/coverage-nav.test.md)                                                 | Coverage tails for docs/coverage-nav.ts — the istanbul                          |
-| [`docs-reregister.test.js`](experiments\docs\tests\coverage/docs-reregister.test.md)                                           | Covers the custom-elements registration guard's else arm —                      |
-| [`docs-tails-copy-attempt-telemetry.test.js`](experiments\docs\tests\coverage/docs-tails-copy-attempt-telemetry.test.md)       | Split from docs-tails.test.js — covers the "copy-attempt telemetry" describe.   |
-| [`docs-tails-copy-guard-surface.test.js`](experiments\docs\tests\coverage/docs-tails-copy-guard-surface.test.md)               | Split from docs-tails.test.js — covers the "copy guard surface" describe.       |
-| [`docs-tails-docs-gl-strip.test.js`](experiments\docs\tests\coverage/docs-tails-docs-gl-strip.test.md)                         | Split from docs-tails.test.js — covers the "docs GL strip" describe.            |
-| [`docs-tails-docs-manifest-resolution.test.js`](experiments\docs\tests\coverage/docs-tails-docs-manifest-resolution.test.md)   | Split from docs-tails.test.js — covers the "docs manifest resolution" describe. |
-| [`docs-tails-generated-folder-artwork.test.js`](experiments\docs\tests\coverage/docs-tails-generated-folder-artwork.test.md)   | Covers the tree icon pack as used by BOTH nav surfaces:                         |
-| [`docs-tails-input-guards.test.js`](experiments\docs\tests\coverage/docs-tails-input-guards.test.md)                           | Coverage tails for the docs portal's non-plain input guards —                   |
-| [`docs-tails-loader.test.js`](experiments\docs\tests\coverage/docs-tails-loader.test.md)                                       | Coverage tails for docs/loader.ts + the Docs.tsx loader                         |
-| [`docs-tails-onmounted-empty-docs-path.test.js`](experiments\docs\tests\coverage/docs-tails-onmounted-empty-docs-path.test.md) | Coverage tail for experiments/docs/Docs.tsx — onMounted's                       |
-| [`docs-tails-print-prepare.test.js`](experiments\docs\tests\coverage/docs-tails-print-prepare.test.md)                         | Coverage tails for ViewDocs._onPrintPrepare — the printprepare                  |
-| [`docs-tails-tree-tab-crumb.test.js`](experiments\docs\tests\coverage/docs-tails-tree-tab-crumb.test.md)                       | Coverage tails for the Docs.tsx treeview roving-tabstop                         |
-| [`manifest-nodocsroot-tails.test.js`](experiments\docs\tests\coverage/manifest-nodocsroot-tails.test.md)                       | Coverage tail for manifest.ts — buildGroups' `docsRoot`                         |
-| [`mermaid-wrapup-tails.test.js`](experiments\docs\tests\coverage/mermaid-wrapup-tails.test.md)                                 | Wrap-up coverage tails for docs/mermaid.ts — the                                |
-| [`mermaid.test.js`](experiments\docs\tests\coverage/mermaid.test.md)                                                           | Coverage tails for docs/mermaid.ts — lazy wasm diagram                          |
-| [`render-index-tails.test.js`](experiments\docs\tests\coverage/render-index-tails.test.md)                                     | Coverage tail for docs render.tsx — the index-streaming                         |
-| [`tree-icon-tails.test.js`](experiments\docs\tests\coverage/tree-icon-tails.test.md)                                           | Coverage tail for tree-icon.tsx — the node-shape arms the                       |
+| [`coverage-nav.test.js`](experiments/docs/tests/coverage/coverage-nav.test.md)                                                 | Coverage tails for docs/coverage-nav.ts — the istanbul                          |
+| [`docs-reregister.test.js`](experiments/docs/tests/coverage/docs-reregister.test.md)                                           | Covers the custom-elements registration guard's else arm —                      |
+| [`docs-tails-copy-attempt-telemetry.test.js`](experiments/docs/tests/coverage/docs-tails-copy-attempt-telemetry.test.md)       | Split from docs-tails.test.js — covers the "copy-attempt telemetry" describe.   |
+| [`docs-tails-copy-guard-surface.test.js`](experiments/docs/tests/coverage/docs-tails-copy-guard-surface.test.md)               | Split from docs-tails.test.js — covers the "copy guard surface" describe.       |
+| [`docs-tails-docs-gl-strip.test.js`](experiments/docs/tests/coverage/docs-tails-docs-gl-strip.test.md)                         | Split from docs-tails.test.js — covers the "docs GL strip" describe.            |
+| [`docs-tails-docs-manifest-resolution.test.js`](experiments/docs/tests/coverage/docs-tails-docs-manifest-resolution.test.md)   | Split from docs-tails.test.js — covers the "docs manifest resolution" describe. |
+| [`docs-tails-generated-folder-artwork.test.js`](experiments/docs/tests/coverage/docs-tails-generated-folder-artwork.test.md)   | Covers the tree icon pack as used by BOTH nav surfaces:                         |
+| [`docs-tails-input-guards.test.js`](experiments/docs/tests/coverage/docs-tails-input-guards.test.md)                           | Coverage tails for the docs portal's non-plain input guards —                   |
+| [`docs-tails-loader.test.js`](experiments/docs/tests/coverage/docs-tails-loader.test.md)                                       | Coverage tails for docs/loader.ts + the Docs.tsx loader                         |
+| [`docs-tails-onmounted-empty-docs-path.test.js`](experiments/docs/tests/coverage/docs-tails-onmounted-empty-docs-path.test.md) | Coverage tail for experiments/docs/Docs.tsx — onMounted's                       |
+| [`docs-tails-print-prepare.test.js`](experiments/docs/tests/coverage/docs-tails-print-prepare.test.md)                         | Coverage tails for ViewDocs._onPrintPrepare — the printprepare                  |
+| [`docs-tails-tree-tab-crumb.test.js`](experiments/docs/tests/coverage/docs-tails-tree-tab-crumb.test.md)                       | Coverage tails for the Docs.tsx treeview roving-tabstop                         |
+| [`manifest-nodocsroot-tails.test.js`](experiments/docs/tests/coverage/manifest-nodocsroot-tails.test.md)                       | Coverage tail for manifest.ts — buildGroups' `docsRoot`                         |
+| [`mermaid-wrapup-tails.test.js`](experiments/docs/tests/coverage/mermaid-wrapup-tails.test.md)                                 | Wrap-up coverage tails for docs/mermaid.ts — the                                |
+| [`mermaid.test.js`](experiments/docs/tests/coverage/mermaid.test.md)                                                           | Coverage tails for docs/mermaid.ts — lazy wasm diagram                          |
+| [`render-index-tails.test.js`](experiments/docs/tests/coverage/render-index-tails.test.md)                                     | Coverage tail for docs render.tsx — the index-streaming                         |
+| [`tree-icon-tails.test.js`](experiments/docs/tests/coverage/tree-icon-tails.test.md)                                           | Coverage tail for tree-icon.tsx — the node-shape arms the                       |
 
 ## Entry points
 
@@ -1761,11 +1715,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                           | What it does                                                                               |
 | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [`docs-pipeline-encodemanifest.test.js`](experiments\docs\tests\pipeline/docs-pipeline-encodemanifest.test.md)                                 | Covers shared/build/docs/encode.mjs — the compaction pass                                  |
-| [`docs-pipeline-redactsource-shouldexcludefile.test.js`](experiments\docs\tests\pipeline/docs-pipeline-redactsource-shouldexcludefile.test.md) | Split from docs-pipeline.test.js — covers the "redactSource / shouldExcludeFile" describe. |
-| [`docs-pipeline-renderfile.test.js`](experiments\docs\tests\pipeline/docs-pipeline-renderfile.test.md)                                         | Split from docs-pipeline.test.js — covers the "renderFile" describe.                       |
-| [`docs-pipeline-resolvefileid.test.js`](experiments\docs\tests\pipeline/docs-pipeline-resolvefileid.test.md)                                   | Split from docs-pipeline.test.js — covers the "resolveFileId" describe.                    |
-| [`docs-pipeline-scanmanifest.test.js`](experiments\docs\tests\pipeline/docs-pipeline-scanmanifest.test.md)                                     | Split from docs-pipeline.test.js — covers the "scanManifest" describe.                     |
+| [`docs-pipeline-encodemanifest.test.js`](experiments/docs/tests/pipeline/docs-pipeline-encodemanifest.test.md)                                 | Covers shared/build/docs/encode.mjs — the compaction pass                                  |
+| [`docs-pipeline-redactsource-shouldexcludefile.test.js`](experiments/docs/tests/pipeline/docs-pipeline-redactsource-shouldexcludefile.test.md) | Split from docs-pipeline.test.js — covers the "redactSource / shouldExcludeFile" describe. |
+| [`docs-pipeline-renderfile.test.js`](experiments/docs/tests/pipeline/docs-pipeline-renderfile.test.md)                                         | Split from docs-pipeline.test.js — covers the "renderFile" describe.                       |
+| [`docs-pipeline-resolvefileid.test.js`](experiments/docs/tests/pipeline/docs-pipeline-resolvefileid.test.md)                                   | Split from docs-pipeline.test.js — covers the "resolveFileId" describe.                    |
+| [`docs-pipeline-scanmanifest.test.js`](experiments/docs/tests/pipeline/docs-pipeline-scanmanifest.test.md)                                     | Split from docs-pipeline.test.js — covers the "scanManifest" describe.                     |
 
 ## Entry points
 
@@ -1773,9 +1727,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                             | What it does                                                                 |
 | ---------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`view-docs-docs-loader.test.js`](experiments\docs\tests\view/view-docs-docs-loader.test.md)                     | Docs boot loader — the overlay mirrors the space                             |
-| [`view-docs-docs-route-resolution.test.js`](experiments\docs\tests\view/view-docs-docs-route-resolution.test.md) | Split from view-docs.test.js — covers the "docs route resolution" describe.  |
-| [`view-docs-viewdocs-docs-portal.test.js`](experiments\docs\tests\view/view-docs-viewdocs-docs-portal.test.md)   | Split from view-docs.test.js — covers the "ViewDocs — docs portal" describe. |
+| [`view-docs-docs-loader.test.js`](experiments/docs/tests/view/view-docs-docs-loader.test.md)                     | Docs boot loader — the overlay mirrors the space                             |
+| [`view-docs-docs-route-resolution.test.js`](experiments/docs/tests/view/view-docs-docs-route-resolution.test.md) | Split from view-docs.test.js — covers the "docs route resolution" describe.  |
+| [`view-docs-viewdocs-docs-portal.test.js`](experiments/docs/tests/view/view-docs-viewdocs-docs-portal.test.md)   | Split from view-docs.test.js — covers the "ViewDocs — docs portal" describe. |
 
 ## Entry points
 
@@ -1783,12 +1737,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                      | What it does                                                      |
 | ------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`SpacePlayground.tsx`](experiments\earth-playground/SpacePlayground.md)  | &lt;view-space-playground&gt; — the space/earth playground route: |
-| [`dev.ts`](experiments\earth-playground/dev.md)                           | Standalone dev entry for the earth-playground experiment —        |
-| [`earth-background.ts`](experiments\earth-playground/earth-background.md) | Three.js WebGPU Earth background engine.                          |
-| [`index.ts`](experiments\earth-playground/index.md)                       | —                                                                 |
-| [`jest.config.mjs`](experiments\earth-playground/jest.config.md)          | —                                                                 |
-| [`vite.config.js`](experiments\earth-playground/vite.config.md)           | Library build for the `earth-playground` experiment — the         |
+| [`SpacePlayground.tsx`](experiments/earth-playground/SpacePlayground.md)  | &lt;view-space-playground&gt; — the space/earth playground route: |
+| [`dev.ts`](experiments/earth-playground/dev.md)                           | Standalone dev entry for the earth-playground experiment —        |
+| [`earth-background.ts`](experiments/earth-playground/earth-background.md) | Three.js WebGPU Earth background engine.                          |
+| [`index.ts`](experiments/earth-playground/index.md)                       | —                                                                 |
+| [`jest.config.mjs`](experiments/earth-playground/jest.config.md)          | —                                                                 |
+| [`vite.config.js`](experiments/earth-playground/vite.config.md)           | Library build for the `earth-playground` experiment — the         |
 
 ## Entry points
 
@@ -1796,8 +1750,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                            | What it does                                               |
 | --------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`consts.ts`](experiments\earth-playground\earth/consts.md)     | Scene-graph scale constants + shared TSL arg types for the |
-| [`settings.ts`](experiments\earth-playground\earth/settings.md) | Settings snapshot builder for the WebGPU Earth engine,     |
+| [`consts.ts`](experiments/earth-playground/earth/consts.md)     | Scene-graph scale constants + shared TSL arg types for the |
+| [`settings.ts`](experiments/earth-playground/earth/settings.md) | Settings snapshot builder for the WebGPU Earth engine,     |
 
 ## Entry points
 
@@ -1805,10 +1759,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                        | What it does                                             |
 | --------------------------------------------------------------------------- | -------------------------------------------------------- |
-| [`frame.ts`](experiments\earth-playground\earth\runtime/frame.md)           | Per-frame + per-resize behavior for the Earth engine,    |
-| [`screenshot.ts`](experiments\earth-playground\earth\runtime/screenshot.md) | PNG capture for the Earth engine, extracted from         |
-| [`state.ts`](experiments\earth-playground\earth\runtime/state.md)           | Mutable engine state for EarthBackground, extracted from |
-| [`updates.ts`](experiments\earth-playground\earth\runtime/updates.md)       | Live-tweak API for the Earth engine, extracted from      |
+| [`frame.ts`](experiments/earth-playground/earth/runtime/frame.md)           | Per-frame + per-resize behavior for the Earth engine,    |
+| [`screenshot.ts`](experiments/earth-playground/earth/runtime/screenshot.md) | PNG capture for the Earth engine, extracted from         |
+| [`state.ts`](experiments/earth-playground/earth/runtime/state.md)           | Mutable engine state for EarthBackground, extracted from |
+| [`updates.ts`](experiments/earth-playground/earth/runtime/updates.md)       | Live-tweak API for the Earth engine, extracted from      |
 
 ## Entry points
 
@@ -1816,10 +1770,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                  | What it does                                               |
 | ------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`atmos-shells.ts`](experiments\earth-playground\earth\scene/atmos-shells.md)         | Atmosphere shells for the Earth background — the BackSide  |
-| [`meshes.ts`](experiments\earth-playground\earth\scene/meshes.md)                     | Scene mesh builders for the WebGPU Earth background —      |
-| [`post-nodes.ts`](experiments\earth-playground\earth\scene/post-nodes.md)             | Custom TSL post nodes for the RenderPipeline output chain, |
-| [`surface-material.ts`](experiments\earth-playground\earth\scene/surface-material.md) | Surface material node graph for the Earth shell —          |
+| [`atmos-shells.ts`](experiments/earth-playground/earth/scene/atmos-shells.md)         | Atmosphere shells for the Earth background — the BackSide  |
+| [`meshes.ts`](experiments/earth-playground/earth/scene/meshes.md)                     | Scene mesh builders for the WebGPU Earth background —      |
+| [`post-nodes.ts`](experiments/earth-playground/earth/scene/post-nodes.md)             | Custom TSL post nodes for the RenderPipeline output chain, |
+| [`surface-material.ts`](experiments/earth-playground/earth/scene/surface-material.md) | Surface material node graph for the Earth shell —          |
 
 ## Entry points
 
@@ -1827,10 +1781,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                              | What it does                                               |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`bootstrap.ts`](experiments\earth-playground\earth\setup/bootstrap.md)           | Async scene assembly for the Earth engine, extracted from  |
-| [`post-setup.ts`](experiments\earth-playground\earth\setup/post-setup.md)         | Post-processing chain for the Earth engine: color-grading, |
-| [`renderer-setup.ts`](experiments\earth-playground\earth\setup/renderer-setup.md) | Renderer creation for the Earth engine: probes for a       |
-| [`scene-setup.ts`](experiments\earth-playground\earth\setup/scene-setup.md)       | Scene assembly for the Earth engine: scene/camera/         |
+| [`bootstrap.ts`](experiments/earth-playground/earth/setup/bootstrap.md)           | Async scene assembly for the Earth engine, extracted from  |
+| [`post-setup.ts`](experiments/earth-playground/earth/setup/post-setup.md)         | Post-processing chain for the Earth engine: color-grading, |
+| [`renderer-setup.ts`](experiments/earth-playground/earth/setup/renderer-setup.md) | Renderer creation for the Earth engine: probes for a       |
+| [`scene-setup.ts`](experiments/earth-playground/earth/setup/scene-setup.md)       | Scene assembly for the Earth engine: scene/camera/         |
 
 ## Entry points
 
@@ -1838,9 +1792,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                       | What it does |
 | ------------------------------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](experiments\earth-playground\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](experiments\earth-playground\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](experiments\earth-playground\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](experiments/earth-playground/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](experiments/earth-playground/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](experiments/earth-playground/reports/coverage/sorter.md)                     | —            |
 
 ## Entry points
 
@@ -1848,15 +1802,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                        | What it does                                                    |
 | --------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [`boot.ts`](experiments\earth-playground\space/boot.md)                     | Earth engine bootstrap for SpacePlayground — creates the        |
-| [`checkbox-webgl.ts`](experiments\earth-playground\space/checkbox-webgl.md) | Canvas checkbox widget for the playground controls panel.       |
-| [`controls.ts`](experiments\earth-playground\space/controls.md)             | Control schema + persistence for &lt;view-space-playground&gt;, |
-| [`i18n.ts`](experiments\earth-playground\space/i18n.md)                     | Locale handling for SpacePlayground — fetches the               |
-| [`panel-render.tsx`](experiments\earth-playground\space/panel-render.md)    | Pure JSX renderers for the space-playground control panel,      |
-| [`print.tsx`](experiments\earth-playground\space/print.md)                  | Print composition for the Earth playground — on                 |
-| [`render.tsx`](experiments\earth-playground\space/render.md)                | JSX for SpacePlayground's render() — boot loader overlay        |
-| [`schema.ts`](experiments\earth-playground\space/schema.md)                 | Runtime JSON-LD parity for the Earth Playground route —         |
-| [`wiring.ts`](experiments\earth-playground\space/wiring.md)                 | Control wiring for SpacePlayground — panel event binding,       |
+| [`boot.ts`](experiments/earth-playground/space/boot.md)                     | Earth engine bootstrap for SpacePlayground — creates the        |
+| [`checkbox-webgl.ts`](experiments/earth-playground/space/checkbox-webgl.md) | Canvas checkbox widget for the playground controls panel.       |
+| [`controls.ts`](experiments/earth-playground/space/controls.md)             | Control schema + persistence for &lt;view-space-playground&gt;, |
+| [`i18n.ts`](experiments/earth-playground/space/i18n.md)                     | Locale handling for SpacePlayground — fetches the               |
+| [`panel-render.tsx`](experiments/earth-playground/space/panel-render.md)    | Pure JSX renderers for the space-playground control panel,      |
+| [`print.tsx`](experiments/earth-playground/space/print.md)                  | Print composition for the Earth playground — on                 |
+| [`render.tsx`](experiments/earth-playground/space/render.md)                | JSX for SpacePlayground's render() — boot loader overlay        |
+| [`schema.ts`](experiments/earth-playground/space/schema.md)                 | Runtime JSON-LD parity for the Earth Playground route —         |
+| [`wiring.ts`](experiments/earth-playground/space/wiring.md)                 | Control wiring for SpacePlayground — panel event binding,       |
 
 ## Entry points
 
@@ -1864,10 +1818,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                  | What it does                                                                          |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| [`earth-print-capture-tails.test.js`](experiments\earth-playground\tests\coverage\playground\earth/earth-print-capture-tails.test.md) | Coverage tails for the earth bootstrap printcapture answer —                          |
-| [`earth-setup-module-tails.test.js`](experiments\earth-playground\tests\coverage\playground\earth/earth-setup-module-tails.test.md)   | Split from coverage-tails-7.test.js — covers the "earth setup module tails" describe. |
-| [`earth-tails.test.js`](experiments\earth-playground\tests\coverage\playground\earth/earth-tails.test.md)                             | —                                                                                     |
-| [`earth-updates-tails.test.js`](experiments\earth-playground\tests\coverage\playground\earth/earth-updates-tails.test.md)             | Split from coverage-tails-7.test.js — covers the "earth updates tails" describe.      |
+| [`earth-print-capture-tails.test.js`](experiments/earth-playground/tests/coverage/playground/earth/earth-print-capture-tails.test.md) | Coverage tails for the earth bootstrap printcapture answer —                          |
+| [`earth-setup-module-tails.test.js`](experiments/earth-playground/tests/coverage/playground/earth/earth-setup-module-tails.test.md)   | Split from coverage-tails-7.test.js — covers the "earth setup module tails" describe. |
+| [`earth-tails.test.js`](experiments/earth-playground/tests/coverage/playground/earth/earth-tails.test.md)                             | —                                                                                     |
+| [`earth-updates-tails.test.js`](experiments/earth-playground/tests/coverage/playground/earth/earth-updates-tails.test.md)             | Split from coverage-tails-7.test.js — covers the "earth updates tails" describe.      |
 
 ## Entry points
 
@@ -1875,12 +1829,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                | What it does                                                                          |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| [`schema-route-arms-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/schema-route-arms-tails.test.md)   | Coverage tails for space/schema.ts emitSpaceJsonLd —                                  |
-| [`space-boot-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/space-boot-tails.test.md)                 | Split from coverage-tails-7.test.js — covers the "space boot tails" describe.         |
-| [`space-panel-render-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/space-panel-render-tails.test.md) | Split from coverage-tails-7.test.js — covers the "space panel render tails" describe. |
-| [`space-print-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/space-print-tails.test.md)               | Coverage tail for space/print.tsx — the Earth playground's                            |
-| [`space-print-wrapup-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/space-print-wrapup-tails.test.md) | Wrap-up coverage tails for space/print.tsx — the arms                                 |
-| [`space-schema-tails.test.js`](experiments\earth-playground\tests\coverage\playground\space/space-schema-tails.test.md)             | Coverage tails for space/schema.ts — emitSpaceJsonLd                                  |
+| [`schema-route-arms-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/schema-route-arms-tails.test.md)   | Coverage tails for space/schema.ts emitSpaceJsonLd —                                  |
+| [`space-boot-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/space-boot-tails.test.md)                 | Split from coverage-tails-7.test.js — covers the "space boot tails" describe.         |
+| [`space-panel-render-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/space-panel-render-tails.test.md) | Split from coverage-tails-7.test.js — covers the "space panel render tails" describe. |
+| [`space-print-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/space-print-tails.test.md)               | Coverage tail for space/print.tsx — the Earth playground's                            |
+| [`space-print-wrapup-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/space-print-wrapup-tails.test.md) | Wrap-up coverage tails for space/print.tsx — the arms                                 |
+| [`space-schema-tails.test.js`](experiments/earth-playground/tests/coverage/playground/space/space-schema-tails.test.md)             | Coverage tails for space/schema.ts — emitSpaceJsonLd                                  |
 
 ## Entry points
 
@@ -1888,8 +1842,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                   | What it does                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [`checkbox-webgl-tails-2.test.js`](experiments\earth-playground\tests\coverage\widgets/checkbox-webgl-tails-2.test.md) | Split from coverage-tails-4.test.js — covers the "checkbox-webgl tails 2" describe. |
-| [`checkbox-webgl-tails.test.js`](experiments\earth-playground\tests\coverage\widgets/checkbox-webgl-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "checkbox-webgl tails" describe.   |
+| [`checkbox-webgl-tails-2.test.js`](experiments/earth-playground/tests/coverage/widgets/checkbox-webgl-tails-2.test.md) | Split from coverage-tails-4.test.js — covers the "checkbox-webgl tails 2" describe. |
+| [`checkbox-webgl-tails.test.js`](experiments/earth-playground/tests/coverage/widgets/checkbox-webgl-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "checkbox-webgl tails" describe.   |
 
 ## Entry points
 
@@ -1897,8 +1851,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                                   | What it does                                                                               |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [`earth-background-earthbackground-residual-arms.test.js`](experiments\earth-playground\tests\playground\earth/earth-background-earthbackground-residual-arms.test.md) | Split from earth-background.test.js — covers the "EarthBackground residual arms" describe. |
-| [`earth-background-earthbackground.test.js`](experiments\earth-playground\tests\playground\earth/earth-background-earthbackground.test.md)                             | Split from earth-background.test.js — covers the "EarthBackground" describe.               |
+| [`earth-background-earthbackground-residual-arms.test.js`](experiments/earth-playground/tests/playground/earth/earth-background-earthbackground-residual-arms.test.md) | Split from earth-background.test.js — covers the "EarthBackground residual arms" describe. |
+| [`earth-background-earthbackground.test.js`](experiments/earth-playground/tests/playground/earth/earth-background-earthbackground.test.md)                             | Split from earth-background.test.js — covers the "EarthBackground" describe.               |
 
 ## Entry points
 
@@ -1906,9 +1860,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                   | What it does                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
-| [`space-playground-module-reeval.test.js`](experiments\earth-playground\tests\playground\space/space-playground-module-reeval.test.md)                 | Module re-eval arm — kept in its own file because                                  |
-| [`space-playground-spaceplayground-tails.test.js`](experiments\earth-playground\tests\playground\space/space-playground-spaceplayground-tails.test.md) | Split from space-playground.test.js — covers the "SpacePlayground tails" describe. |
-| [`space-playground-spaceplayground.test.js`](experiments\earth-playground\tests\playground\space/space-playground-spaceplayground.test.md)             | Split from space-playground.test.js — covers the "SpacePlayground" describe.       |
+| [`space-playground-module-reeval.test.js`](experiments/earth-playground/tests/playground/space/space-playground-module-reeval.test.md)                 | Module re-eval arm — kept in its own file because                                  |
+| [`space-playground-spaceplayground-tails.test.js`](experiments/earth-playground/tests/playground/space/space-playground-spaceplayground-tails.test.md) | Split from space-playground.test.js — covers the "SpacePlayground tails" describe. |
+| [`space-playground-spaceplayground.test.js`](experiments/earth-playground/tests/playground/space/space-playground-spaceplayground.test.md)             | Split from space-playground.test.js — covers the "SpacePlayground" describe.       |
 
 ## Entry points
 
@@ -1916,12 +1870,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                | What it does                                                 |
 | ------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`StarField.tsx`](experiments\star-field/StarField.md)              | &lt;view-star-field&gt; — the star-field experiment route: a |
-| [`dev.ts`](experiments\star-field/dev.md)                           | Standalone dev entry for the star-field experiment —         |
-| [`index.ts`](experiments\star-field/index.md)                       | —                                                            |
-| [`jest.config.mjs`](experiments\star-field/jest.config.md)          | —                                                            |
-| [`starfield-engine.ts`](experiments\star-field/starfield-engine.md) | Facade for the star-field three.js engine — owns the SFState |
-| [`vite.config.js`](experiments\star-field/vite.config.md)           | Library build for the `star-field` experiment                |
+| [`StarField.tsx`](experiments/star-field/StarField.md)              | &lt;view-star-field&gt; — the star-field experiment route: a |
+| [`dev.ts`](experiments/star-field/dev.md)                           | Standalone dev entry for the star-field experiment —         |
+| [`index.ts`](experiments/star-field/index.md)                       | —                                                            |
+| [`jest.config.mjs`](experiments/star-field/jest.config.md)          | —                                                            |
+| [`starfield-engine.ts`](experiments/star-field/starfield-engine.md) | Facade for the star-field three.js engine — owns the SFState |
+| [`vite.config.js`](experiments/star-field/vite.config.md)           | Library build for the `star-field` experiment                |
 
 ## Entry points
 
@@ -1929,27 +1883,27 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                   | What it does                                                |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`bodies-scene.ts`](experiments\star-field\engine/bodies-scene.md)     | Scene-graph assembler for the star-field catalog — turns    |
-| [`bootstrap.ts`](experiments\star-field\engine/bootstrap.md)           | Async scene assembly for the star-field engine              |
-| [`catalog.ts`](experiments\star-field\engine/catalog.md)               | The star-field body catalog — one static SFBodyDef per      |
-| [`fallback-stars.ts`](experiments\star-field\engine/fallback-stars.md) | Static 2D-canvas starfield for the no-WebGL fallback —      |
-| [`fill-worker.ts`](experiments\star-field\engine/fill-worker.md)       | Multi-threaded fill dispatcher — the star-field's heavy     |
-| [`fly.ts`](experiments\star-field\engine/fly.md)                       | Camera fly-to tween for the star-field engine — when a body |
-| [`frame.ts`](experiments\star-field\engine/frame.md)                   | Per-frame orchestrator for the star-field engine: the       |
-| [`materials.ts`](experiments\star-field\engine/materials.md)           | Material-parameter hygiene for the body builders            |
-| [`picking.ts`](experiments\star-field\engine/picking.md)               | Pointer picking for the star-field canvas: pointerdown      |
-| [`post-nodes.ts`](experiments\star-field\engine/post-nodes.md)         | Custom TSL post nodes for the star-field RenderPipeline     |
-| [`post.ts`](experiments\star-field\engine/post.md)                     | Post-processing chain for the star-field engine —           |
-| [`rand.ts`](experiments\star-field\engine/rand.md)                     | Deterministic seeded RNG for the star-field engine — the    |
-| [`registry-body.ts`](experiments\star-field\engine/registry-body.md)   | Lazy registry-body spawner — the 139,563-record deep        |
-| [`registry.ts`](experiments\star-field\engine/registry.md)             | Deep-catalog registry — the addressable index over the      |
-| [`renderer-setup.ts`](experiments\star-field\engine/renderer-setup.md) | Renderer creation for the star-field engine — same contract |
-| [`scale.ts`](experiments\star-field\engine/scale.md)                   | Multi-tier astronomical scale model for the star-field      |
-| [`scene.ts`](experiments\star-field\engine/scene.md)                   | Scene-graph foundation for the star-field engine: the       |
-| [`screenshot.ts`](experiments\star-field\engine/screenshot.md)         | PNG capture for the star-field engine: renders one frame,   |
-| [`star-cloud.ts`](experiments\star-field\engine/star-cloud.md)         | Real-catalogue deep field — decodes                         |
-| [`state.ts`](experiments\star-field\engine/state.md)                   | Factory for the star-field engine state bag — one mutable   |
-| [`types.ts`](experiments\star-field\engine/types.md)                   | Shared types for the star-field engine — the static body    |
+| [`bodies-scene.ts`](experiments/star-field/engine/bodies-scene.md)     | Scene-graph assembler for the star-field catalog — turns    |
+| [`bootstrap.ts`](experiments/star-field/engine/bootstrap.md)           | Async scene assembly for the star-field engine              |
+| [`catalog.ts`](experiments/star-field/engine/catalog.md)               | The star-field body catalog — one static SFBodyDef per      |
+| [`fallback-stars.ts`](experiments/star-field/engine/fallback-stars.md) | Static 2D-canvas starfield for the no-WebGL fallback —      |
+| [`fill-worker.ts`](experiments/star-field/engine/fill-worker.md)       | Multi-threaded fill dispatcher — the star-field's heavy     |
+| [`fly.ts`](experiments/star-field/engine/fly.md)                       | Camera fly-to tween for the star-field engine — when a body |
+| [`frame.ts`](experiments/star-field/engine/frame.md)                   | Per-frame orchestrator for the star-field engine: the       |
+| [`materials.ts`](experiments/star-field/engine/materials.md)           | Material-parameter hygiene for the body builders            |
+| [`picking.ts`](experiments/star-field/engine/picking.md)               | Pointer picking for the star-field canvas: pointerdown      |
+| [`post-nodes.ts`](experiments/star-field/engine/post-nodes.md)         | Custom TSL post nodes for the star-field RenderPipeline     |
+| [`post.ts`](experiments/star-field/engine/post.md)                     | Post-processing chain for the star-field engine —           |
+| [`rand.ts`](experiments/star-field/engine/rand.md)                     | Deterministic seeded RNG for the star-field engine — the    |
+| [`registry-body.ts`](experiments/star-field/engine/registry-body.md)   | Lazy registry-body spawner — the 139,563-record deep        |
+| [`registry.ts`](experiments/star-field/engine/registry.md)             | Deep-catalog registry — the addressable index over the      |
+| [`renderer-setup.ts`](experiments/star-field/engine/renderer-setup.md) | Renderer creation for the star-field engine — same contract |
+| [`scale.ts`](experiments/star-field/engine/scale.md)                   | Multi-tier astronomical scale model for the star-field      |
+| [`scene.ts`](experiments/star-field/engine/scene.md)                   | Scene-graph foundation for the star-field engine: the       |
+| [`screenshot.ts`](experiments/star-field/engine/screenshot.md)         | PNG capture for the star-field engine: renders one frame,   |
+| [`star-cloud.ts`](experiments/star-field/engine/star-cloud.md)         | Real-catalogue deep field — decodes                         |
+| [`state.ts`](experiments/star-field/engine/state.md)                   | Factory for the star-field engine state bag — one mutable   |
+| [`types.ts`](experiments/star-field/engine/types.md)                   | Shared types for the star-field engine — the static body    |
 
 ## Entry points
 
@@ -1957,16 +1911,16 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                  | What it does                                             |
 | --------------------------------------------------------------------- | -------------------------------------------------------- |
-| [`belt-rocks.ts`](experiments\star-field\engine\bodies/belt-rocks.md) | Hero asteroids for the two belts — COUNT individual      |
-| [`belt.ts`](experiments\star-field\engine\bodies/belt.md)             | Small-body annulus renderer — asteroid belt and Kuiper   |
-| [`black-hole.ts`](experiments\star-field\engine\bodies/black-hole.md) | Sagittarius A* renderer — a layered relativistic object  |
-| [`comet.ts`](experiments\star-field\engine\bodies/comet.md)           | Comet builder — a `SF_KINDS.COMET` body is a dark        |
-| [`deep-sky.ts`](experiments\star-field\engine\bodies/deep-sky.md)     | Real-imagery surface for deep-sky bodies — nebulae, star |
-| [`mask.ts`](experiments\star-field\engine\bodies/mask.md)             | Photo-texture edge feathering for deep-sky billboards.   |
-| [`plumes.ts`](experiments\star-field\engine\bodies/plumes.md)         | Cryovolcanic and volcanic plume systems — the moving     |
-| [`primitives.ts`](experiments\star-field\engine\bodies/primitives.md) | Per-body mesh builders for the scene-graph assembler in  |
-| [`structures.ts`](experiments\star-field\engine\bodies/structures.md) | Cosmic-hierarchy bodies — boundary spheres + member      |
-| [`weather.ts`](experiments\star-field\engine\bodies/weather.md)       | Living-planet systems — everything that makes Earth (and |
+| [`belt-rocks.ts`](experiments/star-field/engine/bodies/belt-rocks.md) | Hero asteroids for the two belts — COUNT individual      |
+| [`belt.ts`](experiments/star-field/engine/bodies/belt.md)             | Small-body annulus renderer — asteroid belt and Kuiper   |
+| [`black-hole.ts`](experiments/star-field/engine/bodies/black-hole.md) | Sagittarius A* renderer — a layered relativistic object  |
+| [`comet.ts`](experiments/star-field/engine/bodies/comet.md)           | Comet builder — a `SF_KINDS.COMET` body is a dark        |
+| [`deep-sky.ts`](experiments/star-field/engine/bodies/deep-sky.md)     | Real-imagery surface for deep-sky bodies — nebulae, star |
+| [`mask.ts`](experiments/star-field/engine/bodies/mask.md)             | Photo-texture edge feathering for deep-sky billboards.   |
+| [`plumes.ts`](experiments/star-field/engine/bodies/plumes.md)         | Cryovolcanic and volcanic plume systems — the moving     |
+| [`primitives.ts`](experiments/star-field/engine/bodies/primitives.md) | Per-body mesh builders for the scene-graph assembler in  |
+| [`structures.ts`](experiments/star-field/engine/bodies/structures.md) | Cosmic-hierarchy bodies — boundary spheres + member      |
+| [`weather.ts`](experiments/star-field/engine/bodies/weather.md)       | Living-planet systems — everything that makes Earth (and |
 
 ## Entry points
 
@@ -1974,14 +1928,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                 | What it does                                              |
 | ------------------------------------------------------------------------------------ | --------------------------------------------------------- |
-| [`cluster.ts`](experiments\star-field\engine\bodies\procedural/cluster.md)           | Seeded globular-cluster starfield texture — the no-photo  |
-| [`corona.ts`](experiments\star-field\engine\bodies\procedural/corona.md)             | Seeded star-corona sprite — the "alive" layer that turns  |
-| [`gas.ts`](experiments\star-field\engine\bodies\procedural/gas.md)                   | Seeded wispy nebula-gas texture for photo-less nebulae    |
-| [`halo.ts`](experiments\star-field\engine\bodies\procedural/halo.md)                 | Additive star-glow annulus texture — the halo sprite is   |
-| [`shared.ts`](experiments\star-field\engine\bodies\procedural/shared.md)             | Shared paint primitives for the seeded texture            |
-| [`spikes.ts`](experiments\star-field\engine\bodies\procedural/spikes.md)             | Seeded diffraction-spike starburst — the optical cross    |
-| [`star-surface.ts`](experiments\star-field\engine\bodies\procedural/star-surface.md) | Seeded equirect photosphere texture for luminous bodies — |
-| [`surface.ts`](experiments\star-field\engine\bodies\procedural/surface.md)           | Seeded equirect surface textures for untextured solid     |
+| [`cluster.ts`](experiments/star-field/engine/bodies/procedural/cluster.md)           | Seeded globular-cluster starfield texture — the no-photo  |
+| [`corona.ts`](experiments/star-field/engine/bodies/procedural/corona.md)             | Seeded star-corona sprite — the "alive" layer that turns  |
+| [`gas.ts`](experiments/star-field/engine/bodies/procedural/gas.md)                   | Seeded wispy nebula-gas texture for photo-less nebulae    |
+| [`halo.ts`](experiments/star-field/engine/bodies/procedural/halo.md)                 | Additive star-glow annulus texture — the halo sprite is   |
+| [`shared.ts`](experiments/star-field/engine/bodies/procedural/shared.md)             | Shared paint primitives for the seeded texture            |
+| [`spikes.ts`](experiments/star-field/engine/bodies/procedural/spikes.md)             | Seeded diffraction-spike starburst — the optical cross    |
+| [`star-surface.ts`](experiments/star-field/engine/bodies/procedural/star-surface.md) | Seeded equirect photosphere texture for luminous bodies — |
+| [`surface.ts`](experiments/star-field/engine/bodies/procedural/surface.md)           | Seeded equirect surface textures for untextured solid     |
 
 ## Entry points
 
@@ -1989,13 +1943,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                     | What it does                                              |
 | ------------------------------------------------------------------------ | --------------------------------------------------------- |
-| [`galaxies.ts`](experiments\star-field\engine\catalog/galaxies.md)       | The three grand spirals — the Milky Way volumetric        |
-| [`geo.ts`](experiments\star-field\engine\catalog/geo.md)                 | Shared chart-geometry helpers for the catalog — galactic- |
-| [`hierarchy.ts`](experiments\star-field\engine\catalog/hierarchy.md)     | Cosmic-hierarchy boundary structures — translucent        |
-| [`local-group.ts`](experiments\star-field\engine\catalog/local-group.md) | Local Group dwarf + satellite galaxies — seeded           |
-| [`milky-way.ts`](experiments\star-field\engine\catalog/milky-way.md)     | Milky Way neighborhood — famous nearby systems at         |
-| [`nebulae.ts`](experiments\star-field\engine\catalog/nebulae.md)         | Nebulae + globular clusters — billboard sprites at real   |
-| [`solar.ts`](experiments\star-field\engine\catalog/solar.md)             | Solar-system tier — the Sun, planets, moons, dwarf        |
+| [`galaxies.ts`](experiments/star-field/engine/catalog/galaxies.md)       | The three grand spirals — the Milky Way volumetric        |
+| [`geo.ts`](experiments/star-field/engine/catalog/geo.md)                 | Shared chart-geometry helpers for the catalog — galactic- |
+| [`hierarchy.ts`](experiments/star-field/engine/catalog/hierarchy.md)     | Cosmic-hierarchy boundary structures — translucent        |
+| [`local-group.ts`](experiments/star-field/engine/catalog/local-group.md) | Local Group dwarf + satellite galaxies — seeded           |
+| [`milky-way.ts`](experiments/star-field/engine/catalog/milky-way.md)     | Milky Way neighborhood — famous nearby systems at         |
+| [`nebulae.ts`](experiments/star-field/engine/catalog/nebulae.md)         | Nebulae + globular clusters — billboard sprites at real   |
+| [`solar.ts`](experiments/star-field/engine/catalog/solar.md)             | Solar-system tier — the Sun, planets, moons, dwarf        |
 
 ## Entry points
 
@@ -2003,10 +1957,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                           | What it does                                              |
 | -------------------------------------------------------------- | --------------------------------------------------------- |
-| [`camera.ts`](experiments\star-field\engine\frame/camera.md)   | Camera-side per-frame behavior — world/screen anchor      |
-| [`fx.ts`](experiments\star-field\engine\frame/fx.md)           | Ambient-life per-frame effects — `pulse` bodies (variable |
-| [`shared.ts`](experiments\star-field\engine\frame/shared.md)   | Lazily-armed frame state — bootstrap injects the real     |
-| [`updates.ts`](experiments\star-field\engine\frame/updates.md) | Per-frame scene updates driven by `tickFrame` — approach  |
+| [`camera.ts`](experiments/star-field/engine/frame/camera.md)   | Camera-side per-frame behavior — world/screen anchor      |
+| [`fx.ts`](experiments/star-field/engine/frame/fx.md)           | Ambient-life per-frame effects — `pulse` bodies (variable |
+| [`shared.ts`](experiments/star-field/engine/frame/shared.md)   | Lazily-armed frame state — bootstrap injects the real     |
+| [`updates.ts`](experiments/star-field/engine/frame/updates.md) | Per-frame scene updates driven by `tickFrame` — approach  |
 
 ## Entry points
 
@@ -2014,24 +1968,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                          | What it does                                            |
 | ------------------------------------------------------------- | ------------------------------------------------------- |
-| [`fill.ts`](experiments\star-field\engine\spiral/fill.md)     | Deterministic point-cloud fills for galaxies — the math |
-| [`galaxy.ts`](experiments\star-field\engine\spiral/galaxy.md) | Spiral-galaxy assembly — `makeSpiralGalaxy` composes a  |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                                                                                                                           | What it does |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [`onnxruntime-web_webgpu.js`](experiments\star-field\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-REoVBtYN.js`](experiments\star-field\node_modules.vite\deps/three.core-REoVBtYN.md)                                                                               | —            |
-| [`three.js`](experiments\star-field\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](experiments\star-field\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](experiments\star-field\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
+| [`fill.ts`](experiments/star-field/engine/spiral/fill.md)     | Deterministic point-cloud fills for galaxies — the math |
+| [`galaxy.ts`](experiments/star-field/engine/spiral/galaxy.md) | Spiral-galaxy assembly — `makeSpiralGalaxy` composes a  |
 
 ## Entry points
 
@@ -2039,9 +1977,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                 | What it does |
 | ------------------------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](experiments\star-field\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](experiments\star-field\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](experiments\star-field\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](experiments/star-field/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](experiments/star-field/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](experiments/star-field/reports/coverage/sorter.md)                     | —            |
 
 ## Entry points
 
@@ -2049,13 +1987,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                   | What it does                                                |
 | ------------------------------------------------------ | ----------------------------------------------------------- |
-| [`boot.ts`](experiments\star-field\star/boot.md)       | Engine bootstrap for StarField — constructs StarFieldEngine |
-| [`dossier.ts`](experiments\star-field\star/dossier.md) | Lazy dossier loader for star-field bodies — fetches         |
-| [`i18n.ts`](experiments\star-field\star/i18n.md)       | Locale handling for StarField — fetches the                 |
-| [`music.ts`](experiments\star-field\star/music.md)     | Ambient playlist player for the star-field view — one       |
-| [`print.tsx`](experiments\star-field\star/print.md)    | Print composition for the star chart — on `printprepare`    |
-| [`render.tsx`](experiments\star-field\star/render.md)  | JSX for StarField's render() — boot loader overlay (same    |
-| [`schema.ts`](experiments\star-field\star/schema.md)   | Runtime JSON-LD parity for the star-field route — the       |
+| [`boot.ts`](experiments/star-field/star/boot.md)       | Engine bootstrap for StarField — constructs StarFieldEngine |
+| [`dossier.ts`](experiments/star-field/star/dossier.md) | Lazy dossier loader for star-field bodies — fetches         |
+| [`i18n.ts`](experiments/star-field/star/i18n.md)       | Locale handling for StarField — fetches the                 |
+| [`music.ts`](experiments/star-field/star/music.md)     | Ambient playlist player for the star-field view — one       |
+| [`print.tsx`](experiments/star-field/star/print.md)    | Print composition for the star chart — on `printprepare`    |
+| [`render.tsx`](experiments/star-field/star/render.md)  | JSX for StarField's render() — boot loader overlay (same    |
+| [`schema.ts`](experiments/star-field/star/schema.md)   | Runtime JSON-LD parity for the star-field route — the       |
 
 ## Entry points
 
@@ -2063,10 +2001,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                               | What it does                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [`starfield-component-tails.test.js`](experiments\star-field\tests\coverage\starfield\component/starfield-component-tails.test.md) | Coverage tails for &lt;view-star-field&gt; — the rare component |
-| [`starfield-hotkeys-tails.test.js`](experiments\star-field\tests\coverage\starfield\component/starfield-hotkeys-tails.test.md)     | Coverage tails for &lt;view-star-field&gt; printable-key        |
-| [`starfield-reeval-tails.test.js`](experiments\star-field\tests\coverage\starfield\component/starfield-reeval-tails.test.md)       | Coverage tail for StarField.tsx module evaluation — the         |
-| [`starfield-route-tails.test.js`](experiments\star-field\tests\coverage\starfield\component/starfield-route-tails.test.md)         | Coverage tails for &lt;view-star-field&gt; route/deep-link      |
+| [`starfield-component-tails.test.js`](experiments/star-field/tests/coverage/starfield/component/starfield-component-tails.test.md) | Coverage tails for &lt;view-star-field&gt; — the rare component |
+| [`starfield-hotkeys-tails.test.js`](experiments/star-field/tests/coverage/starfield/component/starfield-hotkeys-tails.test.md)     | Coverage tails for &lt;view-star-field&gt; printable-key        |
+| [`starfield-reeval-tails.test.js`](experiments/star-field/tests/coverage/starfield/component/starfield-reeval-tails.test.md)       | Coverage tail for StarField.tsx module evaluation — the         |
+| [`starfield-route-tails.test.js`](experiments/star-field/tests/coverage/starfield/component/starfield-route-tails.test.md)         | Coverage tails for &lt;view-star-field&gt; route/deep-link      |
 
 ## Entry points
 
@@ -2074,21 +2012,21 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                    | What it does                                              |
 | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| [`registry-guard-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/registry-guard-tails.test.md)                   | Coverage tails for the defensive arms of                  |
-| [`star-engine-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/star-engine-tails.test.md)                         | Coverage tails for the star-field engine internals — the  |
-| [`starfield-bodies-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-bodies-tails.test.md)               | Coverage tails for the photographic bodies layer —        |
-| [`starfield-catalog-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-catalog-tails.test.md)             | Coverage tails for the catalog scale/placement helpers —  |
-| [`starfield-engine-wiring-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-engine-wiring-tails.test.md) | Coverage tails for starfield-engine.ts — the facade arms  |
-| [`starfield-fallback-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-fallback-tails.test.md)           | Coverage tails for the no-WebGL fallback surface —        |
-| [`starfield-fill-worker-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-fill-worker-tails.test.md)     | Coverage tails for `fillField` — the chunked multi-worker |
-| [`starfield-follow-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-follow-tails.test.md)               | Coverage tails for frame.ts's floating-origin follow —    |
-| [`starfield-frame-cloud-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-frame-cloud-tails.test.md)     | Coverage tails for the per-frame update layer and the     |
-| [`starfield-hint-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-hint-tails.test.md)                   | Coverage tails for the navigator-hover position hint —    |
-| [`starfield-print-capture-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-print-capture-tails.test.md) | Coverage tails for the star-field bootstrap printcapture  |
-| [`starfield-procedural-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-procedural-tails.test.md)       | Coverage tails for the procedural imagery layer —         |
-| [`starfield-registry-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-registry-tails.test.md)           | Coverage tails for the 139k registry surface on           |
-| [`starfield-scene-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-scene-tails.test.md)                 | Coverage tails for the engine internals that need a       |
-| [`starfield-visual-pass-tails.test.js`](experiments\star-field\tests\coverage\starfield\engine/starfield-visual-pass-tails.test.md)     | Coverage tails for the visual-quality pass added to the   |
+| [`registry-guard-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/registry-guard-tails.test.md)                   | Coverage tails for the defensive arms of                  |
+| [`star-engine-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/star-engine-tails.test.md)                         | Coverage tails for the star-field engine internals — the  |
+| [`starfield-bodies-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-bodies-tails.test.md)               | Coverage tails for the photographic bodies layer —        |
+| [`starfield-catalog-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-catalog-tails.test.md)             | Coverage tails for the catalog scale/placement helpers —  |
+| [`starfield-engine-wiring-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-engine-wiring-tails.test.md) | Coverage tails for starfield-engine.ts — the facade arms  |
+| [`starfield-fallback-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-fallback-tails.test.md)           | Coverage tails for the no-WebGL fallback surface —        |
+| [`starfield-fill-worker-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-fill-worker-tails.test.md)     | Coverage tails for `fillField` — the chunked multi-worker |
+| [`starfield-follow-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-follow-tails.test.md)               | Coverage tails for frame.ts's floating-origin follow —    |
+| [`starfield-frame-cloud-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-frame-cloud-tails.test.md)     | Coverage tails for the per-frame update layer and the     |
+| [`starfield-hint-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-hint-tails.test.md)                   | Coverage tails for the navigator-hover position hint —    |
+| [`starfield-print-capture-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-print-capture-tails.test.md) | Coverage tails for the star-field bootstrap printcapture  |
+| [`starfield-procedural-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-procedural-tails.test.md)       | Coverage tails for the procedural imagery layer —         |
+| [`starfield-registry-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-registry-tails.test.md)           | Coverage tails for the 139k registry surface on           |
+| [`starfield-scene-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-scene-tails.test.md)                 | Coverage tails for the engine internals that need a       |
+| [`starfield-visual-pass-tails.test.js`](experiments/star-field/tests/coverage/starfield/engine/starfield-visual-pass-tails.test.md)     | Coverage tails for the visual-quality pass added to the   |
 
 ## Entry points
 
@@ -2096,13 +2034,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                      | What it does                                                    |
 | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [`star-boot-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-boot-tails.test.md)                 | Coverage tails for star/boot.ts — the engine-event wiring       |
-| [`star-music-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-music-tails.test.md)               | Coverage tails for star/music.ts — the persistent &lt;audio&gt; |
-| [`star-print-group-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-print-group-tails.test.md)   | Coverage tails for star/print.tsx — the empty-catalog           |
-| [`star-print-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-print-tails.test.md)               | Coverage tails for star/print.tsx — the arms the                |
-| [`star-print-wrapup-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-print-wrapup-tails.test.md) | Wrap-up coverage tails for star/print.tsx — seatBook's          |
-| [`star-render-mock-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-render-mock-tails.test.md)   | Coverage tails for star/render.tsx — the catalog-mock arms:     |
-| [`star-schema-tails.test.js`](experiments\star-field\tests\coverage\starfield\star/star-schema-tails.test.md)             | Coverage tails for star/schema.ts — the runtime JSON-LD         |
+| [`star-boot-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-boot-tails.test.md)                 | Coverage tails for star/boot.ts — the engine-event wiring       |
+| [`star-music-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-music-tails.test.md)               | Coverage tails for star/music.ts — the persistent &lt;audio&gt; |
+| [`star-print-group-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-print-group-tails.test.md)   | Coverage tails for star/print.tsx — the empty-catalog           |
+| [`star-print-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-print-tails.test.md)               | Coverage tails for star/print.tsx — the arms the                |
+| [`star-print-wrapup-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-print-wrapup-tails.test.md) | Wrap-up coverage tails for star/print.tsx — seatBook's          |
+| [`star-render-mock-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-render-mock-tails.test.md)   | Coverage tails for star/render.tsx — the catalog-mock arms:     |
+| [`star-schema-tails.test.js`](experiments/star-field/tests/coverage/starfield/star/star-schema-tails.test.md)             | Coverage tails for star/schema.ts — the runtime JSON-LD         |
 
 ## Entry points
 
@@ -2110,7 +2048,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                    | What it does                                           |
 | ----------------------------------------------------------------------- | ------------------------------------------------------ |
-| [`star-field.test.js`](experiments\star-field\tests/star-field.test.md) | Module integrity suite for the star-field experiment — |
+| [`star-field.test.js`](experiments/star-field/tests/star-field.test.md) | Module integrity suite for the star-field experiment — |
 
 ## Entry points
 
@@ -2118,15 +2056,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                  | What it does                                                  |
 | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| [`star-boot.test.js`](experiments\star-field\tests\starfield/star-boot.test.md)                       | StarField boot helpers — loader progress mirroring, engine    |
-| [`star-dossier.test.js`](experiments\star-field\tests\starfield/star-dossier.test.md)                 | Lazy dossier loader — fetchDossier caches per body id and     |
-| [`star-field-component.test.js`](experiments\star-field\tests\starfield/star-field-component.test.md) | Full lifecycle for the real &lt;view-star-field&gt; element — |
-| [`star-i18n.test.js`](experiments\star-field\tests\starfield/star-i18n.test.md)                       | Star-field label loading — the SWR fetch of                   |
-| [`star-print.test.js`](experiments\star-field\tests\starfield/star-print.test.md)                     | Print book composition — the `printprepare` listener seats    |
-| [`star-registry-body.test.js`](experiments\star-field\tests\starfield/star-registry-body.test.md)     | Lazy registry-body spawner — the deep catalog's 139k          |
-| [`star-registry.test.js`](experiments\star-field\tests\starfield/star-registry.test.md)               | Deep-catalog registry — id grammar, manifest/shard lazy       |
-| [`star-render.test.js`](experiments\star-field\tests\starfield/star-render.test.md)                   | renderStarField branch coverage — loader shown/hidden, CSS    |
-| [`starfield-engine.test.js`](experiments\star-field\tests\starfield/starfield-engine.test.md)         | StarFieldEngine facade — init() always resolves (success,     |
+| [`star-boot.test.js`](experiments/star-field/tests/starfield/star-boot.test.md)                       | StarField boot helpers — loader progress mirroring, engine    |
+| [`star-dossier.test.js`](experiments/star-field/tests/starfield/star-dossier.test.md)                 | Lazy dossier loader — fetchDossier caches per body id and     |
+| [`star-field-component.test.js`](experiments/star-field/tests/starfield/star-field-component.test.md) | Full lifecycle for the real &lt;view-star-field&gt; element — |
+| [`star-i18n.test.js`](experiments/star-field/tests/starfield/star-i18n.test.md)                       | Star-field label loading — the SWR fetch of                   |
+| [`star-print.test.js`](experiments/star-field/tests/starfield/star-print.test.md)                     | Print book composition — the `printprepare` listener seats    |
+| [`star-registry-body.test.js`](experiments/star-field/tests/starfield/star-registry-body.test.md)     | Lazy registry-body spawner — the deep catalog's 139k          |
+| [`star-registry.test.js`](experiments/star-field/tests/starfield/star-registry.test.md)               | Deep-catalog registry — id grammar, manifest/shard lazy       |
+| [`star-render.test.js`](experiments/star-field/tests/starfield/star-render.test.md)                   | renderStarField branch coverage — loader shown/hidden, CSS    |
+| [`starfield-engine.test.js`](experiments/star-field/tests/starfield/starfield-engine.test.md)         | StarFieldEngine facade — init() always resolves (success,     |
 
 ## Entry points
 
@@ -2134,15 +2072,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                     | What it does                                                  |
 | -------------------------------------------------------- | ------------------------------------------------------------- |
-| [`css-classes.mjs`](shared\build/css-classes.md)         | Width-class registry — the single build-side source for the   |
-| [`css-split.mjs`](shared\build/css-split.md)             | Breakpoint splitter for compiled stylesheets.                 |
-| [`docs-portal.mjs`](shared\build/docs-portal.md)         | Docs portal pipeline plugin — `virtual:docs-manifest` carries |
-| [`es-targets.mjs`](shared\build/es-targets.md)           | The multi-engine build matrix: every ES tier the site ships,  |
-| [`i18n-virtual.mjs`](shared\build/i18n-virtual.md)       | —                                                             |
-| [`jsx-in-js.mjs`](shared\build/jsx-in-js.md)             | —                                                             |
-| [`module-public.mjs`](shared\build/module-public.md)     | Multi-source public-asset merge for the modular workspace.    |
-| [`vite-lib.mjs`](shared\build/vite-lib.md)               | Shared factory for the per-module Vite library builds         |
-| [`vite-scss-tiers.mjs`](shared\build/vite-scss-tiers.md) | Vite plugin implementing `styles.scss?tiers` — the            |
+| [`css-classes.mjs`](shared/build/css-classes.md)         | Width-class registry — the single build-side source for the   |
+| [`css-split.mjs`](shared/build/css-split.md)             | Breakpoint splitter for compiled stylesheets.                 |
+| [`docs-portal.mjs`](shared/build/docs-portal.md)         | Docs portal pipeline plugin — `virtual:docs-manifest` carries |
+| [`es-targets.mjs`](shared/build/es-targets.md)           | The multi-engine build matrix: every ES tier the site ships,  |
+| [`i18n-virtual.mjs`](shared/build/i18n-virtual.md)       | —                                                             |
+| [`jsx-in-js.mjs`](shared/build/jsx-in-js.md)             | —                                                             |
+| [`module-public.mjs`](shared/build/module-public.md)     | Multi-source public-asset merge for the modular workspace.    |
+| [`vite-lib.mjs`](shared/build/vite-lib.md)               | Shared factory for the per-module Vite library builds         |
+| [`vite-scss-tiers.mjs`](shared/build/vite-scss-tiers.md) | Vite plugin implementing `styles.scss?tiers` — the            |
 
 ## Entry points
 
@@ -2150,11 +2088,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                              | What it does                                                |
 | ------------------------------------------------- | ----------------------------------------------------------- |
-| [`encode.mjs`](shared\build\docs/encode.md)       | Manifest → compact wire tuples for `virtual:docs-manifest`. |
-| [`highlight.mjs`](shared\build\docs/highlight.md) | Build-time syntax highlighter for the docs portal's code    |
-| [`redact.mjs`](shared\build\docs/redact.md)       | Secret scrubbing for the public source-code viewer.         |
-| [`render.mjs`](shared\build\docs/render.md)       | Build-time file → HTML renderers for the docs portal.       |
-| [`scan.mjs`](shared\build\docs/scan.md)           | Filesystem → manifest tree for the docs portal.             |
+| [`encode.mjs`](shared/build/docs/encode.md)       | Manifest → compact wire tuples for `virtual:docs-manifest`. |
+| [`highlight.mjs`](shared/build/docs/highlight.md) | Build-time syntax highlighter for the docs portal's code    |
+| [`redact.mjs`](shared/build/docs/redact.md)       | Secret scrubbing for the public source-code viewer.         |
+| [`render.mjs`](shared/build/docs/render.md)       | Build-time file → HTML renderers for the docs portal.       |
+| [`scan.mjs`](shared/build/docs/scan.md)           | Filesystem → manifest tree for the docs portal.             |
 
 ## Entry points
 
@@ -2162,7 +2100,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                               | What it does |
 | -------------------------------------------------- | ------------ |
-| [`index.js`](shared\local-modules\braces/index.md) | —            |
+| [`index.js`](shared/local-modules/braces/index.md) | —            |
 
 ## Entry points
 
@@ -2170,12 +2108,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                           | What it does |
 | -------------------------------------------------------------- | ------------ |
-| [`compile.js`](shared\local-modules\braces\lib/compile.md)     | —            |
-| [`constants.js`](shared\local-modules\braces\lib/constants.md) | —            |
-| [`expand.js`](shared\local-modules\braces\lib/expand.md)       | —            |
-| [`parse.js`](shared\local-modules\braces\lib/parse.md)         | —            |
-| [`stringify.js`](shared\local-modules\braces\lib/stringify.md) | —            |
-| [`utils.js`](shared\local-modules\braces\lib/utils.md)         | —            |
+| [`compile.js`](shared/local-modules/braces/lib/compile.md)     | —            |
+| [`constants.js`](shared/local-modules/braces/lib/constants.md) | —            |
+| [`expand.js`](shared/local-modules/braces/lib/expand.md)       | —            |
+| [`parse.js`](shared/local-modules/braces/lib/parse.md)         | —            |
+| [`stringify.js`](shared/local-modules/braces/lib/stringify.md) | —            |
+| [`utils.js`](shared/local-modules/braces/lib/utils.md)         | —            |
 
 ## Entry points
 
@@ -2183,7 +2121,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                | What it does |
 | ------------------------------------------------------------------- | ------------ |
-| [`braces.test.js`](shared\local-modules\braces\test/braces.test.md) | —            |
+| [`braces.test.js`](shared/local-modules/braces/test/braces.test.md) | —            |
 
 ## Entry points
 
@@ -2191,7 +2129,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                    | What it does |
 | ------------------------------------------------------- | ------------ |
-| [`index.js`](shared\local-modules\extract-zip/index.md) | —            |
+| [`index.js`](shared/local-modules/extract-zip/index.md) | —            |
 
 ## Entry points
 
@@ -2199,7 +2137,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                               | What it does |
 | ---------------------------------------------------------------------------------- | ------------ |
-| [`extract-zip.test.js`](shared\local-modules\extract-zip\test/extract-zip.test.md) | —            |
+| [`extract-zip.test.js`](shared/local-modules/extract-zip/test/extract-zip.test.md) | —            |
 
 ## Entry points
 
@@ -2207,7 +2145,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                   | What it does |
 | ------------------------------------------------------ | ------------ |
-| [`index.js`](shared\local-modules\sprintf-js/index.md) | —            |
+| [`index.js`](shared/local-modules/sprintf-js/index.md) | —            |
 
 ## Entry points
 
@@ -2215,7 +2153,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                      | What it does |
 | ------------------------------------------------------------------------- | ------------ |
-| [`sprintf.test.js`](shared\local-modules\sprintf-js\test/sprintf.test.md) | —            |
+| [`sprintf.test.js`](shared/local-modules/sprintf-js/test/sprintf.test.md) | —            |
 
 ## Entry points
 
@@ -2223,26 +2161,27 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                         | What it does                                                     |
 | ---------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [`browser-loader.js`](shared\scripts\build/browser-loader.md)                | Runtime bundle dispatcher, inlined into dist/index.html by       |
-| [`build-locale-pages.mjs`](shared\scripts\build/build-locale-pages.md)       | Emits per-locale, per-route static index.html files into         |
-| [`build-targets.mjs`](shared\scripts\build/build-targets.md)                 | Multi-target build orchestrator.                                 |
-| [`build-wasm.js`](shared\scripts\build/build-wasm.md)                        | Emits the runtime math engine as a WASM binary assembled         |
-| [`build.mjs`](shared\scripts\build/build.md)                                 | Production build orchestrator                                    |
-| [`compress-queue.mjs`](shared\scripts\build/compress-queue.md)               | Bounded-concurrency precompressed-sibling writer.                |
-| [`deploy-info.mjs`](shared\scripts\build/deploy-info.md)                     | Assembles `dist/deploy-info/` — the "last deploy" bundle the CMS |
-| [`fs-retry.mjs`](shared\scripts\build/fs-retry.md)                           | Bounded retry for fs operations that race Windows file locks.    |
-| [`gen-onnx-models.mjs`](shared\scripts\build/gen-onnx-models.md)             | Emits the site's tiny ONNX models into                           |
-| [`generate-llm-pages.mjs`](shared\scripts\build/generate-llm-pages.md)       | LLM/agent replica surface — emits a full-content Markdown        |
-| [`generate-search-index.mjs`](shared\scripts\build/generate-search-index.md) | —                                                                |
-| [`generate-sitemap.js`](shared\scripts\build/generate-sitemap.md)            | Emits the whole crawl surface under `website/public/meta/`:      |
-| [`media-manifest.mjs`](shared\scripts\build/media-manifest.md)               | CDN media inventory + best-variant resolution shared by the      |
-| [`minify-wasm-glue.mjs`](shared\scripts\build/minify-wasm-glue.md)           | Minifies the committed wasm-pack JS glue under                   |
-| [`playground-share.mjs`](shared\scripts\build/playground-share.md)           | Playground share-capture helpers shared by the build-time        |
-| [`predeploy.mjs`](shared\scripts\build/predeploy.md)                         | Firebase Hosting predeploy chain — the quality gate that a       |
-| [`route-media.mjs`](shared\scripts\build/route-media.md)                     | Route media helpers shared by the build-time generators          |
-| [`stamp-content-signal.mjs`](shared\scripts\build/stamp-content-signal.md)   | Firebase `predeploy` step — stamps the AI-usage declaration      |
-| [`stamp-version.mjs`](shared\scripts\build/stamp-version.md)                 | Build-time version/build-id stamper wired into build.mjs.        |
-| [`submit-indexnow.mjs`](shared\scripts\build/submit-indexnow.md)             | IndexNow submission — pushes the entire canonical crawl          |
+| [`browser-loader.js`](shared/scripts/build/browser-loader.md)                | Runtime bundle dispatcher, inlined into dist/index.html by       |
+| [`build-locale-pages.mjs`](shared/scripts/build/build-locale-pages.md)       | Emits per-locale, per-route static index.html files into         |
+| [`build-targets.mjs`](shared/scripts/build/build-targets.md)                 | Multi-target build orchestrator.                                 |
+| [`build-wasm.js`](shared/scripts/build/build-wasm.md)                        | Emits the runtime math engine as a WASM binary assembled         |
+| [`build.mjs`](shared/scripts/build/build.md)                                 | Production build orchestrator                                    |
+| [`compress-queue.mjs`](shared/scripts/build/compress-queue.md)               | Bounded-concurrency precompressed-sibling writer.                |
+| [`deploy-info.mjs`](shared/scripts/build/deploy-info.md)                     | Assembles `dist/deploy-info/` — the "last deploy" bundle the CMS |
+| [`fs-retry.mjs`](shared/scripts/build/fs-retry.md)                           | Bounded retry for fs operations that race Windows file locks.    |
+| [`gen-onnx-models.mjs`](shared/scripts/build/gen-onnx-models.md)             | Emits the site's tiny ONNX models into                           |
+| [`generate-llm-pages.mjs`](shared/scripts/build/generate-llm-pages.md)       | LLM/agent replica surface — emits a full-content Markdown        |
+| [`generate-search-index.mjs`](shared/scripts/build/generate-search-index.md) | —                                                                |
+| [`generate-sitemap.js`](shared/scripts/build/generate-sitemap.md)            | Emits the whole crawl surface under `website/public/meta/`:      |
+| [`html-text.mjs`](shared/scripts/build/html-text.md)                         | —                                                                |
+| [`media-manifest.mjs`](shared/scripts/build/media-manifest.md)               | CDN media inventory + best-variant resolution shared by the      |
+| [`minify-wasm-glue.mjs`](shared/scripts/build/minify-wasm-glue.md)           | Minifies the committed wasm-pack JS glue under                   |
+| [`playground-share.mjs`](shared/scripts/build/playground-share.md)           | Playground share-capture helpers shared by the build-time        |
+| [`predeploy.mjs`](shared/scripts/build/predeploy.md)                         | Firebase Hosting predeploy chain — the quality gate that a       |
+| [`route-media.mjs`](shared/scripts/build/route-media.md)                     | Route media helpers shared by the build-time generators          |
+| [`stamp-content-signal.mjs`](shared/scripts/build/stamp-content-signal.md)   | Firebase `predeploy` step — stamps the AI-usage declaration      |
+| [`stamp-version.mjs`](shared/scripts/build/stamp-version.md)                 | Build-time version/build-id stamper wired into build.mjs.        |
+| [`submit-indexnow.mjs`](shared/scripts/build/submit-indexnow.md)             | IndexNow submission — pushes the entire canonical crawl          |
 
 ## Entry points
 
@@ -2250,9 +2189,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                      | What it does                                                  |
 | --------------------------------------------------------- | ------------------------------------------------------------- |
-| [`gen-docs.mjs`](shared\scripts\docs/gen-docs.md)         | Generates docs/api/*.md from the JSDoc across the workspace — |
-| [`sassdoc-lite.mjs`](shared\scripts\docs/sassdoc-lite.md) | Security-focused replacement for the unmaintained `sassdoc`   |
-| [`sassdoc-vars.mjs`](shared\scripts\docs/sassdoc-vars.md) | —                                                             |
+| [`gen-docs.mjs`](shared/scripts/docs/gen-docs.md)         | Generates docs/api/*.md from the JSDoc across the workspace — |
+| [`sassdoc-lite.mjs`](shared/scripts/docs/sassdoc-lite.md) | Security-focused replacement for the unmaintained `sassdoc`   |
+| [`sassdoc-vars.mjs`](shared/scripts/docs/sassdoc-vars.md) | —                                                             |
 
 ## Entry points
 
@@ -2260,25 +2199,25 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                   | What it does                                                                    |
 | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [`ast-string-extract.js`](shared\scripts\i18n/ast-string-extract.md)                                   | AST-based static analysis tool to detect repeated non-syntactic string literals |
-| [`patch-all-pages-search-themes.js`](shared\scripts\i18n/patch-all-pages-search-themes.md)             | One-shot migration: rebuilds every page node's and                              |
-| [`patch-animation-descriptions.js`](shared\scripts\i18n/patch-animation-descriptions.md)               | Seeds the animated-element accessibility descriptions into                      |
-| [`patch-earth-playground-share-themes.js`](shared\scripts\i18n/patch-earth-playground-share-themes.md) | One-shot migration: injects the share-capture labels                            |
-| [`patch-earth-playground-titles.js`](shared\scripts\i18n/patch-earth-playground-titles.md)             | One-shot migration: rewrites each locale's                                      |
-| [`patch-earth-playground-translations.js`](shared\scripts\i18n/patch-earth-playground-translations.md) | One-shot migration that injects the earth/space                                 |
-| [`patch-lattes-social.js`](shared\scripts\i18n/patch-lattes-social.md)                                 | One-shot migration: appends the Lattes CV channel to the                        |
-| [`patch-project-dates.js`](shared\scripts\i18n/patch-project-dates.md)                                 | Seeds `date` + `modified` on every project node in every                        |
-| [`patch-rss-feed-label.js`](shared\scripts\i18n/patch-rss-feed-label.md)                               | One-shot migration: seeds `APP.rssFeed` — the legal                             |
-| [`patch-search-page-themes.js`](shared\scripts\i18n/patch-search-page-themes.md)                       | One-shot migration: injects a localized `searchThemes`                          |
-| [`patch-sitemap-page.js`](shared\scripts\i18n/patch-sitemap-page.md)                                   | One-shot migration: seeds the sitemap page's copy into                          |
-| [`patch-star-field-share-themes.js`](shared\scripts\i18n/patch-star-field-share-themes.md)             | One-shot migration: injects the share-capture labels                            |
-| [`patch-ui-gaps-and-cyrillic.js`](shared\scripts\i18n/patch-ui-gaps-and-cyrillic.md)                   | One-shot migration: fills the last English-holding                              |
-| [`push-untranslated-fixes.js`](shared\scripts\i18n/push-untranslated-fixes.md)                         | Pushes the corrected (newly translated) leaves of                               |
-| [`seed-translations.js`](shared\scripts\i18n/seed-translations.md)                                     | —                                                                               |
-| [`upload-earth-playground-firebase.js`](shared\scripts\i18n/upload-earth-playground-firebase.md)       | One-shot migration: pushes the earth-playground page                            |
-| [`upload-missing-translations.js`](shared\scripts\i18n/upload-missing-translations.md)                 | Reconciliation push: fills keys the local                                       |
-| [`upload-search-themes-firebase.js`](shared\scripts\i18n/upload-search-themes-firebase.md)             | One-shot push: uploads ONLY the `searchThemes` key of                           |
-| [`upload-star-field-firebase.js`](shared\scripts\i18n/upload-star-field-firebase.md)                   | One-shot migration: pushes each locale's star-field                             |
+| [`ast-string-extract.js`](shared/scripts/i18n/ast-string-extract.md)                                   | AST-based static analysis tool to detect repeated non-syntactic string literals |
+| [`patch-all-pages-search-themes.js`](shared/scripts/i18n/patch-all-pages-search-themes.md)             | One-shot migration: rebuilds every page node's and                              |
+| [`patch-animation-descriptions.js`](shared/scripts/i18n/patch-animation-descriptions.md)               | Seeds the animated-element accessibility descriptions into                      |
+| [`patch-earth-playground-share-themes.js`](shared/scripts/i18n/patch-earth-playground-share-themes.md) | One-shot migration: injects the share-capture labels                            |
+| [`patch-earth-playground-titles.js`](shared/scripts/i18n/patch-earth-playground-titles.md)             | One-shot migration: rewrites each locale's                                      |
+| [`patch-earth-playground-translations.js`](shared/scripts/i18n/patch-earth-playground-translations.md) | One-shot migration that injects the earth/space                                 |
+| [`patch-lattes-social.js`](shared/scripts/i18n/patch-lattes-social.md)                                 | One-shot migration: appends the Lattes CV channel to the                        |
+| [`patch-project-dates.js`](shared/scripts/i18n/patch-project-dates.md)                                 | Seeds `date` + `modified` on every project node in every                        |
+| [`patch-rss-feed-label.js`](shared/scripts/i18n/patch-rss-feed-label.md)                               | One-shot migration: seeds `APP.rssFeed` — the legal                             |
+| [`patch-search-page-themes.js`](shared/scripts/i18n/patch-search-page-themes.md)                       | One-shot migration: injects a localized `searchThemes`                          |
+| [`patch-sitemap-page.js`](shared/scripts/i18n/patch-sitemap-page.md)                                   | One-shot migration: seeds the sitemap page's copy into                          |
+| [`patch-star-field-share-themes.js`](shared/scripts/i18n/patch-star-field-share-themes.md)             | One-shot migration: injects the share-capture labels                            |
+| [`patch-ui-gaps-and-cyrillic.js`](shared/scripts/i18n/patch-ui-gaps-and-cyrillic.md)                   | One-shot migration: fills the last English-holding                              |
+| [`push-untranslated-fixes.js`](shared/scripts/i18n/push-untranslated-fixes.md)                         | Pushes the corrected (newly translated) leaves of                               |
+| [`seed-translations.js`](shared/scripts/i18n/seed-translations.md)                                     | —                                                                               |
+| [`upload-earth-playground-firebase.js`](shared/scripts/i18n/upload-earth-playground-firebase.md)       | One-shot migration: pushes the earth-playground page                            |
+| [`upload-missing-translations.js`](shared/scripts/i18n/upload-missing-translations.md)                 | Reconciliation push: fills keys the local                                       |
+| [`upload-search-themes-firebase.js`](shared/scripts/i18n/upload-search-themes-firebase.md)             | One-shot push: uploads ONLY the `searchThemes` key of                           |
+| [`upload-star-field-firebase.js`](shared/scripts/i18n/upload-star-field-firebase.md)                   | One-shot migration: pushes each locale's star-field                             |
 
 ## Entry points
 
@@ -2286,10 +2225,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                   | What it does                                              |
 | ------------------------------------------------------ | --------------------------------------------------------- |
-| [`install-hooks.mjs`](shared\scripts/install-hooks.md) | Cross-platform port of install-hooks.sh — copies the      |
-| [`module.mjs`](shared\scripts/module.md)               | —                                                         |
-| [`modules.mjs`](shared\scripts/modules.md)             | Single source of truth for the workspace module registry. |
-| [`setup.mjs`](shared\scripts/setup.md)                 | Guided dev-environment installer — `yarn setup`           |
+| [`install-hooks.mjs`](shared/scripts/install-hooks.md) | Cross-platform port of install-hooks.sh — copies the      |
+| [`module.mjs`](shared/scripts/module.md)               | —                                                         |
+| [`modules.mjs`](shared/scripts/modules.md)             | Single source of truth for the workspace module registry. |
+| [`setup.mjs`](shared/scripts/setup.md)                 | Guided dev-environment installer — `yarn setup`           |
 
 ## Entry points
 
@@ -2297,10 +2236,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                      | What it does |
 | --------------------------------------------------------- | ------------ |
-| [`index.js`](shared\scripts\media-convert/index.md)       | —            |
-| [`install.js`](shared\scripts\media-convert/install.md)   | —            |
-| [`pipeline.js`](shared\scripts\media-convert/pipeline.md) | —            |
-| [`zip.js`](shared\scripts\media-convert/zip.md)           | —            |
+| [`index.js`](shared/scripts/media-convert/index.md)       | —            |
+| [`install.js`](shared/scripts/media-convert/install.md)   | —            |
+| [`pipeline.js`](shared/scripts/media-convert/pipeline.md) | —            |
+| [`zip.js`](shared/scripts/media-convert/zip.md)           | —            |
 
 ## Entry points
 
@@ -2308,16 +2247,16 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                | What it does                                               |
 | ------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`dialects.mjs`](shared\scripts\media\a11y/dialects.md)             | Dialect derivation for the site's four contact languages — |
-| [`gcp.mjs`](shared\scripts\media\a11y/gcp.md)                       | GCP REST plumbing for the a11y pipeline — ADC access-token |
-| [`image-annotate.mjs`](shared\scripts\media\a11y/image-annotate.md) | Cloud Vision client + longdesc composer for static images. |
-| [`inventory.mjs`](shared\scripts\media\a11y/inventory.md)           | Media inventory for the a11y pipeline — walks the public   |
-| [`keys.mjs`](shared\scripts\media\a11y/keys.md)                     | Bucket-key naming for generated accessibility artifacts —  |
-| [`run.mjs`](shared\scripts\media\a11y/run.md)                       | Media accessibility pipeline — generates co-located        |
-| [`translate.mjs`](shared\scripts\media\a11y/translate.md)           | Cloud Translation (v2 REST) layer for the a11y pipeline —  |
-| [`upload.mjs`](shared\scripts\media\a11y/upload.md)                 | Co-located artifact writer — uploads generated .vtt/.txt   |
-| [`video-annotate.mjs`](shared\scripts\media\a11y/video-annotate.md) | Video Intelligence client — submits `videos:annotate`      |
-| [`vtt.mjs`](shared\scripts\media\a11y/vtt.md)                       | Pure WebVTT synthesis — converts the normalized video      |
+| [`dialects.mjs`](shared/scripts/media/a11y/dialects.md)             | Dialect derivation for the site's four contact languages — |
+| [`gcp.mjs`](shared/scripts/media/a11y/gcp.md)                       | GCP REST plumbing for the a11y pipeline — ADC access-token |
+| [`image-annotate.mjs`](shared/scripts/media/a11y/image-annotate.md) | Cloud Vision client + longdesc composer for static images. |
+| [`inventory.mjs`](shared/scripts/media/a11y/inventory.md)           | Media inventory for the a11y pipeline — walks the public   |
+| [`keys.mjs`](shared/scripts/media/a11y/keys.md)                     | Bucket-key naming for generated accessibility artifacts —  |
+| [`run.mjs`](shared/scripts/media/a11y/run.md)                       | Media accessibility pipeline — generates co-located        |
+| [`translate.mjs`](shared/scripts/media/a11y/translate.md)           | Cloud Translation (v2 REST) layer for the a11y pipeline —  |
+| [`upload.mjs`](shared/scripts/media/a11y/upload.md)                 | Co-located artifact writer — uploads generated .vtt/.txt   |
+| [`video-annotate.mjs`](shared/scripts/media/a11y/video-annotate.md) | Video Intelligence client — submits `videos:annotate`      |
+| [`vtt.mjs`](shared/scripts/media/a11y/vtt.md)                       | Pure WebVTT synthesis — converts the normalized video      |
 
 ## Entry points
 
@@ -2325,8 +2264,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                       | What it does                                                |
 | -------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`validate-media-sizes.mjs`](shared\scripts\media/validate-media-sizes.md) | Validates every media `size` declared in `database.json`    |
-| [`webp-webm-convert.mjs`](shared\scripts\media/webp-webm-convert.md)       | Batch CDN transcode — every image (jpg/png) and video (mp4) |
+| [`validate-media-sizes.mjs`](shared/scripts/media/validate-media-sizes.md) | Validates every media `size` declared in `database.json`    |
+| [`webp-webm-convert.mjs`](shared/scripts/media/webp-webm-convert.md)       | Batch CDN transcode — every image (jpg/png) and video (mp4) |
 
 ## Entry points
 
@@ -2334,7 +2273,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does                                                         |
 | ----------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [`new-experiment.mjs`](shared\scripts\scaffold/new-experiment.md) | Scaffolds a new experiment workspace under experiments/&lt;name&gt;/ |
+| [`new-experiment.mjs`](shared/scripts/scaffold/new-experiment.md) | Scaffolds a new experiment workspace under experiments/&lt;name&gt;/ |
 
 ## Entry points
 
@@ -2342,8 +2281,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                               | What it does                                               |
 | ------------------------------------------------------------------ | ---------------------------------------------------------- |
-| [`preview-h2.mjs`](shared\scripts\serve/preview-h2.md)             | HTTP/2 + brotli static preview for the production build —  |
-| [`security-headers.mjs`](shared\scripts\serve/security-headers.md) | Cross-origin isolation headers shared by every site-facing |
+| [`preview-h2.mjs`](shared/scripts/serve/preview-h2.md)             | HTTP/2 + brotli static preview for the production build —  |
+| [`security-headers.mjs`](shared/scripts/serve/security-headers.md) | Cross-origin isolation headers shared by every site-facing |
 
 ## Entry points
 
@@ -2351,9 +2290,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                    | What it does                                                 |
 | ----------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`lighthouse-parallel.mjs`](shared\scripts\test/lighthouse-parallel.md) | Parallel replacement for `lhci autorun`'s collect phase.     |
-| [`merge-coverage.mjs`](shared\scripts\test/merge-coverage.md)           | Unions the raw coverage maps each module's Jest run wrote to |
-| [`run-modules.mjs`](shared\scripts\test/run-modules.md)                 | Runs the Jest suite of every module workspace — shared,      |
+| [`lighthouse-parallel.mjs`](shared/scripts/test/lighthouse-parallel.md) | Parallel replacement for `lhci autorun`'s collect phase.     |
+| [`merge-coverage.mjs`](shared/scripts/test/merge-coverage.md)           | Unions the raw coverage maps each module's Jest run wrote to |
+| [`run-modules.mjs`](shared/scripts/test/run-modules.md)                 | Runs the Jest suite of every module workspace — shared,      |
 
 ## Entry points
 
@@ -2361,21 +2300,21 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                  | What it does                                               |
 | --------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`a11y-checker.mjs`](shared\scripts\verify/a11y-checker.md)           | —                                                          |
-| [`chunk-budget.mjs`](shared\scripts\verify/chunk-budget.md)           | Minified chunk-size gate                                   |
-| [`clarity-insights.mjs`](shared\scripts\verify/clarity-insights.md)   | Pulls the Microsoft Clarity "project-live-insights" Data   |
-| [`console-scan.mjs`](shared\scripts\verify/console-scan.md)           | Scans every .ts/.tsx/.js file under src/ for console usage |
-| [`coverage-gaps.mjs`](shared\scripts\verify/coverage-gaps.md)         | —                                                          |
-| [`coverage-gate.mjs`](shared\scripts\verify/coverage-gate.md)         | Per-file coverage enforcement, per module                  |
-| [`mythos-scan.mjs`](shared\scripts\verify/mythos-scan.md)             | mythos-agent security gate — the Mythos equivalent of      |
-| [`print-check.mjs`](shared\scripts\verify/print-check.md)             | —                                                          |
-| [`scope-gates.mjs`](shared\scripts\verify/scope-gates.md)             | Scoped quality-gate runner for the module workspace        |
-| [`scroll-fps.mjs`](shared\scripts\verify/scroll-fps.md)               | —                                                          |
-| [`security-scan.mjs`](shared\scripts\verify/security-scan.md)         | Dependency vulnerability scan                              |
-| [`skeleton-geometry.mjs`](shared\scripts\verify/skeleton-geometry.md) | Skeleton geometry gate — validates that the CSS-only       |
-| [`test-lighthouse.js`](shared\scripts\verify/test-lighthouse.md)      | Backward-compatible Lighthouse entry point                 |
-| [`uncov.mjs`](shared\scripts\verify/uncov.md)                         | Coverage-gap reporter: for each source file passed on      |
-| [`verify.mjs`](shared\scripts\verify/verify.md)                       | Single quality gate shared by `prebuild` and the git       |
+| [`a11y-checker.mjs`](shared/scripts/verify/a11y-checker.md)           | —                                                          |
+| [`chunk-budget.mjs`](shared/scripts/verify/chunk-budget.md)           | Minified chunk-size gate                                   |
+| [`clarity-insights.mjs`](shared/scripts/verify/clarity-insights.md)   | Pulls the Microsoft Clarity "project-live-insights" Data   |
+| [`console-scan.mjs`](shared/scripts/verify/console-scan.md)           | Scans every .ts/.tsx/.js file under src/ for console usage |
+| [`coverage-gaps.mjs`](shared/scripts/verify/coverage-gaps.md)         | —                                                          |
+| [`coverage-gate.mjs`](shared/scripts/verify/coverage-gate.md)         | Per-file coverage enforcement, per module                  |
+| [`mythos-scan.mjs`](shared/scripts/verify/mythos-scan.md)             | mythos-agent security gate — the Mythos equivalent of      |
+| [`print-check.mjs`](shared/scripts/verify/print-check.md)             | —                                                          |
+| [`scope-gates.mjs`](shared/scripts/verify/scope-gates.md)             | Scoped quality-gate runner for the module workspace        |
+| [`scroll-fps.mjs`](shared/scripts/verify/scroll-fps.md)               | —                                                          |
+| [`security-scan.mjs`](shared/scripts/verify/security-scan.md)         | Dependency vulnerability scan                              |
+| [`skeleton-geometry.mjs`](shared/scripts/verify/skeleton-geometry.md) | Skeleton geometry gate — validates that the CSS-only       |
+| [`test-lighthouse.js`](shared/scripts/verify/test-lighthouse.md)      | Backward-compatible Lighthouse entry point                 |
+| [`uncov.mjs`](shared/scripts/verify/uncov.md)                         | Coverage-gap reporter: for each source file passed on      |
+| [`verify.mjs`](shared/scripts/verify/verify.md)                       | Single quality gate shared by `prebuild` and the git       |
 
 ## Entry points
 
@@ -2383,9 +2322,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does                                                 |
 | ----------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`App.tsx`](shared\src/App.md)                                    | &lt;app-root&gt; — the application's shell custom element.   |
-| [`main.ts`](shared\src/main.md)                                   | Public-site entry point (modern ESM bundle).                 |
-| [`registerServiceWorker.ts`](shared\src/registerServiceWorker.md) | Registers the Workbox-generated service worker in production |
+| [`App.tsx`](shared/src/App.md)                                    | &lt;app-root&gt; — the application's shell custom element.   |
+| [`main.ts`](shared/src/main.md)                                   | Public-site entry point (modern ESM bundle).                 |
+| [`registerServiceWorker.ts`](shared/src/registerServiceWorker.md) | Registers the Workbox-generated service worker in production |
 
 ## Entry points
 
@@ -2393,13 +2332,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                    | What it does                                                                                                    |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`boot.ts`](shared\src\app/boot.md)     | App shell bootstrap — preference init, data load, lazy dialog/HUD chunk imports, router subscription with prog… |
-| [`data.ts`](shared\src\app/data.md)     | Locale data loading for AppRoot — fetches the APP translation node per locale, fans it out to translations, an… |
-| [`input.ts`](shared\src\app/input.md)   | Global input listeners for AppRoot — keyboard shortcuts, pointer handlers, and preference-triggering events bo… |
-| [`modal.ts`](shared\src\app/modal.md)   | Modal-state DOM sync for AppRoot — toggles modal-open on html/body and copies the modifier class onto the wrap… |
-| [`scroll.ts`](shared\src\app/scroll.md) | Scroll tracking for AppRoot — measures the #about/#contact section tops and keeps activeSection/onBottom in sy… |
-| [`types.ts`](shared\src\app/types.md)   | Shared structural types for the App shell — the APP                                                             |
-| [`view.ts`](shared\src\app/view.md)     | View outlet reconciliation for AppRoot — same-tag routes delegate to onRouteParamChange; new views lazy-import… |
+| [`boot.ts`](shared/src/app/boot.md)     | App shell bootstrap — preference init, data load, lazy dialog/HUD chunk imports, router subscription with prog… |
+| [`data.ts`](shared/src/app/data.md)     | Locale data loading for AppRoot — fetches the APP translation node per locale, fans it out to translations, an… |
+| [`input.ts`](shared/src/app/input.md)   | Global input listeners for AppRoot — keyboard shortcuts, pointer handlers, and preference-triggering events bo… |
+| [`modal.ts`](shared/src/app/modal.md)   | Modal-state DOM sync for AppRoot — toggles modal-open on html/body and copies the modifier class onto the wrap… |
+| [`scroll.ts`](shared/src/app/scroll.md) | Scroll tracking for AppRoot — measures the #about/#contact section tops and keeps activeSection/onBottom in sy… |
+| [`types.ts`](shared/src/app/types.md)   | Shared structural types for the App shell — the APP                                                             |
+| [`view.ts`](shared/src/app/view.md)     | View outlet reconciliation for AppRoot — same-tag routes delegate to onRouteParamChange; new views lazy-import… |
 
 ## Entry points
 
@@ -2407,9 +2346,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                  | What it does                                                        |
 | --------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [`AwardsCarousel.tsx`](website\components\carousel/AwardsCarousel.md) | &lt;awards-carousel&gt; — lightweight carousel used by the awards   |
-| [`CustomCarousel.tsx`](website\components\carousel/CustomCarousel.md) | &lt;custom-carousel&gt; — infinite-loop horizontal carousel used by |
-| [`MentionsDeck.tsx`](website\components\carousel/MentionsDeck.md)     | &lt;mentions-deck&gt; — the "Some mentions" card deck inside the    |
+| [`AwardsCarousel.tsx`](website/components/carousel/AwardsCarousel.md) | &lt;awards-carousel&gt; — lightweight carousel used by the awards   |
+| [`CustomCarousel.tsx`](website/components/carousel/CustomCarousel.md) | &lt;custom-carousel&gt; — infinite-loop horizontal carousel used by |
+| [`MentionsDeck.tsx`](website/components/carousel/MentionsDeck.md)     | &lt;mentions-deck&gt; — the "Some mentions" card deck inside the    |
 
 ## Entry points
 
@@ -2417,12 +2356,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                     | What it does |
 | ------------------------------------------------------------------------ | ------------ |
-| [`autoplay.ts`](website\components\carousel\awards-carousel/autoplay.md) | —            |
-| [`events.ts`](website\components\carousel\awards-carousel/events.md)     | —            |
-| [`nav.ts`](website\components\carousel\awards-carousel/nav.md)           | —            |
-| [`observer.ts`](website\components\carousel\awards-carousel/observer.md) | —            |
-| [`render.tsx`](website\components\carousel\awards-carousel/render.md)    | —            |
-| [`types.ts`](website\components\carousel\awards-carousel/types.md)       | —            |
+| [`autoplay.ts`](website/components/carousel/awards-carousel/autoplay.md) | —            |
+| [`events.ts`](website/components/carousel/awards-carousel/events.md)     | —            |
+| [`nav.ts`](website/components/carousel/awards-carousel/nav.md)           | —            |
+| [`observer.ts`](website/components/carousel/awards-carousel/observer.md) | —            |
+| [`render.tsx`](website/components/carousel/awards-carousel/render.md)    | —            |
+| [`types.ts`](website/components/carousel/awards-carousel/types.md)       | —            |
 
 ## Entry points
 
@@ -2430,12 +2369,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                       | What it does                                                   |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| [`arrows.ts`](website\components\carousel\custom-carousel/arrows.md)       | Control wiring for CustomCarousel — prev/next/dot click        |
-| [`autoplay.ts`](website\components\carousel\custom-carousel/autoplay.md)   | Autoplay/progress-ring engine for &lt;custom-carousel&gt;,     |
-| [`lifecycle.ts`](website\components\carousel\custom-carousel/lifecycle.md) | —                                                              |
-| [`nav.ts`](website\components\carousel\custom-carousel/nav.md)             | Navigation engine for CustomCarousel — goTo/prev/next/dot      |
-| [`render.tsx`](website\components\carousel\custom-carousel/render.md)      | Pure JSX render helpers for &lt;custom-carousel&gt;, extracted |
-| [`sizing.ts`](website\components\carousel\custom-carousel/sizing.md)       | Fit/height measurement for CustomCarousel — the                |
+| [`arrows.ts`](website/components/carousel/custom-carousel/arrows.md)       | Control wiring for CustomCarousel — prev/next/dot click        |
+| [`autoplay.ts`](website/components/carousel/custom-carousel/autoplay.md)   | Autoplay/progress-ring engine for &lt;custom-carousel&gt;,     |
+| [`lifecycle.ts`](website/components/carousel/custom-carousel/lifecycle.md) | —                                                              |
+| [`nav.ts`](website/components/carousel/custom-carousel/nav.md)             | Navigation engine for CustomCarousel — goTo/prev/next/dot      |
+| [`render.tsx`](website/components/carousel/custom-carousel/render.md)      | Pure JSX render helpers for &lt;custom-carousel&gt;, extracted |
+| [`sizing.ts`](website/components/carousel/custom-carousel/sizing.md)       | Fit/height measurement for CustomCarousel — the                |
 
 ## Entry points
 
@@ -2443,14 +2382,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                           | What it does |
 | ------------------------------------------------------------------------------ | ------------ |
-| [`autoplay.ts`](website\components\carousel\mentions-deck/autoplay.md)         | —            |
-| [`deck.ts`](website\components\carousel\mentions-deck/deck.md)                 | —            |
-| [`events.ts`](website\components\carousel\mentions-deck/events.md)             | —            |
-| [`gestures.ts`](website\components\carousel\mentions-deck/gestures.md)         | —            |
-| [`interactions.ts`](website\components\carousel\mentions-deck/interactions.md) | —            |
-| [`observer.ts`](website\components\carousel\mentions-deck/observer.md)         | —            |
-| [`print.ts`](website\components\carousel\mentions-deck/print.md)               | —            |
-| [`render.tsx`](website\components\carousel\mentions-deck/render.md)            | —            |
+| [`autoplay.ts`](website/components/carousel/mentions-deck/autoplay.md)         | —            |
+| [`deck.ts`](website/components/carousel/mentions-deck/deck.md)                 | —            |
+| [`events.ts`](website/components/carousel/mentions-deck/events.md)             | —            |
+| [`gestures.ts`](website/components/carousel/mentions-deck/gestures.md)         | —            |
+| [`interactions.ts`](website/components/carousel/mentions-deck/interactions.md) | —            |
+| [`observer.ts`](website/components/carousel/mentions-deck/observer.md)         | —            |
+| [`print.ts`](website/components/carousel/mentions-deck/print.md)               | —            |
+| [`render.tsx`](website/components/carousel/mentions-deck/render.md)            | —            |
 
 ## Entry points
 
@@ -2458,9 +2397,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                     | What it does                                                    |
 | ------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| [`LangDialog.tsx`](website\components\dialogs/LangDialog.md)             | &lt;lang-dialog&gt; — locale picker: a grid of language options |
-| [`PreferencesModal.tsx`](website\components\dialogs/PreferencesModal.md) | &lt;preferences-modal&gt; — settings dialog: theme slider       |
-| [`SearchModal.tsx`](website\components\dialogs/SearchModal.md)           | &lt;search-modal&gt; — the hamburger-menu search dialog: a      |
+| [`LangDialog.tsx`](website/components/dialogs/LangDialog.md)             | &lt;lang-dialog&gt; — locale picker: a grid of language options |
+| [`PreferencesModal.tsx`](website/components/dialogs/PreferencesModal.md) | &lt;preferences-modal&gt; — settings dialog: theme slider       |
+| [`SearchModal.tsx`](website/components/dialogs/SearchModal.md)           | &lt;search-modal&gt; — the hamburger-menu search dialog: a      |
 
 ## Entry points
 
@@ -2468,11 +2407,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                             | What it does |
 | ---------------------------------------------------------------- | ------------ |
-| [`events.ts`](website\components\dialogs\lang-dialog/events.md)  | —            |
-| [`locale.ts`](website\components\dialogs\lang-dialog/locale.md)  | —            |
-| [`render.tsx`](website\components\dialogs\lang-dialog/render.md) | —            |
-| [`sync.ts`](website\components\dialogs\lang-dialog/sync.md)      | —            |
-| [`webgl.ts`](website\components\dialogs\lang-dialog/webgl.md)    | —            |
+| [`events.ts`](website/components/dialogs/lang-dialog/events.md)  | —            |
+| [`locale.ts`](website/components/dialogs/lang-dialog/locale.md)  | —            |
+| [`render.tsx`](website/components/dialogs/lang-dialog/render.md) | —            |
+| [`sync.ts`](website/components/dialogs/lang-dialog/sync.md)      | —            |
+| [`webgl.ts`](website/components/dialogs/lang-dialog/webgl.md)    | —            |
 
 ## Entry points
 
@@ -2480,10 +2419,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                             | What it does |
 | ---------------------------------------------------------------- | ------------ |
-| [`render.tsx`](website\components\dialogs\preferences/render.md) | —            |
-| [`sync.ts`](website\components\dialogs\preferences/sync.md)      | —            |
-| [`types.ts`](website\components\dialogs\preferences/types.md)    | —            |
-| [`webgl.ts`](website\components\dialogs\preferences/webgl.md)    | —            |
+| [`render.tsx`](website/components/dialogs/preferences/render.md) | —            |
+| [`sync.ts`](website/components/dialogs/preferences/sync.md)      | —            |
+| [`types.ts`](website/components/dialogs/preferences/types.md)    | —            |
+| [`webgl.ts`](website/components/dialogs/preferences/webgl.md)    | —            |
 
 ## Entry points
 
@@ -2491,9 +2430,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does                                                      |
 | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`CookieBanner.tsx`](website\components\feedback/CookieBanner.md) | &lt;cookie-banner&gt; — consent notice bar: accept/decline        |
-| [`SiteToast.tsx`](website\components\feedback/SiteToast.md)       | &lt;site-toast&gt; — the in-page notification surface             |
-| [`StatsHud.tsx`](website\components\feedback/StatsHud.md)         | &lt;stats-hud&gt; — the stats-for-nerds overlay: a compact HUD in |
+| [`CookieBanner.tsx`](website/components/feedback/CookieBanner.md) | &lt;cookie-banner&gt; — consent notice bar: accept/decline        |
+| [`SiteToast.tsx`](website/components/feedback/SiteToast.md)       | &lt;site-toast&gt; — the in-page notification surface             |
+| [`StatsHud.tsx`](website/components/feedback/StatsHud.md)         | &lt;stats-hud&gt; — the stats-for-nerds overlay: a compact HUD in |
 
 ## Entry points
 
@@ -2501,11 +2440,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does                                                       |
 | ----------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [`AboutSection.tsx`](website\components\home/AboutSection.md)     | &lt;about-section&gt; — the home page's opening bio block: title,  |
-| [`AwardsMentions.tsx`](website\components\home/AwardsMentions.md) | &lt;awards-mentions&gt; — the legal footer band on home: the       |
-| [`CardStack.tsx`](website\components\home/CardStack.md)           | &lt;card-stack&gt; — the "Selected work" coverflow on the home     |
-| [`ContactSection.tsx`](website\components\home/ContactSection.md) | &lt;contact-section&gt; — the home page's contact footer: heading, |
-| [`HomeMosaic.tsx`](website\components\home/HomeMosaic.md)         | &lt;home-mosaic&gt; — the masonry project grid on the home page:   |
+| [`AboutSection.tsx`](website/components/home/AboutSection.md)     | &lt;about-section&gt; — the home page's opening bio block: title,  |
+| [`AwardsMentions.tsx`](website/components/home/AwardsMentions.md) | &lt;awards-mentions&gt; — the legal footer band on home: the       |
+| [`CardStack.tsx`](website/components/home/CardStack.md)           | &lt;card-stack&gt; — the "Selected work" coverflow on the home     |
+| [`ContactSection.tsx`](website/components/home/ContactSection.md) | &lt;contact-section&gt; — the home page's contact footer: heading, |
+| [`HomeMosaic.tsx`](website/components/home/HomeMosaic.md)         | &lt;home-mosaic&gt; — the masonry project grid on the home page:   |
 
 ## Entry points
 
@@ -2513,11 +2452,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                       | What it does |
 | ---------------------------------------------------------- | ------------ |
-| [`glitch.ts`](website\components\home\about/glitch.md)     | —            |
-| [`hud.ts`](website\components\home\about/hud.md)           | —            |
-| [`mesh.ts`](website\components\home\about/mesh.md)         | —            |
-| [`print.ts`](website\components\home\about/print.md)       | —            |
-| [`titlefit.ts`](website\components\home\about/titlefit.md) | —            |
+| [`glitch.ts`](website/components/home/about/glitch.md)     | —            |
+| [`hud.ts`](website/components/home/about/hud.md)           | —            |
+| [`mesh.ts`](website/components/home/about/mesh.md)         | —            |
+| [`print.ts`](website/components/home/about/print.md)       | —            |
+| [`titlefit.ts`](website/components/home/about/titlefit.md) | —            |
 
 ## Entry points
 
@@ -2525,10 +2464,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                            | What it does |
 | --------------------------------------------------------------- | ------------ |
-| [`fx.ts`](website\components\home\about\glitch/fx.md)           | —            |
-| [`session.ts`](website\components\home\about\glitch/session.md) | —            |
-| [`types.ts`](website\components\home\about\glitch/types.md)     | —            |
-| [`wasm.ts`](website\components\home\about\glitch/wasm.md)       | —            |
+| [`fx.ts`](website/components/home/about/glitch/fx.md)           | —            |
+| [`session.ts`](website/components/home/about/glitch/session.md) | —            |
+| [`types.ts`](website/components/home/about/glitch/types.md)     | —            |
+| [`wasm.ts`](website/components/home/about/glitch/wasm.md)       | —            |
 
 ## Entry points
 
@@ -2536,8 +2475,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                     | What it does                                                      |
 | -------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`data.ts`](website\components\home\awards/data.md)      | Data helpers for &lt;awards-mentions&gt;: the legal-links list    |
-| [`render.tsx`](website\components\home\awards/render.md) | JSX template for &lt;awards-mentions&gt; — the legal footer band: |
+| [`data.ts`](website/components/home/awards/data.md)      | Data helpers for &lt;awards-mentions&gt;: the legal-links list    |
+| [`render.tsx`](website/components/home/awards/render.md) | JSX template for &lt;awards-mentions&gt; — the legal footer band: |
 
 ## Entry points
 
@@ -2545,15 +2484,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                   | What it does |
 | ---------------------------------------------------------------------- | ------------ |
-| [`autoplay.ts`](website\components\home\cardstack/autoplay.md)         | —            |
-| [`deck.ts`](website\components\home\cardstack/deck.md)                 | —            |
-| [`events.ts`](website\components\home\cardstack/events.md)             | —            |
-| [`gestures.ts`](website\components\home\cardstack/gestures.md)         | —            |
-| [`info.ts`](website\components\home\cardstack/info.md)                 | —            |
-| [`interactions.ts`](website\components\home\cardstack/interactions.md) | —            |
-| [`print.ts`](website\components\home\cardstack/print.md)               | —            |
-| [`render.tsx`](website\components\home\cardstack/render.md)            | —            |
-| [`timer.ts`](website\components\home\cardstack/timer.md)               | —            |
+| [`autoplay.ts`](website/components/home/cardstack/autoplay.md)         | —            |
+| [`deck.ts`](website/components/home/cardstack/deck.md)                 | —            |
+| [`events.ts`](website/components/home/cardstack/events.md)             | —            |
+| [`gestures.ts`](website/components/home/cardstack/gestures.md)         | —            |
+| [`info.ts`](website/components/home/cardstack/info.md)                 | —            |
+| [`interactions.ts`](website/components/home/cardstack/interactions.md) | —            |
+| [`print.ts`](website/components/home/cardstack/print.md)               | —            |
+| [`render.tsx`](website/components/home/cardstack/render.md)            | —            |
+| [`timer.ts`](website/components/home/cardstack/timer.md)               | —            |
 
 ## Entry points
 
@@ -2561,11 +2500,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                | What it does                                                   |
 | ------------------------------------------------------------------- | -------------------------------------------------------------- |
-| [`events.ts`](website\components\home\mosaic/events.md)             | —                                                              |
-| [`interactions.ts`](website\components\home\mosaic/interactions.md) | —                                                              |
-| [`layout.ts`](website\components\home\mosaic/layout.md)             | —                                                              |
-| [`pack.ts`](website\components\home\mosaic/pack.md)                 | Masonry packing engine for &lt;home-mosaic&gt;, extracted from |
-| [`render.tsx`](website\components\home\mosaic/render.md)            | —                                                              |
+| [`events.ts`](website/components/home/mosaic/events.md)             | —                                                              |
+| [`interactions.ts`](website/components/home/mosaic/interactions.md) | —                                                              |
+| [`layout.ts`](website/components/home/mosaic/layout.md)             | —                                                              |
+| [`pack.ts`](website/components/home/mosaic/pack.md)                 | Masonry packing engine for &lt;home-mosaic&gt;, extracted from |
+| [`render.tsx`](website/components/home/mosaic/render.md)            | —                                                              |
 
 ## Entry points
 
@@ -2573,7 +2512,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                               | What it does                                                |
 | -------------------------------------------------- | ----------------------------------------------------------- |
-| [`Footer.tsx`](website\components\legal/Footer.md) | &lt;legal-footer&gt; — the single site footer shared by the |
+| [`Footer.tsx`](website/components/legal/Footer.md) | &lt;legal-footer&gt; — the single site footer shared by the |
 
 ## Entry points
 
@@ -2581,12 +2520,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                             | What it does                                                                   |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`AnimDemo.tsx`](website\components\media/AnimDemo.md)           | &lt;anim-demo&gt; — the live preview stage mounted beside every                |
-| [`DrawText.tsx`](website\components\media/DrawText.md)           | &lt;draw-text&gt; — character-staggered text reveal: splits its                |
-| [`MediaExpanded.tsx`](website\components\media/MediaExpanded.md) | &lt;media-expanded&gt; — full-screen media viewer inside the                   |
-| [`MediaFigure.tsx`](website\components\media/MediaFigure.md)     | &lt;media-figure&gt; — the site's core media card: renders a                   |
-| [`MediaMosaic.tsx`](website\components\media/MediaMosaic.md)     | &lt;media-mosaic&gt; — the internals natural-size masonry wall:                |
-| [`modal-trigger.ts`](website\components\media/modal-trigger.md)  | Modal trigger-focus registry for &lt;media-figure&gt;/&lt;media-expanded&gt; — |
+| [`AnimDemo.tsx`](website/components/media/AnimDemo.md)           | &lt;anim-demo&gt; — the live preview stage mounted beside every                |
+| [`DrawText.tsx`](website/components/media/DrawText.md)           | &lt;draw-text&gt; — character-staggered text reveal: splits its                |
+| [`MediaExpanded.tsx`](website/components/media/MediaExpanded.md) | &lt;media-expanded&gt; — full-screen media viewer inside the                   |
+| [`MediaFigure.tsx`](website/components/media/MediaFigure.md)     | &lt;media-figure&gt; — the site's core media card: renders a                   |
+| [`MediaMosaic.tsx`](website/components/media/MediaMosaic.md)     | &lt;media-mosaic&gt; — the internals natural-size masonry wall:                |
+| [`modal-trigger.ts`](website/components/media/modal-trigger.md)  | Modal trigger-focus registry for &lt;media-figure&gt;/&lt;media-expanded&gt; — |
 
 ## Entry points
 
@@ -2594,15 +2533,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                            | What it does |
 | --------------------------------------------------------------- | ------------ |
-| [`canvas2d.ts`](website\components\media\anim-demo/canvas2d.md) | —            |
-| [`cycle.ts`](website\components\media\anim-demo/cycle.md)       | —            |
-| [`data.ts`](website\components\media\anim-demo/data.md)         | —            |
-| [`dom.ts`](website\components\media\anim-demo/dom.md)           | —            |
-| [`elements.ts`](website\components\media\anim-demo/elements.md) | —            |
-| [`mounts.ts`](website\components\media\anim-demo/mounts.md)     | —            |
-| [`registry.ts`](website\components\media\anim-demo/registry.md) | —            |
-| [`stages.tsx`](website\components\media\anim-demo/stages.md)    | —            |
-| [`widgets.ts`](website\components\media\anim-demo/widgets.md)   | —            |
+| [`canvas2d.ts`](website/components/media/anim-demo/canvas2d.md) | —            |
+| [`cycle.ts`](website/components/media/anim-demo/cycle.md)       | —            |
+| [`data.ts`](website/components/media/anim-demo/data.md)         | —            |
+| [`dom.ts`](website/components/media/anim-demo/dom.md)           | —            |
+| [`elements.ts`](website/components/media/anim-demo/elements.md) | —            |
+| [`mounts.ts`](website/components/media/anim-demo/mounts.md)     | —            |
+| [`registry.ts`](website/components/media/anim-demo/registry.md) | —            |
+| [`stages.tsx`](website/components/media/anim-demo/stages.md)    | —            |
+| [`widgets.ts`](website/components/media/anim-demo/widgets.md)   | —            |
 
 ## Entry points
 
@@ -2610,14 +2549,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does |
 | ----------------------------------------------------------------- | ------------ |
-| [`dom.ts`](website\components\media\draw-text/dom.md)             | —            |
-| [`fit.ts`](website\components\media\draw-text/fit.md)             | —            |
-| [`gpu.ts`](website\components\media\draw-text/gpu.md)             | —            |
-| [`render.ts`](website\components\media\draw-text/render.md)       | —            |
-| [`sheet.ts`](website\components\media\draw-text/sheet.md)         | —            |
-| [`traversal.ts`](website\components\media\draw-text/traversal.md) | —            |
-| [`trigger.ts`](website\components\media\draw-text/trigger.md)     | —            |
-| [`types.ts`](website\components\media\draw-text/types.md)         | —            |
+| [`dom.ts`](website/components/media/draw-text/dom.md)             | —            |
+| [`fit.ts`](website/components/media/draw-text/fit.md)             | —            |
+| [`gpu.ts`](website/components/media/draw-text/gpu.md)             | —            |
+| [`render.ts`](website/components/media/draw-text/render.md)       | —            |
+| [`sheet.ts`](website/components/media/draw-text/sheet.md)         | —            |
+| [`traversal.ts`](website/components/media/draw-text/traversal.md) | —            |
+| [`trigger.ts`](website/components/media/draw-text/trigger.md)     | —            |
+| [`types.ts`](website/components/media/draw-text/types.md)         | —            |
 
 ## Entry points
 
@@ -2625,13 +2564,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                     | What it does                                                     |
 | ------------------------------------------------------------------------ | ---------------------------------------------------------------- |
-| [`close.ts`](website\components\media\expanded/close.md)                 | Dismissal sequence for &lt;media-expanded&gt;: the genie warp    |
-| [`genie-canvas.ts`](website\components\media\expanded/genie-canvas.md)   | 2D-canvas backend for the expand-modal genie warp — the          |
-| [`genie-gpu.ts`](website\components\media\expanded/genie-gpu.md)         | WebGPU/Rust backend for the expand-modal genie warp —            |
-| [`genie-texture.ts`](website\components\media\expanded/genie-texture.md) | Sheet-texture composer for the expand-modal genie warp —         |
-| [`genie.ts`](website\components\media\expanded/genie.md)                 | Expand-modal genie transition — the macOS-style liquid           |
-| [`mount.ts`](website\components\media\expanded/mount.md)                 | Mount wiring for &lt;media-expanded&gt;: scroll reset, Escape /  |
-| [`render.tsx`](website\components\media\expanded/render.md)              | JSX template for &lt;media-expanded&gt; — four close affordances |
+| [`close.ts`](website/components/media/expanded/close.md)                 | Dismissal sequence for &lt;media-expanded&gt;: the genie warp    |
+| [`genie-canvas.ts`](website/components/media/expanded/genie-canvas.md)   | 2D-canvas backend for the expand-modal genie warp — the          |
+| [`genie-gpu.ts`](website/components/media/expanded/genie-gpu.md)         | WebGPU/Rust backend for the expand-modal genie warp —            |
+| [`genie-texture.ts`](website/components/media/expanded/genie-texture.md) | Sheet-texture composer for the expand-modal genie warp —         |
+| [`genie.ts`](website/components/media/expanded/genie.md)                 | Expand-modal genie transition — the macOS-style liquid           |
+| [`mount.ts`](website/components/media/expanded/mount.md)                 | Mount wiring for &lt;media-expanded&gt;: scroll reset, Escape /  |
+| [`render.tsx`](website/components/media/expanded/render.md)              | JSX template for &lt;media-expanded&gt; — four close affordances |
 
 ## Entry points
 
@@ -2639,11 +2578,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                      | What it does                                                                                                    |
 | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`load.ts`](website\components\media\figure/load.md)      | Media URL matrix + progressive loading for &lt;media-figure&gt;:                                                |
-| [`modal.ts`](website\components\media\figure/modal.md)    | Expand-modal open for MediaFigure — commits the media descriptor to the store and deep-links the caption slug … |
-| [`mount.ts`](website\components\media\figure/mount.md)    | Mount lifecycle for MediaFigure — GPU-layer promotion, store subscription, expand-click binding, hover-to-play… |
-| [`render.tsx`](website\components\media\figure/render.md) | JSX for MediaFigure — layered placeholder/thumb/high-res crossfade stack (or the muted looping video path) plu… |
-| [`video.ts`](website\components\media\figure/video.md)    | Video playback plumbing for &lt;media-figure&gt;: lazy &lt;source&gt;                                           |
+| [`load.ts`](website/components/media/figure/load.md)      | Media URL matrix + progressive loading for &lt;media-figure&gt;:                                                |
+| [`modal.ts`](website/components/media/figure/modal.md)    | Expand-modal open for MediaFigure — commits the media descriptor to the store and deep-links the caption slug … |
+| [`mount.ts`](website/components/media/figure/mount.md)    | Mount lifecycle for MediaFigure — GPU-layer promotion, store subscription, expand-click binding, hover-to-play… |
+| [`render.tsx`](website/components/media/figure/render.md) | JSX for MediaFigure — layered placeholder/thumb/high-res crossfade stack (or the muted looping video path) plu… |
+| [`video.ts`](website/components/media/figure/video.md)    | Video playback plumbing for &lt;media-figure&gt;: lazy &lt;source&gt;                                           |
 
 ## Entry points
 
@@ -2651,10 +2590,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                      | What it does                                                   |
 | --------------------------------------------------------- | -------------------------------------------------------------- |
-| [`events.ts`](website\components\media\mosaic/events.md)  | Scoped listener bindings for &lt;media-mosaic&gt; — the        |
-| [`layout.ts`](website\components\media\mosaic/layout.md)  | Layout passes for &lt;media-mosaic&gt; — measures the wall (or |
-| [`pack.ts`](website\components\media\mosaic/pack.md)      | Natural-size masonry packing engine for &lt;media-mosaic&gt;.  |
-| [`render.tsx`](website\components\media\mosaic/render.md) | JSX for &lt;media-mosaic&gt;: the packed tile wall (one        |
+| [`events.ts`](website/components/media/mosaic/events.md)  | Scoped listener bindings for &lt;media-mosaic&gt; — the        |
+| [`layout.ts`](website/components/media/mosaic/layout.md)  | Layout passes for &lt;media-mosaic&gt; — measures the wall (or |
+| [`pack.ts`](website/components/media/mosaic/pack.md)      | Natural-size masonry packing engine for &lt;media-mosaic&gt;.  |
+| [`render.tsx`](website/components/media/mosaic/render.md) | JSX for &lt;media-mosaic&gt;: the packed tile wall (one        |
 
 ## Entry points
 
@@ -2662,16 +2601,16 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                  | What it does                                                         |
 | ----------------------------------------------------- | -------------------------------------------------------------------- |
-| [`AppNav.tsx`](website\components\nav/AppNav.md)      | &lt;app-nav&gt; — the persistent top navigation bar: logo, burger    |
-| [`brush.tsx`](website\components\nav/brush.md)        | The silver paintbrush glyph for &lt;app-nav&gt;'s preferences chip — |
-| [`globe.tsx`](website\components\nav/globe.md)        | The language glyph for &lt;app-nav&gt;'s language chip — a silver    |
-| [`grid.tsx`](website\components\nav/grid.md)          | The menu glyph for &lt;app-nav&gt;'s menu button — four silver       |
-| [`handlers.ts`](website\components\nav/handlers.md)   | —                                                                    |
-| [`icon-aura.ts`](website\components\nav/icon-aura.md) | The WASM aura over &lt;app-nav&gt;'s strip chips — reuses            |
-| [`menu.tsx`](website\components\nav/menu.md)          | Fullscreen menu overlay behavior for &lt;app-nav&gt;, extracted      |
-| [`render.tsx`](website\components\nav/render.md)      | JSX template for &lt;app-nav&gt;, extracted from AppNav.tsx —        |
-| [`scroll.ts`](website\components\nav/scroll.md)       | —                                                                    |
-| [`search.tsx`](website\components\nav/search.md)      | The silver terminal glyph for &lt;app-nav&gt;'s search chip — a      |
+| [`AppNav.tsx`](website/components/nav/AppNav.md)      | &lt;app-nav&gt; — the persistent top navigation bar: logo, burger    |
+| [`brush.tsx`](website/components/nav/brush.md)        | The silver paintbrush glyph for &lt;app-nav&gt;'s preferences chip — |
+| [`globe.tsx`](website/components/nav/globe.md)        | The language glyph for &lt;app-nav&gt;'s language chip — a silver    |
+| [`grid.tsx`](website/components/nav/grid.md)          | The menu glyph for &lt;app-nav&gt;'s menu button — four silver       |
+| [`handlers.ts`](website/components/nav/handlers.md)   | —                                                                    |
+| [`icon-aura.ts`](website/components/nav/icon-aura.md) | The WASM aura over &lt;app-nav&gt;'s strip chips — reuses            |
+| [`menu.tsx`](website/components/nav/menu.md)          | Fullscreen menu overlay behavior for &lt;app-nav&gt;, extracted      |
+| [`render.tsx`](website/components/nav/render.md)      | JSX template for &lt;app-nav&gt;, extracted from AppNav.tsx —        |
+| [`scroll.ts`](website/components/nav/scroll.md)       | —                                                                    |
+| [`search.tsx`](website/components/nav/search.md)      | The silver terminal glyph for &lt;app-nav&gt;'s search chip — a      |
 
 ## Entry points
 
@@ -2679,7 +2618,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                     | What it does                                                   |
 | -------------------------------------------------------- | -------------------------------------------------------------- |
-| [`Related.tsx`](website\components\portfolio/Related.md) | &lt;portfolio-related&gt; — "related projects" conveyor at the |
+| [`Related.tsx`](website/components/portfolio/Related.md) | &lt;portfolio-related&gt; — "related projects" conveyor at the |
 
 ## Entry points
 
@@ -2687,10 +2626,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                           | What it does |
 | -------------------------------------------------------------- | ------------ |
-| [`data.ts`](website\components\portfolio\related/data.md)      | —            |
-| [`match.ts`](website\components\portfolio\related/match.md)    | —            |
-| [`render.tsx`](website\components\portfolio\related/render.md) | —            |
-| [`types.ts`](website\components\portfolio\related/types.md)    | —            |
+| [`data.ts`](website/components/portfolio/related/data.md)      | —            |
+| [`match.ts`](website/components/portfolio/related/match.md)    | —            |
+| [`render.tsx`](website/components/portfolio/related/render.md) | —            |
+| [`types.ts`](website/components/portfolio/related/types.md)    | —            |
 
 ## Entry points
 
@@ -2698,7 +2637,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                          | What it does                                                |
 | ------------------------------------------------------------- | ----------------------------------------------------------- |
-| [`RouteSearch.tsx`](website\components\search/RouteSearch.md) | &lt;route-search&gt; — the 404 route autocomplete: a search |
+| [`RouteSearch.tsx`](website/components/search/RouteSearch.md) | &lt;route-search&gt; — the 404 route autocomplete: a search |
 
 ## Entry points
 
@@ -2706,8 +2645,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                             | What it does |
 | ---------------------------------------------------------------- | ------------ |
-| [`data.ts`](website\components\search\route-search/data.md)      | —            |
-| [`render.tsx`](website\components\search\route-search/render.md) | —            |
+| [`data.ts`](website/components/search/route-search/data.md)      | —            |
+| [`render.tsx`](website/components/search/route-search/render.md) | —            |
 
 ## Entry points
 
@@ -2724,27 +2663,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                                                                                                            | What it does |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| [`onnxruntime-web_webgpu.js`](website\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-D58llBw2.js`](website\node_modules.vite\deps/three.core-D58llBw2.md)                                                                               | —            |
-| [`three.js`](website\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](website\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](website\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](website\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
 | File                                                                                           | What it does |
 | ---------------------------------------------------------------------------------------------- | ------------ |
-| [`ort-wasm-simd-threaded.asyncify.mjs`](website\public\ort/ort-wasm-simd-threaded.asyncify.md) | —            |
-| [`ort-wasm-simd-threaded.jsep.mjs`](website\public\ort/ort-wasm-simd-threaded.jsep.md)         | —            |
-| [`ort-wasm-simd-threaded.mjs`](website\public\ort/ort-wasm-simd-threaded.md)                   | —            |
+| [`ort-wasm-simd-threaded.asyncify.mjs`](website/public/ort/ort-wasm-simd-threaded.asyncify.md) | —            |
+| [`ort-wasm-simd-threaded.jsep.mjs`](website/public/ort/ort-wasm-simd-threaded.jsep.md)         | —            |
+| [`ort-wasm-simd-threaded.mjs`](website/public/ort/ort-wasm-simd-threaded.md)                   | —            |
 
 ## Entry points
 
@@ -2752,7 +2675,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does |
 | ----------------------------------------------------------------- | ------------ |
-| [`luiskr_burger.js`](website\public\wasm\burger/luiskr_burger.md) | —            |
+| [`luiskr_burger.js`](website/public/wasm/burger/luiskr_burger.md) | —            |
 
 ## Entry points
 
@@ -2760,7 +2683,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                        | What it does |
 | ----------------------------------------------------------- | ------------ |
-| [`luiskr_burn.js`](website\public\wasm\burn/luiskr_burn.md) | —            |
+| [`luiskr_burn.js`](website/public/wasm/burn/luiskr_burn.md) | —            |
 
 ## Entry points
 
@@ -2768,7 +2691,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                | What it does |
 | ----------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_close_button.js`](website\public\wasm\close-button/luiskr_close_button.md) | —            |
+| [`luiskr_close_button.js`](website/public/wasm/close-button/luiskr_close_button.md) | —            |
 
 ## Entry points
 
@@ -2776,7 +2699,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                         | What it does |
 | -------------------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_corner_brackets.js`](website\public\wasm\corner-brackets/luiskr_corner_brackets.md) | —            |
+| [`luiskr_corner_brackets.js`](website/public/wasm/corner-brackets/luiskr_corner_brackets.md) | —            |
 
 ## Entry points
 
@@ -2784,7 +2707,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                 | What it does |
 | -------------------------------------------------------------------- | ------------ |
-| [`luiskr_diagram.js`](website\public\wasm\diagram/luiskr_diagram.md) | —            |
+| [`luiskr_diagram.js`](website/public/wasm/diagram/luiskr_diagram.md) | —            |
 
 ## Entry points
 
@@ -2792,7 +2715,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                   | What it does |
 | -------------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_divider_sheen.js`](website\public\wasm\divider-sheen/luiskr_divider_sheen.md) | —            |
+| [`luiskr_divider_sheen.js`](website/public/wasm/divider-sheen/luiskr_divider_sheen.md) | —            |
 
 ## Entry points
 
@@ -2800,7 +2723,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                        | What it does |
 | ----------------------------------------------------------- | ------------ |
-| [`luiskr_flag.js`](website\public\wasm\flag/luiskr_flag.md) | —            |
+| [`luiskr_flag.js`](website/public/wasm/flag/luiskr_flag.md) | —            |
 
 ## Entry points
 
@@ -2808,7 +2731,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                           | What it does |
 | -------------------------------------------------------------- | ------------ |
-| [`luiskr_genie.js`](website\public\wasm\genie/luiskr_genie.md) | —            |
+| [`luiskr_genie.js`](website/public/wasm/genie/luiskr_genie.md) | —            |
 
 ## Entry points
 
@@ -2816,7 +2739,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                              | What it does |
 | ----------------------------------------------------------------- | ------------ |
-| [`luiskr_glitch.js`](website\public\wasm\glitch/luiskr_glitch.md) | —            |
+| [`luiskr_glitch.js`](website/public/wasm/glitch/luiskr_glitch.md) | —            |
 
 ## Entry points
 
@@ -2824,7 +2747,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                    | What it does |
 | ----------------------------------------------------------------------- | ------------ |
-| [`luiskr_markdown.js`](website\public\wasm\markdown/luiskr_markdown.md) | —            |
+| [`luiskr_markdown.js`](website/public/wasm/markdown/luiskr_markdown.md) | —            |
 
 ## Entry points
 
@@ -2832,7 +2755,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                           | What it does |
 | -------------------------------------------------------------- | ------------ |
-| [`luiskr_media.js`](website\public\wasm\media/luiskr_media.md) | —            |
+| [`luiskr_media.js`](website/public/wasm/media/luiskr_media.md) | —            |
 
 ## Entry points
 
@@ -2840,23 +2763,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                         | What it does |
 | -------------------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_menu_background.js`](website\public\wasm\menu-background/luiskr_menu_background.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                       | What it does |
-| -------------------------------------------------------------------------- | ------------ |
-| [`luiskr_nav_glyph.js`](website\public\wasm\nav-glyph/luiskr_nav_glyph.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                       | What it does |
-| -------------------------------------------------------------------------- | ------------ |
-| [`luiskr_ring_fill.js`](website\public\wasm\ring-fill/luiskr_ring_fill.md) | —            |
+| [`luiskr_menu_background.js`](website/public/wasm/menu-background/luiskr_menu_background.md) | —            |
 
 ## Entry points
 
@@ -2864,7 +2771,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                          | What it does |
 | ----------------------------------------------------------------------------- | ------------ |
-| [`luiskr_ring_sheen.js`](website\public\wasm\ring-sheen/luiskr_ring_sheen.md) | —            |
+| [`luiskr_ring_sheen.js`](website/public/wasm/ring-sheen/luiskr_ring_sheen.md) | —            |
 
 ## Entry points
 
@@ -2872,7 +2779,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                 | What it does |
 | -------------------------------------------------------------------- | ------------ |
-| [`luiskr_scene3d.js`](website\public\wasm\scene3d/luiskr_scene3d.md) | —            |
+| [`luiskr_scene3d.js`](website/public/wasm/scene3d/luiskr_scene3d.md) | —            |
 
 ## Entry points
 
@@ -2880,7 +2787,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                   | What it does |
 | -------------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_switch_slider.js`](website\public\wasm\switch-slider/luiskr_switch_slider.md) | —            |
+| [`luiskr_switch_slider.js`](website/public/wasm/switch-slider/luiskr_switch_slider.md) | —            |
 
 ## Entry points
 
@@ -2888,7 +2795,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                       | What it does |
 | -------------------------------------------------------------------------- | ------------ |
-| [`luiskr_text_draw.js`](website\public\wasm\text-draw/luiskr_text_draw.md) | —            |
+| [`luiskr_text_draw.js`](website/public/wasm/text-draw/luiskr_text_draw.md) | —            |
 
 ## Entry points
 
@@ -2896,17 +2803,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                | What it does |
 | ----------------------------------------------------------------------------------- | ------------ |
-| [`luiskr_theme_slider.js`](website\public\wasm\theme-slider/luiskr_theme_slider.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                     | What it does |
-| ------------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](website\reports\cov-html-rs/block-navigation.md) | —            |
-| [`prettify.js`](website\reports\cov-html-rs/prettify.md)                 | —            |
-| [`sorter.js`](website\reports\cov-html-rs/sorter.md)                     | —            |
+| [`luiskr_theme_slider.js`](website/public/wasm/theme-slider/luiskr_theme_slider.md) | —            |
 
 ## Entry points
 
@@ -2914,9 +2811,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                  | What it does |
 | --------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](website\reports\coverage/block-navigation.md) | —            |
-| [`prettify.js`](website\reports\coverage/prettify.md)                 | —            |
-| [`sorter.js`](website\reports\coverage/sorter.md)                     | —            |
+| [`block-navigation.js`](website/reports/coverage/block-navigation.md) | —            |
+| [`prettify.js`](website/reports/coverage/prettify.md)                 | —            |
+| [`sorter.js`](website/reports/coverage/sorter.md)                     | —            |
 
 ## Entry points
 
@@ -2924,9 +2821,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                              | What it does                                                 |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`accessibility.test.js`](website\tests\components/accessibility.test.md)                         | WCAG 2.1 AA accessibility compliance tests.                  |
-| [`components.test.js`](website\tests\components/components.test.md)                               | Cross-component integration suite — mounts the real App      |
-| [`custom-elements-lifecycle.test.js`](website\tests\components/custom-elements-lifecycle.test.md) | Layer 3 — Shadow DOM & custom-element lifecycle under WebKit |
+| [`accessibility.test.js`](website/tests/components/accessibility.test.md)                         | WCAG 2.1 AA accessibility compliance tests.                  |
+| [`components.test.js`](website/tests/components/components.test.md)                               | Cross-component integration suite — mounts the real App      |
+| [`custom-elements-lifecycle.test.js`](website/tests/components/custom-elements-lifecycle.test.md) | Layer 3 — Shadow DOM & custom-element lifecycle under WebKit |
 
 ## Entry points
 
@@ -2934,8 +2831,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                                                           | What it does                                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`animations-animation-system-timing-easing-reduced-motion-200-tests.test.js`](website\tests\components\animations/animations-animation-system-timing-easing-reduced-motion-200-tests.test.md) | Split from animations.test.js — covers the "Animation System — Timing, Easing & Reduced Motion (200+ tests)" d… |
-| [`animations-drawtext-tails.test.js`](website\tests\components\animations/animations-drawtext-tails.test.md)                                                                                   | Split from animations.test.js — covers the "DrawText tails" describe.                                           |
+| [`animations-animation-system-timing-easing-reduced-motion-200-tests.test.js`](website/tests/components/animations/animations-animation-system-timing-easing-reduced-motion-200-tests.test.md) | Split from animations.test.js — covers the "Animation System — Timing, Easing & Reduced Motion (200+ tests)" d… |
+| [`animations-drawtext-tails.test.js`](website/tests/components/animations/animations-drawtext-tails.test.md)                                                                                   | Split from animations.test.js — covers the "DrawText tails" describe.                                           |
 
 ## Entry points
 
@@ -2943,11 +2840,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                                                                    | What it does                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [`canvas-2d-fallback-carouselarrowwebgl-canvas2d-renderer.test.js`](website\tests\components\canvas\fallback/canvas-2d-fallback-carouselarrowwebgl-canvas2d-renderer.test.md)                           | Split from canvas-2d-fallback.test.js — covers the "CarouselArrowWebGL — Canvas2D renderer" describe.           |
-| [`canvas-2d-fallback-switchwebgl-canvas2d-fallback.test.js`](website\tests\components\canvas\fallback/canvas-2d-fallback-switchwebgl-canvas2d-fallback.test.md)                                         | Split from canvas-2d-fallback.test.js — covers the "SwitchWebGL — Canvas2D fallback" describe.                  |
-| [`canvas-2d-fallback-themesliderwebgl-canvas2d-renderer.test.js`](website\tests\components\canvas\fallback/canvas-2d-fallback-themesliderwebgl-canvas2d-renderer.test.md)                               | Split from canvas-2d-fallback.test.js — covers the "ThemeSliderWebGL — Canvas2D renderer" describe.             |
-| [`webgl-fallback-menubackgroundwebgl-tails.test.js`](website\tests\components\canvas\fallback/webgl-fallback-menubackgroundwebgl-tails.test.md)                                                         | Split from webgl-fallback.test.js — covers the "MenuBackgroundWebGL tails" describe.                            |
-| [`webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.js`](website\tests\components\canvas\fallback/webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.md) | Split from webgl-fallback.test.js — covers the "WebGL Fallback Mechanism — Android Chrome Compatibility" descr… |
+| [`canvas-2d-fallback-carouselarrowwebgl-canvas2d-renderer.test.js`](website/tests/components/canvas/fallback/canvas-2d-fallback-carouselarrowwebgl-canvas2d-renderer.test.md)                           | Split from canvas-2d-fallback.test.js — covers the "CarouselArrowWebGL — Canvas2D renderer" describe.           |
+| [`canvas-2d-fallback-switchwebgl-canvas2d-fallback.test.js`](website/tests/components/canvas/fallback/canvas-2d-fallback-switchwebgl-canvas2d-fallback.test.md)                                         | Split from canvas-2d-fallback.test.js — covers the "SwitchWebGL — Canvas2D fallback" describe.                  |
+| [`canvas-2d-fallback-themesliderwebgl-canvas2d-renderer.test.js`](website/tests/components/canvas/fallback/canvas-2d-fallback-themesliderwebgl-canvas2d-renderer.test.md)                               | Split from canvas-2d-fallback.test.js — covers the "ThemeSliderWebGL — Canvas2D renderer" describe.             |
+| [`webgl-fallback-menubackgroundwebgl-tails.test.js`](website/tests/components/canvas/fallback/webgl-fallback-menubackgroundwebgl-tails.test.md)                                                         | Split from webgl-fallback.test.js — covers the "MenuBackgroundWebGL tails" describe.                            |
+| [`webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.js`](website/tests/components/canvas/fallback/webgl-fallback-webgl-fallback-mechanism-android-chrome-compatibility.test.md) | Split from webgl-fallback.test.js — covers the "WebGL Fallback Mechanism — Android Chrome Compatibility" descr… |
 
 ## Entry points
 
@@ -2955,9 +2852,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                | What it does                                                                            |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [`slider-internals-switchwebgl-internals.test.js`](website\tests\components\canvas\slider/slider-internals-switchwebgl-internals.test.md)           | Split from slider-internals.test.js — covers the "SwitchWebGL internals" describe.      |
-| [`slider-internals-theme-slider-tails.test.js`](website\tests\components\canvas\slider/slider-internals-theme-slider-tails.test.md)                 | Split from slider-internals.test.js — covers the "theme-slider tails" describe.         |
-| [`slider-internals-themesliderwebgl-internals.test.js`](website\tests\components\canvas\slider/slider-internals-themesliderwebgl-internals.test.md) | Split from slider-internals.test.js — covers the "ThemeSliderWebGL internals" describe. |
+| [`slider-internals-switchwebgl-internals.test.js`](website/tests/components/canvas/slider/slider-internals-switchwebgl-internals.test.md)           | Split from slider-internals.test.js — covers the "SwitchWebGL internals" describe.      |
+| [`slider-internals-theme-slider-tails.test.js`](website/tests/components/canvas/slider/slider-internals-theme-slider-tails.test.md)                 | Split from slider-internals.test.js — covers the "theme-slider tails" describe.         |
+| [`slider-internals-themesliderwebgl-internals.test.js`](website/tests/components/canvas/slider/slider-internals-themesliderwebgl-internals.test.md) | Split from slider-internals.test.js — covers the "ThemeSliderWebGL internals" describe. |
 
 ## Entry points
 
@@ -2965,14 +2862,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                             | What it does                                                                  |
 | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [`canvas-widgets-burgerbuttonwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-burgerbuttonwebgl.test.md)   | Split from canvas-widgets.test.js — covers the "BurgerButtonWebGL" describe.  |
-| [`canvas-widgets-carouselarrowwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-carouselarrowwebgl.test.md) | Split from canvas-widgets.test.js — covers the "CarouselArrowWebGL" describe. |
-| [`canvas-widgets-checkboxwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-checkboxwebgl.test.md)           | Split from canvas-widgets.test.js — covers the "CheckboxWebGL" describe.      |
-| [`canvas-widgets-closebuttonwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-closebuttonwebgl.test.md)     | Split from canvas-widgets.test.js — covers the "CloseButtonWebGL" describe.   |
-| [`canvas-widgets-switchwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-switchwebgl.test.md)               | Split from canvas-widgets.test.js — covers the "SwitchWebGL" describe.        |
-| [`canvas-widgets-themesliderwebgl.test.js`](website\tests\components\canvas\widgets/canvas-widgets-themesliderwebgl.test.md)     | Split from canvas-widgets.test.js — covers the "ThemeSliderWebGL" describe.   |
-| [`canvas-widgets-webglpoolmanager.test.js`](website\tests\components\canvas\widgets/canvas-widgets-webglpoolmanager.test.md)     | Split from canvas-widgets.test.js — covers the "WebGLPoolManager" describe.   |
-| [`webgl-widgets-flagwebgl.test.js`](website\tests\components\canvas\widgets/webgl-widgets-flagwebgl.test.md)                     | Split from webgl-widgets.test.js — covers the "FlagWebGL" describe.           |
+| [`canvas-widgets-burgerbuttonwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-burgerbuttonwebgl.test.md)   | Split from canvas-widgets.test.js — covers the "BurgerButtonWebGL" describe.  |
+| [`canvas-widgets-carouselarrowwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-carouselarrowwebgl.test.md) | Split from canvas-widgets.test.js — covers the "CarouselArrowWebGL" describe. |
+| [`canvas-widgets-checkboxwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-checkboxwebgl.test.md)           | Split from canvas-widgets.test.js — covers the "CheckboxWebGL" describe.      |
+| [`canvas-widgets-closebuttonwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-closebuttonwebgl.test.md)     | Split from canvas-widgets.test.js — covers the "CloseButtonWebGL" describe.   |
+| [`canvas-widgets-switchwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-switchwebgl.test.md)               | Split from canvas-widgets.test.js — covers the "SwitchWebGL" describe.        |
+| [`canvas-widgets-themesliderwebgl.test.js`](website/tests/components/canvas/widgets/canvas-widgets-themesliderwebgl.test.md)     | Split from canvas-widgets.test.js — covers the "ThemeSliderWebGL" describe.   |
+| [`canvas-widgets-webglpoolmanager.test.js`](website/tests/components/canvas/widgets/canvas-widgets-webglpoolmanager.test.md)     | Split from canvas-widgets.test.js — covers the "WebGLPoolManager" describe.   |
+| [`webgl-widgets-flagwebgl.test.js`](website/tests/components/canvas/widgets/webgl-widgets-flagwebgl.test.md)                     | Split from webgl-widgets.test.js — covers the "FlagWebGL" describe.           |
 
 ## Entry points
 
@@ -2980,12 +2877,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                         | What it does                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| [`carousels.test.js`](website\tests\components\carousel/carousels.test.md)                                                                                   | Covers website/components/carousel/AwardsCarousel.js +                                         |
-| [`custom-carousel-aspect-ratio-patterns.test.js`](website\tests\components\carousel/custom-carousel-aspect-ratio-patterns.test.md)                           | Unit tests for CustomCarousel aspect ratio determination (16:9, 21:9, 32:9)                    |
-| [`custom-carousel-internals-customcarousel-internals.test.js`](website\tests\components\carousel/custom-carousel-internals-customcarousel-internals.test.md) | Split from custom-carousel-internals.test.js — covers the "CustomCarousel internals" describe. |
-| [`custom-carousel-internals-customcarousel-tails-2.test.js`](website\tests\components\carousel/custom-carousel-internals-customcarousel-tails-2.test.md)     | Split from custom-carousel-internals.test.js — covers the "CustomCarousel tails 2" describe.   |
-| [`custom-carousel-internals-customcarousel-tails.test.js`](website\tests\components\carousel/custom-carousel-internals-customcarousel-tails.test.md)         | Split from custom-carousel-internals.test.js — covers the "CustomCarousel tails" describe.     |
-| [`mentionsdeck.test.js`](website\tests\components\carousel/mentionsdeck.test.md)                                                                             | &lt;mentions-deck&gt; — the "Some mentions" strip in the contact                               |
+| [`carousels.test.js`](website/tests/components/carousel/carousels.test.md)                                                                                   | Covers website/components/carousel/AwardsCarousel.js +                                         |
+| [`custom-carousel-aspect-ratio-patterns.test.js`](website/tests/components/carousel/custom-carousel-aspect-ratio-patterns.test.md)                           | Unit tests for CustomCarousel aspect ratio determination (16:9, 21:9, 32:9)                    |
+| [`custom-carousel-internals-customcarousel-internals.test.js`](website/tests/components/carousel/custom-carousel-internals-customcarousel-internals.test.md) | Split from custom-carousel-internals.test.js — covers the "CustomCarousel internals" describe. |
+| [`custom-carousel-internals-customcarousel-tails-2.test.js`](website/tests/components/carousel/custom-carousel-internals-customcarousel-tails-2.test.md)     | Split from custom-carousel-internals.test.js — covers the "CustomCarousel tails 2" describe.   |
+| [`custom-carousel-internals-customcarousel-tails.test.js`](website/tests/components/carousel/custom-carousel-internals-customcarousel-tails.test.md)         | Split from custom-carousel-internals.test.js — covers the "CustomCarousel tails" describe.     |
+| [`mentionsdeck.test.js`](website/tests/components/carousel/mentionsdeck.test.md)                                                                             | &lt;mentions-deck&gt; — the "Some mentions" strip in the contact                               |
 
 ## Entry points
 
@@ -2993,7 +2890,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                        | What it does |
 | ------------------------------------------------------------------------------------------- | ------------ |
-| [`preferences-toggle.test.js`](website\tests\components\dialogs/preferences-toggle.test.md) | —            |
+| [`preferences-toggle.test.js`](website/tests/components/dialogs/preferences-toggle.test.md) | —            |
 
 ## Entry points
 
@@ -3001,9 +2898,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                   | What it does                                                                        |
 | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [`site-toast-notify-service.test.js`](website\tests\components\feedback/site-toast-notify-service.test.md)                             | Split from site-toast.test.js — covers the "notify service" describe.               |
-| [`site-toast-sitetoast-component.test.js`](website\tests\components\feedback/site-toast-sitetoast-component.test.md)                   | Split from site-toast.test.js — covers the "SiteToast component" describe.          |
-| [`site-toast-sitetoast-placement-contract.test.js`](website\tests\components\feedback/site-toast-sitetoast-placement-contract.test.md) | Split from site-toast.test.js — covers the "SiteToast placement contract" describe. |
+| [`site-toast-notify-service.test.js`](website/tests/components/feedback/site-toast-notify-service.test.md)                             | Split from site-toast.test.js — covers the "notify service" describe.               |
+| [`site-toast-sitetoast-component.test.js`](website/tests/components/feedback/site-toast-sitetoast-component.test.md)                   | Split from site-toast.test.js — covers the "SiteToast component" describe.          |
+| [`site-toast-sitetoast-placement-contract.test.js`](website/tests/components/feedback/site-toast-sitetoast-placement-contract.test.md) | Split from site-toast.test.js — covers the "SiteToast placement contract" describe. |
 
 ## Entry points
 
@@ -3011,11 +2908,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                               | What it does                                                      |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`cardstack.test.js`](website\tests\components\home/cardstack.test.md)                             | &lt;card-stack&gt; — the stacked featured-project deck: fan       |
-| [`sections-aboutsection.test.js`](website\tests\components\home/sections-aboutsection.test.md)     | Split from sections.test.js — covers the "AboutSection" describe. |
-| [`sections-awardsmentions.test.js`](website\tests\components\home/sections-awardsmentions.test.md) | Split from sections.test.js — covers the "AwardsMentions"         |
-| [`sections-contactsection.test.js`](website\tests\components\home/sections-contactsection.test.md) | Split from sections.test.js — covers the "ContactSection"         |
-| [`sections-cookiebanner.test.js`](website\tests\components\home/sections-cookiebanner.test.md)     | Split from sections.test.js — covers the "CookieBanner" describe. |
+| [`cardstack.test.js`](website/tests/components/home/cardstack.test.md)                             | &lt;card-stack&gt; — the stacked featured-project deck: fan       |
+| [`sections-aboutsection.test.js`](website/tests/components/home/sections-aboutsection.test.md)     | Split from sections.test.js — covers the "AboutSection" describe. |
+| [`sections-awardsmentions.test.js`](website/tests/components/home/sections-awardsmentions.test.md) | Split from sections.test.js — covers the "AwardsMentions"         |
+| [`sections-contactsection.test.js`](website/tests/components/home/sections-contactsection.test.md) | Split from sections.test.js — covers the "ContactSection"         |
+| [`sections-cookiebanner.test.js`](website/tests/components/home/sections-cookiebanner.test.md)     | Split from sections.test.js — covers the "CookieBanner" describe. |
 
 ## Entry points
 
@@ -3023,9 +2920,9 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                  | What it does                                                                  |
 | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [`hud-and-project-statshud.test.js`](website\tests\components\hud/hud-and-project-statshud.test.md)                   | Split from hud-and-project.test.js — covers the "StatsHud" describe.          |
-| [`hud-and-project-viewproject-tails.test.js`](website\tests\components\hud/hud-and-project-viewproject-tails.test.md) | Split from hud-and-project.test.js — covers the "ViewProject tails" describe. |
-| [`hud-and-project-viewproject.test.js`](website\tests\components\hud/hud-and-project-viewproject.test.md)             | Split from hud-and-project.test.js — covers the "ViewProject" describe.       |
+| [`hud-and-project-statshud.test.js`](website/tests/components/hud/hud-and-project-statshud.test.md)                   | Split from hud-and-project.test.js — covers the "StatsHud" describe.          |
+| [`hud-and-project-viewproject-tails.test.js`](website/tests/components/hud/hud-and-project-viewproject-tails.test.md) | Split from hud-and-project.test.js — covers the "ViewProject tails" describe. |
+| [`hud-and-project-viewproject.test.js`](website/tests/components/hud/hud-and-project-viewproject.test.md)             | Split from hud-and-project.test.js — covers the "ViewProject" describe.       |
 
 ## Entry points
 
@@ -3033,15 +2930,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                                | What it does                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| [`anim-demo.test.js`](website\tests\components\media/anim-demo.test.md)                                                                                             | Covers website/components/media/AnimDemo.js + its                                                       |
-| [`draw-text-component.test.js`](website\tests\components\media/draw-text-component.test.md)                                                                         | Tests for the DrawText web component: registration, render HTML,                                        |
-| [`drawtext.test.js`](website\tests\components\media/drawtext.test.md)                                                                                               | Covers website/components/media/DrawText.js — the shadow-DOM                                            |
-| [`media-expanded-app-js-internals.test.js`](website\tests\components\media/media-expanded-app-js-internals.test.md)                                                 | Split from media-expanded.test.js — covers the "App.js internals" describe.                             |
-| [`media-expanded-mediaexpanded.test.js`](website\tests\components\media/media-expanded-mediaexpanded.test.md)                                                       | Split from media-expanded.test.js — covers the "MediaExpanded" describe.                                |
-| [`media-expanded-mediafigure-deep-paths.test.js`](website\tests\components\media/media-expanded-mediafigure-deep-paths.test.md)                                     | Split from media-expanded.test.js — covers the "MediaFigure deep paths" describe.                       |
-| [`media-expanded-store-additional-branches.test.js`](website\tests\components\media/media-expanded-store-additional-branches.test.md)                               | Split from media-expanded.test.js — covers the "store additional branches" describe.                    |
-| [`media-progressive-mediafigure-progressive-loading-media.test.js`](website\tests\components\media/media-progressive-mediafigure-progressive-loading-media.test.md) | Split from media-progressive.test.js — covers the "MediaFigure — Progressive Loading & Media" describe. |
-| [`media-progressive-mediafigure-tails.test.js`](website\tests\components\media/media-progressive-mediafigure-tails.test.md)                                         | Split from media-progressive.test.js — covers the "MediaFigure tails" describe.                         |
+| [`anim-demo.test.js`](website/tests/components/media/anim-demo.test.md)                                                                                             | Covers website/components/media/AnimDemo.js + its                                                       |
+| [`draw-text-component.test.js`](website/tests/components/media/draw-text-component.test.md)                                                                         | Tests for the DrawText web component: registration, render HTML,                                        |
+| [`drawtext.test.js`](website/tests/components/media/drawtext.test.md)                                                                                               | Covers website/components/media/DrawText.js — the shadow-DOM                                            |
+| [`media-expanded-app-js-internals.test.js`](website/tests/components/media/media-expanded-app-js-internals.test.md)                                                 | Split from media-expanded.test.js — covers the "App.js internals" describe.                             |
+| [`media-expanded-mediaexpanded.test.js`](website/tests/components/media/media-expanded-mediaexpanded.test.md)                                                       | Split from media-expanded.test.js — covers the "MediaExpanded" describe.                                |
+| [`media-expanded-mediafigure-deep-paths.test.js`](website/tests/components/media/media-expanded-mediafigure-deep-paths.test.md)                                     | Split from media-expanded.test.js — covers the "MediaFigure deep paths" describe.                       |
+| [`media-expanded-store-additional-branches.test.js`](website/tests/components/media/media-expanded-store-additional-branches.test.md)                               | Split from media-expanded.test.js — covers the "store additional branches" describe.                    |
+| [`media-progressive-mediafigure-progressive-loading-media.test.js`](website/tests/components/media/media-progressive-mediafigure-progressive-loading-media.test.md) | Split from media-progressive.test.js — covers the "MediaFigure — Progressive Loading & Media" describe. |
+| [`media-progressive-mediafigure-tails.test.js`](website/tests/components/media/media-progressive-mediafigure-tails.test.md)                                         | Split from media-progressive.test.js — covers the "MediaFigure tails" describe.                         |
 
 ## Entry points
 
@@ -3049,11 +2946,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                         | What it does                                                                  |
 | ---------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [`nav-modals-appnav.test.js`](website\tests\components\nav\modals/nav-modals-appnav.test.md)                                 | Split from nav-modals.test.js — covers the "AppNav" describe.                 |
-| [`nav-modals-langdialog-tails.test.js`](website\tests\components\nav\modals/nav-modals-langdialog-tails.test.md)             | Split from nav-modals.test.js — covers the "LangDialog tails" describe.       |
-| [`nav-modals-langdialog.test.js`](website\tests\components\nav\modals/nav-modals-langdialog.test.md)                         | Split from nav-modals.test.js — covers the "LangDialog" describe.             |
-| [`nav-modals-preferencesmodal-tails.test.js`](website\tests\components\nav\modals/nav-modals-preferencesmodal-tails.test.md) | Split from nav-modals.test.js — covers the "PreferencesModal tails" describe. |
-| [`nav-modals-preferencesmodal.test.js`](website\tests\components\nav\modals/nav-modals-preferencesmodal.test.md)             | Split from nav-modals.test.js — covers the "PreferencesModal" describe.       |
+| [`nav-modals-appnav.test.js`](website/tests/components/nav/modals/nav-modals-appnav.test.md)                                 | Split from nav-modals.test.js — covers the "AppNav" describe.                 |
+| [`nav-modals-langdialog-tails.test.js`](website/tests/components/nav/modals/nav-modals-langdialog-tails.test.md)             | Split from nav-modals.test.js — covers the "LangDialog tails" describe.       |
+| [`nav-modals-langdialog.test.js`](website/tests/components/nav/modals/nav-modals-langdialog.test.md)                         | Split from nav-modals.test.js — covers the "LangDialog" describe.             |
+| [`nav-modals-preferencesmodal-tails.test.js`](website/tests/components/nav/modals/nav-modals-preferencesmodal-tails.test.md) | Split from nav-modals.test.js — covers the "PreferencesModal tails" describe. |
+| [`nav-modals-preferencesmodal.test.js`](website/tests/components/nav/modals/nav-modals-preferencesmodal.test.md)             | Split from nav-modals.test.js — covers the "PreferencesModal" describe.       |
 
 ## Entry points
 
@@ -3061,8 +2958,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                | What it does                                                  |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| [`nav-component.test.js`](website\tests\components\nav/nav-component.test.md)       | Deep tests for AppNav web component: render HTML, attributes, |
-| [`nav-interactions.test.js`](website\tests\components\nav/nav-interactions.test.md) | Deep coverage for AppNav interaction branches: menu           |
+| [`nav-component.test.js`](website/tests/components/nav/nav-component.test.md)       | Deep tests for AppNav web component: render HTML, attributes, |
+| [`nav-interactions.test.js`](website/tests/components/nav/nav-interactions.test.md) | Deep coverage for AppNav interaction branches: menu           |
 
 ## Entry points
 
@@ -3070,7 +2967,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                           | What it does                                               |
 | ------------------------------------------------------------------------------ | ---------------------------------------------------------- |
-| [`route-search.test.js`](website\tests\components\search/route-search.test.md) | &lt;route-search&gt; — the 404 autocomplete: shell render, |
+| [`route-search.test.js`](website/tests/components/search/route-search.test.md) | &lt;route-search&gt; — the 404 autocomplete: shell render, |
 
 ## Entry points
 
@@ -3078,21 +2975,21 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                                                                            | What it does                                                                                                |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| [`awardscarousel-tails.test.js`](website\tests\coverage\components\carousel/awardscarousel-tails.test.md)                                                                                       | Split from coverage-tails-3.test.js — covers the "AwardsCarousel tails" describe.                           |
-| [`delegate-tails-carousel-nav-counter-scroll-arms.test.js`](website\tests\coverage\components\carousel/delegate-tails-carousel-nav-counter-scroll-arms.test.md)                                 | Split from delegate-tails.test.js — covers the "carousel nav — counter + scroll arms" describe.             |
-| [`delegate-tails-component-delegate-methods.test.js`](website\tests\coverage\components\carousel/delegate-tails-component-delegate-methods.test.md)                                             | Split from delegate-tails.test.js — covers the "component delegate methods" describe.                       |
-| [`delegate-tails-misc-attr-guard-arms.test.js`](website\tests\coverage\components\carousel/delegate-tails-misc-attr-guard-arms.test.md)                                                         | Split from delegate-tails.test.js — covers the "misc attr/guard arms" describe.                             |
-| [`delegate-tails-mosaic-draw-text-tails.test.js`](website\tests\coverage\components\carousel/delegate-tails-mosaic-draw-text-tails.test.md)                                                     | Split from delegate-tails.test.js — covers the "mosaic + draw-text tails" describe.                         |
-| [`delegate-tails-spring-nav-tails.test.js`](website\tests\coverage\components\carousel/delegate-tails-spring-nav-tails.test.md)                                                                 | Coverage tails for the scroll-spring navigation paths in                                                    |
-| [`lifecycle-manifest-arrival-tails.test.js`](website\tests\coverage\components\carousel/lifecycle-manifest-arrival-tails.test.md)                                                               | Covers the media-manifest arrival arm in custom-carousel                                                    |
-| [`mentions-deck-events-tails.test.js`](website\tests\coverage\components\carousel/mentions-deck-events-tails.test.md)                                                                           | Coverage tail for carousel/mentions-deck/events.ts — the                                                    |
-| [`mentions-deck-print-tails.test.js`](website\tests\coverage\components\carousel/mentions-deck-print-tails.test.md)                                                                             | Coverage tail for carousel/mentions-deck/print.ts — the                                                     |
-| [`mentions-deck-wrapup-tails.test.js`](website\tests\coverage\components\carousel/mentions-deck-wrapup-tails.test.md)                                                                           | Coverage tails for carousel/mentions-deck/deck.ts +                                                         |
-| [`nav-tails-carousel-scroll-gate.test.js`](website\tests\coverage\components\carousel/nav-tails-carousel-scroll-gate.test.md)                                                                   | Coverage tails for the scroll-gate paths: observer entries                                                  |
-| [`nav-tails-carousel-track-click-scroll.test.js`](website\tests\coverage\components\carousel/nav-tails-carousel-track-click-scroll.test.md)                                                     | Coverage tails for the carousel nav paths the ambient                                                       |
-| [`sizing-tails-custom-carousel-sizing-measurefit-guard-tails.test.js`](website\tests\coverage\components\carousel/sizing-tails-custom-carousel-sizing-measurefit-guard-tails.test.md)           | Split from sizing-tails.test.js — covers the "custom-carousel sizing measureFit guard tails" describe.      |
-| [`sizing-tails-custom-carousel-sizing-measurefit-projection-tails.test.js`](website\tests\coverage\components\carousel/sizing-tails-custom-carousel-sizing-measurefit-projection-tails.test.md) | Split from sizing-tails.test.js — covers the "custom-carousel sizing measureFit projection tails" describe. |
-| [`sizing-tails-custom-carousel-sizing-ratio-heightvar-tails.test.js`](website\tests\coverage\components\carousel/sizing-tails-custom-carousel-sizing-ratio-heightvar-tails.test.md)             | Coverage tails for custom-carousel/sizing — the mobile-src                                                  |
+| [`awardscarousel-tails.test.js`](website/tests/coverage/components/carousel/awardscarousel-tails.test.md)                                                                                       | Split from coverage-tails-3.test.js — covers the "AwardsCarousel tails" describe.                           |
+| [`delegate-tails-carousel-nav-counter-scroll-arms.test.js`](website/tests/coverage/components/carousel/delegate-tails-carousel-nav-counter-scroll-arms.test.md)                                 | Split from delegate-tails.test.js — covers the "carousel nav — counter + scroll arms" describe.             |
+| [`delegate-tails-component-delegate-methods.test.js`](website/tests/coverage/components/carousel/delegate-tails-component-delegate-methods.test.md)                                             | Split from delegate-tails.test.js — covers the "component delegate methods" describe.                       |
+| [`delegate-tails-misc-attr-guard-arms.test.js`](website/tests/coverage/components/carousel/delegate-tails-misc-attr-guard-arms.test.md)                                                         | Split from delegate-tails.test.js — covers the "misc attr/guard arms" describe.                             |
+| [`delegate-tails-mosaic-draw-text-tails.test.js`](website/tests/coverage/components/carousel/delegate-tails-mosaic-draw-text-tails.test.md)                                                     | Split from delegate-tails.test.js — covers the "mosaic + draw-text tails" describe.                         |
+| [`delegate-tails-spring-nav-tails.test.js`](website/tests/coverage/components/carousel/delegate-tails-spring-nav-tails.test.md)                                                                 | Coverage tails for the scroll-spring navigation paths in                                                    |
+| [`lifecycle-manifest-arrival-tails.test.js`](website/tests/coverage/components/carousel/lifecycle-manifest-arrival-tails.test.md)                                                               | Covers the media-manifest arrival arm in custom-carousel                                                    |
+| [`mentions-deck-events-tails.test.js`](website/tests/coverage/components/carousel/mentions-deck-events-tails.test.md)                                                                           | Coverage tail for carousel/mentions-deck/events.ts — the                                                    |
+| [`mentions-deck-print-tails.test.js`](website/tests/coverage/components/carousel/mentions-deck-print-tails.test.md)                                                                             | Coverage tail for carousel/mentions-deck/print.ts — the                                                     |
+| [`mentions-deck-wrapup-tails.test.js`](website/tests/coverage/components/carousel/mentions-deck-wrapup-tails.test.md)                                                                           | Coverage tails for carousel/mentions-deck/deck.ts +                                                         |
+| [`nav-tails-carousel-scroll-gate.test.js`](website/tests/coverage/components/carousel/nav-tails-carousel-scroll-gate.test.md)                                                                   | Coverage tails for the scroll-gate paths: observer entries                                                  |
+| [`nav-tails-carousel-track-click-scroll.test.js`](website/tests/coverage/components/carousel/nav-tails-carousel-track-click-scroll.test.md)                                                     | Coverage tails for the carousel nav paths the ambient                                                       |
+| [`sizing-tails-custom-carousel-sizing-measurefit-guard-tails.test.js`](website/tests/coverage/components/carousel/sizing-tails-custom-carousel-sizing-measurefit-guard-tails.test.md)           | Split from sizing-tails.test.js — covers the "custom-carousel sizing measureFit guard tails" describe.      |
+| [`sizing-tails-custom-carousel-sizing-measurefit-projection-tails.test.js`](website/tests/coverage/components/carousel/sizing-tails-custom-carousel-sizing-measurefit-projection-tails.test.md) | Split from sizing-tails.test.js — covers the "custom-carousel sizing measureFit projection tails" describe. |
+| [`sizing-tails-custom-carousel-sizing-ratio-heightvar-tails.test.js`](website/tests/coverage/components/carousel/sizing-tails-custom-carousel-sizing-ratio-heightvar-tails.test.md)             | Coverage tails for custom-carousel/sizing — the mobile-src                                                  |
 
 ## Entry points
 
@@ -3100,12 +2997,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                   | What it does                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [`lang-dialog-tails.test.js`](website\tests\coverage\components\dialogs/lang-dialog-tails.test.md)                     | Coverage tails for components/dialogs/lang-dialog —                                 |
-| [`langdialog-tails.test.js`](website\tests\coverage\components\dialogs/langdialog-tails.test.md)                       | Split from coverage-tails-3.test.js — covers the "LangDialog tails" describe.       |
-| [`preferencesmodal-tails.test.js`](website\tests\coverage\components\dialogs/preferencesmodal-tails.test.md)           | Split from coverage-tails-3.test.js — covers the "PreferencesModal tails" describe. |
-| [`search-modal-defined-tails.test.js`](website\tests\coverage\components\dialogs/search-modal-defined-tails.test.md)   | Coverage tail for components/dialogs/SearchModal.tsx — the                          |
-| [`search-modal-fallback-tails.test.js`](website\tests\coverage\components\dialogs/search-modal-fallback-tails.test.md) | &lt;search-modal&gt; fallback-path coverage — `appText`                             |
-| [`search-modal-tails.test.js`](website\tests\coverage\components\dialogs/search-modal-tails.test.md)                   | &lt;search-modal&gt; coverage tails — open/close state machine                      |
+| [`lang-dialog-tails.test.js`](website/tests/coverage/components/dialogs/lang-dialog-tails.test.md)                     | Coverage tails for components/dialogs/lang-dialog —                                 |
+| [`langdialog-tails.test.js`](website/tests/coverage/components/dialogs/langdialog-tails.test.md)                       | Split from coverage-tails-3.test.js — covers the "LangDialog tails" describe.       |
+| [`preferencesmodal-tails.test.js`](website/tests/coverage/components/dialogs/preferencesmodal-tails.test.md)           | Split from coverage-tails-3.test.js — covers the "PreferencesModal tails" describe. |
+| [`search-modal-defined-tails.test.js`](website/tests/coverage/components/dialogs/search-modal-defined-tails.test.md)   | Coverage tail for components/dialogs/SearchModal.tsx — the                          |
+| [`search-modal-fallback-tails.test.js`](website/tests/coverage/components/dialogs/search-modal-fallback-tails.test.md) | &lt;search-modal&gt; fallback-path coverage — `appText`                             |
+| [`search-modal-tails.test.js`](website/tests/coverage/components/dialogs/search-modal-tails.test.md)                   | &lt;search-modal&gt; coverage tails — open/close state machine                      |
 
 ## Entry points
 
@@ -3113,15 +3010,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                              | What it does                                                                    |
 | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`cookie-banner-define-guard-tails.test.js`](website\tests\coverage\components\feedback/cookie-banner-define-guard-tails.test.md) | Coverage tail for feedback/CookieBanner.tsx — the                               |
-| [`cookiebanner-banner-space.test.js`](website\tests\coverage\components\feedback/cookiebanner-banner-space.test.md)               | Coverage tail for CookieBanner's --cookie-banner-h                              |
-| [`cookiebanner-tails-test-js.test.js`](website\tests\coverage\components\feedback/cookiebanner-tails-test-js.test.md)             | Split from coverage-tails.test.js — covers the "CookieBanner tails" describe.   |
-| [`cookiebanner-tails.test.js`](website\tests\coverage\components\feedback/cookiebanner-tails.test.md)                             | Split from coverage-tails-4.test.js — covers the "CookieBanner tails" describe. |
-| [`print-chrome-wrapup-tails.test.js`](website\tests\coverage\components\feedback/print-chrome-wrapup-tails.test.md)               | Coverage tails for feedback/CookieBanner.tsx +                                  |
-| [`site-toast-dismiss-timer-tails.test.js`](website\tests\coverage\components\feedback/site-toast-dismiss-timer-tails.test.md)     | Coverage tail for feedback/SiteToast.tsx — the _dismiss                         |
-| [`statshud-defined-tails.test.js`](website\tests\coverage\components\feedback/statshud-defined-tails.test.md)                     | Coverage tail for components/feedback/StatsHud.tsx — the                        |
-| [`statshud-engine-feed-tails.test.js`](website\tests\coverage\components\feedback/statshud-engine-feed-tails.test.md)             | Coverage tails for StatsHud's conditional statsEngine feed —                    |
-| [`statshud-tiers-tails.test.js`](website\tests\coverage\components\feedback/statshud-tiers-tails.test.md)                         | Coverage tails for StatsHud's render-side tier bands and the                    |
+| [`cookie-banner-define-guard-tails.test.js`](website/tests/coverage/components/feedback/cookie-banner-define-guard-tails.test.md) | Coverage tail for feedback/CookieBanner.tsx — the                               |
+| [`cookiebanner-banner-space.test.js`](website/tests/coverage/components/feedback/cookiebanner-banner-space.test.md)               | Coverage tail for CookieBanner's --cookie-banner-h                              |
+| [`cookiebanner-tails-test-js.test.js`](website/tests/coverage/components/feedback/cookiebanner-tails-test-js.test.md)             | Split from coverage-tails.test.js — covers the "CookieBanner tails" describe.   |
+| [`cookiebanner-tails.test.js`](website/tests/coverage/components/feedback/cookiebanner-tails.test.md)                             | Split from coverage-tails-4.test.js — covers the "CookieBanner tails" describe. |
+| [`print-chrome-wrapup-tails.test.js`](website/tests/coverage/components/feedback/print-chrome-wrapup-tails.test.md)               | Coverage tails for feedback/CookieBanner.tsx +                                  |
+| [`site-toast-dismiss-timer-tails.test.js`](website/tests/coverage/components/feedback/site-toast-dismiss-timer-tails.test.md)     | Coverage tail for feedback/SiteToast.tsx — the _dismiss                         |
+| [`statshud-defined-tails.test.js`](website/tests/coverage/components/feedback/statshud-defined-tails.test.md)                     | Coverage tail for components/feedback/StatsHud.tsx — the                        |
+| [`statshud-engine-feed-tails.test.js`](website/tests/coverage/components/feedback/statshud-engine-feed-tails.test.md)             | Coverage tails for StatsHud's conditional statsEngine feed —                    |
+| [`statshud-tiers-tails.test.js`](website/tests/coverage/components/feedback/statshud-tiers-tails.test.md)                         | Coverage tails for StatsHud's render-side tier bands and the                    |
 
 ## Entry points
 
@@ -3129,12 +3026,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                | What it does                                                                      |
 | ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [`legal-footer-feed.test.js`](website\tests\coverage\components\footer/legal-footer-feed.test.md)                   | &lt;legal-footer&gt; RSS feed link — locale feed URL builder, the                 |
-| [`legal-footer-related-tails.test.js`](website\tests\coverage\components\footer/legal-footer-related-tails.test.md) | Coverage tails for the legal Footer's components/related                          |
-| [`legal-footer-tails-2.test.js`](website\tests\coverage\components\footer/legal-footer-tails-2.test.md)             | Split from coverage-tails-6.test.js — covers the "legal Footer tails 2" describe. |
-| [`legal-footer-tails.test.js`](website\tests\coverage\components\footer/legal-footer-tails.test.md)                 | Split from coverage-tails-3.test.js — covers the "legal Footer tails" describe.   |
-| [`legal-footer-version.test.js`](website\tests\coverage\components\footer/legal-footer-version.test.md)             | Covers the release-stamp line under the copyright — the                           |
-| [`sitemap-feed-links.test.js`](website\tests\coverage\components\footer/sitemap-feed-links.test.md)                 | Footer link additions — the shared feed/sitemap href                              |
+| [`legal-footer-feed.test.js`](website/tests/coverage/components/footer/legal-footer-feed.test.md)                   | &lt;legal-footer&gt; RSS feed link — locale feed URL builder, the                 |
+| [`legal-footer-related-tails.test.js`](website/tests/coverage/components/footer/legal-footer-related-tails.test.md) | Coverage tails for the legal Footer's components/related                          |
+| [`legal-footer-tails-2.test.js`](website/tests/coverage/components/footer/legal-footer-tails-2.test.md)             | Split from coverage-tails-6.test.js — covers the "legal Footer tails 2" describe. |
+| [`legal-footer-tails.test.js`](website/tests/coverage/components/footer/legal-footer-tails.test.md)                 | Split from coverage-tails-3.test.js — covers the "legal Footer tails" describe.   |
+| [`legal-footer-version.test.js`](website/tests/coverage/components/footer/legal-footer-version.test.md)             | Covers the release-stamp line under the copyright — the                           |
+| [`sitemap-feed-links.test.js`](website/tests/coverage/components/footer/sitemap-feed-links.test.md)                 | Footer link additions — the shared feed/sitemap href                              |
 
 ## Entry points
 
@@ -3142,36 +3039,36 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                | What it does                                                                        |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [`about-glitch-crop.test.js`](website\tests\coverage\components\home/about-glitch-crop.test.md)                                     | Framing-fidelity tests for website/components/home/about/glitch.ts —                |
-| [`about-glitch-mesh-tails.test.js`](website\tests\coverage\components\home/about-glitch-mesh-tails.test.md)                         | Coverage tails for the about-portrait sessions: mesh.ts's                           |
-| [`about-glitch-tails.test.js`](website\tests\coverage\components\home/about-glitch-tails.test.md)                                   | Coverage tails for website/components/home/about/glitch.ts —                        |
-| [`about-glitch-wasm-tails.test.js`](website\tests\coverage\components\home/about-glitch-wasm-tails.test.md)                         | Coverage tail for components/home/about/glitch/wasm.ts —                            |
-| [`about-mesh-tails.test.js`](website\tests\coverage\components\home/about-mesh-tails.test.md)                                       | Coverage tails for website/components/home/about/mesh.ts —                          |
-| [`about-print-tails.test.js`](website\tests\coverage\components\home/about-print-tails.test.md)                                     | Coverage tail for home/about/print.ts — the printable bio:                          |
-| [`about-print-wrapup-tails.test.js`](website\tests\coverage\components\home/about-print-wrapup-tails.test.md)                       | Coverage tails for home/AboutSection.tsx +                                          |
-| [`about-titlefit-tails.test.js`](website\tests\coverage\components\home/about-titlefit-tails.test.md)                               | Coverage tails for about/titlefit.ts: the --about-picture-w                         |
-| [`aboutsection-reregister.test.js`](website\tests\coverage\components\home/aboutsection-reregister.test.md)                         | Covers the custom-elements registration guard's else arm —                          |
-| [`aboutsection-tails.test.js`](website\tests\coverage\components\home/aboutsection-tails.test.md)                                   | Coverage tails for AboutSection: the intro/empty-fallback                           |
-| [`awards-desc-fallback-tails.test.js`](website\tests\coverage\components\home/awards-desc-fallback-tails.test.md)                   | Covers the `                                                                        |     | DOCS_STRINGS.DESC_FALLBACK` arm in the awards |
-| [`awards-render-tails.test.js`](website\tests\coverage\components\home/awards-render-tails.test.md)                                 | Coverage tails for components/home/awards/render.tsx +                              |
-| [`awardsmentions-tails-2.test.js`](website\tests\coverage\components\home/awardsmentions-tails-2.test.md)                           | Split from coverage-tails-6.test.js — covers the "AwardsMentions tails 2" describe. |
-| [`awardsmentions-tails.test.js`](website\tests\coverage\components\home/awardsmentions-tails.test.md)                               | Split from coverage-tails-3.test.js — covers the "AwardsMentions tails" describe.   |
-| [`cardstack-print-wrapup-tails.test.js`](website\tests\coverage\components\home/cardstack-print-wrapup-tails.test.md)               | Coverage tails for home/cardstack/print.ts — the                                    |
-| [`cardstack-settle-tails.test.js`](website\tests\coverage\components\home/cardstack-settle-tails.test.md)                           | Coverage tails for &lt;card-stack&gt;'s mount settle gate:                          |
-| [`cardstack-tails.test.js`](website\tests\coverage\components\home/cardstack-tails.test.md)                                         | Coverage tails for &lt;card-stack&gt;: manifest-loaded media                        |
-| [`contactsection-reregister.test.js`](website\tests\coverage\components\home/contactsection-reregister.test.md)                     | Covers the custom-elements registration guard's else arm —                          |
-| [`contactsection-tails-test-js.test.js`](website\tests\coverage\components\home/contactsection-tails-test-js.test.md)               | Split from coverage-tails.test.js — covers the "ContactSection tails" describe.     |
-| [`contactsection-tails.test.js`](website\tests\coverage\components\home/contactsection-tails.test.md)                               | Split from coverage-tails-4.test.js — covers the "ContactSection tails" describe.   |
-| [`home-tails-2.test.js`](website\tests\coverage\components\home/home-tails-2.test.md)                                               | Split from coverage-tails-5.test.js — covers the "Home tails 2" describe.           |
-| [`homemosaic-tails-2.test.js`](website\tests\coverage\components\home/homemosaic-tails-2.test.md)                                   | Split from coverage-tails-6.test.js — covers the "HomeMosaic tails 2" describe.     |
-| [`homemosaic-tails.test.js`](website\tests\coverage\components\home/homemosaic-tails.test.md)                                       | Split from coverage-tails-3.test.js — covers the "HomeMosaic tails" describe.       |
-| [`mosaic-burn-letters.test.js`](website\tests\coverage\components\home/mosaic-burn-letters.test.md)                                 | Per-letter combustion tests for website/components/home/mosaic/burn.ts —            |
-| [`mosaic-burn-tails.test.js`](website\tests\coverage\components\home/mosaic-burn-tails.test.md)                                     | Coverage tails for website/components/home/mosaic/burn.ts —                         |
-| [`mosaic-burn-wasm-tails.test.js`](website\tests\coverage\components\home/mosaic-burn-wasm-tails.test.md)                           | Coverage tail for the WebGPU/wasm burn particle path —                              |
-| [`mosaic-burn-word-boxes-tails.test.js`](website\tests\coverage\components\home/mosaic-burn-word-boxes-tails.test.md)               | Coverage tails for mosaic/burn/paper.js — the DOM Range                             |
-| [`mosaic-keys-tails.test.js`](website\tests\coverage\components\home/mosaic-keys-tails.test.md)                                     | Coverage tails for components/home/mosaic/interactions.ts +                         |
-| [`mosaic-onclick-missing-detail-tails.test.js`](website\tests\coverage\components\home/mosaic-onclick-missing-detail-tails.test.md) | Coverage tail for components/home/mosaic/interactions.ts —                          |
-| [`mosaic-projecthref-tails.test.js`](website\tests\coverage\components\home/mosaic-projecthref-tails.test.md)                       | Coverage tails for components/home/mosaic/interactions.ts —                         |
+| [`about-glitch-crop.test.js`](website/tests/coverage/components/home/about-glitch-crop.test.md)                                     | Framing-fidelity tests for website/components/home/about/glitch.ts —                |
+| [`about-glitch-mesh-tails.test.js`](website/tests/coverage/components/home/about-glitch-mesh-tails.test.md)                         | Coverage tails for the about-portrait sessions: mesh.ts's                           |
+| [`about-glitch-tails.test.js`](website/tests/coverage/components/home/about-glitch-tails.test.md)                                   | Coverage tails for website/components/home/about/glitch.ts —                        |
+| [`about-glitch-wasm-tails.test.js`](website/tests/coverage/components/home/about-glitch-wasm-tails.test.md)                         | Coverage tail for components/home/about/glitch/wasm.ts —                            |
+| [`about-mesh-tails.test.js`](website/tests/coverage/components/home/about-mesh-tails.test.md)                                       | Coverage tails for website/components/home/about/mesh.ts —                          |
+| [`about-print-tails.test.js`](website/tests/coverage/components/home/about-print-tails.test.md)                                     | Coverage tail for home/about/print.ts — the printable bio:                          |
+| [`about-print-wrapup-tails.test.js`](website/tests/coverage/components/home/about-print-wrapup-tails.test.md)                       | Coverage tails for home/AboutSection.tsx +                                          |
+| [`about-titlefit-tails.test.js`](website/tests/coverage/components/home/about-titlefit-tails.test.md)                               | Coverage tails for about/titlefit.ts: the --about-picture-w                         |
+| [`aboutsection-reregister.test.js`](website/tests/coverage/components/home/aboutsection-reregister.test.md)                         | Covers the custom-elements registration guard's else arm —                          |
+| [`aboutsection-tails.test.js`](website/tests/coverage/components/home/aboutsection-tails.test.md)                                   | Coverage tails for AboutSection: the intro/empty-fallback                           |
+| [`awards-desc-fallback-tails.test.js`](website/tests/coverage/components/home/awards-desc-fallback-tails.test.md)                   | Covers the `                                                                        |     | DOCS_STRINGS.DESC_FALLBACK` arm in the awards |
+| [`awards-render-tails.test.js`](website/tests/coverage/components/home/awards-render-tails.test.md)                                 | Coverage tails for components/home/awards/render.tsx +                              |
+| [`awardsmentions-tails-2.test.js`](website/tests/coverage/components/home/awardsmentions-tails-2.test.md)                           | Split from coverage-tails-6.test.js — covers the "AwardsMentions tails 2" describe. |
+| [`awardsmentions-tails.test.js`](website/tests/coverage/components/home/awardsmentions-tails.test.md)                               | Split from coverage-tails-3.test.js — covers the "AwardsMentions tails" describe.   |
+| [`cardstack-print-wrapup-tails.test.js`](website/tests/coverage/components/home/cardstack-print-wrapup-tails.test.md)               | Coverage tails for home/cardstack/print.ts — the                                    |
+| [`cardstack-settle-tails.test.js`](website/tests/coverage/components/home/cardstack-settle-tails.test.md)                           | Coverage tails for &lt;card-stack&gt;'s mount settle gate:                          |
+| [`cardstack-tails.test.js`](website/tests/coverage/components/home/cardstack-tails.test.md)                                         | Coverage tails for &lt;card-stack&gt;: manifest-loaded media                        |
+| [`contactsection-reregister.test.js`](website/tests/coverage/components/home/contactsection-reregister.test.md)                     | Covers the custom-elements registration guard's else arm —                          |
+| [`contactsection-tails-test-js.test.js`](website/tests/coverage/components/home/contactsection-tails-test-js.test.md)               | Split from coverage-tails.test.js — covers the "ContactSection tails" describe.     |
+| [`contactsection-tails.test.js`](website/tests/coverage/components/home/contactsection-tails.test.md)                               | Split from coverage-tails-4.test.js — covers the "ContactSection tails" describe.   |
+| [`home-tails-2.test.js`](website/tests/coverage/components/home/home-tails-2.test.md)                                               | Split from coverage-tails-5.test.js — covers the "Home tails 2" describe.           |
+| [`homemosaic-tails-2.test.js`](website/tests/coverage/components/home/homemosaic-tails-2.test.md)                                   | Split from coverage-tails-6.test.js — covers the "HomeMosaic tails 2" describe.     |
+| [`homemosaic-tails.test.js`](website/tests/coverage/components/home/homemosaic-tails.test.md)                                       | Split from coverage-tails-3.test.js — covers the "HomeMosaic tails" describe.       |
+| [`mosaic-burn-letters.test.js`](website/tests/coverage/components/home/mosaic-burn-letters.test.md)                                 | Per-letter combustion tests for website/components/home/mosaic/burn.ts —            |
+| [`mosaic-burn-tails.test.js`](website/tests/coverage/components/home/mosaic-burn-tails.test.md)                                     | Coverage tails for website/components/home/mosaic/burn.ts —                         |
+| [`mosaic-burn-wasm-tails.test.js`](website/tests/coverage/components/home/mosaic-burn-wasm-tails.test.md)                           | Coverage tail for the WebGPU/wasm burn particle path —                              |
+| [`mosaic-burn-word-boxes-tails.test.js`](website/tests/coverage/components/home/mosaic-burn-word-boxes-tails.test.md)               | Coverage tails for mosaic/burn/paper.js — the DOM Range                             |
+| [`mosaic-keys-tails.test.js`](website/tests/coverage/components/home/mosaic-keys-tails.test.md)                                     | Coverage tails for components/home/mosaic/interactions.ts +                         |
+| [`mosaic-onclick-missing-detail-tails.test.js`](website/tests/coverage/components/home/mosaic-onclick-missing-detail-tails.test.md) | Coverage tail for components/home/mosaic/interactions.ts —                          |
+| [`mosaic-projecthref-tails.test.js`](website/tests/coverage/components/home/mosaic-projecthref-tails.test.md)                       | Coverage tails for components/home/mosaic/interactions.ts —                         |
 
 ## Entry points
 
@@ -3179,41 +3076,41 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                 | What it does                                                                        |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
-| [`anim-demo-aura-tails.test.js`](website\tests\coverage\components\media/anim-demo-aura-tails.test.md)                               | —                                                                                   |
-| [`anim-demo-canvas2d-tails.test.js`](website\tests\coverage\components\media/anim-demo-canvas2d-tails.test.md)                       | Coverage tails for website/components/media/anim-demo/canvas2d.ts —                 |
-| [`anim-demo-defined-tails.test.js`](website\tests\coverage\components\media/anim-demo-defined-tails.test.md)                         | Coverage tail for components/media/AnimDemo.tsx — the                               |
-| [`anim-demo-elements-stop-tails.test.js`](website\tests\coverage\components\media/anim-demo-elements-stop-tails.test.md)             | Mock-free coverage tails for the element demo drivers —                             |
-| [`anim-demo-elements-tails.test.js`](website\tests\coverage\components\media/anim-demo-elements-tails.test.md)                       | Coverage tails for website/components/media/anim-demo/elements.ts                   |
-| [`anim-demo-widgets-tails.test.js`](website\tests\coverage\components\media/anim-demo-widgets-tails.test.md)                         | Coverage tails for the live-widget demo drivers — every                             |
-| [`anim-demo-wrapup-tails.test.js`](website\tests\coverage\components\media/anim-demo-wrapup-tails.test.md)                           | Coverage tails for media/anim-demo — the print-side                                 |
-| [`draw-text-fit-tails.test.js`](website\tests\coverage\components\media/draw-text-fit-tails.test.md)                                 | Coverage tails for draw-text/fit.ts — the opt-in `fit`                              |
-| [`draw-text-gpu-tails.test.js`](website\tests\coverage\components\media/draw-text-gpu-tails.test.md)                                 | Coverage tail for components/media/draw-text/gpu.ts —                               |
-| [`draw-text-nested-tags.test.js`](website\tests\coverage\components\media/draw-text-nested-tags.test.md)                             | —                                                                                   |
-| [`draw-text-ordered-tails.test.js`](website\tests\coverage\components\media/draw-text-ordered-tails.test.md)                         | Coverage tail for the ordered-reveal session in                                     |
-| [`draw-text-render-modes-tails.test.js`](website\tests\coverage\components\media/draw-text-render-modes-tails.test.md)               | Coverage tails for the draw-text render modes — the 'plain'                         |
-| [`draw-text-render-tails.test.js`](website\tests\coverage\components\media/draw-text-render-tails.test.md)                           | Split from coverage-tails-7.test.js — covers the "draw-text render tails" describe. |
-| [`draw-text-sheet-tails.test.js`](website\tests\coverage\components\media/draw-text-sheet-tails.test.md)                             | Coverage tails for website/components/media/draw-text/sheet.ts —                    |
-| [`draw-text-sheet-wrapup-tails.test.js`](website\tests\coverage\components\media/draw-text-sheet-wrapup-tails.test.md)               | Coverage tail for media/draw-text/sheet.ts — the                                    |
-| [`draw-text-traversal-tails.test.js`](website\tests\coverage\components\media/draw-text-traversal-tails.test.md)                     | Coverage tail for components/media/draw-text/traversal.ts —                         |
-| [`expanded-close-tails.test.js`](website\tests\coverage\components\media/expanded-close-tails.test.md)                               | Coverage tails for components/media/expanded/close.ts —                             |
-| [`expanded-genie-canvas-tails.test.js`](website\tests\coverage\components\media/expanded-genie-canvas-tails.test.md)                 | Coverage for website/components/media/expanded/genie-canvas.ts —                    |
-| [`expanded-genie-tails.test.js`](website\tests\coverage\components\media/expanded-genie-tails.test.md)                               | Coverage for website/components/media/expanded/genie.ts +                           |
-| [`expanded-genie-texture-tails.test.js`](website\tests\coverage\components\media/expanded-genie-texture-tails.test.md)               | Coverage for website/components/media/expanded/genie-texture.ts —                   |
-| [`expanded-mount-realelement-tails.test.js`](website\tests\coverage\components\media/expanded-mount-realelement-tails.test.md)       | Coverage tails for components/media/expanded/mount.ts driven                        |
-| [`expanded-mount-tails.test.js`](website\tests\coverage\components\media/expanded-mount-tails.test.md)                               | Coverage tails for components/media/expanded/mount.ts —                             |
-| [`media-expanded-webm-gate-tails.test.js`](website\tests\coverage\components\media/media-expanded-webm-gate-tails.test.md)           | Covers the media-manifest gate on MediaExpanded.sourceWebm:                         |
-| [`media-figure-domsized-tails.test.js`](website\tests\coverage\components\media/media-figure-domsized-tails.test.md)                 | Coverage tails for figure/load.ts's display-sized DOM                               |
-| [`media-figure-manifest-refresh-tails.test.js`](website\tests\coverage\components\media/media-figure-manifest-refresh-tails.test.md) | Coverage tail for refreshManifestMedia — the onMediaManifest                        |
-| [`media-figure-mount-tails.test.js`](website\tests\coverage\components\media/media-figure-mount-tails.test.md)                       | Covers MediaFigure's keyboard listener independently of the                         |
-| [`media-figure-retire-tails.test.js`](website\tests\coverage\components\media/media-figure-retire-tails.test.md)                     | Coverage tails for figure/load.ts's crossfade-retire arms —                         |
-| [`media-figure-tails.test.js`](website\tests\coverage\components\media/media-figure-tails.test.md)                                   | Coverage tails for components/media/figure/modal.ts +                               |
-| [`media-figure-warm-tails.test.js`](website\tests\coverage\components\media/media-figure-warm-tails.test.md)                         | Coverage tail for the CDN warm-up path — warmFirstRung's                            |
-| [`media-figure-wrapup-tails.test.js`](website\tests\coverage\components\media/media-figure-wrapup-tails.test.md)                     | Coverage tails for media/figure — two arms the mount-flow                           |
-| [`media-manifest-mobile-source-tails.test.js`](website\tests\coverage\components\media/media-manifest-mobile-source-tails.test.md)   | Coverage tails for the mobile-tier &lt;source&gt; emission — the                    |
-| [`media-manifest-webp-source-tails.test.js`](website\tests\coverage\components\media/media-manifest-webp-source-tails.test.md)       | Coverage tail for the manifest-gated &lt;source&gt; emission —                      |
-| [`media-mosaic-pack.test.js`](website\tests\coverage\components\media/media-mosaic-pack.test.md)                                     | Unit coverage for the media-mosaic skyline packer                                   |
-| [`media-mosaic-tails.test.js`](website\tests\coverage\components\media/media-mosaic-tails.test.md)                                   | Coverage tails for the &lt;media-mosaic&gt; runtime cluster —                       |
-| [`shared-observer-tails.test.js`](website\tests\coverage\components\media/shared-observer-tails.test.md)                             | Coverage tails for the pooled IntersectionObserver: pool                            |
+| [`anim-demo-aura-tails.test.js`](website/tests/coverage/components/media/anim-demo-aura-tails.test.md)                               | —                                                                                   |
+| [`anim-demo-canvas2d-tails.test.js`](website/tests/coverage/components/media/anim-demo-canvas2d-tails.test.md)                       | Coverage tails for website/components/media/anim-demo/canvas2d.ts —                 |
+| [`anim-demo-defined-tails.test.js`](website/tests/coverage/components/media/anim-demo-defined-tails.test.md)                         | Coverage tail for components/media/AnimDemo.tsx — the                               |
+| [`anim-demo-elements-stop-tails.test.js`](website/tests/coverage/components/media/anim-demo-elements-stop-tails.test.md)             | Mock-free coverage tails for the element demo drivers —                             |
+| [`anim-demo-elements-tails.test.js`](website/tests/coverage/components/media/anim-demo-elements-tails.test.md)                       | Coverage tails for website/components/media/anim-demo/elements.ts                   |
+| [`anim-demo-widgets-tails.test.js`](website/tests/coverage/components/media/anim-demo-widgets-tails.test.md)                         | Coverage tails for the live-widget demo drivers — every                             |
+| [`anim-demo-wrapup-tails.test.js`](website/tests/coverage/components/media/anim-demo-wrapup-tails.test.md)                           | Coverage tails for media/anim-demo — the print-side                                 |
+| [`draw-text-fit-tails.test.js`](website/tests/coverage/components/media/draw-text-fit-tails.test.md)                                 | Coverage tails for draw-text/fit.ts — the opt-in `fit`                              |
+| [`draw-text-gpu-tails.test.js`](website/tests/coverage/components/media/draw-text-gpu-tails.test.md)                                 | Coverage tail for components/media/draw-text/gpu.ts —                               |
+| [`draw-text-nested-tags.test.js`](website/tests/coverage/components/media/draw-text-nested-tags.test.md)                             | —                                                                                   |
+| [`draw-text-ordered-tails.test.js`](website/tests/coverage/components/media/draw-text-ordered-tails.test.md)                         | Coverage tail for the ordered-reveal session in                                     |
+| [`draw-text-render-modes-tails.test.js`](website/tests/coverage/components/media/draw-text-render-modes-tails.test.md)               | Coverage tails for the draw-text render modes — the 'plain'                         |
+| [`draw-text-render-tails.test.js`](website/tests/coverage/components/media/draw-text-render-tails.test.md)                           | Split from coverage-tails-7.test.js — covers the "draw-text render tails" describe. |
+| [`draw-text-sheet-tails.test.js`](website/tests/coverage/components/media/draw-text-sheet-tails.test.md)                             | Coverage tails for website/components/media/draw-text/sheet.ts —                    |
+| [`draw-text-sheet-wrapup-tails.test.js`](website/tests/coverage/components/media/draw-text-sheet-wrapup-tails.test.md)               | Coverage tail for media/draw-text/sheet.ts — the                                    |
+| [`draw-text-traversal-tails.test.js`](website/tests/coverage/components/media/draw-text-traversal-tails.test.md)                     | Coverage tail for components/media/draw-text/traversal.ts —                         |
+| [`expanded-close-tails.test.js`](website/tests/coverage/components/media/expanded-close-tails.test.md)                               | Coverage tails for components/media/expanded/close.ts —                             |
+| [`expanded-genie-canvas-tails.test.js`](website/tests/coverage/components/media/expanded-genie-canvas-tails.test.md)                 | Coverage for website/components/media/expanded/genie-canvas.ts —                    |
+| [`expanded-genie-tails.test.js`](website/tests/coverage/components/media/expanded-genie-tails.test.md)                               | Coverage for website/components/media/expanded/genie.ts +                           |
+| [`expanded-genie-texture-tails.test.js`](website/tests/coverage/components/media/expanded-genie-texture-tails.test.md)               | Coverage for website/components/media/expanded/genie-texture.ts —                   |
+| [`expanded-mount-realelement-tails.test.js`](website/tests/coverage/components/media/expanded-mount-realelement-tails.test.md)       | Coverage tails for components/media/expanded/mount.ts driven                        |
+| [`expanded-mount-tails.test.js`](website/tests/coverage/components/media/expanded-mount-tails.test.md)                               | Coverage tails for components/media/expanded/mount.ts —                             |
+| [`media-expanded-webm-gate-tails.test.js`](website/tests/coverage/components/media/media-expanded-webm-gate-tails.test.md)           | Covers the media-manifest gate on MediaExpanded.sourceWebm:                         |
+| [`media-figure-domsized-tails.test.js`](website/tests/coverage/components/media/media-figure-domsized-tails.test.md)                 | Coverage tails for figure/load.ts's display-sized DOM                               |
+| [`media-figure-manifest-refresh-tails.test.js`](website/tests/coverage/components/media/media-figure-manifest-refresh-tails.test.md) | Coverage tail for refreshManifestMedia — the onMediaManifest                        |
+| [`media-figure-mount-tails.test.js`](website/tests/coverage/components/media/media-figure-mount-tails.test.md)                       | Covers MediaFigure's keyboard listener independently of the                         |
+| [`media-figure-retire-tails.test.js`](website/tests/coverage/components/media/media-figure-retire-tails.test.md)                     | Coverage tails for figure/load.ts's crossfade-retire arms —                         |
+| [`media-figure-tails.test.js`](website/tests/coverage/components/media/media-figure-tails.test.md)                                   | Coverage tails for components/media/figure/modal.ts +                               |
+| [`media-figure-warm-tails.test.js`](website/tests/coverage/components/media/media-figure-warm-tails.test.md)                         | Coverage tail for the CDN warm-up path — warmFirstRung's                            |
+| [`media-figure-wrapup-tails.test.js`](website/tests/coverage/components/media/media-figure-wrapup-tails.test.md)                     | Coverage tails for media/figure — two arms the mount-flow                           |
+| [`media-manifest-mobile-source-tails.test.js`](website/tests/coverage/components/media/media-manifest-mobile-source-tails.test.md)   | Coverage tails for the mobile-tier &lt;source&gt; emission — the                    |
+| [`media-manifest-webp-source-tails.test.js`](website/tests/coverage/components/media/media-manifest-webp-source-tails.test.md)       | Coverage tail for the manifest-gated &lt;source&gt; emission —                      |
+| [`media-mosaic-pack.test.js`](website/tests/coverage/components/media/media-mosaic-pack.test.md)                                     | Unit coverage for the media-mosaic skyline packer                                   |
+| [`media-mosaic-tails.test.js`](website/tests/coverage/components/media/media-mosaic-tails.test.md)                                   | Coverage tails for the &lt;media-mosaic&gt; runtime cluster —                       |
+| [`shared-observer-tails.test.js`](website/tests/coverage/components/media/shared-observer-tails.test.md)                             | Coverage tails for the pooled IntersectionObserver: pool                            |
 
 ## Entry points
 
@@ -3221,15 +3118,15 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                           | What it does                                                 |
 | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`appnav-reregister.test.js`](website\tests\coverage\components\nav/appnav-reregister.test.md)                 | Covers the custom-elements registration guard's else arm —   |
-| [`icon-aura-live-tails.test.js`](website\tests\coverage\components\nav/icon-aura-live-tails.test.md)           | Coverage tails for components/nav/icon-aura.ts — the         |
-| [`nav-gaps-tails.test.js`](website\tests\coverage\components\nav/nav-gaps-tails.test.md)                       | Coverage tails for the remaining nav/search gap arms:        |
-| [`nav-handlers-tails.test.js`](website\tests\coverage\components\nav/nav-handlers-tails.test.md)               | Coverage tails for components/nav/handlers.ts — the          |
-| [`nav-joust-tails.test.js`](website\tests\coverage\components\nav/nav-joust-tails.test.md)                     | Coverage tails for the joust gate wiring in                  |
-| [`nav-menu-keys-tails.test.js`](website\tests\coverage\components\nav/nav-menu-keys-tails.test.md)             | Coverage tails for components/nav/menu.tsx keyboard roving   |
-| [`nav-menu-render-tails.test.js`](website\tests\coverage\components\nav/nav-menu-render-tails.test.md)         | Coverage tails for components/nav/menu.tsx +                 |
-| [`nav-render-notfound-tails.test.js`](website\tests\coverage\components\nav/nav-render-notfound-tails.test.md) | Coverage tails for components/nav/render.tsx — the 404-route |
-| [`nav-scroll-tails.test.js`](website\tests\coverage\components\nav/nav-scroll-tails.test.md)                   | Coverage tails for components/nav/scroll.ts —                |
+| [`appnav-reregister.test.js`](website/tests/coverage/components/nav/appnav-reregister.test.md)                 | Covers the custom-elements registration guard's else arm —   |
+| [`icon-aura-live-tails.test.js`](website/tests/coverage/components/nav/icon-aura-live-tails.test.md)           | Coverage tails for components/nav/icon-aura.ts — the         |
+| [`nav-gaps-tails.test.js`](website/tests/coverage/components/nav/nav-gaps-tails.test.md)                       | Coverage tails for the remaining nav/search gap arms:        |
+| [`nav-handlers-tails.test.js`](website/tests/coverage/components/nav/nav-handlers-tails.test.md)               | Coverage tails for components/nav/handlers.ts — the          |
+| [`nav-joust-tails.test.js`](website/tests/coverage/components/nav/nav-joust-tails.test.md)                     | Coverage tails for the joust gate wiring in                  |
+| [`nav-menu-keys-tails.test.js`](website/tests/coverage/components/nav/nav-menu-keys-tails.test.md)             | Coverage tails for components/nav/menu.tsx keyboard roving   |
+| [`nav-menu-render-tails.test.js`](website/tests/coverage/components/nav/nav-menu-render-tails.test.md)         | Coverage tails for components/nav/menu.tsx +                 |
+| [`nav-render-notfound-tails.test.js`](website/tests/coverage/components/nav/nav-render-notfound-tails.test.md) | Coverage tails for components/nav/render.tsx — the 404-route |
+| [`nav-scroll-tails.test.js`](website/tests/coverage/components/nav/nav-scroll-tails.test.md)                   | Coverage tails for components/nav/scroll.ts —                |
 
 ## Entry points
 
@@ -3237,8 +3134,8 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                       | What it does                                                 |
 | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`related-render-tails.test.js`](website\tests\coverage\components\portfolio/related-render-tails.test.md) | Coverage tails for components/portfolio/related/render.tsx — |
-| [`related-sync-tails.test.js`](website\tests\coverage\components\portfolio/related-sync-tails.test.md)     | Coverage tail for components/portfolio/Related.tsx —         |
+| [`related-render-tails.test.js`](website/tests/coverage/components/portfolio/related-render-tails.test.md) | Coverage tails for components/portfolio/related/render.tsx — |
+| [`related-sync-tails.test.js`](website/tests/coverage/components/portfolio/related-sync-tails.test.md)     | Coverage tail for components/portfolio/Related.tsx —         |
 
 ## Entry points
 
@@ -3246,14 +3143,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                      | What it does                                                    |
 | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [`route-search-defined-tails.test.js`](website\tests\coverage\components\search/route-search-defined-tails.test.md)       | Coverage tail for components/search/RouteSearch.tsx — the       |
-| [`route-search-docs-index-tails.test.js`](website\tests\coverage\components\search/route-search-docs-index-tails.test.md) | Coverage tails for the shared docs catalog in                   |
-| [`route-search-fallback-tails.test.js`](website\tests\coverage\components\search/route-search-fallback-tails.test.md)     | Coverage tail for route-search/data.ts — the                    |
-| [`route-search-live-tails.test.js`](website\tests\coverage\components\search/route-search-live-tails.test.md)             | Coverage tails for &lt;route-search&gt; — live-driver arms the  |
-| [`route-search-pager-tails.test.js`](website\tests\coverage\components\search/route-search-pager-tails.test.md)           | Coverage tails for &lt;route-search&gt; kind ordering + the     |
-| [`route-search-sync-tails.test.js`](website\tests\coverage\components\search/route-search-sync-tails.test.md)             | Coverage tails for components/search/RouteSearch.tsx — the      |
-| [`route-search-tails.test.js`](website\tests\coverage\components\search/route-search-tails.test.md)                       | Coverage tail for components/search/route-search/data.ts —      |
-| [`route-search-viewport-tails.test.js`](website\tests\coverage\components\search/route-search-viewport-tails.test.md)     | &lt;route-search&gt; viewport-fit coverage — the open listbox's |
+| [`route-search-defined-tails.test.js`](website/tests/coverage/components/search/route-search-defined-tails.test.md)       | Coverage tail for components/search/RouteSearch.tsx — the       |
+| [`route-search-docs-index-tails.test.js`](website/tests/coverage/components/search/route-search-docs-index-tails.test.md) | Coverage tails for the shared docs catalog in                   |
+| [`route-search-fallback-tails.test.js`](website/tests/coverage/components/search/route-search-fallback-tails.test.md)     | Coverage tail for route-search/data.ts — the                    |
+| [`route-search-live-tails.test.js`](website/tests/coverage/components/search/route-search-live-tails.test.md)             | Coverage tails for &lt;route-search&gt; — live-driver arms the  |
+| [`route-search-pager-tails.test.js`](website/tests/coverage/components/search/route-search-pager-tails.test.md)           | Coverage tails for &lt;route-search&gt; kind ordering + the     |
+| [`route-search-sync-tails.test.js`](website/tests/coverage/components/search/route-search-sync-tails.test.md)             | Coverage tails for components/search/RouteSearch.tsx — the      |
+| [`route-search-tails.test.js`](website/tests/coverage/components/search/route-search-tails.test.md)                       | Coverage tail for components/search/route-search/data.ts —      |
+| [`route-search-viewport-tails.test.js`](website/tests/coverage/components/search/route-search-viewport-tails.test.md)     | &lt;route-search&gt; viewport-fit coverage — the open listbox's |
 
 ## Entry points
 
@@ -3261,20 +3158,20 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                            | What it does                                                                   |
 | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`animations-tails-2.test.js`](website\tests\coverage\pages/animations-tails-2.test.md)                         | Coverage tails for website/views/animations — the data-miss                    |
-| [`animations-tails-3.test.js`](website\tests\coverage\pages/animations-tails-3.test.md)                         | Coverage tail for the &lt;view-animations&gt; define guard — the               |
-| [`animations-tails.test.js`](website\tests\coverage\pages/animations-tails.test.md)                             | Coverage tails for website/views/animations — the async                        |
-| [`home-route-tails.test.js`](website\tests\coverage\pages/home-route-tails.test.md)                             | Split from coverage-tails-3.test.js — covers the "Home route tails" describe.  |
-| [`legal-route-tails.test.js`](website\tests\coverage\pages/legal-route-tails.test.md)                           | Split from coverage-tails-3.test.js — covers the "Legal route tails" describe. |
-| [`legal-tails-2.test.js`](website\tests\coverage\pages/legal-tails-2.test.md)                                   | Split from coverage-tails-5.test.js — covers the "Legal tails 2" describe.     |
-| [`legal-view-defined-tails.test.js`](website\tests\coverage\pages/legal-view-defined-tails.test.md)             | Coverage tail for views/legal/Legal.tsx — the                                  |
-| [`notfound-tails-test-js.test.js`](website\tests\coverage\pages/notfound-tails-test-js.test.md)                 | Split from coverage-tails.test.js — covers the "NotFound tails" describe.      |
-| [`notfound-tails.test.js`](website\tests\coverage\pages/notfound-tails.test.md)                                 | Split from coverage-tails-4.test.js — covers the "NotFound tails" describe.    |
-| [`project-carousels-tails.test.js`](website\tests\coverage\pages/project-carousels-tails.test.md)               | Coverage tail for views/project/carousels.ts — drives                          |
-| [`project-description-fit-tails.test.js`](website\tests\coverage\pages/project-description-fit-tails.test.md)   | Coverage tails for views/project/layout.ts — the                               |
-| [`search-tails.test.js`](website\tests\coverage\pages/search-tails.test.md)                                     | &lt;view-search&gt; coverage tails — element registration and the              |
-| [`sitemap-map-data-tails.test.js`](website\tests\coverage\pages/sitemap-map-data-tails.test.md)                 | Coverage tail for views/sitemap/map-data — the sitemap                         |
-| [`sitemap-mediacard-wrapup-tails.test.js`](website\tests\coverage\pages/sitemap-mediacard-wrapup-tails.test.md) | Coverage tail for views/sitemap/Sitemap.tsx — the                              |
+| [`animations-tails-2.test.js`](website/tests/coverage/pages/animations-tails-2.test.md)                         | Coverage tails for website/views/animations — the data-miss                    |
+| [`animations-tails-3.test.js`](website/tests/coverage/pages/animations-tails-3.test.md)                         | Coverage tail for the &lt;view-animations&gt; define guard — the               |
+| [`animations-tails.test.js`](website/tests/coverage/pages/animations-tails.test.md)                             | Coverage tails for website/views/animations — the async                        |
+| [`home-route-tails.test.js`](website/tests/coverage/pages/home-route-tails.test.md)                             | Split from coverage-tails-3.test.js — covers the "Home route tails" describe.  |
+| [`legal-route-tails.test.js`](website/tests/coverage/pages/legal-route-tails.test.md)                           | Split from coverage-tails-3.test.js — covers the "Legal route tails" describe. |
+| [`legal-tails-2.test.js`](website/tests/coverage/pages/legal-tails-2.test.md)                                   | Split from coverage-tails-5.test.js — covers the "Legal tails 2" describe.     |
+| [`legal-view-defined-tails.test.js`](website/tests/coverage/pages/legal-view-defined-tails.test.md)             | Coverage tail for views/legal/Legal.tsx — the                                  |
+| [`notfound-tails-test-js.test.js`](website/tests/coverage/pages/notfound-tails-test-js.test.md)                 | Split from coverage-tails.test.js — covers the "NotFound tails" describe.      |
+| [`notfound-tails.test.js`](website/tests/coverage/pages/notfound-tails.test.md)                                 | Split from coverage-tails-4.test.js — covers the "NotFound tails" describe.    |
+| [`project-carousels-tails.test.js`](website/tests/coverage/pages/project-carousels-tails.test.md)               | Coverage tail for views/project/carousels.ts — drives                          |
+| [`project-description-fit-tails.test.js`](website/tests/coverage/pages/project-description-fit-tails.test.md)   | Coverage tails for views/project/layout.ts — the                               |
+| [`search-tails.test.js`](website/tests/coverage/pages/search-tails.test.md)                                     | &lt;view-search&gt; coverage tails — element registration and the              |
+| [`sitemap-map-data-tails.test.js`](website/tests/coverage/pages/sitemap-map-data-tails.test.md)                 | Coverage tail for views/sitemap/map-data — the sitemap                         |
+| [`sitemap-mediacard-wrapup-tails.test.js`](website/tests/coverage/pages/sitemap-mediacard-wrapup-tails.test.md) | Coverage tail for views/sitemap/Sitemap.tsx — the                              |
 
 ## Entry points
 
@@ -3282,12 +3179,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                              | What it does                                               |
 | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [`appnav-close-tails.test.js`](website\tests\coverage\sweep/appnav-close-tails.test.md)           | Final arms: AppNav's menu-close settle callback (the       |
-| [`loadcatalog-modal-tails.test.js`](website\tests\coverage\sweep/loadcatalog-modal-tails.test.md) | Sweep tails: route-search/data.ts loadCatalog fetch arms   |
-| [`project-layout-tails.test.js`](website\tests\coverage\sweep/project-layout-tails.test.md)       | Covers the `height &gt; 0 ? px : ''` arm in                |
-| [`render-related-tails.test.js`](website\tests\coverage\sweep/render-related-tails.test.md)       | Sweep tails: nav render's onDark binary arms (bottom-of-   |
-| [`residual-arms-tails.test.js`](website\tests\coverage\sweep/residual-arms-tails.test.md)         | Last-arm sweep: SearchModal's pre-open render/setter arms, |
-| [`search-wip-tails.test.js`](website\tests\coverage\sweep/search-wip-tails.test.md)               | Sweep tails for the route-search WIP: route-search/data    |
+| [`appnav-close-tails.test.js`](website/tests/coverage/sweep/appnav-close-tails.test.md)           | Final arms: AppNav's menu-close settle callback (the       |
+| [`loadcatalog-modal-tails.test.js`](website/tests/coverage/sweep/loadcatalog-modal-tails.test.md) | Sweep tails: route-search/data.ts loadCatalog fetch arms   |
+| [`project-layout-tails.test.js`](website/tests/coverage/sweep/project-layout-tails.test.md)       | Covers the `height &gt; 0 ? px : ''` arm in                |
+| [`render-related-tails.test.js`](website/tests/coverage/sweep/render-related-tails.test.md)       | Sweep tails: nav render's onDark binary arms (bottom-of-   |
+| [`residual-arms-tails.test.js`](website/tests/coverage/sweep/residual-arms-tails.test.md)         | Last-arm sweep: SearchModal's pre-open render/setter arms, |
+| [`search-wip-tails.test.js`](website/tests/coverage/sweep/search-wip-tails.test.md)               | Sweep tails for the route-search WIP: route-search/data    |
 
 ## Entry points
 
@@ -3295,7 +3192,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                    | What it does                                |
 | --------------------------------------------------------------------------------------- | ------------------------------------------- |
-| [`home-defined-tails.test.js`](website\tests\coverage\views/home-defined-tails.test.md) | Coverage tail for views/home/Home.tsx — the |
+| [`home-defined-tails.test.js`](website/tests/coverage/views/home-defined-tails.test.md) | Coverage tail for views/home/Home.tsx — the |
 
 ## Entry points
 
@@ -3303,10 +3200,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                                                          | What it does                                                                           |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [`routes-deep-coverage-router-branches.test.js`](website\tests\routes\deep-coverage/routes-deep-coverage-router-branches.test.md)             | Split from routes-deep-coverage.test.js — covers the "router branches" describe.       |
-| [`routes-deep-coverage-viewhome-branches.test.js`](website\tests\routes\deep-coverage/routes-deep-coverage-viewhome-branches.test.md)         | Split from routes-deep-coverage.test.js — covers the "ViewHome branches" describe.     |
-| [`routes-deep-coverage-viewlegal-branches.test.js`](website\tests\routes\deep-coverage/routes-deep-coverage-viewlegal-branches.test.md)       | Split from routes-deep-coverage.test.js — covers the "ViewLegal branches" describe.    |
-| [`routes-deep-coverage-viewnotfound-branches.test.js`](website\tests\routes\deep-coverage/routes-deep-coverage-viewnotfound-branches.test.md) | Split from routes-deep-coverage.test.js — covers the "ViewNotFound branches" describe. |
+| [`routes-deep-coverage-router-branches.test.js`](website/tests/routes/deep-coverage/routes-deep-coverage-router-branches.test.md)             | Split from routes-deep-coverage.test.js — covers the "router branches" describe.       |
+| [`routes-deep-coverage-viewhome-branches.test.js`](website/tests/routes/deep-coverage/routes-deep-coverage-viewhome-branches.test.md)         | Split from routes-deep-coverage.test.js — covers the "ViewHome branches" describe.     |
+| [`routes-deep-coverage-viewlegal-branches.test.js`](website/tests/routes/deep-coverage/routes-deep-coverage-viewlegal-branches.test.md)       | Split from routes-deep-coverage.test.js — covers the "ViewLegal branches" describe.    |
+| [`routes-deep-coverage-viewnotfound-branches.test.js`](website/tests/routes/deep-coverage/routes-deep-coverage-viewnotfound-branches.test.md) | Split from routes-deep-coverage.test.js — covers the "ViewNotFound branches" describe. |
 
 ## Entry points
 
@@ -3314,17 +3211,17 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                                                                         | What it does                                                                    |
 | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [`e2e-fidelity.test.js`](website\tests\views/e2e-fidelity.test.md)                                           | End-to-end fidelity suite — drives the mounted app shell                        |
-| [`views-homemosaic-tails.test.js`](website\tests\views/views-homemosaic-tails.test.md)                       | Split from views.test.js — covers the "HomeMosaic tails" describe.              |
-| [`views-homemosaic-view-integration.test.js`](website\tests\views/views-homemosaic-view-integration.test.md) | Split from views.test.js — covers the "HomeMosaic (view integration)" describe. |
-| [`views-legalfooter.test.js`](website\tests\views/views-legalfooter.test.md)                                 | Split from views.test.js — covers the "LegalFooter" describe.                   |
-| [`views-portfoliorelated.test.js`](website\tests\views/views-portfoliorelated.test.md)                       | Split from views.test.js — covers the "PortfolioRelated" describe.              |
-| [`views-source-file-structure.test.js`](website\tests\views/views-source-file-structure.test.md)             | Split from views.test.js — covers the "Source file structure" describe.         |
-| [`views-viewanimations.test.js`](website\tests\views/views-viewanimations.test.md)                           | ViewAnimations suite — the animations-reference route view:                     |
-| [`views-viewlegal.test.js`](website\tests\views/views-viewlegal.test.md)                                     | Split from views.test.js — covers the "ViewLegal" describe.                     |
-| [`views-viewnotfound.test.js`](website\tests\views/views-viewnotfound.test.md)                               | Split from views.test.js — covers the "ViewNotFound" describe.                  |
-| [`views-viewproject.test.js`](website\tests\views/views-viewproject.test.md)                                 | Split from views.test.js — covers the "ViewProject" describe.                   |
-| [`views-viewsitemap.test.js`](website\tests\views/views-viewsitemap.test.md)                                 | &lt;view-sitemap&gt; coverage — the SWR fetches (sitemap page                   |
+| [`e2e-fidelity.test.js`](website/tests/views/e2e-fidelity.test.md)                                           | End-to-end fidelity suite — drives the mounted app shell                        |
+| [`views-homemosaic-tails.test.js`](website/tests/views/views-homemosaic-tails.test.md)                       | Split from views.test.js — covers the "HomeMosaic tails" describe.              |
+| [`views-homemosaic-view-integration.test.js`](website/tests/views/views-homemosaic-view-integration.test.md) | Split from views.test.js — covers the "HomeMosaic (view integration)" describe. |
+| [`views-legalfooter.test.js`](website/tests/views/views-legalfooter.test.md)                                 | Split from views.test.js — covers the "LegalFooter" describe.                   |
+| [`views-portfoliorelated.test.js`](website/tests/views/views-portfoliorelated.test.md)                       | Split from views.test.js — covers the "PortfolioRelated" describe.              |
+| [`views-source-file-structure.test.js`](website/tests/views/views-source-file-structure.test.md)             | Split from views.test.js — covers the "Source file structure" describe.         |
+| [`views-viewanimations.test.js`](website/tests/views/views-viewanimations.test.md)                           | ViewAnimations suite — the animations-reference route view:                     |
+| [`views-viewlegal.test.js`](website/tests/views/views-viewlegal.test.md)                                     | Split from views.test.js — covers the "ViewLegal" describe.                     |
+| [`views-viewnotfound.test.js`](website/tests/views/views-viewnotfound.test.md)                               | Split from views.test.js — covers the "ViewNotFound" describe.                  |
+| [`views-viewproject.test.js`](website/tests/views/views-viewproject.test.md)                                 | Split from views.test.js — covers the "ViewProject" describe.                   |
+| [`views-viewsitemap.test.js`](website/tests/views/views-viewsitemap.test.md)                                 | &lt;view-sitemap&gt; coverage — the SWR fetches (sitemap page                   |
 
 ## Entry points
 
@@ -3332,7 +3229,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                       | What it does                                                    |
 | ---------------------------------------------------------- | --------------------------------------------------------------- |
-| [`Animations.tsx`](website\views\animations/Animations.md) | &lt;view-animations&gt; — the animations-reference route: lists |
+| [`Animations.tsx`](website/views/animations/Animations.md) | &lt;view-animations&gt; — the animations-reference route: lists |
 
 ## Entry points
 
@@ -3340,12 +3237,12 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                            | What it does                                                     |
 | ----------------------------------------------- | ---------------------------------------------------------------- |
-| [`Home.tsx`](website\views\home/Home.md)        | &lt;view-home&gt; — the home page route: the selected-work       |
-| [`children.ts`](website\views\home/children.md) | Pushes loaded translations/items from &lt;view-home&gt; into its |
-| [`data.ts`](website\views\home/data.md)         | Data loading for &lt;view-home&gt;: three SWR sources fetched    |
-| [`render.tsx`](website\views\home/render.md)    | JSX template for &lt;view-home&gt; — the selected-work           |
-| [`scroll.ts`](website\views\home/scroll.md)     | Post-navigation scroll handling for &lt;view-home&gt;: same-view |
-| [`types.ts`](website\views\home/types.md)       | Shapes for the &lt;view-home&gt; route: the portfolio list item, |
+| [`Home.tsx`](website/views/home/Home.md)        | &lt;view-home&gt; — the home page route: the selected-work       |
+| [`children.ts`](website/views/home/children.md) | Pushes loaded translations/items from &lt;view-home&gt; into its |
+| [`data.ts`](website/views/home/data.md)         | Data loading for &lt;view-home&gt;: three SWR sources fetched    |
+| [`render.tsx`](website/views/home/render.md)    | JSX template for &lt;view-home&gt; — the selected-work           |
+| [`scroll.ts`](website/views/home/scroll.md)     | Post-navigation scroll handling for &lt;view-home&gt;: same-view |
+| [`types.ts`](website/views/home/types.md)       | Shapes for the &lt;view-home&gt; route: the portfolio list item, |
 
 ## Entry points
 
@@ -3353,7 +3250,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                        | What it does                                                     |
 | ------------------------------------------- | ---------------------------------------------------------------- |
-| [`Legal.tsx`](website\views\legal/Legal.md) | &lt;view-legal&gt; — the legal-page route (privacy policy, GDPR, |
+| [`Legal.tsx`](website/views/legal/Legal.md) | &lt;view-legal&gt; — the legal-page route (privacy policy, GDPR, |
 
 ## Entry points
 
@@ -3361,7 +3258,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                  | What it does                                                        |
 | ----------------------------------------------------- | ------------------------------------------------------------------- |
-| [`NotFound.tsx`](website\views\not-found/NotFound.md) | &lt;view-not-found&gt; — the 404 route: the "signal lost" page with |
+| [`NotFound.tsx`](website/views/not-found/NotFound.md) | &lt;view-not-found&gt; — the 404 route: the "signal lost" page with |
 
 ## Entry points
 
@@ -3369,14 +3266,14 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                                  | What it does                                                                                                          |
 | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| [`Project.tsx`](website\views\project/Project.md)     | &lt;view-project&gt; — the portfolio detail route: hero cover,                                                        |
-| [`carousels.ts`](website\views\project/carousels.md)  | Carousel binding for ViewProject — configures each &lt;custom-carousel&gt; from the section data, eagerly for the fi… |
-| [`data.ts`](website\views\project/data.md)            | Data plumbing for &lt;view-project&gt;: slug resolution from the                                                      |
-| [`layout.ts`](website\views\project/layout.md)        | Layout helpers for ViewProject — per-section height from the first media ratio, text stagger delays, and the l…       |
-| [`modal-dom.tsx`](website\views\project/modal-dom.md) | Imperative expand-modal sync for &lt;view-project&gt;: mirrors                                                        |
-| [`modal.ts`](website\views\project/modal.md)          | Auto-open logic for ViewProject — when the route slug matches a media item label, commits the expand-modal pay…       |
-| [`render.tsx`](website\views\project/render.md)       | JSX for ViewProject — title, cover figure, and the section list (text columns + media carousels) with per-sect…       |
-| [`types.ts`](website\views\project/types.md)          | Shared shapes for the &lt;view-project&gt; route: media items,                                                        |
+| [`Project.tsx`](website/views/project/Project.md)     | &lt;view-project&gt; — the portfolio detail route: hero cover,                                                        |
+| [`carousels.ts`](website/views/project/carousels.md)  | Carousel binding for ViewProject — configures each &lt;custom-carousel&gt; from the section data, eagerly for the fi… |
+| [`data.ts`](website/views/project/data.md)            | Data plumbing for &lt;view-project&gt;: slug resolution from the                                                      |
+| [`layout.ts`](website/views/project/layout.md)        | Layout helpers for ViewProject — per-section height from the first media ratio, text stagger delays, and the l…       |
+| [`modal-dom.tsx`](website/views/project/modal-dom.md) | Imperative expand-modal sync for &lt;view-project&gt;: mirrors                                                        |
+| [`modal.ts`](website/views/project/modal.md)          | Auto-open logic for ViewProject — when the route slug matches a media item label, commits the expand-modal pay…       |
+| [`render.tsx`](website/views/project/render.md)       | JSX for ViewProject — title, cover figure, and the section list (text columns + media carousels) with per-sect…       |
+| [`types.ts`](website/views/project/types.md)          | Shared shapes for the &lt;view-project&gt; route: media items,                                                        |
 
 ## Entry points
 
@@ -3384,7 +3281,7 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                           | What it does                                           |
 | ---------------------------------------------- | ------------------------------------------------------ |
-| [`Search.tsx`](website\views\search/Search.md) | &lt;view-search&gt; — the standalone /search page: the |
+| [`Search.tsx`](website/views/search/Search.md) | &lt;view-search&gt; — the standalone /search page: the |
 
 ## Entry points
 
@@ -3392,5 +3289,5 @@ _Boot surfaces: what the user sees first on each bundle._
 
 | File                                               | What it does                                                 |
 | -------------------------------------------------- | ------------------------------------------------------------ |
-| [`Sitemap.tsx`](website\views\sitemap/Sitemap.md)  | &lt;view-sitemap&gt; — the localized /sitemap page: the full |
-| [`map-data.ts`](website\views\sitemap/map-data.md) | Data model for &lt;view-sitemap&gt; — builds the site link   |
+| [`Sitemap.tsx`](website/views/sitemap/Sitemap.md)  | &lt;view-sitemap&gt; — the localized /sitemap page: the full |
+| [`map-data.ts`](website/views/sitemap/map-data.md) | Data model for &lt;view-sitemap&gt; — builds the site link   |

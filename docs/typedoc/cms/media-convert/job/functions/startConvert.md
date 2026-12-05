@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / startConvert
 
 ```ts
-function startConvert(host): Promise<void>;
+function startConvert(host): Promise<void>
 ```
 
 Defined in: cms/media-convert/job.ts:77

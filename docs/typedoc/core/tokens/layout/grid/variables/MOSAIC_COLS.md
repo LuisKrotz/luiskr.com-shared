@@ -1,23 +1,23 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/layout/grid](../README.md) / MOSAIC\_COLS
 
 ```ts
 const MOSAIC_COLS: Readonly<{
-  0: 1;
-  540: 2;
-  960: 3;
-  1280: 4;
-  1680: 5;
-  1920: 6;
-  2560: 7;
-  3840: 8;
-  5120: 10;
-  7680: 12;
-  10240: 14;
-}>;
+  0: 1
+  540: 2
+  960: 3
+  1280: 4
+  1680: 5
+  1920: 6
+  2560: 7
+  3840: 8
+  5120: 10
+  7680: 12
+  10240: 14
+}>
 ```
 
 Defined in: core/tokens/layout/grid.ts:38

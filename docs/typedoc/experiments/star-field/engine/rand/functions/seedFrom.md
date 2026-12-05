@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/rand](../README.md) / seedFrom
 
 ```ts
-function seedFrom(id): number;
+function seedFrom(id): number
 ```
 
 Defined in: experiments/star-field/engine/rand.ts:30

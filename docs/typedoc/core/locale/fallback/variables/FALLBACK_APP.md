@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/locale/fallback](../README.md) / FALLBACK\_APP
 
 ```ts
-const FALLBACK_APP: object = FALLBACK.APP;
+const FALLBACK_APP: object = FALLBACK.APP
 ```
 
 Defined in: core/locale/fallback.ts:51
@@ -24,35 +24,35 @@ carousel labels, loader lines) consumed before Firebase resolves.
 ### actions
 
 ```ts
-actions: object;
+actions: object
 ```
 
 #### actions.click
 
 ```ts
-click: string;
+click: string
 ```
 
 #### actions.tap
 
 ```ts
-tap: string;
+tap: string
 ```
 
 ### carousel
 
 ```ts
-carousel: Record<string, unknown>;
+carousel: Record<string, unknown>
 ```
 
 ### statsHud
 
 ```ts
-statsHud: Record<string, unknown>;
+statsHud: Record<string, unknown>
 ```
 
 ### loader
 
 ```ts
-loader: LoaderCopy;
+loader: LoaderCopy
 ```

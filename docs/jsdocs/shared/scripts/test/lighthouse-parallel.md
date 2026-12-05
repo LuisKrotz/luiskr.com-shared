@@ -9,6 +9,10 @@ Parallel replacement for `lhci autorun`'s collect phase.
 
 ## Members
 
+### `PREVIEW_CA_FILE`
+
+Generated localhost certificate the preview server uses for TLS.
+
 ### `urls`
 
 URL list + run count straight from lighthouserc.cjs — single source of truth.

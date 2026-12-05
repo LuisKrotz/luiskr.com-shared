@@ -2,7 +2,7 @@
 
 Data-layer tokens — translation lookup paths (UI_KEYS,
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\data.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\data.ts`                                 |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |

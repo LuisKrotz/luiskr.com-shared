@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/scene/meshes](../README.md) / buildMoonLod
 
 ```ts
-function buildMoonLod(THREE): Promise<LOD<Object3DEventMap>>;
+function buildMoonLod(THREE): Promise<LOD<Object3DEventMap>>
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:144

@@ -2,10 +2,10 @@
 
 Coverage tails for safari/patches/media-figure/image-load.ts —
 
-| | |
-|---|---|
-| **Source** | `src/core\tests\coverage\safari\media-figure-image-load-tails.test.js` |
-| **UX surface** | Shared primitives every surface builds on — no direct UI. |
+|                |                                                                        |
+| -------------- | ---------------------------------------------------------------------- |
+| **Source**     | `src/core\tests\coverage\safari\media-figure-image-load-tails.test.js` |
+| **UX surface** | Shared primitives every surface builds on — no direct UI.              |
 
 ## Members
 

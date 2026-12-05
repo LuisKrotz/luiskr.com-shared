@@ -1,8 +1,8 @@
 # `cms\portfolio\types.ts`
 
-| | |
-|---|---|
-| **Source** | `src/cms\portfolio\types.ts` |
+|                |                                                 |
+| -------------- | ----------------------------------------------- |
+| **Source**     | `src/cms\portfolio\types.ts`                    |
 | **UX surface** | Admin bundle — editors for every database node. |
 
 ## Members

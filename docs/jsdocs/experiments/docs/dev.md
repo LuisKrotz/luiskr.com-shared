@@ -2,9 +2,9 @@
 
 Standalone dev entry for the docs-portal experiment —
 
-| | |
-|---|---|
-| **Source** | `src/experiments\docs\dev.ts` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\docs\dev.ts`                           |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

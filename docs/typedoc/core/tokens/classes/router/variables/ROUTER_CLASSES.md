@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/router](../README.md) / ROUTER\_CLASSES
 
 ```ts
 const ROUTER_CLASSES: Readonly<{
-  ROUTER_LINK_ACTIVE: "router-link-active";
-  ROUTER_LINK_EXACT_ACTIVE: "router-link-exact-active";
-}>;
+  ROUTER_LINK_ACTIVE: 'router-link-active'
+  ROUTER_LINK_EXACT_ACTIVE: 'router-link-exact-active'
+}>
 ```
 
 Defined in: core/tokens/classes/router.ts:13

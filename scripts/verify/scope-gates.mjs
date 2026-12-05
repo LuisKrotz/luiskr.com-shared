@@ -283,9 +283,9 @@ const JEST = [
  * the shared module's Jest config. Scopes flagged `a11y: false` (cms)
  * exclude the axe/contrast pair per the workspace contract.
  */
-const runGovernance = (scope, a11y, extraEnv = {}) => {
+const runGovernance = async (scope, a11y, extraEnv = {}) => {
   const dir = path.join(ROOT, GOVERNANCE_DIR)
-  if (!fs.existsSync(dir)) return Promise.resolve()
+  if (!fs.existsSync(dir)) return
 
   const files = fs
     .readdirSync(dir)
@@ -293,14 +293,32 @@ const runGovernance = (scope, a11y, extraEnv = {}) => {
     .filter((f) => a11y || !A11Y_SCANS.some((re) => re.test(f)))
     .map((f) => path.join(GOVERNANCE_DIR, f))
 
-  if (!files.length) return Promise.resolve()
+  if (!files.length) return
 
-  return runAsync(
-    `${scope} governance`,
-    'node',
-    [...JEST, '--config', 'shared/jest.config.mjs', ...files],
-    extraEnv
-  )
+  // Wall-clock frame budgets are invalid while sibling Jest workers compete
+  // for CPU — preemption inflates a callback's measured duration even when
+  // its own work is microseconds. Run that probe alone, then fan the
+  // deterministic scans back out in parallel.
+  const frameFiles = files.filter((f) => f.includes('animation-frame-budget'))
+  const scanFiles = files.filter((f) => !f.includes('animation-frame-budget'))
+
+  if (frameFiles.length) {
+    await runAsync(
+      `${scope} governance frame budget`,
+      'node',
+      [...JEST, '--config', 'shared/jest.config.mjs', ...frameFiles, '--runInBand'],
+      extraEnv
+    )
+  }
+
+  if (scanFiles.length) {
+    await runAsync(
+      `${scope} governance`,
+      'node',
+      [...JEST, '--config', 'shared/jest.config.mjs', ...scanFiles],
+      extraEnv
+    )
+  }
 }
 
 /**
@@ -347,13 +365,26 @@ const stamp = (scope, checks) => {
 }
 
 /**
- * Runs the gate set for one scope and stamps the stored result. All checks
- * are independent read-only runs, so they execute CONCURRENTLY — the lint
- * trio (tsc/eslint/stylelint) plus the jest pair. When a scope runs both
- * jest pools, each gets half the RAM-derived worker budget via
- * JEST_MAX_WORKERS so the aggregate stays under the same ceiling a single
- * full-size pool would use. A failed check rejects; Promise.allSettled
- * lets the rest finish their buffered output before the error surfaces.
+ * Package binary entrypoints invoked through `node` directly. Hooks run on
+ * POSIX and Windows Git Bash; neither platform can `spawn` Yarn's shell/cmd
+ * shim consistently without a shell, while these package entrypoints are
+ * plain JavaScript and keep invocation shell-free on both. This mirrors the
+ * direct Jest binary invocation below — Yarn still owns installation and
+ * dependency resolution; the gate only executes its installed artifacts.
+ */
+const NODE_BINS = {
+  TSC: 'node_modules/typescript/bin/tsc',
+  ESLINT: 'node_modules/eslint/bin/eslint.js',
+  STYLELINT: 'node_modules/stylelint/bin/stylelint.mjs',
+}
+
+/**
+ * Runs the gate set for one scope and stamps the stored result. The lint
+ * trio (tsc/eslint/stylelint) runs concurrently because those checks are
+ * deterministic static analysis. Jest suites then run one at a time: the
+ * governance suite contains wall-clock frame-budget measurements, and
+ * competing Jest workers can preempt a callback mid-measurement and turn
+ * CPU contention into a false performance failure.
  */
 const runScope = async (scope) => {
   const def = SCOPES[scope]
@@ -361,8 +392,8 @@ const runScope = async (scope) => {
   const checks = ['tsc', 'eslint']
 
   const tasks = [
-    runAsync(`${scope} tsc`, 'yarn', ['tsc', '-p', def.tsconfig, '--noEmit']),
-    runAsync(`${scope} eslint`, 'yarn', ['eslint', ...dirs, '--max-warnings=0']),
+    runAsync(`${scope} tsc`, 'node', [NODE_BINS.TSC, '-p', def.tsconfig, '--noEmit']),
+    runAsync(`${scope} eslint`, 'node', [NODE_BINS.ESLINT, ...dirs, '--max-warnings=0']),
   ]
 
   // Module dirs are their own repos — ls-files must run inside each one
@@ -381,39 +412,59 @@ const runScope = async (scope) => {
   if (hasScss) {
     checks.push('stylelint')
     tasks.push(
-      runAsync(`${scope} stylelint`, 'yarn', [
-        'stylelint',
+      runAsync(`${scope} stylelint`, 'node', [
+        NODE_BINS.STYLELINT,
         ...dirs.map((d) => `${d}/**/*.scss`),
         '--max-warnings=0',
       ])
     )
   }
 
+  const lintResults = await Promise.allSettled(tasks)
+  const lintFailed = lintResults.find((r) => r.status === 'rejected')
+
+  if (lintFailed) throw lintFailed.reason
+
   const runJest = exists(def.jest)
   const runGov = def.governance
 
-  // Two concurrent jest pools split the worker budget 50/50; a lone pool
-  // keeps the full share.
-  const jestShare = runJest && runGov ? 0.5 : 1
-
   if (runJest) {
     checks.push('jest')
-    tasks.push(
-      runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
-        JEST_MAX_WORKERS: jestWorkerShare(jestShare),
+
+    if (scope === 'app') {
+      // Shared's module suite embeds the governance scans. Keep the
+      // wall-clock frame probe out of the parallel pool for the same reason
+      // runGovernance isolates it: sibling workers can preempt the measured
+      // callback and turn CPU contention into a false performance failure.
+      await runAsync(
+        `${scope} jest`,
+        'node',
+        [...JEST, '--config', def.jest, '--testPathIgnorePatterns=animation-frame-budget'],
+        { JEST_MAX_WORKERS: jestWorkerShare(1) }
+      )
+      await runAsync(
+        `${scope} jest frame budget`,
+        'node',
+        [
+          ...JEST,
+          '--config',
+          def.jest,
+          'shared/tests/governance/animation-frame-budget.test.js',
+          '--runInBand',
+        ],
+        { JEST_MAX_WORKERS: '1' }
+      )
+    } else {
+      await runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
+        JEST_MAX_WORKERS: jestWorkerShare(1),
       })
-    )
+    }
   }
 
   if (runGov) {
     checks.push('governance')
-    tasks.push(runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(jestShare) }))
+    await runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(1) })
   }
-
-  const results = await Promise.allSettled(tasks)
-  const failed = results.find((r) => r.status === 'rejected')
-
-  if (failed) throw failed.reason
 
   stamp(scope, checks)
 }

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/space/wiring](../README.md) / startSpacePositionLoop
 
 ```ts
-function startSpacePositionLoop(c): void;
+function startSpacePositionLoop(c): void
 ```
 
 Defined in: experiments/earth-playground/space/wiring.ts:156

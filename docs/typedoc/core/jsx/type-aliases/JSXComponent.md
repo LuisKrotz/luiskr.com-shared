@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/jsx](../README.md) / JSXComponent
 
 ```ts
-type JSXComponent<P> = (_props) => Node | DocumentFragment | null;
+type JSXComponent<P> = (_props) => Node | DocumentFragment | null
 ```
 
 Defined in: core/jsx.ts:26

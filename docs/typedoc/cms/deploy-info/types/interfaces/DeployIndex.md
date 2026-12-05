@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/deploy-info/types](../README.md) / DeployIndex
 
@@ -20,7 +20,7 @@ optional files?: Record<string, string>;
 
 Defined in: cms/deploy-info/types.ts:13
 
-***
+---
 
 ### generatedAt?
 
@@ -30,7 +30,7 @@ optional generatedAt?: string;
 
 Defined in: cms/deploy-info/types.ts:14
 
-***
+---
 
 ### commit?
 

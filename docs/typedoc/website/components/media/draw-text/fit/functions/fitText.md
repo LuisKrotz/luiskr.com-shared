@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/media/draw-text/fit](../README.md) / fitText
 
 ```ts
-function fitText(host): void;
+function fitText(host): void
 ```
 
 Defined in: website/components/media/draw-text/fit.ts:81

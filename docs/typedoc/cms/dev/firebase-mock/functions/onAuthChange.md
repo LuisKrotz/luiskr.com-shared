@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/dev/firebase-mock](../README.md) / onAuthChange
 
 ```ts
-function onAuthChange(cb): Promise<() => void>;
+function onAuthChange(cb): Promise<() => void>
 ```
 
 Defined in: cms/dev/firebase-mock.ts:158

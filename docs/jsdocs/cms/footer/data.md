@@ -1,8 +1,8 @@
 # `cms\footer\data.ts`
 
-| | |
-|---|---|
-| **Source** | `src/cms\footer\data.ts` |
+|                |                                                 |
+| -------------- | ----------------------------------------------- |
+| **Source**     | `src/cms\footer\data.ts`                        |
 | **UX surface** | Admin bundle — editors for every database node. |
 
 ## Members
