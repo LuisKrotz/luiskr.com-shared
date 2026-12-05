@@ -19,7 +19,7 @@ The record lands in Firebase only on Save.
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `projectKeys`/`currentProject`
 

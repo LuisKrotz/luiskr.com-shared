@@ -19,7 +19,7 @@ strips inline styles, so no poser may run between freeze and strip.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

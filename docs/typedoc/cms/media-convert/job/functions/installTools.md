@@ -19,7 +19,7 @@ installing flag disables both buttons while the spawn runs.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

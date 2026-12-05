@@ -16,8 +16,8 @@ JSX template — loading/missing gates then the report wall.
 
 ### host
 
-[`CmsDeployInfo`](../../cmsdeployinfo/classes/CmsDeployInfo.md)
+[`CmsDeployInfo`](../../CmsDeployInfo/classes/CmsDeployInfo.md)
 
 ## Returns
 
-[`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

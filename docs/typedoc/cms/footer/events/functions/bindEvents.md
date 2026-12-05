@@ -21,7 +21,7 @@ socials use `network`).
 
 ### host
 
-[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
 
 — the CmsFooterEditor hosting the data slices
 

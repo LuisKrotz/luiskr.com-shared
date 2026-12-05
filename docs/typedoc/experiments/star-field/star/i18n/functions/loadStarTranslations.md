@@ -17,7 +17,7 @@ locale miss the English node is fetched as the fallback.
 
 ### c
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField component.
 

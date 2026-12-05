@@ -17,7 +17,7 @@ Pushes an empty paragraph into the text half (`[0]`) of a section —
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

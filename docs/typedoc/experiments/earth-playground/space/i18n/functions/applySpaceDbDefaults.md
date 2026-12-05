@@ -16,7 +16,7 @@ Applies space db defaults.
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 ### defaults
 

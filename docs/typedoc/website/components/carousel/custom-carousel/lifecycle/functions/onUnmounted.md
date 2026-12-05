@@ -16,7 +16,7 @@ Disconnects the ResizeObserver tracking the host width.
 
 ### host
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 ## Returns
 

@@ -16,7 +16,7 @@ Applies space translations.
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 ### val
 

@@ -16,7 +16,7 @@ Checks auto open modal.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 — the component
 

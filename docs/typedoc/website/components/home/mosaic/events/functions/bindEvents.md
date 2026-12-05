@@ -16,7 +16,7 @@ Binds click/hover/leave/resize handlers inside the shadow root.
 
 ### host
 
-[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
 
 ## Returns
 

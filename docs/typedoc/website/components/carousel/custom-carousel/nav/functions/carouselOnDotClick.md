@@ -17,7 +17,7 @@ dot clicks are deliberate picks, not ambient browsing.
 
 ### c
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

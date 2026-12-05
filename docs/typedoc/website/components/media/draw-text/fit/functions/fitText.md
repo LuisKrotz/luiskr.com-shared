@@ -20,7 +20,7 @@ measurable box, or when the text already fits.
 
 ### host
 
-[`DrawText`](../../../drawtext/classes/DrawText.md)
+[`DrawText`](../../../DrawText/classes/DrawText.md)
 
 — the draw-text element
 

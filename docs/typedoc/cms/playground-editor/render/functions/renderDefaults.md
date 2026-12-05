@@ -19,7 +19,7 @@ controls until a visitor's own overrides take over.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
 
 ## Returns
 

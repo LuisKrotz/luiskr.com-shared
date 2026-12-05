@@ -20,7 +20,7 @@ running autoplay dwell re-bases so a manual nav always gets a full dwell.
 
 ### host
 
-[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

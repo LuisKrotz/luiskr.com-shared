@@ -18,7 +18,7 @@ the pending state on its own) and by `finish` (after the class drop).
 
 ### host
 
-[`DrawText`](../../../drawtext/classes/DrawText.md)
+[`DrawText`](../../../DrawText/classes/DrawText.md)
 
 The draw-text element.
 

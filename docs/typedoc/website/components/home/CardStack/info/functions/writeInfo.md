@@ -20,7 +20,7 @@ the same burn also fires on the in-card project titles.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

@@ -16,10 +16,10 @@ Renders space playground.
 
 ### host
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 — the host component
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

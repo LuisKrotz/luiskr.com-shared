@@ -20,7 +20,7 @@ Idempotent — safe to call from every render pass.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

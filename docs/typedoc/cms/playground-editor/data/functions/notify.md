@@ -16,7 +16,7 @@ Fires a cms-notification toast.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
 
 ### msg
 

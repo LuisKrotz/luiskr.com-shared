@@ -16,7 +16,7 @@ Starts expanded close.
 
 ### el
 
-[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
 
 — the element
 

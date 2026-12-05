@@ -17,7 +17,7 @@ shared release path and clears the registry so a remount starts clean.
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

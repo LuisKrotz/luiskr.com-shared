@@ -19,7 +19,7 @@ so it can't fire navigation, then hands the dwell back to autoplay.
 
 ### host
 
-[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

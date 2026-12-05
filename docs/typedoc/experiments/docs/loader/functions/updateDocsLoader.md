@@ -21,7 +21,7 @@ optional-chained so a partial loader render can't throw mid-boot.
 
 ### view
 
-[`ViewDocs`](../../docs/classes/ViewDocs.md)
+[`ViewDocs`](../../Docs/classes/ViewDocs.md)
 
 The ViewDocs element.
 

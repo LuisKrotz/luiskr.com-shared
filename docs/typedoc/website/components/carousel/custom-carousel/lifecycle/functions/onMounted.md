@@ -18,7 +18,7 @@ observer's first callback so slide media starts loading immediately.
 
 ### host
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 ## Returns
 

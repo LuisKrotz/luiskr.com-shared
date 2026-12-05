@@ -20,7 +20,7 @@ clipboard for pasting into source).
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

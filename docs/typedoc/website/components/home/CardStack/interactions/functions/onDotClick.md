@@ -16,7 +16,7 @@ Dot-nav click — jumps straight to the picked card; a manual pick kills autopla
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 ### idx
 

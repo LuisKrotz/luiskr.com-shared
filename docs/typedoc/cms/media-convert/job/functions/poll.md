@@ -19,7 +19,7 @@ ERROR rather than polling forever.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

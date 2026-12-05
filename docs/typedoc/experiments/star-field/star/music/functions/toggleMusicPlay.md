@@ -19,7 +19,7 @@ repaint, so this only drives the element.
 
 ### host
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField component.
 

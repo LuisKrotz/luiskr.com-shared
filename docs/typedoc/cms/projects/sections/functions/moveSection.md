@@ -17,7 +17,7 @@ out-of-bounds targets return early so the edge buttons are safe.
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

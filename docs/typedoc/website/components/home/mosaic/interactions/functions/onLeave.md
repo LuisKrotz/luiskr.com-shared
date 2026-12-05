@@ -16,7 +16,7 @@ Pointer-leave: clears hover state.
 
 ### host
 
-[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
 
 ## Returns
 

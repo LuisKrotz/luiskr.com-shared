@@ -17,7 +17,7 @@ slide geometry changed; smooth scroll would animate to a stale offset.
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

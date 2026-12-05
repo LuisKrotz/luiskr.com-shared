@@ -23,7 +23,7 @@ Never publishes, never marks loaded — pure network warm.
 
 ### fig
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 ## Returns
 

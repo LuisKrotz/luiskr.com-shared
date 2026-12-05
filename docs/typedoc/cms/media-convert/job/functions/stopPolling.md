@@ -17,7 +17,7 @@ and on reset so only one timer is ever armed.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

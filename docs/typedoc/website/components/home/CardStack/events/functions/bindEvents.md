@@ -18,7 +18,7 @@ stream is deck-gated so the index panel and chrome can't drag the fan.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

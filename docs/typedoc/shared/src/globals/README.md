@@ -6,7 +6,7 @@
 
 ## Namespaces
 
-- [JSX](namespaces/jsx/README.md)
+- [JSX](namespaces/JSX/README.md)
 
 ## Interfaces
 

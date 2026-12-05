@@ -17,7 +17,7 @@ and motion is allowed, starts the cycle interval. Idempotent.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

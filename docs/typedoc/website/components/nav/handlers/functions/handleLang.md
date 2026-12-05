@@ -16,7 +16,7 @@ Opens the language dialog (fires open-lang-dialog after capturing origin).
 
 ### host
 
-[`AppNav`](../../appnav/classes/AppNav.md)
+[`AppNav`](../../AppNav/classes/AppNav.md)
 
 ### e?
 

@@ -16,7 +16,7 @@ Mounts all WebGL widgets onto the freshly rendered canvases.
 
 ### host
 
-[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
 
 ## Returns
 

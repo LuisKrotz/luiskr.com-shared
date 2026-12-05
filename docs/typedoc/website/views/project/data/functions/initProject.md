@@ -16,7 +16,7 @@ Initializes the resolved project record for the current route.
 
 ### view
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 ## Returns
 

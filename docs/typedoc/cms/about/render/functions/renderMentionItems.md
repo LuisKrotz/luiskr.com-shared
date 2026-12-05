@@ -19,7 +19,7 @@ non-localized (shared across languages), hence no lang suffix here.
 
 ### host
 
-[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData`
 

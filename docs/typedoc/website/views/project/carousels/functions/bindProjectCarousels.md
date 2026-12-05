@@ -16,7 +16,7 @@ Binds project carousels.
 
 ### view
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 — the view
 

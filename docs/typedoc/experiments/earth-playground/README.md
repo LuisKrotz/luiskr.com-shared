@@ -8,4 +8,4 @@
 
 ### SpacePlayground
 
-Re-exports [SpacePlayground](spaceplayground/classes/SpacePlayground.md)
+Re-exports [SpacePlayground](SpacePlayground/classes/SpacePlayground.md)

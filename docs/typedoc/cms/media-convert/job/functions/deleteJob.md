@@ -17,7 +17,7 @@ clears host.jobId — a missing job is tolerated (idempotent teardown).
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

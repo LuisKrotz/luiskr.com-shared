@@ -16,7 +16,7 @@ Opens the preferences modal (fires open-preferences-modal after capturing origin
 
 ### host
 
-[`AppNav`](../../appnav/classes/AppNav.md)
+[`AppNav`](../../AppNav/classes/AppNav.md)
 
 ### e?
 

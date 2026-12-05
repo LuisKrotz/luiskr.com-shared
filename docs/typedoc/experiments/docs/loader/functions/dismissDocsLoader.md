@@ -18,7 +18,7 @@ never would leave an invisible overlay intercepting pointer events.
 
 ### view
 
-[`ViewDocs`](../../docs/classes/ViewDocs.md)
+[`ViewDocs`](../../Docs/classes/ViewDocs.md)
 
 The ViewDocs element.
 

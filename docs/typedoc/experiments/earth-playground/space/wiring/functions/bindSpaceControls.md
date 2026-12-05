@@ -21,7 +21,7 @@ a re-render doesn't lose handlers.
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

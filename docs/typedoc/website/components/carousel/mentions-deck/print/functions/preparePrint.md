@@ -19,7 +19,7 @@ event — inside print.ts's enter pass, before the media/style walk.
 
 ### host
 
-[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

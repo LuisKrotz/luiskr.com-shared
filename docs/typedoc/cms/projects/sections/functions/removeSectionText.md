@@ -16,7 +16,7 @@ Drops paragraph `tIdx` from a section's text half and re-renders.
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

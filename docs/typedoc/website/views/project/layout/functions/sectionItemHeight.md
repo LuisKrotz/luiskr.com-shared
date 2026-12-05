@@ -23,7 +23,7 @@ calc string compact while preserving sub-pixel accuracy.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance (unused — part of the method facade).
 

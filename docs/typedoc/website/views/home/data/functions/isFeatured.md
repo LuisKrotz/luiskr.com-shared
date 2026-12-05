@@ -19,7 +19,7 @@ flagged at the canonical source. Either path spans the tile 2 cols.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ### item
 

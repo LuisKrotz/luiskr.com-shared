@@ -11,8 +11,8 @@ function resolveDocsPath(docsPath): DocsNode | null
 Defined in: experiments/docs/manifest.ts:282
 
 Resolves a docs sub-path ('docs/a/b.md' or bare 'a/b' against roots) to
-the manifest node. Directory segments use the canonical lowercase public
-route form while file names keep their publishable case.
+the manifest node. Directory segments match case-insensitively so source
+links keep their GitHub-valid casing, while file names stay case-sensitive.
 
 ## Parameters
 

@@ -20,7 +20,7 @@ Idempotent — both restore channels may fire for one job.
 
 ### host
 
-[`MentionsDeck`](../../../mentionsdeck/classes/MentionsDeck.md)
+[`MentionsDeck`](../../../MentionsDeck/classes/MentionsDeck.md)
 
 The MentionsDeck element.
 

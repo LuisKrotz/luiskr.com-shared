@@ -23,7 +23,7 @@ the first painted frame before the media walk captures the canvas.
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 The SpacePlayground element.
 

@@ -23,7 +23,7 @@ dateModified/<lastmod> consumers always see the last real edit.
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `currentProject`
 

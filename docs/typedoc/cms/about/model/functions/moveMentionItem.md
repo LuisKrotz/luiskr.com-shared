@@ -17,7 +17,7 @@ out-of-bounds targets return early.
 
 ### host
 
-[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData.mention_items`
 

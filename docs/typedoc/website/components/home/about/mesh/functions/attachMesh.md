@@ -19,7 +19,7 @@ the canvas, so callers re-arm from onUpdated. Idempotent.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

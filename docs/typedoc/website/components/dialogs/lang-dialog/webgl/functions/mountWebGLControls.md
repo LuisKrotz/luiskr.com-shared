@@ -16,7 +16,7 @@ Mounts all WebGL widgets onto the freshly rendered canvases.
 
 ### host
 
-[`LangDialog`](../../../langdialog/classes/LangDialog.md)
+[`LangDialog`](../../../LangDialog/classes/LangDialog.md)
 
 ## Returns
 

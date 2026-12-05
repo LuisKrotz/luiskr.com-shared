@@ -19,7 +19,7 @@ flag driving the 2-column span in the masonry layout.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ## Returns
 

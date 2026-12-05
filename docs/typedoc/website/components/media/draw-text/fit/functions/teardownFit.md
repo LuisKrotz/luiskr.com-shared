@@ -18,7 +18,7 @@ the `fit` attribute is removed.
 
 ### host
 
-[`DrawText`](../../../drawtext/classes/DrawText.md)
+[`DrawText`](../../../DrawText/classes/DrawText.md)
 
 — the draw-text element
 

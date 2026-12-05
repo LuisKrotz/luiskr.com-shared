@@ -17,7 +17,7 @@ by preference but the viewer deliberately activates the control.
 
 ### c
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 Media figure that owns the video.
 

@@ -19,7 +19,7 @@ the FHD-width / mosaic-height token defaults.
 
 ### host
 
-[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
 
 — the host component whose `items` slice is filled
 

@@ -18,7 +18,7 @@ lifted animating class so the user's own scroll owns the track.
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

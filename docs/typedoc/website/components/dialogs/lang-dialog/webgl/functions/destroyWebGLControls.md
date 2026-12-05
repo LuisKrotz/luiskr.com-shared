@@ -16,7 +16,7 @@ Tears down the mounted flag/close GL widgets.
 
 ### host
 
-[`LangDialog`](../../../langdialog/classes/LangDialog.md)
+[`LangDialog`](../../../LangDialog/classes/LangDialog.md)
 
 ## Returns
 

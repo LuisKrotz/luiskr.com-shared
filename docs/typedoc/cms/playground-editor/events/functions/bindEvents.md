@@ -20,7 +20,7 @@ checkboxes). Host methods stay the call path so test spies intercept.
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
 
 — the CmsPlaygroundEditor exposing `addScopedListener` + `$`/`$$`
 

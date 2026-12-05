@@ -22,7 +22,7 @@ the first painted frame before the media walk captures the canvas.
 
 ### c
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField element.
 

@@ -16,7 +16,7 @@ Reflects the open flag into DOM state (classes, genie enter/leave).
 
 ### host
 
-[`LangDialog`](../../../langdialog/classes/LangDialog.md)
+[`LangDialog`](../../../LangDialog/classes/LangDialog.md)
 
 ## Returns
 

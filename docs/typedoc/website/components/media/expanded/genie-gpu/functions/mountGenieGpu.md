@@ -24,7 +24,7 @@ The overlay canvas (device-px sized by the driver).
 
 ### el
 
-[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
 
 The <media-expanded> element — media source/dimensions.
 

@@ -16,7 +16,7 @@ Moves an item up/down within its list.
 
 ### host
 
-[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
 
 ### arr
 

@@ -23,7 +23,7 @@ they're ignored; clicks on bare track gaps find no clone and no-op.
 
 ### c
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

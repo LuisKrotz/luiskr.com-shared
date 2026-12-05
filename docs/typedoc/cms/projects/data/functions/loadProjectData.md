@@ -19,7 +19,7 @@ shape the renderer and event writers both index into. Missing
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component holding `selectedProjectKey`
 

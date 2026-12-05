@@ -17,7 +17,7 @@ Smooth-centers a slide element in the track — null-safe on both ends
 
 ### c
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

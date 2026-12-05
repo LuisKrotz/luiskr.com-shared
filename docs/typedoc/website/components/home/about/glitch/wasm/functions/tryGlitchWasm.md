@@ -21,7 +21,7 @@ the plain <img> is the final fallback.
 
 ### host
 
-[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
 
 The component the session is parked on.
 

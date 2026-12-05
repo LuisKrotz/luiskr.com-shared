@@ -17,7 +17,7 @@ index, so pushing an empty string creates the new row's bound slot.
 
 ### host
 
-[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData`
 

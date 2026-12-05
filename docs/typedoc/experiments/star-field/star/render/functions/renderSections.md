@@ -24,7 +24,7 @@ The resolved body dossier.
 
 ## Returns
 
-\| [`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+\| [`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 \| `null`
 
 The sections wrapper, or null when none exist.

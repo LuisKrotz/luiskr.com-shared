@@ -30,7 +30,7 @@ Locale label map (acquired/translated keys).
 
 ## Returns
 
-\| [`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+\| [`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 \| `null`
 
 The signature line, or null without a meta block.

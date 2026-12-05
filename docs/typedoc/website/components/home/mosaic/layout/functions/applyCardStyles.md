@@ -16,7 +16,7 @@ Writes computed card positions/sizes into DOM styles.
 
 ### host
 
-[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
 
 ## Returns
 

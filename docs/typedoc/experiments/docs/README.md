@@ -8,7 +8,7 @@
 
 ### ViewDocs
 
-Re-exports [ViewDocs](docs/classes/ViewDocs.md)
+Re-exports [ViewDocs](Docs/classes/ViewDocs.md)
 
 ---
 

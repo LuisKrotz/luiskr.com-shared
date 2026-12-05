@@ -20,7 +20,7 @@ aren't available. `isMediaPath` filters out non-media files.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 ### dataTransfer
 

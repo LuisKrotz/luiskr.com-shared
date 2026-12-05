@@ -16,7 +16,7 @@ Derives the project key from the route params, falling back to the URL.
 
 ### \_view
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 ## Returns
 

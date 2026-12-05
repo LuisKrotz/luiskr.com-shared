@@ -16,7 +16,7 @@ Removes an item by index and re-renders.
 
 ### host
 
-[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
 
 ### arr
 

@@ -16,7 +16,7 @@ Next control — one step forward along the ring; a manual step kills autoplay.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 ## Returns
 

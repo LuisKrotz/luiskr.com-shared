@@ -16,10 +16,10 @@ Renders media expanded.
 
 ### el
 
-[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
 
 — the element
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

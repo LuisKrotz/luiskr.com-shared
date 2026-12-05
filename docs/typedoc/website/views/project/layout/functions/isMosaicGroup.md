@@ -22,7 +22,7 @@ data-only check.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance (unused — facade signature).
 

@@ -16,7 +16,7 @@ Wires add/remove/move/input handlers for a rendered list.
 
 ### host
 
-[`CmsFooterEditor`](../../cmsfootereditor/classes/CmsFooterEditor.md)
+[`CmsFooterEditor`](../../CmsFooterEditor/classes/CmsFooterEditor.md)
 
 ### prefix
 

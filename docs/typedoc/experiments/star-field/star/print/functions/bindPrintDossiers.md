@@ -20,7 +20,7 @@ its group's cover. Returns the unbinder for the view's teardown.
 
 ### host
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The live StarField component.
 

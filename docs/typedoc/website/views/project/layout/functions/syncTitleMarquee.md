@@ -23,7 +23,7 @@ zero-width unit (skeleton state, hidden root) leaves everything in place.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance.
 

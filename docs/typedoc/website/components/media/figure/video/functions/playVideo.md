@@ -16,7 +16,7 @@ Starts muted playback honoring reduced-motion/autoplay prefs.
 
 ### fig
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 ### target
 

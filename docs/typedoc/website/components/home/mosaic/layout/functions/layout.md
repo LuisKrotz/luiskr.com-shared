@@ -16,7 +16,7 @@ Full masonry pass: measures, assigns columns, positions cards via WASM math.
 
 ### host
 
-[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
 
 ## Returns
 

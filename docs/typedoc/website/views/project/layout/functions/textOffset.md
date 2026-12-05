@@ -18,7 +18,7 @@ sequential sections cascade rather than all starting at t=0.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance — supplies textDelay via the facade.
 

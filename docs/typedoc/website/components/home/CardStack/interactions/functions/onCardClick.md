@@ -17,7 +17,7 @@ affordance), the front card navigates to its project route.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 ### item
 

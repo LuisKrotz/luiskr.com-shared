@@ -8,13 +8,13 @@
 
 ### ComponentState
 
-Re-exports [ComponentState](component/type-aliases/ComponentState.md)
+Re-exports [ComponentState](Component/type-aliases/ComponentState.md)
 
 ---
 
 ### BaseComponent
 
-Re-exports [BaseComponent](component/classes/BaseComponent.md)
+Re-exports [BaseComponent](Component/classes/BaseComponent.md)
 
 ---
 

@@ -18,7 +18,7 @@ API (long jobs may run while the tab is backgrounded), then re-renders.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 The CmsMediaConverter element.
 

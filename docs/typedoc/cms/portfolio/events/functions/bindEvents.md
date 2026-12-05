@@ -22,7 +22,7 @@ the intended lifecycle.
 
 ### host
 
-[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
 
 — the host component exposing `addScopedListener` + `$`/`$$`
 

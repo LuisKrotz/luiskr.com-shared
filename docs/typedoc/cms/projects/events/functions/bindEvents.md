@@ -22,7 +22,7 @@ listeners auto-detach on re-render so re-binding per render is intended.
 
 ### host
 
-[`CmsProjectsList`](../../cmsprojectslist/classes/CmsProjectsList.md)
+[`CmsProjectsList`](../../CmsProjectsList/classes/CmsProjectsList.md)
 
 — the host component exposing `addScopedListener` + `$`/`$$`
 

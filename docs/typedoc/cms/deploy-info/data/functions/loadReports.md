@@ -18,7 +18,7 @@ report degrades independently so a partial bundle still renders.
 
 ### host
 
-[`CmsDeployInfo`](../../cmsdeployinfo/classes/CmsDeployInfo.md)
+[`CmsDeployInfo`](../../CmsDeployInfo/classes/CmsDeployInfo.md)
 
 ## Returns
 

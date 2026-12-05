@@ -16,7 +16,7 @@ Runs the reveal sequence (see file header for the timing math).
 
 ### host
 
-[`DrawText`](../../../drawtext/classes/DrawText.md)
+[`DrawText`](../../../DrawText/classes/DrawText.md)
 
 ## Returns
 

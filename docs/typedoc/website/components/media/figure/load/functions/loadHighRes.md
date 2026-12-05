@@ -25,7 +25,7 @@ shimmer forever.
 
 ### fig
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 ## Returns
 

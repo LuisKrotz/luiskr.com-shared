@@ -16,7 +16,7 @@ Wires dot clicks, slide clicks and autoplay controls.
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 ## Returns
 

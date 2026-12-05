@@ -18,7 +18,7 @@ from its frozen point); off → a fresh 10s arm on the current card.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

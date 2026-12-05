@@ -19,7 +19,7 @@ gets the fallback delay so malformed CMS data still animates.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance (unused — facade signature).
 

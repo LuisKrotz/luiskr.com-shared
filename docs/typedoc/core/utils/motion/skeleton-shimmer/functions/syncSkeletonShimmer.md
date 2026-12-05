@@ -20,7 +20,7 @@ that no longer contains them gets the `skeleton-content-in` fade
 
 ### component
 
-[`BaseComponent`](../../../../component/classes/BaseComponent.md)
+[`BaseComponent`](../../../../Component/classes/BaseComponent.md)
 
 The host component whose content is being watched.
 

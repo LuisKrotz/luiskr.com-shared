@@ -17,7 +17,7 @@ owns the complete node shape so a single `set` replaces it atomically.
 
 ### host
 
-[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData`/`selectedLang`
 

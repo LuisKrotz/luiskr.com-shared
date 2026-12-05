@@ -16,7 +16,7 @@ Mounts media figure.
 
 ### c
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 — the component
 

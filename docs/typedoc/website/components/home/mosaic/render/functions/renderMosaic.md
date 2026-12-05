@@ -16,8 +16,8 @@ JSX template for the component's shadow DOM.
 
 ### host
 
-[`HomeMosaic`](../../../homemosaic/classes/HomeMosaic.md)
+[`HomeMosaic`](../../../HomeMosaic/classes/HomeMosaic.md)
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

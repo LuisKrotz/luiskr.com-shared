@@ -16,7 +16,7 @@ Reflects the open flag into DOM/classes (widget teardown on close).
 
 ### host
 
-[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
 
 ## Returns
 

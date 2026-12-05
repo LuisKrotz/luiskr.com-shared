@@ -16,7 +16,7 @@ Updates app modal state.
 
 ### c
 
-[`AppRoot`](../../../app/classes/AppRoot.md)
+[`AppRoot`](../../../App/classes/AppRoot.md)
 
 — the component
 

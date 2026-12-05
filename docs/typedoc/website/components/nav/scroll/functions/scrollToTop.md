@@ -16,7 +16,7 @@ Smooth-scrolls the window back to the top.
 
 ### host
 
-[`AppNav`](../../appnav/classes/AppNav.md)
+[`AppNav`](../../AppNav/classes/AppNav.md)
 
 ## Returns
 

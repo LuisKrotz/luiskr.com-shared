@@ -16,7 +16,7 @@ Mount-time scroll: honor a pending section target, else reset to top.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ### to
 

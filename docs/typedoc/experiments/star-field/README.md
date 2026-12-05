@@ -8,7 +8,7 @@
 
 ### StarField
 
-Re-exports [StarField](starfield/classes/StarField.md)
+Re-exports [StarField](StarField/classes/StarField.md)
 
 ---
 

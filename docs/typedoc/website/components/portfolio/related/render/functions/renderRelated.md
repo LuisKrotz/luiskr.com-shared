@@ -16,8 +16,8 @@ JSX template for the component's shadow DOM.
 
 ### host
 
-[`PortfolioRelated`](../../../related/classes/PortfolioRelated.md)
+[`PortfolioRelated`](../../../Related/classes/PortfolioRelated.md)
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

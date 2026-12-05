@@ -17,7 +17,7 @@ only re-publishes the slide height.
 
 ### c
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 

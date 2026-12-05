@@ -16,7 +16,7 @@ About link click: routes to the localized about slug.
 
 ### host
 
-[`AppNav`](../../appnav/classes/AppNav.md)
+[`AppNav`](../../AppNav/classes/AppNav.md)
 
 ### e?
 

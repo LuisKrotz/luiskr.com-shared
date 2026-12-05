@@ -18,7 +18,7 @@ chains without extra wiring, and reused by the next transport button.
 
 ### host
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField component.
 

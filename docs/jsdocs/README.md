@@ -1720,7 +1720,6 @@ _Boot surfaces: what the user sees first on each bundle._
 | [`docs-pipeline-renderfile.test.js`](experiments/docs/tests/pipeline/docs-pipeline-renderfile.test.md)                                         | Split from docs-pipeline.test.js — covers the "renderFile" describe.                       |
 | [`docs-pipeline-resolvefileid.test.js`](experiments/docs/tests/pipeline/docs-pipeline-resolvefileid.test.md)                                   | Split from docs-pipeline.test.js — covers the "resolveFileId" describe.                    |
 | [`docs-pipeline-scanmanifest.test.js`](experiments/docs/tests/pipeline/docs-pipeline-scanmanifest.test.md)                                     | Split from docs-pipeline.test.js — covers the "scanManifest" describe.                     |
-| [`docs-pipeline-typedoc-links.test.js`](experiments/docs/tests/pipeline/docs-pipeline-typedoc-links.test.md)                                   | Covers TypeDoc markdown-link canonicalization for the docs                                 |
 
 ## Entry points
 
@@ -2187,12 +2186,11 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                                  | What it does                                                   |
-| ------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| [`canonicalize-typedoc-links.mjs`](shared/scripts/docs/canonicalize-typedoc-links.md) | Rewrites TypeDoc markdown links to the docs portal's canonical |
-| [`gen-docs.mjs`](shared/scripts/docs/gen-docs.md)                                     | Generates docs/api/*.md from the JSDoc across the workspace —  |
-| [`sassdoc-lite.mjs`](shared/scripts/docs/sassdoc-lite.md)                             | Security-focused replacement for the unmaintained `sassdoc`    |
-| [`sassdoc-vars.mjs`](shared/scripts/docs/sassdoc-vars.md)                             | —                                                              |
+| File                                                      | What it does                                                  |
+| --------------------------------------------------------- | ------------------------------------------------------------- |
+| [`gen-docs.mjs`](shared/scripts/docs/gen-docs.md)         | Generates docs/api/*.md from the JSDoc across the workspace — |
+| [`sassdoc-lite.mjs`](shared/scripts/docs/sassdoc-lite.md) | Security-focused replacement for the unmaintained `sassdoc`   |
+| [`sassdoc-vars.mjs`](shared/scripts/docs/sassdoc-vars.md) | —                                                             |
 
 ## Entry points
 

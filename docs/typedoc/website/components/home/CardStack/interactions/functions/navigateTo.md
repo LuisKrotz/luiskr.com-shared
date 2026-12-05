@@ -16,7 +16,7 @@ SPA-navigates to a card's project route — no-op without a slug.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 ### item
 

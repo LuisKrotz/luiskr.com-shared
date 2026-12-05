@@ -19,7 +19,7 @@ exists, mp4 otherwise"), or the thumb URL for images.
 
 ### fig
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 ## Returns
 

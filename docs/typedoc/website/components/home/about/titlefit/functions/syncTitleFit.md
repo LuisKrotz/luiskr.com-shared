@@ -20,7 +20,7 @@ is dirty-checked so repeat syncs never churn inline style.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

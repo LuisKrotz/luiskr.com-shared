@@ -20,7 +20,7 @@ served document (and the canvas-rendered panel stays crawler-legible).
 
 ### c
 
-[`SpacePlayground`](../../../spaceplayground/classes/SpacePlayground.md)
+[`SpacePlayground`](../../../SpacePlayground/classes/SpacePlayground.md)
 
 The view — translations supply the localized labels.
 

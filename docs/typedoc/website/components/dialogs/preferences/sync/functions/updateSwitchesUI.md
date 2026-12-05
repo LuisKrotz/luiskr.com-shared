@@ -16,7 +16,7 @@ Syncs each switch widget + its DOM twin with its pref value.
 
 ### host
 
-[`PreferencesModal`](../../../preferencesmodal/classes/PreferencesModal.md)
+[`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
 
 ## Returns
 

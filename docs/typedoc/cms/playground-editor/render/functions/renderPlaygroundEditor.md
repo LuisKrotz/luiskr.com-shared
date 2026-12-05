@@ -18,7 +18,7 @@ playground labels (`_renderLabelRows`), control defaults
 
 ### ed
 
-[`CmsPlaygroundEditor`](../../cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
+[`CmsPlaygroundEditor`](../../CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
 
 — the CmsPlaygroundEditor hosting the data slices
 

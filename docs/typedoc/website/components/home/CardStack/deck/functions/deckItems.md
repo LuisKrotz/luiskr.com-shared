@@ -17,7 +17,7 @@ Every pushed item fans in the deck — the full portfolio list in order
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

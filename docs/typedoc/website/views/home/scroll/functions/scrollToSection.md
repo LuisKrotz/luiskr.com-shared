@@ -16,7 +16,7 @@ Smooth-scrolls to a section id (shadow root first, then deep DOM).
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ### scrollTo
 

@@ -21,7 +21,7 @@ an empty inline value removes the custom property entirely.
 
 ### c
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 The ViewProject instance (unused — facade signature).
 

@@ -1110,7 +1110,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13558
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`customElementRegistry`](../../../../../shared/src/app/classes/AppRoot.md#customelementregistry)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`customElementRegistry`](../../../../../shared/src/App/classes/AppRoot.md#customelementregistry)
 
 ---
 
@@ -1188,7 +1188,7 @@ The **`Element.namespaceURI`** read-only property returns the namespace URI of t
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`namespaceURI`](../../../../../shared/src/app/classes/AppRoot.md#namespaceuri)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`namespaceURI`](../../../../../shared/src/App/classes/AppRoot.md#namespaceuri)
 
 ---
 
@@ -1282,7 +1282,7 @@ The **`Element.prefix`** read-only property returns the namespace prefix of the 
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`prefix`](../../../../../shared/src/app/classes/AppRoot.md#prefix)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`prefix`](../../../../../shared/src/App/classes/AppRoot.md#prefix)
 
 ---
 
@@ -1380,7 +1380,7 @@ The **`Element.shadowRoot`** read-only property represents the shadow root hoste
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`shadowRoot`](../../../../../shared/src/app/classes/AppRoot.md#shadowroot)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`shadowRoot`](../../../../../shared/src/App/classes/AppRoot.md#shadowroot)
 
 ---
 
@@ -2152,7 +2152,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13521
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`classList`](../../../../../shared/src/app/classes/AppRoot.md#classlist)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`classList`](../../../../../shared/src/App/classes/AppRoot.md#classlist)
 
 ---
 
@@ -2240,7 +2240,7 @@ The **`textContent`** property of the Node interface represents the text content
 
 #### Inherited from
 
-[`AppRoot`](../../../../../shared/src/app/classes/AppRoot.md).[`textContent`](../../../../../shared/src/app/classes/AppRoot.md#textcontent)
+[`AppRoot`](../../../../../shared/src/App/classes/AppRoot.md).[`textContent`](../../../../../shared/src/App/classes/AppRoot.md#textcontent)
 
 ## Methods
 

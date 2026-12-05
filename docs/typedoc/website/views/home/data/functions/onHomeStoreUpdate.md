@@ -16,7 +16,7 @@ Store change → reload all data on locale switch.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ## Returns
 

@@ -18,7 +18,7 @@ already emitted the same inline styles (the pack is deterministic).
 
 ### host
 
-[`MediaMosaic`](../../../mediamosaic/classes/MediaMosaic.md)
+[`MediaMosaic`](../../../MediaMosaic/classes/MediaMosaic.md)
 
 The MediaMosaic element.
 

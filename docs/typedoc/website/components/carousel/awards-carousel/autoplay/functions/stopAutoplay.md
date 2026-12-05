@@ -18,7 +18,7 @@ progress-bar listeners.
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

@@ -19,7 +19,7 @@ here would fire selectLang/close twice per click.
 
 ### host
 
-[`LangDialog`](../../../langdialog/classes/LangDialog.md)
+[`LangDialog`](../../../LangDialog/classes/LangDialog.md)
 
 ## Returns
 

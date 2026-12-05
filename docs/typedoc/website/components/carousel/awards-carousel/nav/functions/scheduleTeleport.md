@@ -20,7 +20,7 @@ rapid nav can't queue competing jumps.
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 

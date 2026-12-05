@@ -16,7 +16,7 @@ Navigates to (or scrolls to) the contact footer — route-aware.
 
 ### host
 
-[`AppNav`](../../appnav/classes/AppNav.md)
+[`AppNav`](../../AppNav/classes/AppNav.md)
 
 ## Returns
 

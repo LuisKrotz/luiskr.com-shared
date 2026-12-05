@@ -23,12 +23,12 @@ by _updateRingDom) behind a WebGL arrow canvas.
 
 ### host
 
-[`CustomCarousel`](../../../customcarousel/classes/CustomCarousel.md)
+[`CustomCarousel`](../../../CustomCarousel/classes/CustomCarousel.md)
 
 The CustomCarousel element.
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 
 JSX — fallback row or the full track+controls shape.

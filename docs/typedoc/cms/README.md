@@ -8,61 +8,61 @@
 
 ### ViewAdminLogin
 
-Re-exports [ViewAdminLogin](routes/adminlogin/classes/ViewAdminLogin.md)
+Re-exports [ViewAdminLogin](routes/AdminLogin/classes/ViewAdminLogin.md)
 
 ---
 
 ### ViewCmsDashboard
 
-Re-exports [ViewCmsDashboard](routes/cmsdashboard/classes/ViewCmsDashboard.md)
+Re-exports [ViewCmsDashboard](routes/CmsDashboard/classes/ViewCmsDashboard.md)
 
 ---
 
 ### CmsAboutEditor
 
-Re-exports [CmsAboutEditor](about/cmsabouteditor/classes/CmsAboutEditor.md)
+Re-exports [CmsAboutEditor](about/CmsAboutEditor/classes/CmsAboutEditor.md)
 
 ---
 
 ### CmsDeployInfo
 
-Re-exports [CmsDeployInfo](deploy-info/cmsdeployinfo/classes/CmsDeployInfo.md)
+Re-exports [CmsDeployInfo](deploy-info/CmsDeployInfo/classes/CmsDeployInfo.md)
 
 ---
 
 ### CmsFooterEditor
 
-Re-exports [CmsFooterEditor](footer/cmsfootereditor/classes/CmsFooterEditor.md)
+Re-exports [CmsFooterEditor](footer/CmsFooterEditor/classes/CmsFooterEditor.md)
 
 ---
 
 ### CmsLangEditor
 
-Re-exports [CmsLangEditor](lang/cmslangeditor/classes/CmsLangEditor.md)
+Re-exports [CmsLangEditor](lang/CmsLangEditor/classes/CmsLangEditor.md)
 
 ---
 
 ### CmsMediaConverter
 
-Re-exports [CmsMediaConverter](media-convert/cmsmediaconverter/classes/CmsMediaConverter.md)
+Re-exports [CmsMediaConverter](media-convert/CmsMediaConverter/classes/CmsMediaConverter.md)
 
 ---
 
 ### CmsPlaygroundEditor
 
-Re-exports [CmsPlaygroundEditor](playground-editor/cmsplaygroundeditor/classes/CmsPlaygroundEditor.md)
+Re-exports [CmsPlaygroundEditor](playground-editor/CmsPlaygroundEditor/classes/CmsPlaygroundEditor.md)
 
 ---
 
 ### CmsPortfolioList
 
-Re-exports [CmsPortfolioList](portfolio/cmsportfoliolist/classes/CmsPortfolioList.md)
+Re-exports [CmsPortfolioList](portfolio/CmsPortfolioList/classes/CmsPortfolioList.md)
 
 ---
 
 ### CmsProjectsList
 
-Re-exports [CmsProjectsList](projects/cmsprojectslist/classes/CmsProjectsList.md)
+Re-exports [CmsProjectsList](projects/CmsProjectsList/classes/CmsProjectsList.md)
 
 ---
 

@@ -19,7 +19,7 @@ the localized slug the address bar may show.
 
 ### c
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The view.
 

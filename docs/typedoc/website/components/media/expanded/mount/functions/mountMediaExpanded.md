@@ -16,7 +16,7 @@ Mount lifecycle: listeners, close button, telemetry, media pipeline.
 
 ### el
 
-[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
 
 ## Returns
 

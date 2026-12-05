@@ -10,7 +10,7 @@ The PortfolioRelated — related class.
 
 ## Extends
 
-- [`BaseComponent`](../../../../../core/component/classes/BaseComponent.md)
+- [`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md)
 
 ## Constructors
 
@@ -28,7 +28,7 @@ Defined in: website/components/portfolio/Related.tsx:64
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`constructor`](../../../../../core/component/classes/BaseComponent.md#constructor)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`constructor`](../../../../../core/Component/classes/BaseComponent.md#constructor)
 
 ## Properties
 
@@ -48,7 +48,7 @@ viewport's cumulative media tier loads lazily.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_componentStyles`](../../../../../core/component/classes/BaseComponent.md#_componentstyles)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_componentStyles`](../../../../../core/Component/classes/BaseComponent.md#_componentstyles)
 
 ---
 
@@ -70,7 +70,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_eventDisposers`](../../../../../core/component/classes/BaseComponent.md#_eventdisposers)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_eventDisposers`](../../../../../core/Component/classes/BaseComponent.md#_eventdisposers)
 
 ---
 
@@ -91,7 +91,7 @@ detached element stops receiving store pushes and can be GC'd.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_storeUnsubscribers`](../../../../../core/component/classes/BaseComponent.md#_storeunsubscribers)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_storeUnsubscribers`](../../../../../core/Component/classes/BaseComponent.md#_storeunsubscribers)
 
 ---
 
@@ -109,7 +109,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_isMounted`](../../../../../core/component/classes/BaseComponent.md#_ismounted)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_isMounted`](../../../../../core/Component/classes/BaseComponent.md#_ismounted)
 
 ---
 
@@ -125,7 +125,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_styleNode`](../../../../../core/component/classes/BaseComponent.md#_stylenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_styleNode`](../../../../../core/Component/classes/BaseComponent.md#_stylenode)
 
 ---
 
@@ -143,7 +143,7 @@ header for why that split exists).
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_contentNode`](../../../../../core/component/classes/BaseComponent.md#_contentnode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_contentNode`](../../../../../core/Component/classes/BaseComponent.md#_contentnode)
 
 ---
 
@@ -159,7 +159,7 @@ Reactive state bag — written only through setState() so updates always re-rend
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`state`](../../../../../core/component/classes/BaseComponent.md#state)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`state`](../../../../../core/Component/classes/BaseComponent.md#state)
 
 ---
 
@@ -290,7 +290,7 @@ at the time the input device's primary action is triggered.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onbeforexrselect`](../../../../../core/component/classes/BaseComponent.md#onbeforexrselect)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onbeforexrselect`](../../../../../core/Component/classes/BaseComponent.md#onbeforexrselect)
 
 ---
 
@@ -306,7 +306,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3242
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaActiveDescendantElement`](../../../../../core/component/classes/BaseComponent.md#ariaactivedescendantelement)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaActiveDescendantElement`](../../../../../core/Component/classes/BaseComponent.md#ariaactivedescendantelement)
 
 ---
 
@@ -322,7 +322,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3244
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaAtomic`](../../../../../core/component/classes/BaseComponent.md#ariaatomic)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaAtomic`](../../../../../core/Component/classes/BaseComponent.md#ariaatomic)
 
 ---
 
@@ -338,7 +338,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3246
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaAutoComplete`](../../../../../core/component/classes/BaseComponent.md#ariaautocomplete)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaAutoComplete`](../../../../../core/Component/classes/BaseComponent.md#ariaautocomplete)
 
 ---
 
@@ -354,7 +354,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3248
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaBrailleLabel`](../../../../../core/component/classes/BaseComponent.md#ariabraillelabel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaBrailleLabel`](../../../../../core/Component/classes/BaseComponent.md#ariabraillelabel)
 
 ---
 
@@ -370,7 +370,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3250
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaBrailleRoleDescription`](../../../../../core/component/classes/BaseComponent.md#ariabrailleroledescription)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaBrailleRoleDescription`](../../../../../core/Component/classes/BaseComponent.md#ariabrailleroledescription)
 
 ---
 
@@ -386,7 +386,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3252
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaBusy`](../../../../../core/component/classes/BaseComponent.md#ariabusy)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaBusy`](../../../../../core/Component/classes/BaseComponent.md#ariabusy)
 
 ---
 
@@ -402,7 +402,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3254
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaChecked`](../../../../../core/component/classes/BaseComponent.md#ariachecked)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaChecked`](../../../../../core/Component/classes/BaseComponent.md#ariachecked)
 
 ---
 
@@ -418,7 +418,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3256
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaColCount`](../../../../../core/component/classes/BaseComponent.md#ariacolcount)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaColCount`](../../../../../core/Component/classes/BaseComponent.md#ariacolcount)
 
 ---
 
@@ -434,7 +434,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3258
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaColIndex`](../../../../../core/component/classes/BaseComponent.md#ariacolindex)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaColIndex`](../../../../../core/Component/classes/BaseComponent.md#ariacolindex)
 
 ---
 
@@ -450,7 +450,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3260
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaColIndexText`](../../../../../core/component/classes/BaseComponent.md#ariacolindextext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaColIndexText`](../../../../../core/Component/classes/BaseComponent.md#ariacolindextext)
 
 ---
 
@@ -466,7 +466,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3262
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaColSpan`](../../../../../core/component/classes/BaseComponent.md#ariacolspan)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaColSpan`](../../../../../core/Component/classes/BaseComponent.md#ariacolspan)
 
 ---
 
@@ -482,7 +482,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3264
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaControlsElements`](../../../../../core/component/classes/BaseComponent.md#ariacontrolselements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaControlsElements`](../../../../../core/Component/classes/BaseComponent.md#ariacontrolselements)
 
 ---
 
@@ -498,7 +498,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3266
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaCurrent`](../../../../../core/component/classes/BaseComponent.md#ariacurrent)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaCurrent`](../../../../../core/Component/classes/BaseComponent.md#ariacurrent)
 
 ---
 
@@ -514,7 +514,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3268
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaDescribedByElements`](../../../../../core/component/classes/BaseComponent.md#ariadescribedbyelements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaDescribedByElements`](../../../../../core/Component/classes/BaseComponent.md#ariadescribedbyelements)
 
 ---
 
@@ -530,7 +530,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3270
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaDescription`](../../../../../core/component/classes/BaseComponent.md#ariadescription)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaDescription`](../../../../../core/Component/classes/BaseComponent.md#ariadescription)
 
 ---
 
@@ -546,7 +546,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3272
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaDetailsElements`](../../../../../core/component/classes/BaseComponent.md#ariadetailselements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaDetailsElements`](../../../../../core/Component/classes/BaseComponent.md#ariadetailselements)
 
 ---
 
@@ -562,7 +562,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3274
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaDisabled`](../../../../../core/component/classes/BaseComponent.md#ariadisabled)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaDisabled`](../../../../../core/Component/classes/BaseComponent.md#ariadisabled)
 
 ---
 
@@ -578,7 +578,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3276
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaErrorMessageElements`](../../../../../core/component/classes/BaseComponent.md#ariaerrormessageelements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaErrorMessageElements`](../../../../../core/Component/classes/BaseComponent.md#ariaerrormessageelements)
 
 ---
 
@@ -594,7 +594,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3278
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaExpanded`](../../../../../core/component/classes/BaseComponent.md#ariaexpanded)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaExpanded`](../../../../../core/Component/classes/BaseComponent.md#ariaexpanded)
 
 ---
 
@@ -610,7 +610,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3280
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaFlowToElements`](../../../../../core/component/classes/BaseComponent.md#ariaflowtoelements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaFlowToElements`](../../../../../core/Component/classes/BaseComponent.md#ariaflowtoelements)
 
 ---
 
@@ -626,7 +626,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3282
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaHasPopup`](../../../../../core/component/classes/BaseComponent.md#ariahaspopup)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaHasPopup`](../../../../../core/Component/classes/BaseComponent.md#ariahaspopup)
 
 ---
 
@@ -642,7 +642,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3284
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaHidden`](../../../../../core/component/classes/BaseComponent.md#ariahidden)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaHidden`](../../../../../core/Component/classes/BaseComponent.md#ariahidden)
 
 ---
 
@@ -658,7 +658,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3286
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaInvalid`](../../../../../core/component/classes/BaseComponent.md#ariainvalid)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaInvalid`](../../../../../core/Component/classes/BaseComponent.md#ariainvalid)
 
 ---
 
@@ -674,7 +674,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3288
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaKeyShortcuts`](../../../../../core/component/classes/BaseComponent.md#ariakeyshortcuts)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaKeyShortcuts`](../../../../../core/Component/classes/BaseComponent.md#ariakeyshortcuts)
 
 ---
 
@@ -690,7 +690,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3290
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaLabel`](../../../../../core/component/classes/BaseComponent.md#arialabel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaLabel`](../../../../../core/Component/classes/BaseComponent.md#arialabel)
 
 ---
 
@@ -706,7 +706,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3292
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaLabelledByElements`](../../../../../core/component/classes/BaseComponent.md#arialabelledbyelements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaLabelledByElements`](../../../../../core/Component/classes/BaseComponent.md#arialabelledbyelements)
 
 ---
 
@@ -722,7 +722,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3294
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaLevel`](../../../../../core/component/classes/BaseComponent.md#arialevel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaLevel`](../../../../../core/Component/classes/BaseComponent.md#arialevel)
 
 ---
 
@@ -738,7 +738,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3296
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaLive`](../../../../../core/component/classes/BaseComponent.md#arialive)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaLive`](../../../../../core/Component/classes/BaseComponent.md#arialive)
 
 ---
 
@@ -754,7 +754,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3298
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaModal`](../../../../../core/component/classes/BaseComponent.md#ariamodal)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaModal`](../../../../../core/Component/classes/BaseComponent.md#ariamodal)
 
 ---
 
@@ -770,7 +770,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3300
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaMultiLine`](../../../../../core/component/classes/BaseComponent.md#ariamultiline)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaMultiLine`](../../../../../core/Component/classes/BaseComponent.md#ariamultiline)
 
 ---
 
@@ -786,7 +786,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3302
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaMultiSelectable`](../../../../../core/component/classes/BaseComponent.md#ariamultiselectable)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaMultiSelectable`](../../../../../core/Component/classes/BaseComponent.md#ariamultiselectable)
 
 ---
 
@@ -802,7 +802,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3304
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaOrientation`](../../../../../core/component/classes/BaseComponent.md#ariaorientation)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaOrientation`](../../../../../core/Component/classes/BaseComponent.md#ariaorientation)
 
 ---
 
@@ -818,7 +818,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3306
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaOwnsElements`](../../../../../core/component/classes/BaseComponent.md#ariaownselements)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaOwnsElements`](../../../../../core/Component/classes/BaseComponent.md#ariaownselements)
 
 ---
 
@@ -834,7 +834,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3308
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaPlaceholder`](../../../../../core/component/classes/BaseComponent.md#ariaplaceholder)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaPlaceholder`](../../../../../core/Component/classes/BaseComponent.md#ariaplaceholder)
 
 ---
 
@@ -850,7 +850,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3310
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaPosInSet`](../../../../../core/component/classes/BaseComponent.md#ariaposinset)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaPosInSet`](../../../../../core/Component/classes/BaseComponent.md#ariaposinset)
 
 ---
 
@@ -866,7 +866,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3312
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaPressed`](../../../../../core/component/classes/BaseComponent.md#ariapressed)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaPressed`](../../../../../core/Component/classes/BaseComponent.md#ariapressed)
 
 ---
 
@@ -882,7 +882,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3314
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaReadOnly`](../../../../../core/component/classes/BaseComponent.md#ariareadonly)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaReadOnly`](../../../../../core/Component/classes/BaseComponent.md#ariareadonly)
 
 ---
 
@@ -898,7 +898,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3316
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRelevant`](../../../../../core/component/classes/BaseComponent.md#ariarelevant)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRelevant`](../../../../../core/Component/classes/BaseComponent.md#ariarelevant)
 
 ---
 
@@ -914,7 +914,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3318
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRequired`](../../../../../core/component/classes/BaseComponent.md#ariarequired)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRequired`](../../../../../core/Component/classes/BaseComponent.md#ariarequired)
 
 ---
 
@@ -930,7 +930,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3320
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRoleDescription`](../../../../../core/component/classes/BaseComponent.md#ariaroledescription)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRoleDescription`](../../../../../core/Component/classes/BaseComponent.md#ariaroledescription)
 
 ---
 
@@ -946,7 +946,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3322
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRowCount`](../../../../../core/component/classes/BaseComponent.md#ariarowcount)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRowCount`](../../../../../core/Component/classes/BaseComponent.md#ariarowcount)
 
 ---
 
@@ -962,7 +962,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3324
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRowIndex`](../../../../../core/component/classes/BaseComponent.md#ariarowindex)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRowIndex`](../../../../../core/Component/classes/BaseComponent.md#ariarowindex)
 
 ---
 
@@ -978,7 +978,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3326
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRowIndexText`](../../../../../core/component/classes/BaseComponent.md#ariarowindextext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRowIndexText`](../../../../../core/Component/classes/BaseComponent.md#ariarowindextext)
 
 ---
 
@@ -994,7 +994,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3328
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaRowSpan`](../../../../../core/component/classes/BaseComponent.md#ariarowspan)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaRowSpan`](../../../../../core/Component/classes/BaseComponent.md#ariarowspan)
 
 ---
 
@@ -1010,7 +1010,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3330
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaSelected`](../../../../../core/component/classes/BaseComponent.md#ariaselected)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaSelected`](../../../../../core/Component/classes/BaseComponent.md#ariaselected)
 
 ---
 
@@ -1026,7 +1026,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3332
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaSetSize`](../../../../../core/component/classes/BaseComponent.md#ariasetsize)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaSetSize`](../../../../../core/Component/classes/BaseComponent.md#ariasetsize)
 
 ---
 
@@ -1042,7 +1042,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3334
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaSort`](../../../../../core/component/classes/BaseComponent.md#ariasort)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaSort`](../../../../../core/Component/classes/BaseComponent.md#ariasort)
 
 ---
 
@@ -1058,7 +1058,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3336
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaValueMax`](../../../../../core/component/classes/BaseComponent.md#ariavaluemax)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaValueMax`](../../../../../core/Component/classes/BaseComponent.md#ariavaluemax)
 
 ---
 
@@ -1074,7 +1074,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3338
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaValueMin`](../../../../../core/component/classes/BaseComponent.md#ariavaluemin)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaValueMin`](../../../../../core/Component/classes/BaseComponent.md#ariavaluemin)
 
 ---
 
@@ -1090,7 +1090,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3340
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaValueNow`](../../../../../core/component/classes/BaseComponent.md#ariavaluenow)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaValueNow`](../../../../../core/Component/classes/BaseComponent.md#ariavaluenow)
 
 ---
 
@@ -1106,7 +1106,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3342
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ariaValueText`](../../../../../core/component/classes/BaseComponent.md#ariavaluetext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ariaValueText`](../../../../../core/Component/classes/BaseComponent.md#ariavaluetext)
 
 ---
 
@@ -1122,7 +1122,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3344
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`role`](../../../../../core/component/classes/BaseComponent.md#role)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`role`](../../../../../core/Component/classes/BaseComponent.md#role)
 
 ---
 
@@ -1140,7 +1140,7 @@ The **`Element.attributes`** property returns a live collection of all attribute
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`attributes`](../../../../../core/component/classes/BaseComponent.md#attributes)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`attributes`](../../../../../core/Component/classes/BaseComponent.md#attributes)
 
 ---
 
@@ -1158,7 +1158,7 @@ The **`className`** property of the Element interface gets and sets the value of
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`className`](../../../../../core/component/classes/BaseComponent.md#classname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`className`](../../../../../core/Component/classes/BaseComponent.md#classname)
 
 ---
 
@@ -1176,7 +1176,7 @@ The **`clientHeight`** read-only property of the Element interface is zero for e
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`clientHeight`](../../../../../core/component/classes/BaseComponent.md#clientheight)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`clientHeight`](../../../../../core/Component/classes/BaseComponent.md#clientheight)
 
 ---
 
@@ -1194,7 +1194,7 @@ The **`clientLeft`** read-only property of the Element interface returns the wid
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`clientLeft`](../../../../../core/component/classes/BaseComponent.md#clientleft)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`clientLeft`](../../../../../core/Component/classes/BaseComponent.md#clientleft)
 
 ---
 
@@ -1212,7 +1212,7 @@ The **`clientTop`** read-only property of the Element interface returns the widt
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`clientTop`](../../../../../core/component/classes/BaseComponent.md#clienttop)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`clientTop`](../../../../../core/Component/classes/BaseComponent.md#clienttop)
 
 ---
 
@@ -1230,7 +1230,7 @@ The **`clientWidth`** read-only property of the Element interface is zero for in
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`clientWidth`](../../../../../core/component/classes/BaseComponent.md#clientwidth)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`clientWidth`](../../../../../core/Component/classes/BaseComponent.md#clientwidth)
 
 ---
 
@@ -1248,7 +1248,7 @@ The **`currentCSSZoom`** read-only property of the Element interface provides th
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`currentCSSZoom`](../../../../../core/component/classes/BaseComponent.md#currentcsszoom)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`currentCSSZoom`](../../../../../core/Component/classes/BaseComponent.md#currentcsszoom)
 
 ---
 
@@ -1262,7 +1262,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13558
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`customElementRegistry`](../../../../../core/component/classes/BaseComponent.md#customelementregistry)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`customElementRegistry`](../../../../../core/Component/classes/BaseComponent.md#customelementregistry)
 
 ---
 
@@ -1280,7 +1280,7 @@ The **`id`** property of the Element interface represents the element's identifi
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`id`](../../../../../core/component/classes/BaseComponent.md#id)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`id`](../../../../../core/Component/classes/BaseComponent.md#id)
 
 ---
 
@@ -1298,7 +1298,7 @@ The **`innerHTML`** property of the Element interface gets or sets the HTML or X
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`innerHTML`](../../../../../core/component/classes/BaseComponent.md#innerhtml)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`innerHTML`](../../../../../core/Component/classes/BaseComponent.md#innerhtml)
 
 ---
 
@@ -1316,7 +1316,7 @@ The **`Element.localName`** read-only property returns the local part of the qua
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`localName`](../../../../../core/component/classes/BaseComponent.md#localname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`localName`](../../../../../core/Component/classes/BaseComponent.md#localname)
 
 ---
 
@@ -1334,7 +1334,7 @@ The **`Element.namespaceURI`** read-only property returns the namespace URI of t
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`namespaceURI`](../../../../../core/component/classes/BaseComponent.md#namespaceuri)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`namespaceURI`](../../../../../core/Component/classes/BaseComponent.md#namespaceuri)
 
 ---
 
@@ -1350,7 +1350,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13584
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onfullscreenchange`](../../../../../core/component/classes/BaseComponent.md#onfullscreenchange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onfullscreenchange`](../../../../../core/Component/classes/BaseComponent.md#onfullscreenchange)
 
 ---
 
@@ -1366,7 +1366,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13586
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onfullscreenerror`](../../../../../core/component/classes/BaseComponent.md#onfullscreenerror)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onfullscreenerror`](../../../../../core/Component/classes/BaseComponent.md#onfullscreenerror)
 
 ---
 
@@ -1384,7 +1384,7 @@ The **`outerHTML`** attribute of the Element interface gets or sets the HTML or 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`outerHTML`](../../../../../core/component/classes/BaseComponent.md#outerhtml)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`outerHTML`](../../../../../core/Component/classes/BaseComponent.md#outerhtml)
 
 ---
 
@@ -1402,7 +1402,7 @@ The read-only **`ownerDocument`** property of the Node interface returns the top
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ownerDocument`](../../../../../core/component/classes/BaseComponent.md#ownerdocument)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ownerDocument`](../../../../../core/Component/classes/BaseComponent.md#ownerdocument)
 
 ---
 
@@ -1420,7 +1420,7 @@ The **`Element.prefix`** read-only property returns the namespace prefix of the 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`prefix`](../../../../../core/component/classes/BaseComponent.md#prefix)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`prefix`](../../../../../core/Component/classes/BaseComponent.md#prefix)
 
 ---
 
@@ -1438,7 +1438,7 @@ The **`scrollHeight`** read-only property of the Element interface is a measurem
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollHeight`](../../../../../core/component/classes/BaseComponent.md#scrollheight)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollHeight`](../../../../../core/Component/classes/BaseComponent.md#scrollheight)
 
 ---
 
@@ -1456,7 +1456,7 @@ The **`scrollLeft`** property of the Element interface gets or sets the number o
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollLeft`](../../../../../core/component/classes/BaseComponent.md#scrollleft)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollLeft`](../../../../../core/Component/classes/BaseComponent.md#scrollleft)
 
 ---
 
@@ -1474,7 +1474,7 @@ The **`scrollTop`** property of the Element interface gets or sets the number of
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollTop`](../../../../../core/component/classes/BaseComponent.md#scrolltop)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollTop`](../../../../../core/Component/classes/BaseComponent.md#scrolltop)
 
 ---
 
@@ -1492,7 +1492,7 @@ The **`scrollWidth`** read-only property of the Element interface is a measureme
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollWidth`](../../../../../core/component/classes/BaseComponent.md#scrollwidth)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollWidth`](../../../../../core/Component/classes/BaseComponent.md#scrollwidth)
 
 ---
 
@@ -1510,7 +1510,7 @@ The **`Element.shadowRoot`** read-only property represents the shadow root hoste
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`shadowRoot`](../../../../../core/component/classes/BaseComponent.md#shadowroot)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`shadowRoot`](../../../../../core/Component/classes/BaseComponent.md#shadowroot)
 
 ---
 
@@ -1528,7 +1528,7 @@ The **`slot`** property of the Element interface returns the name of the shadow 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`slot`](../../../../../core/component/classes/BaseComponent.md#slot)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`slot`](../../../../../core/Component/classes/BaseComponent.md#slot)
 
 ---
 
@@ -1546,7 +1546,7 @@ The **`tagName`** read-only property of the Element interface returns the tag na
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`tagName`](../../../../../core/component/classes/BaseComponent.md#tagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`tagName`](../../../../../core/Component/classes/BaseComponent.md#tagname)
 
 ---
 
@@ -1562,7 +1562,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13928
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`attributeStyleMap`](../../../../../core/component/classes/BaseComponent.md#attributestylemap)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`attributeStyleMap`](../../../../../core/Component/classes/BaseComponent.md#attributestylemap)
 
 ---
 
@@ -1578,7 +1578,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13936
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`contentEditable`](../../../../../core/component/classes/BaseComponent.md#contenteditable)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`contentEditable`](../../../../../core/Component/classes/BaseComponent.md#contenteditable)
 
 ---
 
@@ -1594,7 +1594,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13938
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`enterKeyHint`](../../../../../core/component/classes/BaseComponent.md#enterkeyhint)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`enterKeyHint`](../../../../../core/Component/classes/BaseComponent.md#enterkeyhint)
 
 ---
 
@@ -1610,7 +1610,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13940
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`inputMode`](../../../../../core/component/classes/BaseComponent.md#inputmode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`inputMode`](../../../../../core/Component/classes/BaseComponent.md#inputmode)
 
 ---
 
@@ -1626,7 +1626,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13942
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`isContentEditable`](../../../../../core/component/classes/BaseComponent.md#iscontenteditable)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`isContentEditable`](../../../../../core/Component/classes/BaseComponent.md#iscontenteditable)
 
 ---
 
@@ -1642,7 +1642,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16764
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onabort`](../../../../../core/component/classes/BaseComponent.md#onabort)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onabort`](../../../../../core/Component/classes/BaseComponent.md#onabort)
 
 ---
 
@@ -1658,7 +1658,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16766
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onanimationcancel`](../../../../../core/component/classes/BaseComponent.md#onanimationcancel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onanimationcancel`](../../../../../core/Component/classes/BaseComponent.md#onanimationcancel)
 
 ---
 
@@ -1674,7 +1674,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16768
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onanimationend`](../../../../../core/component/classes/BaseComponent.md#onanimationend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onanimationend`](../../../../../core/Component/classes/BaseComponent.md#onanimationend)
 
 ---
 
@@ -1690,7 +1690,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16770
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onanimationiteration`](../../../../../core/component/classes/BaseComponent.md#onanimationiteration)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onanimationiteration`](../../../../../core/Component/classes/BaseComponent.md#onanimationiteration)
 
 ---
 
@@ -1706,7 +1706,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16772
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onanimationstart`](../../../../../core/component/classes/BaseComponent.md#onanimationstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onanimationstart`](../../../../../core/Component/classes/BaseComponent.md#onanimationstart)
 
 ---
 
@@ -1722,7 +1722,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16774
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onauxclick`](../../../../../core/component/classes/BaseComponent.md#onauxclick)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onauxclick`](../../../../../core/Component/classes/BaseComponent.md#onauxclick)
 
 ---
 
@@ -1738,7 +1738,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16776
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onbeforeinput`](../../../../../core/component/classes/BaseComponent.md#onbeforeinput)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onbeforeinput`](../../../../../core/Component/classes/BaseComponent.md#onbeforeinput)
 
 ---
 
@@ -1754,7 +1754,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16778
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onbeforematch`](../../../../../core/component/classes/BaseComponent.md#onbeforematch)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onbeforematch`](../../../../../core/Component/classes/BaseComponent.md#onbeforematch)
 
 ---
 
@@ -1770,7 +1770,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16780
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onbeforetoggle`](../../../../../core/component/classes/BaseComponent.md#onbeforetoggle)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onbeforetoggle`](../../../../../core/Component/classes/BaseComponent.md#onbeforetoggle)
 
 ---
 
@@ -1786,7 +1786,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16782
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onblur`](../../../../../core/component/classes/BaseComponent.md#onblur)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onblur`](../../../../../core/Component/classes/BaseComponent.md#onblur)
 
 ---
 
@@ -1802,7 +1802,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16784
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncancel`](../../../../../core/component/classes/BaseComponent.md#oncancel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncancel`](../../../../../core/Component/classes/BaseComponent.md#oncancel)
 
 ---
 
@@ -1818,7 +1818,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16786
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncanplay`](../../../../../core/component/classes/BaseComponent.md#oncanplay)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncanplay`](../../../../../core/Component/classes/BaseComponent.md#oncanplay)
 
 ---
 
@@ -1834,7 +1834,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16788
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncanplaythrough`](../../../../../core/component/classes/BaseComponent.md#oncanplaythrough)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncanplaythrough`](../../../../../core/Component/classes/BaseComponent.md#oncanplaythrough)
 
 ---
 
@@ -1850,7 +1850,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16790
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onchange`](../../../../../core/component/classes/BaseComponent.md#onchange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onchange`](../../../../../core/Component/classes/BaseComponent.md#onchange)
 
 ---
 
@@ -1866,7 +1866,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16792
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onclick`](../../../../../core/component/classes/BaseComponent.md#onclick)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onclick`](../../../../../core/Component/classes/BaseComponent.md#onclick)
 
 ---
 
@@ -1882,7 +1882,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16794
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onclose`](../../../../../core/component/classes/BaseComponent.md#onclose)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onclose`](../../../../../core/Component/classes/BaseComponent.md#onclose)
 
 ---
 
@@ -1898,7 +1898,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16796
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncommand`](../../../../../core/component/classes/BaseComponent.md#oncommand)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncommand`](../../../../../core/Component/classes/BaseComponent.md#oncommand)
 
 ---
 
@@ -1914,7 +1914,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16798
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncontextlost`](../../../../../core/component/classes/BaseComponent.md#oncontextlost)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncontextlost`](../../../../../core/Component/classes/BaseComponent.md#oncontextlost)
 
 ---
 
@@ -1930,7 +1930,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16800
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncontextmenu`](../../../../../core/component/classes/BaseComponent.md#oncontextmenu)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncontextmenu`](../../../../../core/Component/classes/BaseComponent.md#oncontextmenu)
 
 ---
 
@@ -1946,7 +1946,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16802
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncontextrestored`](../../../../../core/component/classes/BaseComponent.md#oncontextrestored)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncontextrestored`](../../../../../core/Component/classes/BaseComponent.md#oncontextrestored)
 
 ---
 
@@ -1962,7 +1962,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16804
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncopy`](../../../../../core/component/classes/BaseComponent.md#oncopy)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncopy`](../../../../../core/Component/classes/BaseComponent.md#oncopy)
 
 ---
 
@@ -1978,7 +1978,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16806
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncuechange`](../../../../../core/component/classes/BaseComponent.md#oncuechange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncuechange`](../../../../../core/Component/classes/BaseComponent.md#oncuechange)
 
 ---
 
@@ -1994,7 +1994,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16808
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oncut`](../../../../../core/component/classes/BaseComponent.md#oncut)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oncut`](../../../../../core/Component/classes/BaseComponent.md#oncut)
 
 ---
 
@@ -2010,7 +2010,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16810
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondblclick`](../../../../../core/component/classes/BaseComponent.md#ondblclick)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondblclick`](../../../../../core/Component/classes/BaseComponent.md#ondblclick)
 
 ---
 
@@ -2026,7 +2026,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16812
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondrag`](../../../../../core/component/classes/BaseComponent.md#ondrag)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondrag`](../../../../../core/Component/classes/BaseComponent.md#ondrag)
 
 ---
 
@@ -2042,7 +2042,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16814
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondragend`](../../../../../core/component/classes/BaseComponent.md#ondragend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondragend`](../../../../../core/Component/classes/BaseComponent.md#ondragend)
 
 ---
 
@@ -2058,7 +2058,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16816
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondragenter`](../../../../../core/component/classes/BaseComponent.md#ondragenter)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondragenter`](../../../../../core/Component/classes/BaseComponent.md#ondragenter)
 
 ---
 
@@ -2074,7 +2074,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16818
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondragleave`](../../../../../core/component/classes/BaseComponent.md#ondragleave)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondragleave`](../../../../../core/Component/classes/BaseComponent.md#ondragleave)
 
 ---
 
@@ -2090,7 +2090,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16820
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondragover`](../../../../../core/component/classes/BaseComponent.md#ondragover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondragover`](../../../../../core/Component/classes/BaseComponent.md#ondragover)
 
 ---
 
@@ -2106,7 +2106,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16822
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondragstart`](../../../../../core/component/classes/BaseComponent.md#ondragstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondragstart`](../../../../../core/Component/classes/BaseComponent.md#ondragstart)
 
 ---
 
@@ -2122,7 +2122,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16824
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondrop`](../../../../../core/component/classes/BaseComponent.md#ondrop)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondrop`](../../../../../core/Component/classes/BaseComponent.md#ondrop)
 
 ---
 
@@ -2138,7 +2138,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16826
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ondurationchange`](../../../../../core/component/classes/BaseComponent.md#ondurationchange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ondurationchange`](../../../../../core/Component/classes/BaseComponent.md#ondurationchange)
 
 ---
 
@@ -2154,7 +2154,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16828
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onemptied`](../../../../../core/component/classes/BaseComponent.md#onemptied)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onemptied`](../../../../../core/Component/classes/BaseComponent.md#onemptied)
 
 ---
 
@@ -2170,7 +2170,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16830
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onended`](../../../../../core/component/classes/BaseComponent.md#onended)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onended`](../../../../../core/Component/classes/BaseComponent.md#onended)
 
 ---
 
@@ -2186,7 +2186,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16832
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onerror`](../../../../../core/component/classes/BaseComponent.md#onerror)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onerror`](../../../../../core/Component/classes/BaseComponent.md#onerror)
 
 ---
 
@@ -2202,7 +2202,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16834
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onfocus`](../../../../../core/component/classes/BaseComponent.md#onfocus)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onfocus`](../../../../../core/Component/classes/BaseComponent.md#onfocus)
 
 ---
 
@@ -2218,7 +2218,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16836
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onformdata`](../../../../../core/component/classes/BaseComponent.md#onformdata)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onformdata`](../../../../../core/Component/classes/BaseComponent.md#onformdata)
 
 ---
 
@@ -2234,7 +2234,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16838
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ongotpointercapture`](../../../../../core/component/classes/BaseComponent.md#ongotpointercapture)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ongotpointercapture`](../../../../../core/Component/classes/BaseComponent.md#ongotpointercapture)
 
 ---
 
@@ -2250,7 +2250,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16840
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oninput`](../../../../../core/component/classes/BaseComponent.md#oninput)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oninput`](../../../../../core/Component/classes/BaseComponent.md#oninput)
 
 ---
 
@@ -2266,7 +2266,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16842
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`oninvalid`](../../../../../core/component/classes/BaseComponent.md#oninvalid)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`oninvalid`](../../../../../core/Component/classes/BaseComponent.md#oninvalid)
 
 ---
 
@@ -2282,7 +2282,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16844
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onkeydown`](../../../../../core/component/classes/BaseComponent.md#onkeydown)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onkeydown`](../../../../../core/Component/classes/BaseComponent.md#onkeydown)
 
 ---
 
@@ -2300,7 +2300,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16850
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onkeypress`](../../../../../core/component/classes/BaseComponent.md#onkeypress)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onkeypress`](../../../../../core/Component/classes/BaseComponent.md#onkeypress)
 
 ---
 
@@ -2316,7 +2316,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16852
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onkeyup`](../../../../../core/component/classes/BaseComponent.md#onkeyup)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onkeyup`](../../../../../core/Component/classes/BaseComponent.md#onkeyup)
 
 ---
 
@@ -2332,7 +2332,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16854
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onload`](../../../../../core/component/classes/BaseComponent.md#onload)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onload`](../../../../../core/Component/classes/BaseComponent.md#onload)
 
 ---
 
@@ -2348,7 +2348,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16856
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onloadeddata`](../../../../../core/component/classes/BaseComponent.md#onloadeddata)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onloadeddata`](../../../../../core/Component/classes/BaseComponent.md#onloadeddata)
 
 ---
 
@@ -2364,7 +2364,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16858
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onloadedmetadata`](../../../../../core/component/classes/BaseComponent.md#onloadedmetadata)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onloadedmetadata`](../../../../../core/Component/classes/BaseComponent.md#onloadedmetadata)
 
 ---
 
@@ -2380,7 +2380,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16860
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onloadstart`](../../../../../core/component/classes/BaseComponent.md#onloadstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onloadstart`](../../../../../core/Component/classes/BaseComponent.md#onloadstart)
 
 ---
 
@@ -2396,7 +2396,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16862
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onlostpointercapture`](../../../../../core/component/classes/BaseComponent.md#onlostpointercapture)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onlostpointercapture`](../../../../../core/Component/classes/BaseComponent.md#onlostpointercapture)
 
 ---
 
@@ -2412,7 +2412,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16864
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmousedown`](../../../../../core/component/classes/BaseComponent.md#onmousedown)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmousedown`](../../../../../core/Component/classes/BaseComponent.md#onmousedown)
 
 ---
 
@@ -2428,7 +2428,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16866
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmouseenter`](../../../../../core/component/classes/BaseComponent.md#onmouseenter)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmouseenter`](../../../../../core/Component/classes/BaseComponent.md#onmouseenter)
 
 ---
 
@@ -2444,7 +2444,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16868
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmouseleave`](../../../../../core/component/classes/BaseComponent.md#onmouseleave)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmouseleave`](../../../../../core/Component/classes/BaseComponent.md#onmouseleave)
 
 ---
 
@@ -2460,7 +2460,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16870
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmousemove`](../../../../../core/component/classes/BaseComponent.md#onmousemove)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmousemove`](../../../../../core/Component/classes/BaseComponent.md#onmousemove)
 
 ---
 
@@ -2476,7 +2476,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16872
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmouseout`](../../../../../core/component/classes/BaseComponent.md#onmouseout)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmouseout`](../../../../../core/Component/classes/BaseComponent.md#onmouseout)
 
 ---
 
@@ -2492,7 +2492,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16874
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmouseover`](../../../../../core/component/classes/BaseComponent.md#onmouseover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmouseover`](../../../../../core/Component/classes/BaseComponent.md#onmouseover)
 
 ---
 
@@ -2508,7 +2508,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16876
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onmouseup`](../../../../../core/component/classes/BaseComponent.md#onmouseup)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onmouseup`](../../../../../core/Component/classes/BaseComponent.md#onmouseup)
 
 ---
 
@@ -2524,7 +2524,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16878
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpaste`](../../../../../core/component/classes/BaseComponent.md#onpaste)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpaste`](../../../../../core/Component/classes/BaseComponent.md#onpaste)
 
 ---
 
@@ -2540,7 +2540,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16880
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpause`](../../../../../core/component/classes/BaseComponent.md#onpause)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpause`](../../../../../core/Component/classes/BaseComponent.md#onpause)
 
 ---
 
@@ -2556,7 +2556,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16882
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onplay`](../../../../../core/component/classes/BaseComponent.md#onplay)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onplay`](../../../../../core/Component/classes/BaseComponent.md#onplay)
 
 ---
 
@@ -2572,7 +2572,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16884
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onplaying`](../../../../../core/component/classes/BaseComponent.md#onplaying)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onplaying`](../../../../../core/Component/classes/BaseComponent.md#onplaying)
 
 ---
 
@@ -2588,7 +2588,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16886
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointercancel`](../../../../../core/component/classes/BaseComponent.md#onpointercancel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointercancel`](../../../../../core/Component/classes/BaseComponent.md#onpointercancel)
 
 ---
 
@@ -2604,7 +2604,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16888
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerdown`](../../../../../core/component/classes/BaseComponent.md#onpointerdown)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerdown`](../../../../../core/Component/classes/BaseComponent.md#onpointerdown)
 
 ---
 
@@ -2620,7 +2620,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16890
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerenter`](../../../../../core/component/classes/BaseComponent.md#onpointerenter)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerenter`](../../../../../core/Component/classes/BaseComponent.md#onpointerenter)
 
 ---
 
@@ -2636,7 +2636,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16892
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerleave`](../../../../../core/component/classes/BaseComponent.md#onpointerleave)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerleave`](../../../../../core/Component/classes/BaseComponent.md#onpointerleave)
 
 ---
 
@@ -2652,7 +2652,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16894
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointermove`](../../../../../core/component/classes/BaseComponent.md#onpointermove)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointermove`](../../../../../core/Component/classes/BaseComponent.md#onpointermove)
 
 ---
 
@@ -2668,7 +2668,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16896
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerout`](../../../../../core/component/classes/BaseComponent.md#onpointerout)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerout`](../../../../../core/Component/classes/BaseComponent.md#onpointerout)
 
 ---
 
@@ -2684,7 +2684,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16898
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerover`](../../../../../core/component/classes/BaseComponent.md#onpointerover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerover`](../../../../../core/Component/classes/BaseComponent.md#onpointerover)
 
 ---
 
@@ -2702,7 +2702,7 @@ Available only in secure contexts.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerrawupdate`](../../../../../core/component/classes/BaseComponent.md#onpointerrawupdate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerrawupdate`](../../../../../core/Component/classes/BaseComponent.md#onpointerrawupdate)
 
 ---
 
@@ -2718,7 +2718,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16906
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onpointerup`](../../../../../core/component/classes/BaseComponent.md#onpointerup)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onpointerup`](../../../../../core/Component/classes/BaseComponent.md#onpointerup)
 
 ---
 
@@ -2734,7 +2734,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16908
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onprogress`](../../../../../core/component/classes/BaseComponent.md#onprogress)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onprogress`](../../../../../core/Component/classes/BaseComponent.md#onprogress)
 
 ---
 
@@ -2750,7 +2750,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16910
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onratechange`](../../../../../core/component/classes/BaseComponent.md#onratechange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onratechange`](../../../../../core/Component/classes/BaseComponent.md#onratechange)
 
 ---
 
@@ -2766,7 +2766,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16912
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onreset`](../../../../../core/component/classes/BaseComponent.md#onreset)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onreset`](../../../../../core/Component/classes/BaseComponent.md#onreset)
 
 ---
 
@@ -2782,7 +2782,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16914
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onresize`](../../../../../core/component/classes/BaseComponent.md#onresize)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onresize`](../../../../../core/Component/classes/BaseComponent.md#onresize)
 
 ---
 
@@ -2798,7 +2798,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16916
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onscroll`](../../../../../core/component/classes/BaseComponent.md#onscroll)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onscroll`](../../../../../core/Component/classes/BaseComponent.md#onscroll)
 
 ---
 
@@ -2814,7 +2814,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16918
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onscrollend`](../../../../../core/component/classes/BaseComponent.md#onscrollend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onscrollend`](../../../../../core/Component/classes/BaseComponent.md#onscrollend)
 
 ---
 
@@ -2830,7 +2830,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16920
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onsecuritypolicyviolation`](../../../../../core/component/classes/BaseComponent.md#onsecuritypolicyviolation)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onsecuritypolicyviolation`](../../../../../core/Component/classes/BaseComponent.md#onsecuritypolicyviolation)
 
 ---
 
@@ -2846,7 +2846,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16922
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onseeked`](../../../../../core/component/classes/BaseComponent.md#onseeked)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onseeked`](../../../../../core/Component/classes/BaseComponent.md#onseeked)
 
 ---
 
@@ -2862,7 +2862,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16924
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onseeking`](../../../../../core/component/classes/BaseComponent.md#onseeking)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onseeking`](../../../../../core/Component/classes/BaseComponent.md#onseeking)
 
 ---
 
@@ -2878,7 +2878,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16926
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onselect`](../../../../../core/component/classes/BaseComponent.md#onselect)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onselect`](../../../../../core/Component/classes/BaseComponent.md#onselect)
 
 ---
 
@@ -2894,7 +2894,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16928
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onselectionchange`](../../../../../core/component/classes/BaseComponent.md#onselectionchange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onselectionchange`](../../../../../core/Component/classes/BaseComponent.md#onselectionchange)
 
 ---
 
@@ -2910,7 +2910,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16930
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onselectstart`](../../../../../core/component/classes/BaseComponent.md#onselectstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onselectstart`](../../../../../core/Component/classes/BaseComponent.md#onselectstart)
 
 ---
 
@@ -2926,7 +2926,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16932
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onslotchange`](../../../../../core/component/classes/BaseComponent.md#onslotchange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onslotchange`](../../../../../core/Component/classes/BaseComponent.md#onslotchange)
 
 ---
 
@@ -2942,7 +2942,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16934
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onstalled`](../../../../../core/component/classes/BaseComponent.md#onstalled)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onstalled`](../../../../../core/Component/classes/BaseComponent.md#onstalled)
 
 ---
 
@@ -2958,7 +2958,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16936
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onsubmit`](../../../../../core/component/classes/BaseComponent.md#onsubmit)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onsubmit`](../../../../../core/Component/classes/BaseComponent.md#onsubmit)
 
 ---
 
@@ -2974,7 +2974,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16938
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onsuspend`](../../../../../core/component/classes/BaseComponent.md#onsuspend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onsuspend`](../../../../../core/Component/classes/BaseComponent.md#onsuspend)
 
 ---
 
@@ -2990,7 +2990,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16940
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontimeupdate`](../../../../../core/component/classes/BaseComponent.md#ontimeupdate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontimeupdate`](../../../../../core/Component/classes/BaseComponent.md#ontimeupdate)
 
 ---
 
@@ -3006,7 +3006,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16942
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontoggle`](../../../../../core/component/classes/BaseComponent.md#ontoggle)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontoggle`](../../../../../core/Component/classes/BaseComponent.md#ontoggle)
 
 ---
 
@@ -3022,7 +3022,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16944
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontouchcancel`](../../../../../core/component/classes/BaseComponent.md#ontouchcancel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontouchcancel`](../../../../../core/Component/classes/BaseComponent.md#ontouchcancel)
 
 ---
 
@@ -3038,7 +3038,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16946
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontouchend`](../../../../../core/component/classes/BaseComponent.md#ontouchend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontouchend`](../../../../../core/Component/classes/BaseComponent.md#ontouchend)
 
 ---
 
@@ -3054,7 +3054,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16948
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontouchmove`](../../../../../core/component/classes/BaseComponent.md#ontouchmove)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontouchmove`](../../../../../core/Component/classes/BaseComponent.md#ontouchmove)
 
 ---
 
@@ -3070,7 +3070,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16950
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontouchstart`](../../../../../core/component/classes/BaseComponent.md#ontouchstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontouchstart`](../../../../../core/Component/classes/BaseComponent.md#ontouchstart)
 
 ---
 
@@ -3086,7 +3086,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16952
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontransitioncancel`](../../../../../core/component/classes/BaseComponent.md#ontransitioncancel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontransitioncancel`](../../../../../core/Component/classes/BaseComponent.md#ontransitioncancel)
 
 ---
 
@@ -3102,7 +3102,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16954
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontransitionend`](../../../../../core/component/classes/BaseComponent.md#ontransitionend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontransitionend`](../../../../../core/Component/classes/BaseComponent.md#ontransitionend)
 
 ---
 
@@ -3118,7 +3118,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16956
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontransitionrun`](../../../../../core/component/classes/BaseComponent.md#ontransitionrun)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontransitionrun`](../../../../../core/Component/classes/BaseComponent.md#ontransitionrun)
 
 ---
 
@@ -3134,7 +3134,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16958
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ontransitionstart`](../../../../../core/component/classes/BaseComponent.md#ontransitionstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ontransitionstart`](../../../../../core/Component/classes/BaseComponent.md#ontransitionstart)
 
 ---
 
@@ -3150,7 +3150,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16960
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onvolumechange`](../../../../../core/component/classes/BaseComponent.md#onvolumechange)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onvolumechange`](../../../../../core/Component/classes/BaseComponent.md#onvolumechange)
 
 ---
 
@@ -3166,7 +3166,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16962
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwaiting`](../../../../../core/component/classes/BaseComponent.md#onwaiting)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwaiting`](../../../../../core/Component/classes/BaseComponent.md#onwaiting)
 
 ---
 
@@ -3186,7 +3186,7 @@ This is a legacy alias of `onanimationend`.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwebkitanimationend`](../../../../../core/component/classes/BaseComponent.md#onwebkitanimationend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwebkitanimationend`](../../../../../core/Component/classes/BaseComponent.md#onwebkitanimationend)
 
 ---
 
@@ -3206,7 +3206,7 @@ This is a legacy alias of `onanimationiteration`.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwebkitanimationiteration`](../../../../../core/component/classes/BaseComponent.md#onwebkitanimationiteration)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwebkitanimationiteration`](../../../../../core/Component/classes/BaseComponent.md#onwebkitanimationiteration)
 
 ---
 
@@ -3226,7 +3226,7 @@ This is a legacy alias of `onanimationstart`.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwebkitanimationstart`](../../../../../core/component/classes/BaseComponent.md#onwebkitanimationstart)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwebkitanimationstart`](../../../../../core/Component/classes/BaseComponent.md#onwebkitanimationstart)
 
 ---
 
@@ -3246,7 +3246,7 @@ This is a legacy alias of `ontransitionend`.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwebkittransitionend`](../../../../../core/component/classes/BaseComponent.md#onwebkittransitionend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwebkittransitionend`](../../../../../core/Component/classes/BaseComponent.md#onwebkittransitionend)
 
 ---
 
@@ -3262,7 +3262,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16988
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onwheel`](../../../../../core/component/classes/BaseComponent.md#onwheel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onwheel`](../../../../../core/Component/classes/BaseComponent.md#onwheel)
 
 ---
 
@@ -3280,7 +3280,7 @@ The **`HTMLElement.accessKey`** property sets the keystroke which a user can pre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`accessKey`](../../../../../core/component/classes/BaseComponent.md#accesskey)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`accessKey`](../../../../../core/Component/classes/BaseComponent.md#accesskey)
 
 ---
 
@@ -3298,7 +3298,7 @@ The **`HTMLElement.accessKeyLabel`** read-only property returns a string contain
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`accessKeyLabel`](../../../../../core/component/classes/BaseComponent.md#accesskeylabel)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`accessKeyLabel`](../../../../../core/Component/classes/BaseComponent.md#accesskeylabel)
 
 ---
 
@@ -3316,7 +3316,7 @@ The **`autocapitalize`** property of the HTMLElement interface represents the el
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`autocapitalize`](../../../../../core/component/classes/BaseComponent.md#autocapitalize)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`autocapitalize`](../../../../../core/Component/classes/BaseComponent.md#autocapitalize)
 
 ---
 
@@ -3334,7 +3334,7 @@ The **`autocorrect`** property of the HTMLElement interface controls whether or 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`autocorrect`](../../../../../core/component/classes/BaseComponent.md#autocorrect)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`autocorrect`](../../../../../core/Component/classes/BaseComponent.md#autocorrect)
 
 ---
 
@@ -3352,7 +3352,7 @@ The **`HTMLElement.dir`** property indicates the text writing directionality of 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`dir`](../../../../../core/component/classes/BaseComponent.md#dir)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`dir`](../../../../../core/Component/classes/BaseComponent.md#dir)
 
 ---
 
@@ -3370,7 +3370,7 @@ The **`draggable`** property of the HTMLElement interface gets and sets a Boolea
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`draggable`](../../../../../core/component/classes/BaseComponent.md#draggable)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`draggable`](../../../../../core/Component/classes/BaseComponent.md#draggable)
 
 ---
 
@@ -3388,7 +3388,7 @@ The HTMLElement property **`hidden`** reflects the value of the element's hidden
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hidden`](../../../../../core/component/classes/BaseComponent.md#hidden)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hidden`](../../../../../core/Component/classes/BaseComponent.md#hidden)
 
 ---
 
@@ -3406,7 +3406,7 @@ The HTMLElement property **`inert`** reflects the value of the element's inert a
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`inert`](../../../../../core/component/classes/BaseComponent.md#inert)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`inert`](../../../../../core/Component/classes/BaseComponent.md#inert)
 
 ---
 
@@ -3424,7 +3424,7 @@ The **`innerText`** property of the HTMLElement interface represents the rendere
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`innerText`](../../../../../core/component/classes/BaseComponent.md#innertext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`innerText`](../../../../../core/Component/classes/BaseComponent.md#innertext)
 
 ---
 
@@ -3442,7 +3442,7 @@ The **`lang`** property of the HTMLElement interface indicates the base language
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`lang`](../../../../../core/component/classes/BaseComponent.md#lang)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`lang`](../../../../../core/Component/classes/BaseComponent.md#lang)
 
 ---
 
@@ -3460,7 +3460,7 @@ The **`offsetHeight`** read-only property of the HTMLElement interface returns t
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`offsetHeight`](../../../../../core/component/classes/BaseComponent.md#offsetheight)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`offsetHeight`](../../../../../core/Component/classes/BaseComponent.md#offsetheight)
 
 ---
 
@@ -3478,7 +3478,7 @@ The **`offsetLeft`** read-only property of the HTMLElement interface returns the
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`offsetLeft`](../../../../../core/component/classes/BaseComponent.md#offsetleft)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`offsetLeft`](../../../../../core/Component/classes/BaseComponent.md#offsetleft)
 
 ---
 
@@ -3496,7 +3496,7 @@ The **`HTMLElement.offsetParent`** read-only property returns a reference to the
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`offsetParent`](../../../../../core/component/classes/BaseComponent.md#offsetparent)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`offsetParent`](../../../../../core/Component/classes/BaseComponent.md#offsetparent)
 
 ---
 
@@ -3514,7 +3514,7 @@ The **`offsetTop`** read-only property of the HTMLElement interface returns the 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`offsetTop`](../../../../../core/component/classes/BaseComponent.md#offsettop)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`offsetTop`](../../../../../core/Component/classes/BaseComponent.md#offsettop)
 
 ---
 
@@ -3532,7 +3532,7 @@ The **`offsetWidth`** read-only property of the HTMLElement interface returns th
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`offsetWidth`](../../../../../core/component/classes/BaseComponent.md#offsetwidth)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`offsetWidth`](../../../../../core/Component/classes/BaseComponent.md#offsetwidth)
 
 ---
 
@@ -3550,7 +3550,7 @@ The **`outerText`** property of the HTMLElement interface returns the same value
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`outerText`](../../../../../core/component/classes/BaseComponent.md#outertext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`outerText`](../../../../../core/Component/classes/BaseComponent.md#outertext)
 
 ---
 
@@ -3568,7 +3568,7 @@ The **`popover`** property of the HTMLElement interface gets and sets an element
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`popover`](../../../../../core/component/classes/BaseComponent.md#popover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`popover`](../../../../../core/Component/classes/BaseComponent.md#popover)
 
 ---
 
@@ -3586,7 +3586,7 @@ The **`spellcheck`** property of the HTMLElement interface represents a boolean 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`spellcheck`](../../../../../core/component/classes/BaseComponent.md#spellcheck)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`spellcheck`](../../../../../core/Component/classes/BaseComponent.md#spellcheck)
 
 ---
 
@@ -3604,7 +3604,7 @@ The **`HTMLElement.title`** property represents the title of the element: the te
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`title`](../../../../../core/component/classes/BaseComponent.md#title)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`title`](../../../../../core/Component/classes/BaseComponent.md#title)
 
 ---
 
@@ -3622,7 +3622,7 @@ The **`translate`** property of the HTMLElement interface indicates whether an e
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`translate`](../../../../../core/component/classes/BaseComponent.md#translate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`translate`](../../../../../core/Component/classes/BaseComponent.md#translate)
 
 ---
 
@@ -3640,7 +3640,7 @@ The **`writingSuggestions`** property of the HTMLElement interface is a string i
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`writingSuggestions`](../../../../../core/component/classes/BaseComponent.md#writingsuggestions)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`writingSuggestions`](../../../../../core/Component/classes/BaseComponent.md#writingsuggestions)
 
 ---
 
@@ -3656,7 +3656,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20122
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`autofocus`](../../../../../core/component/classes/BaseComponent.md#autofocus)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`autofocus`](../../../../../core/Component/classes/BaseComponent.md#autofocus)
 
 ---
 
@@ -3672,7 +3672,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20124
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`dataset`](../../../../../core/component/classes/BaseComponent.md#dataset)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`dataset`](../../../../../core/Component/classes/BaseComponent.md#dataset)
 
 ---
 
@@ -3688,7 +3688,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20126
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nonce`](../../../../../core/component/classes/BaseComponent.md#nonce)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nonce`](../../../../../core/Component/classes/BaseComponent.md#nonce)
 
 ---
 
@@ -3704,7 +3704,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20128
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`tabIndex`](../../../../../core/component/classes/BaseComponent.md#tabindex)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`tabIndex`](../../../../../core/Component/classes/BaseComponent.md#tabindex)
 
 ---
 
@@ -3722,7 +3722,7 @@ The read-only **`baseURI`** property of the Node interface returns the absolute 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`baseURI`](../../../../../core/component/classes/BaseComponent.md#baseuri)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`baseURI`](../../../../../core/Component/classes/BaseComponent.md#baseuri)
 
 ---
 
@@ -3740,7 +3740,7 @@ The read-only **`childNodes`** property of the Node interface returns a live Nod
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`childNodes`](../../../../../core/component/classes/BaseComponent.md#childnodes)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`childNodes`](../../../../../core/Component/classes/BaseComponent.md#childnodes)
 
 ---
 
@@ -3758,7 +3758,7 @@ The read-only **`firstChild`** property of the Node interface returns the node's
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`firstChild`](../../../../../core/component/classes/BaseComponent.md#firstchild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`firstChild`](../../../../../core/Component/classes/BaseComponent.md#firstchild)
 
 ---
 
@@ -3776,7 +3776,7 @@ The read-only **`isConnected`** property of the Node interface returns a boolean
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`isConnected`](../../../../../core/component/classes/BaseComponent.md#isconnected)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`isConnected`](../../../../../core/Component/classes/BaseComponent.md#isconnected)
 
 ---
 
@@ -3794,7 +3794,7 @@ The read-only **`lastChild`** property of the Node interface returns the last ch
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`lastChild`](../../../../../core/component/classes/BaseComponent.md#lastchild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`lastChild`](../../../../../core/Component/classes/BaseComponent.md#lastchild)
 
 ---
 
@@ -3812,7 +3812,7 @@ The read-only **`nextSibling`** property of the Node interface returns the node 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nextSibling`](../../../../../core/component/classes/BaseComponent.md#nextsibling)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nextSibling`](../../../../../core/Component/classes/BaseComponent.md#nextsibling)
 
 ---
 
@@ -3830,7 +3830,7 @@ The read-only **`nodeName`** property of Node returns the name of the current no
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nodeName`](../../../../../core/component/classes/BaseComponent.md#nodename)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nodeName`](../../../../../core/Component/classes/BaseComponent.md#nodename)
 
 ---
 
@@ -3848,7 +3848,7 @@ The read-only **`nodeType`** property of a Node interface is an integer that ide
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nodeType`](../../../../../core/component/classes/BaseComponent.md#nodetype)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nodeType`](../../../../../core/Component/classes/BaseComponent.md#nodetype)
 
 ---
 
@@ -3866,7 +3866,7 @@ The **`nodeValue`** property of the Node interface returns or sets the value of 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nodeValue`](../../../../../core/component/classes/BaseComponent.md#nodevalue)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nodeValue`](../../../../../core/Component/classes/BaseComponent.md#nodevalue)
 
 ---
 
@@ -3884,7 +3884,7 @@ The read-only **`parentElement`** property of Node interface returns the DOM nod
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`parentElement`](../../../../../core/component/classes/BaseComponent.md#parentelement)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`parentElement`](../../../../../core/Component/classes/BaseComponent.md#parentelement)
 
 ---
 
@@ -3902,7 +3902,7 @@ The read-only **`parentNode`** property of the Node interface returns the parent
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`parentNode`](../../../../../core/component/classes/BaseComponent.md#parentnode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`parentNode`](../../../../../core/Component/classes/BaseComponent.md#parentnode)
 
 ---
 
@@ -3920,7 +3920,7 @@ The read-only **`previousSibling`** property of the Node interface returns the n
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`previousSibling`](../../../../../core/component/classes/BaseComponent.md#previoussibling)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`previousSibling`](../../../../../core/Component/classes/BaseComponent.md#previoussibling)
 
 ---
 
@@ -3936,7 +3936,7 @@ node is an element.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ELEMENT_NODE`](../../../../../core/component/classes/BaseComponent.md#element_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ELEMENT_NODE`](../../../../../core/Component/classes/BaseComponent.md#element_node)
 
 ---
 
@@ -3950,7 +3950,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:26212
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ATTRIBUTE_NODE`](../../../../../core/component/classes/BaseComponent.md#attribute_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ATTRIBUTE_NODE`](../../../../../core/Component/classes/BaseComponent.md#attribute_node)
 
 ---
 
@@ -3966,7 +3966,7 @@ node is a Text node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`TEXT_NODE`](../../../../../core/component/classes/BaseComponent.md#text_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`TEXT_NODE`](../../../../../core/Component/classes/BaseComponent.md#text_node)
 
 ---
 
@@ -3982,7 +3982,7 @@ node is a CDATASection node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`CDATA_SECTION_NODE`](../../../../../core/component/classes/BaseComponent.md#cdata_section_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`CDATA_SECTION_NODE`](../../../../../core/Component/classes/BaseComponent.md#cdata_section_node)
 
 ---
 
@@ -3996,7 +3996,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:26217
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ENTITY_REFERENCE_NODE`](../../../../../core/component/classes/BaseComponent.md#entity_reference_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ENTITY_REFERENCE_NODE`](../../../../../core/Component/classes/BaseComponent.md#entity_reference_node)
 
 ---
 
@@ -4010,7 +4010,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:26218
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`ENTITY_NODE`](../../../../../core/component/classes/BaseComponent.md#entity_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`ENTITY_NODE`](../../../../../core/Component/classes/BaseComponent.md#entity_node)
 
 ---
 
@@ -4026,7 +4026,7 @@ node is a ProcessingInstruction node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`PROCESSING_INSTRUCTION_NODE`](../../../../../core/component/classes/BaseComponent.md#processing_instruction_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`PROCESSING_INSTRUCTION_NODE`](../../../../../core/Component/classes/BaseComponent.md#processing_instruction_node)
 
 ---
 
@@ -4042,7 +4042,7 @@ node is a Comment node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`COMMENT_NODE`](../../../../../core/component/classes/BaseComponent.md#comment_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`COMMENT_NODE`](../../../../../core/Component/classes/BaseComponent.md#comment_node)
 
 ---
 
@@ -4058,7 +4058,7 @@ node is a document.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_NODE`](../../../../../core/component/classes/BaseComponent.md#document_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_NODE`](../../../../../core/Component/classes/BaseComponent.md#document_node)
 
 ---
 
@@ -4074,7 +4074,7 @@ node is a doctype.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_TYPE_NODE`](../../../../../core/component/classes/BaseComponent.md#document_type_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_TYPE_NODE`](../../../../../core/Component/classes/BaseComponent.md#document_type_node)
 
 ---
 
@@ -4090,7 +4090,7 @@ node is a DocumentFragment node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_FRAGMENT_NODE`](../../../../../core/component/classes/BaseComponent.md#document_fragment_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_FRAGMENT_NODE`](../../../../../core/Component/classes/BaseComponent.md#document_fragment_node)
 
 ---
 
@@ -4104,7 +4104,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:26229
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`NOTATION_NODE`](../../../../../core/component/classes/BaseComponent.md#notation_node)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`NOTATION_NODE`](../../../../../core/Component/classes/BaseComponent.md#notation_node)
 
 ---
 
@@ -4120,7 +4120,7 @@ Set when node and other are not in the same tree.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_DISCONNECTED`](../../../../../core/component/classes/BaseComponent.md#document_position_disconnected)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_DISCONNECTED`](../../../../../core/Component/classes/BaseComponent.md#document_position_disconnected)
 
 ---
 
@@ -4136,7 +4136,7 @@ Set when other is preceding node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_PRECEDING`](../../../../../core/component/classes/BaseComponent.md#document_position_preceding)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_PRECEDING`](../../../../../core/Component/classes/BaseComponent.md#document_position_preceding)
 
 ---
 
@@ -4152,7 +4152,7 @@ Set when other is following node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_FOLLOWING`](../../../../../core/component/classes/BaseComponent.md#document_position_following)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_FOLLOWING`](../../../../../core/Component/classes/BaseComponent.md#document_position_following)
 
 ---
 
@@ -4168,7 +4168,7 @@ Set when other is an ancestor of node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_CONTAINS`](../../../../../core/component/classes/BaseComponent.md#document_position_contains)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_CONTAINS`](../../../../../core/Component/classes/BaseComponent.md#document_position_contains)
 
 ---
 
@@ -4184,7 +4184,7 @@ Set when other is a descendant of node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_CONTAINED_BY`](../../../../../core/component/classes/BaseComponent.md#document_position_contained_by)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_CONTAINED_BY`](../../../../../core/Component/classes/BaseComponent.md#document_position_contained_by)
 
 ---
 
@@ -4198,7 +4198,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:26240
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC`](../../../../../core/component/classes/BaseComponent.md#document_position_implementation_specific)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC`](../../../../../core/Component/classes/BaseComponent.md#document_position_implementation_specific)
 
 ---
 
@@ -4216,7 +4216,7 @@ Returns the first following sibling that is an element, and null otherwise.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`nextElementSibling`](../../../../../core/component/classes/BaseComponent.md#nextelementsibling)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`nextElementSibling`](../../../../../core/Component/classes/BaseComponent.md#nextelementsibling)
 
 ---
 
@@ -4234,7 +4234,7 @@ Returns the first preceding sibling that is an element, and null otherwise.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`previousElementSibling`](../../../../../core/component/classes/BaseComponent.md#previouselementsibling)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`previousElementSibling`](../../../../../core/Component/classes/BaseComponent.md#previouselementsibling)
 
 ---
 
@@ -4250,7 +4250,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27044
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`childElementCount`](../../../../../core/component/classes/BaseComponent.md#childelementcount)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`childElementCount`](../../../../../core/Component/classes/BaseComponent.md#childelementcount)
 
 ---
 
@@ -4268,7 +4268,7 @@ Returns the child elements.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`children`](../../../../../core/component/classes/BaseComponent.md#children)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`children`](../../../../../core/Component/classes/BaseComponent.md#children)
 
 ---
 
@@ -4286,7 +4286,7 @@ Returns the first child that is an element, and null otherwise.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`firstElementChild`](../../../../../core/component/classes/BaseComponent.md#firstelementchild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`firstElementChild`](../../../../../core/Component/classes/BaseComponent.md#firstelementchild)
 
 ---
 
@@ -4304,7 +4304,7 @@ Returns the last child that is an element, and null otherwise.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`lastElementChild`](../../../../../core/component/classes/BaseComponent.md#lastelementchild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`lastElementChild`](../../../../../core/Component/classes/BaseComponent.md#lastelementchild)
 
 ---
 
@@ -4320,7 +4320,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`assignedSlot`](../../../../../core/component/classes/BaseComponent.md#assignedslot)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`assignedSlot`](../../../../../core/Component/classes/BaseComponent.md#assignedslot)
 
 ## Accessors
 
@@ -4400,7 +4400,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13521
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`classList`](../../../../../core/component/classes/BaseComponent.md#classlist)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`classList`](../../../../../core/Component/classes/BaseComponent.md#classlist)
 
 ---
 
@@ -4442,7 +4442,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13600
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`part`](../../../../../core/component/classes/BaseComponent.md#part)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`part`](../../../../../core/Component/classes/BaseComponent.md#part)
 
 ---
 
@@ -4486,7 +4486,7 @@ The **`textContent`** property of the Node interface represents the text content
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`textContent`](../../../../../core/component/classes/BaseComponent.md#textcontent)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`textContent`](../../../../../core/Component/classes/BaseComponent.md#textcontent)
 
 ---
 
@@ -4526,7 +4526,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`style`](../../../../../core/component/classes/BaseComponent.md#style)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`style`](../../../../../core/Component/classes/BaseComponent.md#style)
 
 ## Methods
 
@@ -4548,7 +4548,7 @@ onInit → _renderInitial → onMounted → onUpdated.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onInit`](../../../../../core/component/classes/BaseComponent.md#oninit)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onInit`](../../../../../core/Component/classes/BaseComponent.md#oninit)
 
 ---
 
@@ -4571,8 +4571,8 @@ lets components update one field without re-sending the whole bag.
 
 ##### updater
 
-\| [`ComponentState`](../../../../../core/component/type-aliases/ComponentState.md)
-\| ((`_state`) => [`ComponentState`](../../../../../core/component/type-aliases/ComponentState.md))
+\| [`ComponentState`](../../../../../core/Component/type-aliases/ComponentState.md)
+\| ((`_state`) => [`ComponentState`](../../../../../core/Component/type-aliases/ComponentState.md))
 
 Partial state patch, or (prevState) => patch.
 
@@ -4582,7 +4582,7 @@ Partial state patch, or (prevState) => patch.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setState`](../../../../../core/component/classes/BaseComponent.md#setstate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setState`](../../../../../core/Component/classes/BaseComponent.md#setstate)
 
 ---
 
@@ -4607,7 +4607,7 @@ every branch below is written to be idempotent on re-mount.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`connectedCallback`](../../../../../core/component/classes/BaseComponent.md#connectedcallback)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`connectedCallback`](../../../../../core/Component/classes/BaseComponent.md#connectedcallback)
 
 ---
 
@@ -4631,7 +4631,7 @@ subscribe() rather than rendering into a disconnecting root.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`disconnectedCallback`](../../../../../core/component/classes/BaseComponent.md#disconnectedcallback)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`disconnectedCallback`](../../../../../core/Component/classes/BaseComponent.md#disconnectedcallback)
 
 ---
 
@@ -4668,7 +4668,7 @@ First matching element or null.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`$`](../../../../../core/component/classes/BaseComponent.md#_)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`$`](../../../../../core/Component/classes/BaseComponent.md#_)
 
 ---
 
@@ -4706,7 +4706,7 @@ Array of matching elements (never null).
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`$$`](../../../../../core/component/classes/BaseComponent.md#_-1)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`$$`](../../../../../core/Component/classes/BaseComponent.md#_-1)
 
 ---
 
@@ -4761,7 +4761,7 @@ Passive/capture/once options forwarded verbatim.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`addScopedListener`](../../../../../core/component/classes/BaseComponent.md#addscopedlistener)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`addScopedListener`](../../../../../core/Component/classes/BaseComponent.md#addscopedlistener)
 
 ---
 
@@ -4792,7 +4792,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`subscribe`](../../../../../core/component/classes/BaseComponent.md#subscribe)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`subscribe`](../../../../../core/Component/classes/BaseComponent.md#subscribe)
 
 ---
 
@@ -4815,7 +4815,7 @@ paths reuse existing nodes instead of duplicating them.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_renderInitial`](../../../../../core/component/classes/BaseComponent.md#_renderinitial)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_renderInitial`](../../../../../core/Component/classes/BaseComponent.md#_renderinitial)
 
 ---
 
@@ -4840,7 +4840,7 @@ tracked element on every state change).
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_updateDom`](../../../../../core/component/classes/BaseComponent.md#_updatedom)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_updateDom`](../../../../../core/Component/classes/BaseComponent.md#_updatedom)
 
 ---
 
@@ -4875,7 +4875,7 @@ Render result from render().
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`_applyRenderOutput`](../../../../../core/component/classes/BaseComponent.md#_applyrenderoutput)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`_applyRenderOutput`](../../../../../core/Component/classes/BaseComponent.md#_applyrenderoutput)
 
 ---
 
@@ -5059,7 +5059,7 @@ re-runs the fuzzy match against the new page's related list.
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onMounted`](../../../../../core/component/classes/BaseComponent.md#onmounted)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onMounted`](../../../../../core/Component/classes/BaseComponent.md#onmounted)
 
 ---
 
@@ -5079,7 +5079,7 @@ Lifecycle: removes the router subscription + conveyor state.
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onDestroy`](../../../../../core/component/classes/BaseComponent.md#ondestroy)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onDestroy`](../../../../../core/Component/classes/BaseComponent.md#ondestroy)
 
 ---
 
@@ -5097,7 +5097,7 @@ Defined in: website/components/portfolio/Related.tsx:333
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onStoreUpdate`](../../../../../core/component/classes/BaseComponent.md#onstoreupdate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onStoreUpdate`](../../../../../core/Component/classes/BaseComponent.md#onstoreupdate)
 
 ---
 
@@ -5115,7 +5115,7 @@ Defined in: website/components/portfolio/Related.tsx:341
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`onUpdated`](../../../../../core/component/classes/BaseComponent.md#onupdated)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onUpdated`](../../../../../core/Component/classes/BaseComponent.md#onupdated)
 
 ---
 
@@ -5188,11 +5188,11 @@ JSX template for the component's shadow DOM.
 
 #### Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 
 #### Overrides
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`render`](../../../../../core/component/classes/BaseComponent.md#render)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`render`](../../../../../core/Component/classes/BaseComponent.md#render)
 
 ---
 
@@ -5222,7 +5222,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3556
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`animate`](../../../../../core/component/classes/BaseComponent.md#animate)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`animate`](../../../../../core/Component/classes/BaseComponent.md#animate)
 
 ---
 
@@ -5248,7 +5248,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:3558
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAnimations`](../../../../../core/component/classes/BaseComponent.md#getanimations)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAnimations`](../../../../../core/Component/classes/BaseComponent.md#getanimations)
 
 ---
 
@@ -5278,7 +5278,7 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`after`](../../../../../core/component/classes/BaseComponent.md#after)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`after`](../../../../../core/Component/classes/BaseComponent.md#after)
 
 ---
 
@@ -5308,7 +5308,7 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`before`](../../../../../core/component/classes/BaseComponent.md#before)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`before`](../../../../../core/Component/classes/BaseComponent.md#before)
 
 ---
 
@@ -5330,7 +5330,7 @@ Removes node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`remove`](../../../../../core/component/classes/BaseComponent.md#remove)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`remove`](../../../../../core/Component/classes/BaseComponent.md#remove)
 
 ---
 
@@ -5360,7 +5360,7 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`replaceWith`](../../../../../core/component/classes/BaseComponent.md#replacewith)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`replaceWith`](../../../../../core/Component/classes/BaseComponent.md#replacewith)
 
 ---
 
@@ -5388,7 +5388,7 @@ The **`Element.attachShadow()`** method attaches a shadow DOM tree to the specif
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`attachShadow`](../../../../../core/component/classes/BaseComponent.md#attachshadow)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`attachShadow`](../../../../../core/Component/classes/BaseComponent.md#attachshadow)
 
 ---
 
@@ -5416,7 +5416,7 @@ The **`checkVisibility()`** method of the Element interface checks whether the e
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`checkVisibility`](../../../../../core/component/classes/BaseComponent.md#checkvisibility)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`checkVisibility`](../../../../../core/Component/classes/BaseComponent.md#checkvisibility)
 
 ---
 
@@ -5455,7 +5455,7 @@ The **`closest()`** method of the Element interface traverses the element and it
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`closest`](../../../../../core/component/classes/BaseComponent.md#closest)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`closest`](../../../../../core/Component/classes/BaseComponent.md#closest)
 
 #### Call Signature
 
@@ -5483,7 +5483,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13667
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`closest`](../../../../../core/component/classes/BaseComponent.md#closest)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`closest`](../../../../../core/Component/classes/BaseComponent.md#closest)
 
 #### Call Signature
 
@@ -5511,7 +5511,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13668
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`closest`](../../../../../core/component/classes/BaseComponent.md#closest)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`closest`](../../../../../core/Component/classes/BaseComponent.md#closest)
 
 #### Call Signature
 
@@ -5539,7 +5539,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13669
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`closest`](../../../../../core/component/classes/BaseComponent.md#closest)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`closest`](../../../../../core/Component/classes/BaseComponent.md#closest)
 
 ---
 
@@ -5561,7 +5561,7 @@ The **`computedStyleMap()`** method of the Element interface returns a StyleProp
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`computedStyleMap`](../../../../../core/component/classes/BaseComponent.md#computedstylemap)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`computedStyleMap`](../../../../../core/Component/classes/BaseComponent.md#computedstylemap)
 
 ---
 
@@ -5589,7 +5589,7 @@ The **`getAttribute()`** method of the Element interface returns the value of a 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAttribute`](../../../../../core/component/classes/BaseComponent.md#getattribute)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAttribute`](../../../../../core/Component/classes/BaseComponent.md#getattribute)
 
 ---
 
@@ -5621,7 +5621,7 @@ The **`getAttributeNS()`** method of the Element interface returns the string va
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAttributeNS`](../../../../../core/component/classes/BaseComponent.md#getattributens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAttributeNS`](../../../../../core/Component/classes/BaseComponent.md#getattributens)
 
 ---
 
@@ -5643,7 +5643,7 @@ The **`getAttributeNames()`** method of the Element interface returns the attrib
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAttributeNames`](../../../../../core/component/classes/BaseComponent.md#getattributenames)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAttributeNames`](../../../../../core/Component/classes/BaseComponent.md#getattributenames)
 
 ---
 
@@ -5671,7 +5671,7 @@ Returns the specified attribute of the specified element, as an Attr node.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAttributeNode`](../../../../../core/component/classes/BaseComponent.md#getattributenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAttributeNode`](../../../../../core/Component/classes/BaseComponent.md#getattributenode)
 
 ---
 
@@ -5703,7 +5703,7 @@ The **`getAttributeNodeNS()`** method of the Element interface returns the names
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getAttributeNodeNS`](../../../../../core/component/classes/BaseComponent.md#getattributenodens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getAttributeNodeNS`](../../../../../core/Component/classes/BaseComponent.md#getattributenodens)
 
 ---
 
@@ -5725,7 +5725,7 @@ The **`Element.getBoundingClientRect()`** method returns a DOMRect object provid
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getBoundingClientRect`](../../../../../core/component/classes/BaseComponent.md#getboundingclientrect)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getBoundingClientRect`](../../../../../core/Component/classes/BaseComponent.md#getboundingclientrect)
 
 ---
 
@@ -5747,7 +5747,7 @@ The **`getClientRects()`** method of the Element interface returns a collection 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getClientRects`](../../../../../core/component/classes/BaseComponent.md#getclientrects)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getClientRects`](../../../../../core/Component/classes/BaseComponent.md#getclientrects)
 
 ---
 
@@ -5775,7 +5775,7 @@ The Element method **`getElementsByClassName()`** returns a live HTMLCollection 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByClassName`](../../../../../core/component/classes/BaseComponent.md#getelementsbyclassname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByClassName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbyclassname)
 
 ---
 
@@ -5811,7 +5811,7 @@ The **`Element.getElementsByTagName()`** method returns a live HTMLCollection of
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagname)
 
 #### Call Signature
 
@@ -5839,7 +5839,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13730
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagname)
 
 #### Call Signature
 
@@ -5867,7 +5867,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13731
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagname)
 
 #### Call Signature
 
@@ -5897,7 +5897,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13733
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagname)
 
 #### Call Signature
 
@@ -5919,7 +5919,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13734
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagname)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagName`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagname)
 
 ---
 
@@ -5953,7 +5953,7 @@ The **`Element.getElementsByTagNameNS()`** method returns a live HTMLCollection 
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagnamens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagnamens)
 
 #### Call Signature
 
@@ -5979,7 +5979,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13741
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagnamens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagnamens)
 
 #### Call Signature
 
@@ -6005,7 +6005,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13742
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagnamens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagnamens)
 
 #### Call Signature
 
@@ -6031,7 +6031,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13743
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/component/classes/BaseComponent.md#getelementsbytagnamens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getElementsByTagNameNS`](../../../../../core/Component/classes/BaseComponent.md#getelementsbytagnamens)
 
 ---
 
@@ -6059,7 +6059,7 @@ The **`getHTML()`** method of the Element interface is used to serialize an elem
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getHTML`](../../../../../core/component/classes/BaseComponent.md#gethtml)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getHTML`](../../../../../core/Component/classes/BaseComponent.md#gethtml)
 
 ---
 
@@ -6087,7 +6087,7 @@ The **`Element.hasAttribute()`** method returns a Boolean value indicating wheth
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hasAttribute`](../../../../../core/component/classes/BaseComponent.md#hasattribute)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hasAttribute`](../../../../../core/Component/classes/BaseComponent.md#hasattribute)
 
 ---
 
@@ -6119,7 +6119,7 @@ The **`hasAttributeNS()`** method of the Element interface returns a boolean val
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hasAttributeNS`](../../../../../core/component/classes/BaseComponent.md#hasattributens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hasAttributeNS`](../../../../../core/Component/classes/BaseComponent.md#hasattributens)
 
 ---
 
@@ -6141,7 +6141,7 @@ The **`hasAttributes()`** method of the Element interface returns a boolean valu
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hasAttributes`](../../../../../core/component/classes/BaseComponent.md#hasattributes)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hasAttributes`](../../../../../core/Component/classes/BaseComponent.md#hasattributes)
 
 ---
 
@@ -6169,7 +6169,7 @@ The **`hasPointerCapture()`** method of the Element interface checks whether the
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hasPointerCapture`](../../../../../core/component/classes/BaseComponent.md#haspointercapture)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hasPointerCapture`](../../../../../core/Component/classes/BaseComponent.md#haspointercapture)
 
 ---
 
@@ -6201,7 +6201,7 @@ The **`insertAdjacentElement()`** method of the Element interface inserts a give
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`insertAdjacentElement`](../../../../../core/component/classes/BaseComponent.md#insertadjacentelement)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`insertAdjacentElement`](../../../../../core/Component/classes/BaseComponent.md#insertadjacentelement)
 
 ---
 
@@ -6233,7 +6233,7 @@ The **`insertAdjacentHTML()`** method of the Element interface parses the specif
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`insertAdjacentHTML`](../../../../../core/component/classes/BaseComponent.md#insertadjacenthtml)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`insertAdjacentHTML`](../../../../../core/Component/classes/BaseComponent.md#insertadjacenthtml)
 
 ---
 
@@ -6265,7 +6265,7 @@ The **`insertAdjacentText()`** method of the Element interface, given a relative
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`insertAdjacentText`](../../../../../core/component/classes/BaseComponent.md#insertadjacenttext)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`insertAdjacentText`](../../../../../core/Component/classes/BaseComponent.md#insertadjacenttext)
 
 ---
 
@@ -6301,7 +6301,7 @@ The **`matches()`** method of the Element interface tests whether the element wo
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`matches`](../../../../../core/component/classes/BaseComponent.md#matches)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`matches`](../../../../../core/Component/classes/BaseComponent.md#matches)
 
 #### Call Signature
 
@@ -6329,7 +6329,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13798
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`matches`](../../../../../core/component/classes/BaseComponent.md#matches)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`matches`](../../../../../core/Component/classes/BaseComponent.md#matches)
 
 #### Call Signature
 
@@ -6357,7 +6357,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13799
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`matches`](../../../../../core/component/classes/BaseComponent.md#matches)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`matches`](../../../../../core/Component/classes/BaseComponent.md#matches)
 
 #### Call Signature
 
@@ -6379,7 +6379,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13800
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`matches`](../../../../../core/component/classes/BaseComponent.md#matches)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`matches`](../../../../../core/Component/classes/BaseComponent.md#matches)
 
 ---
 
@@ -6407,7 +6407,7 @@ The **`releasePointerCapture()`** method of the Element interface releases (stop
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`releasePointerCapture`](../../../../../core/component/classes/BaseComponent.md#releasepointercapture)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`releasePointerCapture`](../../../../../core/Component/classes/BaseComponent.md#releasepointercapture)
 
 ---
 
@@ -6435,7 +6435,7 @@ The Element method **`removeAttribute()`** removes the attribute with the specif
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeAttribute`](../../../../../core/component/classes/BaseComponent.md#removeattribute)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeAttribute`](../../../../../core/Component/classes/BaseComponent.md#removeattribute)
 
 ---
 
@@ -6467,7 +6467,7 @@ The **`removeAttributeNS()`** method of the Element interface removes the specif
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeAttributeNS`](../../../../../core/component/classes/BaseComponent.md#removeattributens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeAttributeNS`](../../../../../core/Component/classes/BaseComponent.md#removeattributens)
 
 ---
 
@@ -6495,7 +6495,7 @@ The **`removeAttributeNode()`** method of the Element interface removes the spec
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeAttributeNode`](../../../../../core/component/classes/BaseComponent.md#removeattributenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeAttributeNode`](../../../../../core/Component/classes/BaseComponent.md#removeattributenode)
 
 ---
 
@@ -6523,7 +6523,7 @@ The **`Element.requestFullscreen()`** method issues an asynchronous request to m
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`requestFullscreen`](../../../../../core/component/classes/BaseComponent.md#requestfullscreen)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`requestFullscreen`](../../../../../core/Component/classes/BaseComponent.md#requestfullscreen)
 
 ---
 
@@ -6551,7 +6551,7 @@ The **`requestPointerLock()`** method of the Element interface lets you asynchro
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`requestPointerLock`](../../../../../core/component/classes/BaseComponent.md#requestpointerlock)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`requestPointerLock`](../../../../../core/Component/classes/BaseComponent.md#requestpointerlock)
 
 ---
 
@@ -6581,7 +6581,7 @@ The **`scroll()`** method of the Element interface scrolls the element to a part
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scroll`](../../../../../core/component/classes/BaseComponent.md#scroll)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scroll`](../../../../../core/Component/classes/BaseComponent.md#scroll)
 
 #### Call Signature
 
@@ -6607,7 +6607,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13843
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scroll`](../../../../../core/component/classes/BaseComponent.md#scroll)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scroll`](../../../../../core/Component/classes/BaseComponent.md#scroll)
 
 ---
 
@@ -6637,7 +6637,7 @@ The **`scrollBy()`** method of the Element interface scrolls an element by the g
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollBy`](../../../../../core/component/classes/BaseComponent.md#scrollby)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollBy`](../../../../../core/Component/classes/BaseComponent.md#scrollby)
 
 #### Call Signature
 
@@ -6663,7 +6663,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13850
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollBy`](../../../../../core/component/classes/BaseComponent.md#scrollby)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollBy`](../../../../../core/Component/classes/BaseComponent.md#scrollby)
 
 ---
 
@@ -6691,7 +6691,7 @@ The Element interface's **`scrollIntoView()`** method scrolls the element's ance
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollIntoView`](../../../../../core/component/classes/BaseComponent.md#scrollintoview)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollIntoView`](../../../../../core/Component/classes/BaseComponent.md#scrollintoview)
 
 ---
 
@@ -6721,7 +6721,7 @@ The **`scrollTo()`** method of the Element interface scrolls to a particular set
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollTo`](../../../../../core/component/classes/BaseComponent.md#scrollto)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollTo`](../../../../../core/Component/classes/BaseComponent.md#scrollto)
 
 #### Call Signature
 
@@ -6747,7 +6747,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13863
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`scrollTo`](../../../../../core/component/classes/BaseComponent.md#scrollto)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`scrollTo`](../../../../../core/Component/classes/BaseComponent.md#scrollto)
 
 ---
 
@@ -6779,7 +6779,7 @@ The **`setAttribute()`** method of the Element interface sets the value of an at
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setAttribute`](../../../../../core/component/classes/BaseComponent.md#setattribute)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setAttribute`](../../../../../core/Component/classes/BaseComponent.md#setattribute)
 
 ---
 
@@ -6819,7 +6819,7 @@ The **`setAttributeNS()`** method of the Element interface adds a new attribute 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setAttributeNS`](../../../../../core/component/classes/BaseComponent.md#setattributens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setAttributeNS`](../../../../../core/Component/classes/BaseComponent.md#setattributens)
 
 ---
 
@@ -6847,7 +6847,7 @@ The **`setAttributeNode()`** method of the Element interface adds a new Attr nod
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setAttributeNode`](../../../../../core/component/classes/BaseComponent.md#setattributenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setAttributeNode`](../../../../../core/Component/classes/BaseComponent.md#setattributenode)
 
 ---
 
@@ -6875,7 +6875,7 @@ The **`setAttributeNodeNS()`** method of the Element interface adds a new namesp
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setAttributeNodeNS`](../../../../../core/component/classes/BaseComponent.md#setattributenodens)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setAttributeNodeNS`](../../../../../core/Component/classes/BaseComponent.md#setattributenodens)
 
 ---
 
@@ -6903,7 +6903,7 @@ The **`setHTMLUnsafe()`** method of the Element interface is used to parse HTML 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setHTMLUnsafe`](../../../../../core/component/classes/BaseComponent.md#sethtmlunsafe)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setHTMLUnsafe`](../../../../../core/Component/classes/BaseComponent.md#sethtmlunsafe)
 
 ---
 
@@ -6931,7 +6931,7 @@ The **`setPointerCapture()`** method of the Element interface is used to designa
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`setPointerCapture`](../../../../../core/component/classes/BaseComponent.md#setpointercapture)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`setPointerCapture`](../../../../../core/Component/classes/BaseComponent.md#setpointercapture)
 
 ---
 
@@ -6963,7 +6963,7 @@ The **`toggleAttribute()`** method of the Element interface toggles a Boolean at
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`toggleAttribute`](../../../../../core/component/classes/BaseComponent.md#toggleattribute)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`toggleAttribute`](../../../../../core/Component/classes/BaseComponent.md#toggleattribute)
 
 ---
 
@@ -6993,7 +6993,7 @@ This is a legacy alias of `matches`.
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`webkitMatchesSelector`](../../../../../core/component/classes/BaseComponent.md#webkitmatchesselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`webkitMatchesSelector`](../../../../../core/Component/classes/BaseComponent.md#webkitmatchesselector)
 
 ---
 
@@ -7023,7 +7023,7 @@ The **`dispatchEvent()`** method of the EventTarget sends an Event to the object
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`dispatchEvent`](../../../../../core/component/classes/BaseComponent.md#dispatchevent)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`dispatchEvent`](../../../../../core/Component/classes/BaseComponent.md#dispatchevent)
 
 #### Call Signature
 
@@ -7049,7 +7049,7 @@ The **`dispatchEvent()`** method of the EventTarget sends an Event to the object
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`dispatchEvent`](../../../../../core/component/classes/BaseComponent.md#dispatchevent)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`dispatchEvent`](../../../../../core/Component/classes/BaseComponent.md#dispatchevent)
 
 ---
 
@@ -7071,7 +7071,7 @@ The **`HTMLElement.attachInternals()`** method returns an ElementInternals objec
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`attachInternals`](../../../../../core/component/classes/BaseComponent.md#attachinternals)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`attachInternals`](../../../../../core/Component/classes/BaseComponent.md#attachinternals)
 
 ---
 
@@ -7093,7 +7093,7 @@ The **`HTMLElement.click()`** method simulates a mouse click on an element. When
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`click`](../../../../../core/component/classes/BaseComponent.md#click)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`click`](../../../../../core/Component/classes/BaseComponent.md#click)
 
 ---
 
@@ -7115,7 +7115,7 @@ The **`hidePopover()`** method of the HTMLElement interface hides a popover elem
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hidePopover`](../../../../../core/component/classes/BaseComponent.md#hidepopover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hidePopover`](../../../../../core/Component/classes/BaseComponent.md#hidepopover)
 
 ---
 
@@ -7143,7 +7143,7 @@ The **`showPopover()`** method of the HTMLElement interface shows a popover elem
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`showPopover`](../../../../../core/component/classes/BaseComponent.md#showpopover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`showPopover`](../../../../../core/Component/classes/BaseComponent.md#showpopover)
 
 ---
 
@@ -7171,7 +7171,7 @@ The **`togglePopover()`** method of the HTMLElement interface toggles a popover 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`togglePopover`](../../../../../core/component/classes/BaseComponent.md#togglepopover)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`togglePopover`](../../../../../core/Component/classes/BaseComponent.md#togglepopover)
 
 ---
 
@@ -7215,7 +7215,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:17886
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`addEventListener`](../../../../../core/component/classes/BaseComponent.md#addeventlistener)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`addEventListener`](../../../../../core/Component/classes/BaseComponent.md#addeventlistener)
 
 #### Call Signature
 
@@ -7249,7 +7249,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:17887
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`addEventListener`](../../../../../core/component/classes/BaseComponent.md#addeventlistener)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`addEventListener`](../../../../../core/Component/classes/BaseComponent.md#addeventlistener)
 
 ---
 
@@ -7293,7 +7293,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:17888
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeEventListener`](../../../../../core/component/classes/BaseComponent.md#removeeventlistener)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeEventListener`](../../../../../core/Component/classes/BaseComponent.md#removeeventlistener)
 
 #### Call Signature
 
@@ -7327,7 +7327,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:17889
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeEventListener`](../../../../../core/component/classes/BaseComponent.md#removeeventlistener)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeEventListener`](../../../../../core/Component/classes/BaseComponent.md#removeeventlistener)
 
 ---
 
@@ -7347,7 +7347,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20130
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`blur`](../../../../../core/component/classes/BaseComponent.md#blur)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`blur`](../../../../../core/Component/classes/BaseComponent.md#blur)
 
 ---
 
@@ -7373,7 +7373,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:20132
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`focus`](../../../../../core/component/classes/BaseComponent.md#focus)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`focus`](../../../../../core/Component/classes/BaseComponent.md#focus)
 
 ---
 
@@ -7407,7 +7407,7 @@ The **`appendChild()`** method of the Node interface adds a node to the end of t
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`appendChild`](../../../../../core/component/classes/BaseComponent.md#appendchild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`appendChild`](../../../../../core/Component/classes/BaseComponent.md#appendchild)
 
 ---
 
@@ -7435,7 +7435,7 @@ The **`cloneNode()`** method of the Node interface returns a duplicate of the no
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`cloneNode`](../../../../../core/component/classes/BaseComponent.md#clonenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`cloneNode`](../../../../../core/Component/classes/BaseComponent.md#clonenode)
 
 ---
 
@@ -7463,7 +7463,7 @@ The **`compareDocumentPosition()`** method of the Node interface reports the pos
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`compareDocumentPosition`](../../../../../core/component/classes/BaseComponent.md#comparedocumentposition)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`compareDocumentPosition`](../../../../../core/Component/classes/BaseComponent.md#comparedocumentposition)
 
 ---
 
@@ -7491,7 +7491,7 @@ The **`contains()`** method of the Node interface returns a boolean value indica
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`contains`](../../../../../core/component/classes/BaseComponent.md#contains)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`contains`](../../../../../core/Component/classes/BaseComponent.md#contains)
 
 ---
 
@@ -7519,7 +7519,7 @@ The **`getRootNode()`** method of the Node interface returns the context object'
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`getRootNode`](../../../../../core/component/classes/BaseComponent.md#getrootnode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`getRootNode`](../../../../../core/Component/classes/BaseComponent.md#getrootnode)
 
 ---
 
@@ -7541,7 +7541,7 @@ The **`hasChildNodes()`** method of the Node interface returns a boolean value i
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`hasChildNodes`](../../../../../core/component/classes/BaseComponent.md#haschildnodes)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`hasChildNodes`](../../../../../core/Component/classes/BaseComponent.md#haschildnodes)
 
 ---
 
@@ -7579,7 +7579,7 @@ The **`insertBefore()`** method of the Node interface inserts a node before a re
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`insertBefore`](../../../../../core/component/classes/BaseComponent.md#insertbefore)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`insertBefore`](../../../../../core/Component/classes/BaseComponent.md#insertbefore)
 
 ---
 
@@ -7607,7 +7607,7 @@ The **`isDefaultNamespace()`** method of the Node interface accepts a namespace 
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`isDefaultNamespace`](../../../../../core/component/classes/BaseComponent.md#isdefaultnamespace)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`isDefaultNamespace`](../../../../../core/Component/classes/BaseComponent.md#isdefaultnamespace)
 
 ---
 
@@ -7635,7 +7635,7 @@ The **`isEqualNode()`** method of the Node interface tests whether two nodes are
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`isEqualNode`](../../../../../core/component/classes/BaseComponent.md#isequalnode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`isEqualNode`](../../../../../core/Component/classes/BaseComponent.md#isequalnode)
 
 ---
 
@@ -7663,7 +7663,7 @@ The **`isSameNode()`** method of the Node interface is a legacy alias the for th
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`isSameNode`](../../../../../core/component/classes/BaseComponent.md#issamenode)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`isSameNode`](../../../../../core/Component/classes/BaseComponent.md#issamenode)
 
 ---
 
@@ -7691,7 +7691,7 @@ The **`lookupNamespaceURI()`** method of the Node interface takes a prefix as pa
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`lookupNamespaceURI`](../../../../../core/component/classes/BaseComponent.md#lookupnamespaceuri)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`lookupNamespaceURI`](../../../../../core/Component/classes/BaseComponent.md#lookupnamespaceuri)
 
 ---
 
@@ -7719,7 +7719,7 @@ The **`lookupPrefix()`** method of the Node interface returns a string containin
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`lookupPrefix`](../../../../../core/component/classes/BaseComponent.md#lookupprefix)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`lookupPrefix`](../../../../../core/Component/classes/BaseComponent.md#lookupprefix)
 
 ---
 
@@ -7741,7 +7741,7 @@ The **`normalize()`** method of the Node interface puts the specified node and a
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`normalize`](../../../../../core/component/classes/BaseComponent.md#normalize)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`normalize`](../../../../../core/Component/classes/BaseComponent.md#normalize)
 
 ---
 
@@ -7775,7 +7775,7 @@ The **`removeChild()`** method of the Node interface removes a child node from t
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`removeChild`](../../../../../core/component/classes/BaseComponent.md#removechild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`removeChild`](../../../../../core/Component/classes/BaseComponent.md#removechild)
 
 ---
 
@@ -7813,7 +7813,7 @@ The **`replaceChild()`** method of the Node interface replaces a child node with
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`replaceChild`](../../../../../core/component/classes/BaseComponent.md#replacechild)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`replaceChild`](../../../../../core/Component/classes/BaseComponent.md#replacechild)
 
 ---
 
@@ -7843,7 +7843,7 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`append`](../../../../../core/component/classes/BaseComponent.md#append)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`append`](../../../../../core/Component/classes/BaseComponent.md#append)
 
 ---
 
@@ -7873,7 +7873,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27072
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`moveBefore`](../../../../../core/component/classes/BaseComponent.md#movebefore)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`moveBefore`](../../../../../core/Component/classes/BaseComponent.md#movebefore)
 
 ---
 
@@ -7903,7 +7903,7 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`prepend`](../../../../../core/component/classes/BaseComponent.md#prepend)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`prepend`](../../../../../core/Component/classes/BaseComponent.md#prepend)
 
 ---
 
@@ -7942,7 +7942,7 @@ Returns the first element that is a descendant of node that matches selectors.
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelector`](../../../../../core/component/classes/BaseComponent.md#queryselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelector`](../../../../../core/Component/classes/BaseComponent.md#queryselector)
 
 #### Call Signature
 
@@ -7970,7 +7970,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27087
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelector`](../../../../../core/component/classes/BaseComponent.md#queryselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelector`](../../../../../core/Component/classes/BaseComponent.md#queryselector)
 
 #### Call Signature
 
@@ -7998,7 +7998,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27088
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelector`](../../../../../core/component/classes/BaseComponent.md#queryselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelector`](../../../../../core/Component/classes/BaseComponent.md#queryselector)
 
 #### Call Signature
 
@@ -8028,7 +8028,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27090
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelector`](../../../../../core/component/classes/BaseComponent.md#queryselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelector`](../../../../../core/Component/classes/BaseComponent.md#queryselector)
 
 #### Call Signature
 
@@ -8056,7 +8056,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27091
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelector`](../../../../../core/component/classes/BaseComponent.md#queryselector)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelector`](../../../../../core/Component/classes/BaseComponent.md#queryselector)
 
 ---
 
@@ -8092,7 +8092,7 @@ Returns all element descendants of node that match selectors.
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/component/classes/BaseComponent.md#queryselectorall)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/Component/classes/BaseComponent.md#queryselectorall)
 
 #### Call Signature
 
@@ -8120,7 +8120,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27098
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/component/classes/BaseComponent.md#queryselectorall)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/Component/classes/BaseComponent.md#queryselectorall)
 
 #### Call Signature
 
@@ -8148,7 +8148,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27099
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/component/classes/BaseComponent.md#queryselectorall)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/Component/classes/BaseComponent.md#queryselectorall)
 
 #### Call Signature
 
@@ -8178,7 +8178,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27101
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/component/classes/BaseComponent.md#queryselectorall)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/Component/classes/BaseComponent.md#queryselectorall)
 
 #### Call Signature
 
@@ -8206,7 +8206,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:27102
 
 ##### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/component/classes/BaseComponent.md#queryselectorall)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`querySelectorAll`](../../../../../core/Component/classes/BaseComponent.md#queryselectorall)
 
 ---
 
@@ -8236,4 +8236,4 @@ Throws a "HierarchyRequestError" DOMException if the constraints of the node tre
 
 #### Inherited from
 
-[`BaseComponent`](../../../../../core/component/classes/BaseComponent.md).[`replaceChildren`](../../../../../core/component/classes/BaseComponent.md#replacechildren)
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`replaceChildren`](../../../../../core/Component/classes/BaseComponent.md#replacechildren)

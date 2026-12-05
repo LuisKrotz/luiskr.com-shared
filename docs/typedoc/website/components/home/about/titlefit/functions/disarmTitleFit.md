@@ -17,7 +17,7 @@ DOM, so the next mount re-arms from scratch.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The <about-section> component the session parks on.
 

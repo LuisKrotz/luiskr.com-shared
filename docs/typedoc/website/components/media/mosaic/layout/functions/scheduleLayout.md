@@ -16,7 +16,7 @@ Debounced repack — resize/RO paths coalesce into one rAF.
 
 ### host
 
-[`MediaMosaic`](../../../mediamosaic/classes/MediaMosaic.md)
+[`MediaMosaic`](../../../MediaMosaic/classes/MediaMosaic.md)
 
 ## Returns
 

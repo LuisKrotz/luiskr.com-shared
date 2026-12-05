@@ -18,7 +18,7 @@ re-appends the new size so the stored URL always carries exactly one.
 
 ### host
 
-[`CmsAboutEditor`](../../cmsabouteditor/classes/CmsAboutEditor.md)
+[`CmsAboutEditor`](../../CmsAboutEditor/classes/CmsAboutEditor.md)
 
 — the host component holding `aboutData.profilePicture`
 

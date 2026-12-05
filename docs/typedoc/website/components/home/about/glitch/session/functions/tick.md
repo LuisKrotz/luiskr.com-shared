@@ -22,7 +22,7 @@ healthy session → draw the frame.
 
 ### host
 
-[`AboutSection`](../../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../../AboutSection/classes/AboutSection.md)
 
 ## Returns
 

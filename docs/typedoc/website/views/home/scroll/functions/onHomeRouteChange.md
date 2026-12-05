@@ -16,7 +16,7 @@ Router hook — section navigations re-scroll; others return to top.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 ### to
 

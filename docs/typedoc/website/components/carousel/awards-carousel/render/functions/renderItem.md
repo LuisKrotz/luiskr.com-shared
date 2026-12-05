@@ -21,7 +21,7 @@ award images immune to the iOS lazy-in-transformed-track stall;
 
 ### host
 
-[`AwardsCarousel`](../../../awardscarousel/classes/AwardsCarousel.md)
+[`AwardsCarousel`](../../../AwardsCarousel/classes/AwardsCarousel.md)
 
 The AwardsCarousel element.
 
@@ -33,7 +33,7 @@ Slide data; null-safe (clones render undefined).
 
 ## Returns
 
-\| [`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+\| [`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 \| `null`
 
 Slide JSX or null.

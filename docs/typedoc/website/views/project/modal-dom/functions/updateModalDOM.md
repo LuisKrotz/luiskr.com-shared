@@ -16,7 +16,7 @@ Store → DOM modal sync (open: showModal + mount media; close: release).
 
 ### view
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 ## Returns
 

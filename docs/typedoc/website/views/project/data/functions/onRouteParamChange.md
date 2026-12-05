@@ -16,7 +16,7 @@ Router hook — project→project navigations reload data without remounting.
 
 ### view
 
-[`ViewProject`](../../project/classes/ViewProject.md)
+[`ViewProject`](../../Project/classes/ViewProject.md)
 
 ### to
 

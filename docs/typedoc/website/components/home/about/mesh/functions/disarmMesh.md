@@ -16,7 +16,7 @@ Stops the loop and detaches the canvas when the element unmounts.
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 ## Returns
 

@@ -18,10 +18,10 @@ error block for rows whose conversion failed.
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 — the host component holding `status.results`
 
 ## Returns
 
-[`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

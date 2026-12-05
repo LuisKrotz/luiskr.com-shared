@@ -16,10 +16,10 @@ Renders home.
 
 ### view
 
-[`ViewHome`](../../home/classes/ViewHome.md)
+[`ViewHome`](../../Home/classes/ViewHome.md)
 
 — the view
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

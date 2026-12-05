@@ -18,7 +18,7 @@ never fires; disengaged, the playlist auto-advance returns.
 
 ### host
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField component.
 

@@ -19,7 +19,7 @@ the featured flags into each locale's `related/projects` node.
 
 ### host
 
-[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
 
 — the host component holding the source `items`
 

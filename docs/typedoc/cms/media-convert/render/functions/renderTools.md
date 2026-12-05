@@ -22,11 +22,11 @@ Install button only appears when the plan can run without a root shell
 
 ### host
 
-[`CmsMediaConverter`](../../cmsmediaconverter/classes/CmsMediaConverter.md)
+[`CmsMediaConverter`](../../CmsMediaConverter/classes/CmsMediaConverter.md)
 
 — the host component
 
 ## Returns
 
-\| [`Element`](../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+\| [`Element`](../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)
 \| `null`

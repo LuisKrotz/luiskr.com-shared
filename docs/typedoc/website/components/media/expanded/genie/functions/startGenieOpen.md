@@ -17,7 +17,7 @@ into the modal's media box.
 
 ### el
 
-[`MediaExpanded`](../../../mediaexpanded/classes/MediaExpanded.md)
+[`MediaExpanded`](../../../MediaExpanded/classes/MediaExpanded.md)
 
 The <media-expanded> element.
 

@@ -19,7 +19,7 @@ orientation changes, and a one-shot refit once webfonts finish loading
 
 ### host
 
-[`DrawText`](../../../drawtext/classes/DrawText.md)
+[`DrawText`](../../../DrawText/classes/DrawText.md)
 
 — the draw-text element
 

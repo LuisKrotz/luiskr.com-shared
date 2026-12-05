@@ -21,7 +21,7 @@ shimmer paras print as ruled boxes the sheet already handles).
 
 ### host
 
-[`AboutSection`](../../../aboutsection/classes/AboutSection.md)
+[`AboutSection`](../../../AboutSection/classes/AboutSection.md)
 
 The AboutSection element.
 

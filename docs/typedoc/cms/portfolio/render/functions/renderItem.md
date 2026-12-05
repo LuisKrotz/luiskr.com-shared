@@ -21,7 +21,7 @@ desktop/mobile width×height dimension grid. `data-idx`/`data-field`/
 
 ### host
 
-[`CmsPortfolioList`](../../cmsportfoliolist/classes/CmsPortfolioList.md)
+[`CmsPortfolioList`](../../CmsPortfolioList/classes/CmsPortfolioList.md)
 
 — the host component (for image preview + items length)
 

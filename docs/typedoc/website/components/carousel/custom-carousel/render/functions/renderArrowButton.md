@@ -38,4 +38,4 @@ Ring circle's 2πr — shared with the dashoffset math.
 
 ## Returns
 
-[`Element`](../../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

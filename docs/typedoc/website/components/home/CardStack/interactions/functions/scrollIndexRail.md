@@ -18,7 +18,7 @@ actually overflowing: one viewport-length hop per click, smoothed.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

@@ -16,10 +16,10 @@ Renders the StarField view.
 
 ### host
 
-[`StarField`](../../../starfield/classes/StarField.md)
+[`StarField`](../../../StarField/classes/StarField.md)
 
 The StarField component.
 
 ## Returns
 
-[`Element`](../../../../../shared/src/globals/namespaces/jsx/type-aliases/Element.md)
+[`Element`](../../../../../shared/src/globals/namespaces/JSX/type-aliases/Element.md)

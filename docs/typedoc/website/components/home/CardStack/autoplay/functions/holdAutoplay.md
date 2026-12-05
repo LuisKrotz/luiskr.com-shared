@@ -20,7 +20,7 @@ returns — a user pause stays paused). The frozen state shares the
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 

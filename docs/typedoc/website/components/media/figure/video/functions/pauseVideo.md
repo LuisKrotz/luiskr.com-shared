@@ -16,7 +16,7 @@ Pauses playback (offscreen or pref change).
 
 ### fig
 
-[`MediaFigure`](../../../mediafigure/classes/MediaFigure.md)
+[`MediaFigure`](../../../MediaFigure/classes/MediaFigure.md)
 
 ### target
 

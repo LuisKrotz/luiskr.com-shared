@@ -19,7 +19,7 @@ live gesture) so every card glides along the fan curve to its new slot.
 
 ### host
 
-[`CardStack`](../../../cardstack/classes/CardStack.md)
+[`CardStack`](../../../CardStack/classes/CardStack.md)
 
 The CardStack element.
 
