@@ -151,21 +151,25 @@ const runJob = (url, outPath) =>
     })
   })
 
+/** Lighthouse explanation emitted only when the robots resource cannot be fetched. */
+const ROBOTS_FETCH_EXPLANATION = 'Lighthouse was unable to download a robots.txt file'
+
 /**
  * Detects a robots.txt probe failure in a completed Lighthouse report. The
  * probe uses Chrome's `Network.loadNetworkResource` with a two-second cap;
  * during the first cold parallel runs the preview can be compressing large
  * sibling-less JSON payloads, so this is a retryable local-infrastructure
- * flake rather than a page defect. A genuinely invalid robots file still
- * fails after every retry and then fails the assertion gate as before.
+ * flake rather than a page defect. A genuinely invalid robots file is not
+ * retried here: it reaches the configured assertion matrix unchanged.
  * @param {string} outPath report destination
- * @returns {boolean} true when the robots audit failed
+ * @returns {boolean} true when the robots audit could not fetch the file
  */
-const robotsAuditFailed = (outPath) => {
+const robotsFetchFailed = (outPath) => {
   try {
     const report = JSON.parse(fs.readFileSync(outPath, 'utf8'))
+    const audit = report.audits?.['robots-txt']
 
-    return report.audits?.['robots-txt']?.score === 0
+    return audit?.score === 0 && audit?.explanation === ROBOTS_FETCH_EXPLANATION
   } catch {
     return false
   }
@@ -185,7 +189,7 @@ const runJobWithRetry = async (url, outPath, attempts = 3) => {
     try {
       await runJob(url, outPath)
 
-      if (robotsAuditFailed(outPath)) {
+      if (robotsFetchFailed(outPath)) {
         throw new Error(`lighthouse ${url} could not fetch robots.txt`)
       }
 
