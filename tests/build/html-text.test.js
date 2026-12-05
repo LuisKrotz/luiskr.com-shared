@@ -10,6 +10,14 @@ describe('htmlToPlainText', () => {
     expect(htmlToPlainText('Alpha<br>beta&nbsp;&amp; &lt;gamma&gt;')).toBe('Alpha beta & <gamma>')
   })
 
+  test('keeps compact table cells and report key/value pairs word-separated', () => {
+    const table =
+      '<table><thead><tr><th>lines</th><th>statements</th><th>functions</th><th>branches</th></tr></thead>' +
+      '<tbody><tr><td><span class="docs-json-kv"><span class="docs-json-k">total</span><span>100</span></span></td></tr></tbody></table>'
+
+    expect(htmlToPlainText(table)).toBe('lines statements functions branches total 100')
+  })
+
   test('omits script and style subtrees instead of emitting their source', () => {
     expect(htmlToPlainText('safe<style>body{display:none}</style><script>alert(1)</script>')).toBe(
       'safe'

@@ -12,6 +12,17 @@ const window = new Window()
 const NON_COPY_ELEMENTS = 'script,style'
 
 /**
+ * Elements whose visual layout conveys word boundaries even when compact
+ * markup contains no literal whitespace. Tables generated for reports are
+ * the important case: adjacent cells would otherwise merge into one token.
+ */
+const FLOW_SEPARATOR_ELEMENTS =
+  'address,article,aside,blockquote,dd,div,dl,dt,figcaption,figure,footer,h1,h2,h3,h4,h5,h6,header,hr,li,main,nav,ol,p,pre,section,table,td,th,tr,ul'
+
+/** Report key labels are visually separated from values by CSS flex gap. */
+const REPORT_KEY_ELEMENTS = '.docs-json-k'
+
+/**
  * Converts CMS rich text to visible plain text.
  * `<br>` elements become whitespace before extraction; script/style subtrees are omitted.
  * @param {unknown} html Rich-text HTML payload.
@@ -26,6 +37,14 @@ export const htmlToPlainText = (html) => {
   for (const element of container.querySelectorAll(NON_COPY_ELEMENTS)) element.remove()
 
   for (const br of container.querySelectorAll('br')) br.replaceWith(document.createTextNode(' '))
+
+  for (const element of container.querySelectorAll(FLOW_SEPARATOR_ELEMENTS)) {
+    element.before(document.createTextNode(' '))
+  }
+
+  for (const element of container.querySelectorAll(REPORT_KEY_ELEMENTS)) {
+    element.after(document.createTextNode(' '))
+  }
 
   return (container.textContent || '').replace(/\s+/g, ' ').trim()
 }
