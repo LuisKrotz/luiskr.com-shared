@@ -64,12 +64,19 @@ so a '%XX'-encoded URL must decode before `manifest.has`. Malformed
 escapes (a '%' not followed by two hex digits) make decodeURI throw, so
 those short-circuit to the raw form.
 
+### `DESCRIPTION_SOURCE_MAX`
+
+Source markup needed to extract a ≤500-character description snippet.
+
 ### `toDescription`
 
 Strips markup from a translated rich-text string and compacts it into a
 meta-description-sized plain-text snippet (≤160 chars, cut at a word
-boundary). &nbsp; entities decode to regular spaces so the tag can sit
-in a content attribute.
+boundary). Only the leading markup is parsed: descriptions never need more
+than a few hundred visible characters, while docs payloads can be multi-
+megabyte machine-generated reports whose full DOM would exhaust the heap.
+&nbsp; entities decode to regular spaces so the tag can sit in a content
+attribute.
 
 ### `SEO_TITLE_MAX`
 
@@ -131,13 +138,47 @@ absent instead of being fabricated from build time or a placeholder.
 
 Recursively yields every sections node that carries a `src`.
 
+### `COMPRESS_BATCH_SIZE`
+
+Maximum uncompressed page payloads held before a parallel compression
+batch drains. The fan-out can emit tens of thousands of documents;
+unbounded buffering of every payload exceeds the default V8 heap.
+
+### `COMPRESS_BATCH_BYTES`
+
+Maximum uncompressed bytes held before a compression batch drains.
+
+### `compressedBatchCount`
+
+Compression count completed in batches before the final drain.
+
+### `writesSinceCompressDrain`
+
+Queued writes since the most recent compression batch.
+
+### `bytesSinceCompressDrain`
+
+Approximate uncompressed bytes queued since the most recent batch.
+
+### `drainCompressionBatch`
+
+Drains one bounded compression batch.
+
+- `@returns` {Promise<void>} resolves when the queued siblings are written
+
 ### `writeCompressed`
 
 Brotli + gzip siblings next to each emitted index.html (Firebase serves
-them). The plain file lands synchronously; the compressed siblings go
-through the shared queue so the emit loop never blocks on a ~30-60ms
-brotli-11 pass per page — drainCompressedWrites() runs them across the
-libuv threadpool at the end of the fan-out.
+them). The plain file lands synchronously; compressed siblings go through
+the shared queue. Count-and-byte bounded batches keep compression parallel
+without retaining either many payloads or a few generated multi-megabyte
+documents at once. This helper deliberately stays synchronous: holding the
+HTML string across an await would duplicate the queue's buffer retention in
+the async continuation.
+
+- `@param` {string} file absolute output path
+- `@param` {string} html document body
+- `@returns` {boolean} true when the caller should await drainCompressionBatch()
 
 ### `LCP_THUMB_MAX`
 

@@ -7,15 +7,7 @@
 
 ## Members
 
-### `window`
-
-Parser factory shared by build-time conversions; no scripts are executed.
-
-### `parser`
-
-HTML parser used instead of assigning untrusted markup through innerHTML.
-
-### `NON_COPY_ELEMENTS`
+### `RAW_TEXT_ELEMENTS`
 
 Elements whose contents are metadata/code rather than visible rich-text copy.
 
@@ -25,14 +17,28 @@ Elements whose visual layout conveys word boundaries even when compact
 markup contains no literal whitespace. Tables generated for reports are
 the important case: adjacent cells would otherwise merge into one token.
 
-### `REPORT_KEY_ELEMENTS`
+### `REPORT_KEY_CLASS`
 
 Report key labels are visually separated from values by CSS flex gap.
+
+### `appendSeparator`
+
+Appends one separator space unless visible output already ends in whitespace.
+
+### `readTag`
+
+Reads one tag body through its closing `>`, honoring quoted attribute values.
+
+- `@param` {string} input source markup
+- `@param` {number} start index of the opening `<`
+- `@returns` {{raw: string, end: number} | null} raw tag and following index
 
 ### `htmlToPlainText`
 
 Converts CMS rich text to visible plain text.
-`<br>` elements become whitespace before extraction; script/style subtrees are omitted.
+`<br>` and flow-layout element boundaries become whitespace; script/style
+subtrees are omitted. The scanner is intentionally memory-flat: it never
+materializes a DOM, regardless of payload size or malformed nesting.
 
 - `@param` {unknown} html Rich-text HTML payload.
 - `@returns` {string} Visible text with whitespace compacted.
