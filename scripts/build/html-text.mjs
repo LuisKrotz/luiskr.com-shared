@@ -146,7 +146,13 @@ export const htmlToPlainText = (html) => {
     const match = tag.raw.match(/^<\s*(\/?)\s*([a-zA-Z][a-zA-Z0-9:-]*)/u)
 
     if (!match) {
-      index = tag.end
+      // A `<` that does not open a syntactically valid tag is text in HTML
+      // (`latency < 50 ms`), not markup. Emit only that character and resume
+      // scanning after it; skipping to `tag.end` would erase the comparison
+      // through the next unrelated `>` in the source copy.
+      if (!rawTextElement) parts.push('<')
+
+      index = lt + 1
       continue
     }
 

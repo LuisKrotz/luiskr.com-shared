@@ -30,6 +30,10 @@ describe('htmlToPlainText', () => {
     )
   })
 
+  test('keeps less-than comparisons in visible copy', () => {
+    expect(htmlToPlainText('<p>latency < 50 ms</p>')).toBe('latency < 50 ms')
+  })
+
   test('does not double-decode encoded entities', () => {
     expect(htmlToPlainText('&amp;lt;script&amp;gt;')).toBe('&lt;script&gt;')
   })
