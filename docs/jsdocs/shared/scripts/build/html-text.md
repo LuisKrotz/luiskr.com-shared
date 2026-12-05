@@ -9,7 +9,11 @@
 
 ### `window`
 
-Parser document shared by build-time conversions; no scripts are executed.
+Parser factory shared by build-time conversions; no scripts are executed.
+
+### `parser`
+
+HTML parser used instead of assigning untrusted markup through innerHTML.
 
 ### `NON_COPY_ELEMENTS`
 
