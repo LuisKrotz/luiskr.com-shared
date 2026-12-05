@@ -43,7 +43,17 @@ export const DOC_ROOTS = Object.freeze([
     skip: ['docs', 'local-modules'],
   },
   { root: 'core', dir: 'core', label: 'Core Module', kind: 'source' },
-  { root: 'website', dir: 'website', label: 'Website Module', kind: 'source' },
+  {
+    root: 'website',
+    dir: 'website',
+    label: 'Website Module',
+    kind: 'source',
+    // public/ is generated/static web payload (notably multi-megabyte
+    // per-locale sitemaps and URL lists). Those files are served at their
+    // real meta URLs; rendering copies as docs pages multiplies the build's
+    // peak heap without adding documentation value.
+    skip: ['public'],
+  },
   { root: 'cms', dir: 'cms', label: 'CMS Module', kind: 'source' },
   {
     root: 'earth',

@@ -43,9 +43,8 @@ const DRAIN_CONCURRENCY = 64
 
 /**
  * Queued compression tasks — { file, buf } pairs. Buffers are retained
- * until their turn arrives: holding ~19k page buffers (~600MB worst
- * case) is deliberate — re-reading each file would double I/O and
- * invalidate AV-scan residency between write and compress.
+ * until their turn arrives; callers drain periodically during large fan-outs
+ * so backlog memory stays bounded without re-reading every file.
  * @type {Array<{file: string, buf: Buffer}>}
  */
 const pending = []
@@ -121,9 +120,9 @@ const runTask = async ({ file, buf }) => {
  * each task also opens file handles for the two sibling writes — with
  * ~19k queued tasks, unbounded fan-out opens handles faster than they
  * close and trips EMFILE on Windows. A fixed worker pool keeps at most
- * DRAIN_CONCURRENCY×2 handles in flight. Tasks queued after this call
- * would be missed, so callers must drain exactly once, after the emit
- * loop.
+ * DRAIN_CONCURRENCY×2 handles in flight. It may be called repeatedly for
+ * batch backpressure, but callers must await each drain before queueing more
+ * work — concurrent drains would race the shared pending queue.
  * @returns {Promise<number>} count of documents compressed
  */
 export const drainCompressedWrites = async () => {

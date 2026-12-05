@@ -247,14 +247,20 @@ const dec = (u) => (u.includes('%') && !/%(?![0-9a-fA-F]{2})/.test(u) ? decodeUR
 // resolve, so the query is mirrored, not imported).
 const MOBILE_MEDIA = '(max-width: 768px)'
 
+/** Source markup needed to extract a ≤500-character description snippet. */
+const DESCRIPTION_SOURCE_MAX = 16384
+
 /**
  * Strips markup from a translated rich-text string and compacts it into a
  * meta-description-sized plain-text snippet (≤160 chars, cut at a word
- * boundary). &nbsp; entities decode to regular spaces so the tag can sit
- * in a content attribute.
+ * boundary). Only the leading markup is parsed: descriptions never need more
+ * than a few hundred visible characters, while docs payloads can be multi-
+ * megabyte machine-generated reports whose full DOM would exhaust the heap.
+ * &nbsp; entities decode to regular spaces so the tag can sit in a content
+ * attribute.
  */
 const toDescription = (html, max = 160) => {
-  const text = htmlToPlainText(html)
+  const text = htmlToPlainText(String(html || '').slice(0, DESCRIPTION_SOURCE_MAX))
 
   if (text.length <= max) return text
 
@@ -471,13 +477,56 @@ function* walkMedia(node) {
 }
 
 /**
- * Brotli + gzip siblings next to each emitted index.html (Firebase serves
- * them). The plain file lands synchronously; the compressed siblings go
- * through the shared queue so the emit loop never blocks on a ~30-60ms
- * brotli-11 pass per page — drainCompressedWrites() runs them across the
- * libuv threadpool at the end of the fan-out.
+ * Maximum uncompressed page payloads held before a parallel compression
+ * batch drains. The fan-out can emit tens of thousands of documents;
+ * unbounded buffering of every payload exceeds the default V8 heap.
  */
-const writeCompressed = (file, html) => queueCompressedWrite(file, html)
+const COMPRESS_BATCH_SIZE = 128
+
+/** Maximum uncompressed bytes held before a compression batch drains. */
+const COMPRESS_BATCH_BYTES = 64 * 1024 * 1024
+
+/** Compression count completed in batches before the final drain. */
+let compressedBatchCount = 0
+
+/** Queued writes since the most recent compression batch. */
+let writesSinceCompressDrain = 0
+
+/** Approximate uncompressed bytes queued since the most recent batch. */
+let bytesSinceCompressDrain = 0
+
+/**
+ * Drains one bounded compression batch.
+ * @returns {Promise<void>} resolves when the queued siblings are written
+ */
+const drainCompressionBatch = async () => {
+  compressedBatchCount += await drainCompressedWrites()
+  writesSinceCompressDrain = 0
+  bytesSinceCompressDrain = 0
+}
+
+/**
+ * Brotli + gzip siblings next to each emitted index.html (Firebase serves
+ * them). The plain file lands synchronously; compressed siblings go through
+ * the shared queue. Count-and-byte bounded batches keep compression parallel
+ * without retaining either many payloads or a few generated multi-megabyte
+ * documents at once. This helper deliberately stays synchronous: holding the
+ * HTML string across an await would duplicate the queue's buffer retention in
+ * the async continuation.
+ * @param {string} file absolute output path
+ * @param {string} html document body
+ * @returns {boolean} true when the caller should await drainCompressionBatch()
+ */
+const writeCompressed = (file, html) => {
+  queueCompressedWrite(file, html)
+  writesSinceCompressDrain++
+  bytesSinceCompressDrain += Buffer.byteLength(html)
+
+  return (
+    writesSinceCompressDrain >= COMPRESS_BATCH_SIZE ||
+    bytesSinceCompressDrain >= COMPRESS_BATCH_BYTES
+  )
+}
 
 /**
  * Largest fetched thumb payload worth inlining as a data URI. The old
@@ -3972,14 +4021,14 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
       const publicFile = path.join(distDir, route.path, 'index.html')
 
       withFsRetry(() => fs.mkdirSync(path.dirname(publicFile), { recursive: true }))
-      writeCompressed(publicFile, out)
+      if (writeCompressed(publicFile, out)) await drainCompressionBatch()
       written++
 
       if (loc !== 'en' && !route.emitAtPublicPath) {
         const langsFile = path.join(distDir, 'langs', route.path, 'index.html')
 
         withFsRetry(() => fs.mkdirSync(path.dirname(langsFile), { recursive: true }))
-        writeCompressed(langsFile, out)
+        if (writeCompressed(langsFile, out)) await drainCompressionBatch()
         written++
       }
     }
@@ -4046,7 +4095,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
 
       try {
         withFsRetry(() => fs.mkdirSync(path.dirname(file), { recursive: true }))
-        writeCompressed(file, out)
+        if (writeCompressed(file, out)) await drainCompressionBatch()
         written++
       } catch (err) {
         console.warn(`[locale-pages] docs page skipped ${urlPath}:`, err?.message || err)
@@ -4148,9 +4197,13 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
 
   syncFirebaseRewrites()
 
-  // Every queued .br/.gz sibling resolves across the libuv threadpool here
-  // — ~19k brotli-11 passes previously ran serially on this thread.
-  const compressed = await drainCompressedWrites()
+  // Remaining queued .br/.gz siblings resolve across the libuv threadpool
+  // here; earlier bounded batches already kept peak memory below the heap.
+  const compressed = compressedBatchCount + (await drainCompressedWrites())
+
+  compressedBatchCount = 0
+  writesSinceCompressDrain = 0
+  bytesSinceCompressDrain = 0
 
   return { html: rootHtml, written, locales: VALID_LANGS.length - 1, compressed }
 }
@@ -4380,7 +4433,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
 
   const { html, written, locales } = await buildLocalePages(DIST)
 
-  writeCompressed(indexPath, html)
+  if (writeCompressed(indexPath, html)) await drainCompressionBatch()
 
   const swPath = path.join(DIST, 'service-worker.js')
 
@@ -4393,7 +4446,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       /\{url:"index\.html",revision:"[^"]+"\}/,
       `{url:"index.html",revision:"${htmlHash}"}`
     )
-    writeCompressed(swPath, sw)
+    if (writeCompressed(swPath, sw)) await drainCompressionBatch()
   }
 
   // Root/sw siblings queue after buildLocalePages' internal drain — flush

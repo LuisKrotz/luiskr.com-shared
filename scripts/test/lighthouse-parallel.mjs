@@ -39,6 +39,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const OUT_DIR = path.join(ROOT, '.lighthouseci')
 const LH_BIN = path.join(ROOT, 'node_modules', 'lighthouse', 'cli', 'index.js')
 
+/** Generated localhost certificate the preview server uses for TLS. */
+const PREVIEW_CA_FILE = path.join(ROOT, 'cms', 'dev', 'https', 'localhost.pem')
+
 const config = require(path.join(ROOT, 'lighthouserc.cjs'))
 const collect = config.ci?.collect ?? {}
 
@@ -122,7 +125,21 @@ const runJob = (url, outPath) =>
         `--output-path=${outPath}`,
         `--chrome-flags=${chromeFlags}`,
       ],
-      { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'], shell: false }
+      {
+        cwd: ROOT,
+        stdio: ['ignore', 'pipe', 'pipe'],
+        shell: false,
+        env: {
+          ...process.env,
+          // Lighthouse's robots.txt probe runs in the Node process rather
+          // than Chrome, so chromeFlags cannot trust the preview's self-signed
+          // localhost certificate. Trust only that generated CA file here —
+          // narrower than disabling TLS verification for the whole child.
+          ...(process.env.NODE_EXTRA_CA_CERTS || !fs.existsSync(PREVIEW_CA_FILE)
+            ? {}
+            : { NODE_EXTRA_CA_CERTS: PREVIEW_CA_FILE }),
+        },
+      }
     )
 
     let stdout = ''
