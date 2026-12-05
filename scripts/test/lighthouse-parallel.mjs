@@ -122,13 +122,33 @@ const runJob = (url, outPath) =>
         `--output-path=${outPath}`,
         `--chrome-flags=${chromeFlags}`,
       ],
-      { cwd: ROOT, stdio: 'ignore', shell: false }
+      { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'], shell: false }
     )
 
+    let stdout = ''
+    let stderr = ''
+
+    const capture = (current, chunk) => `${current}${chunk}`.slice(-4096)
+
+    child.stdout.on('data', (chunk) => {
+      stdout = capture(stdout, chunk)
+    })
+    child.stderr.on('data', (chunk) => {
+      stderr = capture(stderr, chunk)
+    })
+
     child.on('error', reject)
-    child.on('exit', (code) =>
-      code === 0 ? resolve() : reject(new Error(`lighthouse ${url} exited ${code}`))
-    )
+    child.on('close', (code) => {
+      if (code === 0) {
+        resolve()
+
+        return
+      }
+
+      const detail = (stderr || stdout).trim().split('\n').slice(-12).join('\n')
+
+      reject(new Error(`lighthouse ${url} exited ${code}${detail ? `\n${detail}` : ''}`))
+    })
   })
 
 /**
