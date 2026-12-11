@@ -31,10 +31,18 @@ import { fileURLToPath } from 'node:url'
 const require = createRequire(import.meta.url)
 
 // Windows does not register a system Chrome that chrome-launcher can
-// discover; Puppeteer's managed browser is already the repository's
-// headless-Chrome dependency, so expose it through chrome-launcher's
-// standard CHROME_PATH override unless the host provides its own.
-process.env.CHROME_PATH ||= await puppeteer.executablePath()
+// discover; Puppeteer's browser is already the repository's headless-Chrome
+// dependency, so expose it through chrome-launcher's standard CHROME_PATH
+// override when that managed browser is actually installed. On CI the
+// transitive package can be present without its postinstall download, while
+// the runner already provides system Chrome — leaving CHROME_PATH unset then
+// keeps chrome-launcher's own discovery path authoritative.
+if (!process.env.CHROME_PATH) {
+  const executablePath = await puppeteer.executablePath()
+
+  if (fs.existsSync(executablePath)) process.env.CHROME_PATH = executablePath
+}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const OUT_DIR = path.join(ROOT, '.lighthouseci')
 const LH_BIN = path.join(ROOT, 'node_modules', 'lighthouse', 'cli', 'index.js')
