@@ -30,14 +30,15 @@ import { fileURLToPath } from 'node:url'
 
 const require = createRequire(import.meta.url)
 
-// Windows does not register a system Chrome that chrome-launcher can
-// discover; Puppeteer's browser is already the repository's headless-Chrome
-// dependency, so expose it through chrome-launcher's standard CHROME_PATH
-// override when that managed browser is actually installed. On CI the
-// transitive package can be present without its postinstall download, while
-// the runner already provides system Chrome — leaving CHROME_PATH unset then
-// keeps chrome-launcher's own discovery path authoritative.
-if (!process.env.CHROME_PATH) {
+// Windows development hosts do not register a system Chrome that
+// chrome-launcher can discover; Puppeteer's browser is already the
+// repository's headless-Chrome dependency, so expose it through
+// chrome-launcher's standard CHROME_PATH override when that managed browser
+// is actually installed. CI is deliberately excluded: the runner image
+// provides a system Chrome whose sandbox helper is provisioned by its
+// package, while Puppeteer's zip-extracted browser can fail sandbox setup on
+// restricted Ubuntu hosts.
+if (!process.env.CHROME_PATH && !process.env.CI) {
   const executablePath = await puppeteer.executablePath()
 
   if (fs.existsSync(executablePath)) process.env.CHROME_PATH = executablePath
