@@ -68,10 +68,10 @@ import {
   CMS_SECURITY_HEADERS,
   SITE_SECURITY_HEADERS,
 } from '../serve/security-headers.mjs'
-import { resolveDistFile } from '../serve/safe-dist-file.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
+const DIST_ROOT = path.resolve(DIST_DIR)
 const REPORT_DIR = path.join(ROOT, 'experiments', 'docs', 'reports')
 const SUMMARY_FILE = path.join(REPORT_DIR, 'a11y-checker.json')
 const BASELINE_FILE = path.join(REPORT_DIR, 'a11y-baseline.json')
@@ -257,9 +257,9 @@ const serveDist = () =>
     const server = http.createServer((req, res) => {
       try {
         const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname)
-        let file = resolveDistFile(DIST_DIR, urlPath)
+        let file = path.resolve(DIST_ROOT, `.${urlPath}`)
 
-        if (!file) {
+        if (file !== DIST_ROOT && !file.startsWith(`${DIST_ROOT}${path.sep}`)) {
           res.writeHead(403).end()
 
           return

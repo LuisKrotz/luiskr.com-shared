@@ -49,10 +49,9 @@ import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
 import puppeteer from 'puppeteer-core'
 
-import { resolveDistFile } from '../serve/safe-dist-file.mjs'
-
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
+const DIST_ROOT = path.resolve(DIST_DIR)
 const REPORT_DIR = path.join(ROOT, 'reports', 'print-check')
 const SUMMARY_FILE = path.join(REPORT_DIR, 'print-check.json')
 
@@ -191,9 +190,9 @@ const MIME = {
 function serveDist() {
   const server = http.createServer((req, res) => {
     const url = decodeURIComponent((req.url || '/').split('?')[0])
-    let file = resolveDistFile(DIST_DIR, url)
+    let file = path.resolve(DIST_ROOT, `.${url}`)
 
-    if (!file) {
+    if (file !== DIST_ROOT && !file.startsWith(`${DIST_ROOT}${path.sep}`)) {
       res.writeHead(403)
       res.end()
       return
