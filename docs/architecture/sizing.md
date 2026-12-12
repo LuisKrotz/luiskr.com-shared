@@ -455,20 +455,10 @@ var(--rs-list-avail, 100dvh))` — the smaller of a host-set design cap
   the same geometry.
 - Links size to text (`%TTL_*` placeholders), never a fixed box.
 
-### Feedback — `cookie-banner`, `site-toast`, `stats-hud`, skeletons
+### Feedback — `site-toast`, `stats-hud`, skeletons
 
 `core/sass/components/feedback/`
 
-- **CookieBanner** — a fixed **full-width** bottom bar (`left/right:0`)
-  whose inner row extends `%MAXAREA` (content aligns to the grid
-  gutter); vertical padding steps `md → lg` at 768 and the row wraps
-  (`flex-wrap`) when the copy + buttons can't share one line. The
-  banner's host box stays 0 because the bar is `position:fixed`, so JS
-  measures the bar's `offsetHeight` (ResizeObserver, re-armed every
-  render) and publishes `--cookie-banner-h` on `documentElement`; the
-  document sheet consumes it as `main { padding-bottom }` — clearance
-  while visible, property removed entirely once answered so the page
-  reclaims the space.
 - **SiteToast** — desktop `max-width:400px` column docked bottom-right
   at `$space-xl` + `env(safe-area-inset-bottom)`; ≤768 spans
   edge-to-edge (`left/right: $space-sm`, `max-width:none`) so the
@@ -550,7 +540,7 @@ aspect` (or `aspect-ratio` property); `object-fit` only decides how
 6. **JS publishes, CSS consumes** — runtime-measured values travel as
    custom properties on the nearest host (`--carousel-*`,
    `--about-picture-w`, `--rs-list-avail`, `--cover-max-h`,
-   `--genie-*`, `--cookie-banner-h`); the stylesheet stays declarative.
+   `--genie-*`); the stylesheet stays declarative.
 7. **≤1024 halves natural media** — the `HALF_NATURAL` contract: on
    mobile/tablet, media boxes render at ≤ half natural dimensions
    (`HALF_NATURAL_SCALE`) — bandwidth and layout both respect the

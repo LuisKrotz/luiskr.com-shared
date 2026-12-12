@@ -74,8 +74,7 @@ document
     ├── <main>                 router swaps route views here
     │     └── <home-view> | <project-view> | <legal-view> | <not-found-view>
     │           └── components → each is a BaseComponent with own shadow root
-    ├── <stats-hud>            dev/perf overlay (opt-in via preferences)
-    └── <cookie-banner>
+    └── <stats-hud>            dev/perf overlay (opt-in via preferences)
 ```
 
 Each `BaseComponent`:
