@@ -67,11 +67,12 @@ import {
   CMS_PATH_RE,
   CMS_SECURITY_HEADERS,
   SITE_SECURITY_HEADERS,
+  indexDistFiles,
+  lookupDistFile,
 } from '../serve/security-headers.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
-const DIST_ROOT = path.resolve(DIST_DIR)
 const REPORT_DIR = path.join(ROOT, 'experiments', 'docs', 'reports')
 const SUMMARY_FILE = path.join(REPORT_DIR, 'a11y-checker.json')
 const BASELINE_FILE = path.join(REPORT_DIR, 'a11y-baseline.json')
@@ -254,22 +255,13 @@ const canonicalRoutes = (routes) => {
 /** Starts the loopback static server for dist/. Resolves with {server, base}. */
 const serveDist = () =>
   new Promise((resolve, reject) => {
+    const files = indexDistFiles(DIST_DIR)
     const server = http.createServer((req, res) => {
       try {
         const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname)
-        let file = path.resolve(DIST_ROOT, `.${urlPath}`)
+        const file = lookupDistFile(files, urlPath)
 
-        if (file !== DIST_ROOT && !file.startsWith(`${DIST_ROOT}${path.sep}`)) {
-          res.writeHead(403).end()
-
-          return
-        }
-
-        if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
-          file = path.join(file, 'index.html')
-        }
-
-        if (!fs.existsSync(file)) {
+        if (!file) {
           res.writeHead(404).end()
 
           return
