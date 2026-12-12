@@ -65,21 +65,6 @@ const printLighthouseFailureDetails = () => {
   }
 }
 
-/**
- * Runs the LHCI assertion step and expands any category failure into its
- * weighted audit causes before propagating the failing exit status.
- * @returns {void}
- */
-const runLighthouseAssert = () => {
-  try {
-    runNode('node_modules/@lhci/cli/src/cli.js', ['assert'])
-  } catch (error) {
-    printLighthouseFailureDetails()
-
-    throw error
-  }
-}
-
 // Version stamp: --sync mirrors package.json#version into .env's
 // VITE_APP_VERSION before the tier builds inline it; --bump then consumes
 // the build id (patch++ on VITE_BUILD_ID) so the next build counts up.
@@ -100,6 +85,14 @@ if (verifyLighthouse) {
   // Parallel collect across all routes × runs (lhci autorun is serial);
   // lhci assert then applies the configured gates to the fresh LHRs.
   runNode('shared/scripts/test/lighthouse-parallel.mjs')
-  runLighthouseAssert()
+
+  try {
+    runNode('node_modules/@lhci/cli/src/cli.js', ['assert'])
+  } catch (error) {
+    printLighthouseFailureDetails()
+
+    throw error
+  }
+
   runNode('shared/scripts/build/deploy-info.mjs')
 }
