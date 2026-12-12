@@ -49,6 +49,8 @@ import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
 import puppeteer from 'puppeteer-core'
 
+import { resolveDistFile } from '../serve/safe-dist-file.mjs'
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
 const REPORT_DIR = path.join(ROOT, 'reports', 'print-check')
@@ -189,14 +191,17 @@ const MIME = {
 function serveDist() {
   const server = http.createServer((req, res) => {
     const url = decodeURIComponent((req.url || '/').split('?')[0])
-    let file = path.join(DIST_DIR, url)
-    if (!file.startsWith(DIST_DIR)) {
+    let file = resolveDistFile(DIST_DIR, url)
+
+    if (!file) {
       res.writeHead(403)
       res.end()
       return
     }
+
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html')
     if (!fs.existsSync(file) && fs.existsSync(`${file}.html`)) file = `${file}.html`
+
     // Mirrors firebase.json's rewrite ladder: a real 404 page wins when
     // the build emits one, else the `** → /index.html` SPA fallback —
     // an unmatched route boots the app and the router renders NotFound,

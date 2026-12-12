@@ -68,6 +68,7 @@ import {
   CMS_SECURITY_HEADERS,
   SITE_SECURITY_HEADERS,
 } from '../serve/security-headers.mjs'
+import { resolveDistFile } from '../serve/safe-dist-file.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
@@ -256,10 +257,9 @@ const serveDist = () =>
     const server = http.createServer((req, res) => {
       try {
         const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname)
-        const rel = urlPath.replace(/^\/+/, '')
-        let file = path.join(DIST_DIR, rel)
+        let file = resolveDistFile(DIST_DIR, urlPath)
 
-        if (!file.startsWith(DIST_DIR)) {
+        if (!file) {
           res.writeHead(403).end()
 
           return
