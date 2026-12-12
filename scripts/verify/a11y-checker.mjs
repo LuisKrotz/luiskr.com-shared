@@ -84,6 +84,9 @@ const GATING_LEVELS = new Set(['violation', 'potentialviolation', 'recommendatio
 /** XPath fragment accessibility-checker emits for nodes inside a shadow root. */
 const SHADOW_XPATH_MARKER = '#document-fragment'
 
+/** Mounted application shell — absent while the prerendered SEO fallback owns #app. */
+const APP_SHELL_SELECTOR = 'app-root'
+
 /** Rules whose computed paint walk is unreliable across shadow-root boundaries. */
 const SHADOW_UNRELIABLE_RULES = new Set(['text_contrast_sufficient'])
 
@@ -401,6 +404,20 @@ const main = async () => {
         // that is covered by the settle waits below.
         await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 })
 
+        // Legal/article pages ship a painted inert SEO fallback before the
+        // module bundle boots. That fallback has no intro veil, so the
+        // loader wait alone can scan the wrong document under CPU
+        // contention; wait for the real custom-element shell first. The
+        // bounded lapse still lets the post-load mounted probe retry/fail
+        // honestly instead of hanging the whole scan.
+        await page
+          .waitForFunction(
+            (selector) => !!document.querySelector(selector),
+            { timeout: 60000 },
+            APP_SHELL_SELECTOR
+          )
+          .catch(() => {})
+
         // Settle: the boot veil lifts when the app finishes mounting —
         // that is the state a real user (and Readability) sees. Bounded
         // wait: a page that never finishes boots still gets scanned.
@@ -594,10 +611,12 @@ const main = async () => {
 
           const mounted = await page
             .evaluate(
-              () =>
+              (selector) =>
                 document.title.length > 0 &&
                 document.documentElement.hasAttribute('lang') &&
-                document.querySelectorAll('body *').length > 20
+                !!document.querySelector(selector) &&
+                document.querySelectorAll('body *').length > 20,
+              APP_SHELL_SELECTOR
             )
             .catch(() => false)
 
