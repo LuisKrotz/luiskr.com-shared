@@ -84,8 +84,12 @@ const GATING_LEVELS = new Set(['violation', 'potentialviolation', 'recommendatio
 /** XPath fragment accessibility-checker emits for nodes inside a shadow root. */
 const SHADOW_XPATH_MARKER = '#document-fragment'
 
-/** Mounted application shell — absent while the prerendered SEO fallback owns #app. */
-const APP_SHELL_SELECTOR = 'app-root'
+/**
+ * Mounted application shell — absent while the prerendered SEO fallback owns
+ * #app. The CMS is a separate bundle whose auth watchdog mounts the login or
+ * dashboard element instead of the public site's app-root.
+ */
+const APP_SHELL_SELECTOR = 'app-root, view-admin-login, view-cms-dashboard'
 
 /** Rules whose computed paint walk is unreliable across shadow-root boundaries. */
 const SHADOW_UNRELIABLE_RULES = new Set(['text_contrast_sufficient'])
@@ -614,8 +618,7 @@ const main = async () => {
               (selector) =>
                 document.title.length > 0 &&
                 document.documentElement.hasAttribute('lang') &&
-                !!document.querySelector(selector) &&
-                document.querySelectorAll('body *').length > 20,
+                !!document.querySelector(selector),
               APP_SHELL_SELECTOR
             )
             .catch(() => false)
