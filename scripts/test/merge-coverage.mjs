@@ -164,6 +164,12 @@ for (const [name, { root, src }] of emit) {
   }
 
   const outDir = coverageDir(root)
+
+  // The HTML tree is replace-only output: istanbul writes the pages for the
+  // current map but never deletes pages for sources removed since the last
+  // run. Clearing the owned report directory keeps deleted components out of
+  // the docs portal, sitemap, and deploy-info bundle.
+  fs.rmSync(outDir, { recursive: true, force: true })
   fs.mkdirSync(outDir, { recursive: true })
   fs.writeFileSync(path.join(outDir, 'coverage-final.json'), JSON.stringify(filtered.toJSON()))
 
