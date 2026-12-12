@@ -3,8 +3,8 @@
  * @description <app-root> — the application's shell custom element.
  *
  * Owns the persistent chrome around the routed <main> outlet:
- *   <app-nav>, <preferences-modal>, <lang-dialog>, <cookie-banner>,
- *   <stats-hud>, the top progress bar, and #view-outlet which hosts the
+ *   <app-nav>, <preferences-modal>, <lang-dialog>, <stats-hud>, the top
+ *   progress bar, and #view-outlet which hosts the
  *   current route's view element (view-home, view-project, view-legal,
  *   view-not-found, view-space-playground).
  *
@@ -41,7 +41,7 @@ import { loadAppData } from './app/data.js'
 import { initAppInputListeners } from './app/input.js'
 import { updateAppModalState } from './app/modal.js'
 import { checkAppScroll, updateAppSectionTops } from './app/scroll.js'
-import type { AppNavEl, AppTranslations, CookieBannerEl, PrefModalEl } from './app/types.js'
+import type { AppNavEl, AppTranslations, PrefModalEl } from './app/types.js'
 import { flipAppView, updateAppViewContent } from './app/view.js'
 import type { RouteDescriptor } from '@core/router/router.js'
 import { applyAnimationDesc } from '@core/utils/a11y/animation-desc.js'
@@ -51,14 +51,13 @@ import { ANIMATION_IDS } from '@core/tokens/data/animation-ids.js'
 
 import appStyles from '@core/sass/components/shell/app.scss?tiers'
 import '@website/components/nav/AppNav.js'
-import '@website/components/feedback/CookieBanner.js'
 
 /**
  * Application shell element. Extends the shared BaseComponent (shadow DOM,
  * scoped listeners, store subscription, _updateDom re-render pipeline).
  */
 export class AppRoot extends BaseComponent {
-  // The locale's APP dictionary — fanned out to nav/cookie/pref children.
+  // The locale's APP dictionary — fanned out to nav/pref children.
   translations: AppTranslations | null = null
   // Drives the top progress bar while a route swap is in flight.
   routeLoading = false
@@ -242,7 +241,6 @@ export class AppRoot extends BaseComponent {
     const PreferencesModal = COMPONENT_TAGS.PREFERENCES_MODAL
     const LangDialog = COMPONENT_TAGS.LANG_DIALOG
     const SearchModal = COMPONENT_TAGS.SEARCH_MODAL
-    const CookieBanner = COMPONENT_TAGS.COOKIE_BANNER
     const StatsHud = COMPONENT_TAGS.STATS_HUD
 
     // The routed view — a dynamic tag name (e.g. 'view-home') resolved
@@ -286,7 +284,6 @@ export class AppRoot extends BaseComponent {
           </div>
         </main>
 
-        <CookieBanner />
         <StatsHud />
       </div>
     )
@@ -299,10 +296,6 @@ export class AppRoot extends BaseComponent {
     const nav = this.$<AppNavEl>(COMPONENT_TAGS.APP_NAV)
 
     if (nav) nav.translations = this.translations
-
-    const cookie = this.$<CookieBannerEl>(COMPONENT_TAGS.COOKIE_BANNER)
-
-    if (cookie) cookie.translations = this.translations
 
     // The preferences modal takes only its own sub-tree of the dict.
     const pref = this.$<PrefModalEl>(COMPONENT_TAGS.PREFERENCES_MODAL)

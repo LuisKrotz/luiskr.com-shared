@@ -31,7 +31,6 @@ import { DB_PATHS } from '@core/tokens/routes/paths.js'
 import { CAROUSEL_CLASSES } from '@core/tokens/classes/carousel.js'
 import { CAROUSEL_SELECTORS } from '@core/tokens/selectors/carousel.js'
 import { DRAW_TEXT_CLASSES } from '@core/tokens/classes/draw-text.js'
-import { COOKIE_CLASSES } from '@core/tokens/classes/cookies.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { FORM_ATTRS } from '@core/tokens/attrs/form.js'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
@@ -49,7 +48,6 @@ const rootDir = path.join(__dirname, '..', '..', '..')
 const AREA_DIRS = ['shared/src', DB_PATHS.CORE_SEGMENT, 'website', 'cms', 'experiments']
 const areaRoots = AREA_DIRS.map((d) => path.join(rootDir, d))
 const coreDir = path.join(rootDir, DB_PATHS.CORE_SEGMENT)
-const websiteDir = path.join(rootDir, 'website')
 
 // Collectors: component scss (excluding base/ sheets) + all source files
 // matching a given extension set across the five area roots.
@@ -265,7 +263,6 @@ describe('Style Governance & Zero-Hardcoding Enforcement', () => {
     const targetFiles = [
       'website/components/carousel/CustomCarousel.tsx',
       'website/components/media/DrawText.tsx',
-      'website/components/feedback/CookieBanner.tsx',
       'website/components/feedback/StatsHud.tsx',
       'website/components/media/MediaFigure.tsx',
       'core/safari/patch.ts',
@@ -277,8 +274,6 @@ describe('Style Governance & Zero-Hardcoding Enforcement', () => {
       DRAW_TEXT_CLASSES.DRAW_TEXT_VISIBLE,
       DRAW_TEXT_CLASSES.DRAW_TEXT_DONE,
       '0 0 44 44',
-      COOKIE_CLASSES.COOKIES_BUTTONS_ACCEPT,
-      COOKIE_CLASSES.COOKIES_BUTTONS_REFUSE,
     ]
 
     const violations = []
@@ -317,14 +312,6 @@ describe('Style Governance & Zero-Hardcoding Enforcement', () => {
     }
 
     expect(violations).toEqual([])
-  })
-
-  // ── 7. CookieBanner HTML rendering verification ─────────────────────────────
-  test('Rule 7: CookieBanner renders message HTML via dangerouslySetInnerHTML', () => {
-    const bannerPath = path.join(websiteDir, 'components/feedback/CookieBanner.tsx')
-    const content = fs.readFileSync(bannerPath, 'utf-8')
-
-    expect(content).toContain('dangerouslySetInnerHTML')
   })
 
   // ── 8. Core token groups are defined and frozen ───────────────────────────

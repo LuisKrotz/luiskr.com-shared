@@ -42,20 +42,20 @@ The boot sequence, in order:
 
 ### Source map
 
-| File                           | What it does                                                                                                                                                                                                       |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `src/App.tsx`                  | `<app-root>` — the shell custom element. Owns the persistent chrome: `<app-nav>`, `<preferences-modal>`, `<lang-dialog>`, `<cookie-banner>`, `<stats-hud>`, progress bar, and `#view-outlet` hosting routed views. |
-| `src/main.ts`                  | Public-site entry point (modern ESM bundle) — boot order above.                                                                                                                                                    |
-| `src/registerServiceWorker.ts` | Registers the Workbox-generated service worker in production; an available update triggers a hard reload so users never run a stale shell.                                                                         |
-| `src/app/boot.ts`              | Shell bootstrap — preferences, data load, lazy dialog/HUD imports, router subscription, listeners, intro loader.                                                                                                   |
-| `src/app/data.ts`              | Locale data loading — fetches the `APP` translation node per locale, fans it out, caches the loaded lang.                                                                                                          |
-| `src/app/input.ts`             | Global input listeners — keyboard shortcuts, pointer handlers, preference triggers.                                                                                                                                |
-| `src/app/modal.ts`             | Modal-state DOM sync — `modal-open` on html/body, modifier class mirror, iOS fixed-position scroll lock.                                                                                                           |
-| `src/app/scroll.ts`            | Scroll tracking — `#about`/`#contact` section tops, `activeSection`/`onBottom` in sync.                                                                                                                            |
-| `src/app/types.ts`             | Shared structural types — the `APP` translation dictionary plus augmented element types.                                                                                                                           |
-| `src/app/view.ts`              | View-outlet reconciliation — same-tag routes delegate to `onRouteParamChange`; new views lazy-import their chunk then cross-fade.                                                                                  |
-| `src/globals.d.ts`             | Global type declarations.                                                                                                                                                                                          |
-| `src/modules.d.ts`             | Module-specifier type declarations (virtual modules, CSS imports, etc.).                                                                                                                                           |
+| File                           | What it does                                                                                                                                                                                    |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/App.tsx`                  | `<app-root>` — the shell custom element. Owns the persistent chrome: `<app-nav>`, `<preferences-modal>`, `<lang-dialog>`, `<stats-hud>`, progress bar, and `#view-outlet` hosting routed views. |
+| `src/main.ts`                  | Public-site entry point (modern ESM bundle) — boot order above.                                                                                                                                 |
+| `src/registerServiceWorker.ts` | Registers the Workbox-generated service worker in production; an available update triggers a hard reload so users never run a stale shell.                                                      |
+| `src/app/boot.ts`              | Shell bootstrap — preferences, data load, lazy dialog/HUD imports, router subscription, listeners, intro loader.                                                                                |
+| `src/app/data.ts`              | Locale data loading — fetches the `APP` translation node per locale, fans it out, caches the loaded lang.                                                                                       |
+| `src/app/input.ts`             | Global input listeners — keyboard shortcuts, pointer handlers, preference triggers.                                                                                                             |
+| `src/app/modal.ts`             | Modal-state DOM sync — `modal-open` on html/body, modifier class mirror, iOS fixed-position scroll lock.                                                                                        |
+| `src/app/scroll.ts`            | Scroll tracking — `#about`/`#contact` section tops, `activeSection`/`onBottom` in sync.                                                                                                         |
+| `src/app/types.ts`             | Shared structural types — the `APP` translation dictionary plus augmented element types.                                                                                                        |
+| `src/app/view.ts`              | View-outlet reconciliation — same-tag routes delegate to `onRouteParamChange`; new views lazy-import their chunk then cross-fade.                                                               |
+| `src/globals.d.ts`             | Global type declarations.                                                                                                                                                                       |
+| `src/modules.d.ts`             | Module-specifier type declarations (virtual modules, CSS imports, etc.).                                                                                                                        |
 
 ---
 

@@ -321,7 +321,6 @@ try {
           'expand-modal',
           'media-expanded',
           'site-toast',
-          'cookie-banner',
           'stats-hud',
           'skip-link',
           'print-src',

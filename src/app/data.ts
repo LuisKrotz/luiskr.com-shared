@@ -10,7 +10,7 @@ import { DB_PATHS } from '@core/tokens/routes/paths.js'
 import store from '@core/store.js'
 import { fetchFirebaseDb } from '@core/utils/data/db.js'
 import type { DbSnapshot } from '@core/utils/data/db.js'
-import type { AppNavEl, AppTranslations, CookieBannerEl, PrefModalEl } from './types.js'
+import type { AppNavEl, AppTranslations, PrefModalEl } from './types.js'
 import type { AppRoot } from '../App.js'
 import { devError } from '@core/devlog.js'
 
@@ -61,10 +61,6 @@ export function loadAppData(c: AppRoot): void {
     const nav = c.$<AppNavEl>(COMPONENT_TAGS.APP_NAV)
 
     if (nav) nav.translations = c.translations
-
-    const cookie = c.$<CookieBannerEl>(COMPONENT_TAGS.COOKIE_BANNER)
-
-    if (cookie) cookie.translations = c.translations
 
     const pref = c.$<PrefModalEl>(COMPONENT_TAGS.PREFERENCES_MODAL)
 
