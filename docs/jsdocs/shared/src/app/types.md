@@ -19,10 +19,6 @@ Shape of the translations/<locale>/APP dictionary node.
 
 ### (module scope)
 
-<cookie-banner> reached through the shell — only the translations prop is used.
-
-### (module scope)
-
 <preferences-modal> reached through the shell — `pref` node + open flag.
 
 ### (module scope)

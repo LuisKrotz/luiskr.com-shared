@@ -11,7 +11,7 @@ const LOADER_UI_KEYS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/data/ui-keys.ts:117
+Defined in: core/tokens/data/ui-keys.ts:105
 
 Frozen loader ui key map — sole declaration site for these tokens; consumers read members
 and never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes the

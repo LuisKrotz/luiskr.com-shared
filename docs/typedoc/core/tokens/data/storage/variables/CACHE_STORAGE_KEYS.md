@@ -17,6 +17,6 @@ const CACHE_STORAGE_KEYS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/data/storage.ts:27
+Defined in: core/tokens/data/storage.ts:26
 
 Caches storage keys.

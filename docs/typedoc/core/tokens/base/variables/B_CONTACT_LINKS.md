@@ -8,7 +8,7 @@
 const _B_CONTACT_LINKS: 'contact-links'
 ```
 
-Defined in: core/tokens/base.ts:328
+Defined in: core/tokens/base.ts:323
 
 BEM block fragment "b contact links" — the secondary channel list (phone,
 LinkedIn, GitHub) in the redesigned contact band — composed by the token

@@ -6,7 +6,6 @@
 
 ```ts
 const APP_EVENTS: Readonly<{
-  COOKIE_ACTION: 'cookieAction'
   SLIDE_CHANGE: 'slidechange'
   AUTOPLAY_STOP: 'autoplaystop'
   AUTOPLAY_START: 'autoplaystart'

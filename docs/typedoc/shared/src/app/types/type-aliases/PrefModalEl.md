@@ -8,7 +8,7 @@
 type PrefModalEl = HTMLElement & object
 ```
 
-Defined in: shared/src/app/types.ts:30
+Defined in: shared/src/app/types.ts:27
 
 <preferences-modal> reached through the shell — `pref` node + open flag.
 

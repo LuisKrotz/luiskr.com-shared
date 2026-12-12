@@ -8,6 +8,6 @@
 const _K_ABOUT_SECTION: 'about-section' = 'about-section'
 ```
 
-Defined in: core/tokens/base.ts:590
+Defined in: core/tokens/base.ts:581
 
 Token key "k about section" — single source for the repeated literal.

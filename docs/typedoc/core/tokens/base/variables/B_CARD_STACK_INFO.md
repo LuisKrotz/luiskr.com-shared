@@ -8,7 +8,7 @@
 const _B_CARD_STACK_INFO: 'card-stack-info'
 ```
 
-Defined in: core/tokens/base.ts:520
+Defined in: core/tokens/base.ts:511
 
 BEM block fragment `card-stack-info` — the active-project text column
 (title, subtitle, description, "Check out" link) beside/below the fan;

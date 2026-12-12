@@ -8,7 +8,7 @@
 const _K_STAR_FIELD: 'starField' = 'starField'
 ```
 
-Defined in: core/tokens/base.ts:581
+Defined in: core/tokens/base.ts:572
 
 Shared key token `starField` — single source for a literal repeated across modules
 (zero-hardcoding rule 5).

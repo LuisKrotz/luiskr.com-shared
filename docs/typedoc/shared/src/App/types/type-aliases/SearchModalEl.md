@@ -8,7 +8,7 @@
 type SearchModalEl = HTMLElement & object
 ```
 
-Defined in: shared/src/app/types.ts:36
+Defined in: shared/src/app/types.ts:33
 
 <search-modal> reached through the shell — only the open flag is driven.
 

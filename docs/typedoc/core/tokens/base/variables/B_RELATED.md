@@ -8,6 +8,6 @@
 const _B_RELATED: 'related-list' = 'related-list'
 ```
 
-Defined in: core/tokens/base.ts:120
+Defined in: core/tokens/base.ts:115
 
 BEM block fragment "b related" — composed by the token groups below into full class names.

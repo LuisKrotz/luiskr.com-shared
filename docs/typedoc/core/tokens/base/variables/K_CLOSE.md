@@ -8,6 +8,6 @@
 const _K_CLOSE: 'close' = 'close'
 ```
 
-Defined in: core/tokens/base.ts:554
+Defined in: core/tokens/base.ts:545
 
 Token key "k close" — single source for the repeated literal.

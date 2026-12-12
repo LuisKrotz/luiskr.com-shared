@@ -16,6 +16,17 @@ for videos (full size + VIDEO_SCALE'd fallback — the browser walks the
 <source> list until one resolves, so webm-first means "use webm when it
 exists, mp4 otherwise"), or the thumb URL for images.
 
+### `handleThumbError`
+
+Recovers a failed thumb paint without ever leaving the browser's broken
+image glyph visible: an unproven optimistic thumb first falls back to the
+compressed full image, and a dead full image falls back to the figure's
+intrinsic SVG placeholder. One-shot stage flags make the handler
+idempotent — a placeholder failure cannot re-enter the error loop.
+
+- `@param` fig Media figure owning the failed thumb.
+- `@param` event Error event from the thumb image.
+
 ### `refreshManifestMedia`
 
 Re-resolves the media's URL matrix once the bucket manifest lands and

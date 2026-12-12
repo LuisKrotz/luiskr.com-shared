@@ -8,7 +8,7 @@
 function getAuthInstance(): Promise<Auth>
 ```
 
-Defined in: core/firebase.ts:179
+Defined in: core/firebase.ts:178
 
 Lazily imports firebase/auth once and returns the shared Auth instance.
 Concurrent callers share _authPromise so the chunk is fetched exactly once.

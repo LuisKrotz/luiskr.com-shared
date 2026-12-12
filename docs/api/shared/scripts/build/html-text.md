@@ -33,6 +33,16 @@ Reads one tag body through its closing `>`, honoring quoted attribute values.
 - `@param` {number} start index of the opening `<`
 - `@returns` {{raw: string, end: number} | null} raw tag and following index
 
+### `rawCloseIndex`
+
+Finds the next raw-text element close without interpreting `<` characters
+inside script/style source as markup.
+
+- `@param` {string} input source markup
+- `@param` {string} name lowercase raw-text element name
+- `@param` {number} start search offset
+- `@returns` {number} close-tag offset, or -1 when absent
+
 ### `htmlToPlainText`
 
 Converts CMS rich text to visible plain text.

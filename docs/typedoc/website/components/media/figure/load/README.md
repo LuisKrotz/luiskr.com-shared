@@ -7,6 +7,7 @@
 ## Functions
 
 - [resolveMediaSources](functions/resolveMediaSources.md)
+- [handleThumbError](functions/handleThumbError.md)
 - [refreshManifestMedia](functions/refreshManifestMedia.md)
 - [mediaPlaceholder](functions/mediaPlaceholder.md)
 - [warmFirstRung](functions/warmFirstRung.md)

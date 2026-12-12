@@ -8,7 +8,7 @@
 function refreshManifestMedia(fig): void
 ```
 
-Defined in: website/components/media/figure/load.ts:129
+Defined in: website/components/media/figure/load.ts:170
 
 Re-resolves the media's URL matrix once the bucket manifest lands and
 patches the LIVE shadow DOM — never a wholesale _updateDom, which would

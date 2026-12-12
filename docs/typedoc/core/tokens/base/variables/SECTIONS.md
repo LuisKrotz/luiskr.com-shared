@@ -12,7 +12,7 @@ const SECTIONS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/base.ts:681
+Defined in: core/tokens/base.ts:672
 
 Frozen sections map — sole declaration site for these tokens; consumers read members and
 never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes the token

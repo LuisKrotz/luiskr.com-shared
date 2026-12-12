@@ -150,12 +150,6 @@ Re-exports [CONTACT_CLASSES](../tokens/classes/contact/variables/CONTACT_CLASSES
 
 ---
 
-### COOKIE\_CLASSES
-
-Re-exports [COOKIE_CLASSES](../tokens/classes/cookies/variables/COOKIE_CLASSES.md)
-
----
-
 ### DRAW\_TEXT\_CLASSES
 
 Re-exports [DRAW_TEXT_CLASSES](../tokens/classes/draw-text/variables/DRAW_TEXT_CLASSES.md)
@@ -525,12 +519,6 @@ Re-exports [SECTION_UI_KEYS](../tokens/data/ui-keys/variables/SECTION_UI_KEYS.md
 ### NAV\_UI\_KEYS
 
 Re-exports [NAV_UI_KEYS](../tokens/data/ui-keys/variables/NAV_UI_KEYS.md)
-
----
-
-### COOKIE\_UI\_KEYS
-
-Re-exports [COOKIE_UI_KEYS](../tokens/data/ui-keys/variables/COOKIE_UI_KEYS.md)
 
 ---
 
@@ -1395,12 +1383,6 @@ Re-exports [CAROUSEL_SELECTORS](../tokens/selectors/carousel/variables/CAROUSEL_
 ### COMMON\_SELECTORS
 
 Re-exports [COMMON_SELECTORS](../tokens/selectors/common/variables/COMMON_SELECTORS.md)
-
----
-
-### COOKIE\_SELECTORS
-
-Re-exports [COOKIE_SELECTORS](../tokens/selectors/cookies/variables/COOKIE_SELECTORS.md)
 
 ---
 

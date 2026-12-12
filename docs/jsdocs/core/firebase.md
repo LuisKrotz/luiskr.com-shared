@@ -36,7 +36,7 @@ fallback keeps the previous behavior.
 
 Firebase project configuration. apiKey resolves at runtime; the rest are
 public project identifiers (auth domain, RTDB URL, project id, storage
-bucket, sender id, app id, analytics measurement id).
+bucket, sender id, and app id).
 
 ### `app`
 

@@ -8,7 +8,7 @@
 function renderMediaFigure(c): Element
 ```
 
-Defined in: website/components/media/figure/render.tsx:32
+Defined in: website/components/media/figure/render.tsx:33
 
 Renders media figure.
 

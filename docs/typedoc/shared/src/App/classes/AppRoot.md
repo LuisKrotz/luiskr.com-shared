@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../README.md) / [shared/src/App](../README.md) / AppRoot
 
-Defined in: shared/src/App.tsx:60
+Defined in: shared/src/App.tsx:59
 
 Application shell element. Extends the shared BaseComponent (shadow DOM,
 scoped listeners, store subscription, _updateDom re-render pipeline).
@@ -21,7 +21,7 @@ scoped listeners, store subscription, _updateDom re-render pipeline).
 new AppRoot(): AppRoot;
 ```
 
-Defined in: shared/src/App.tsx:95
+Defined in: shared/src/App.tsx:94
 
 #### Returns
 
@@ -172,7 +172,7 @@ translations:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:62
+Defined in: shared/src/App.tsx:61
 
 ---
 
@@ -182,7 +182,7 @@ Defined in: shared/src/App.tsx:62
 routeLoading: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:64
+Defined in: shared/src/App.tsx:63
 
 ---
 
@@ -192,7 +192,7 @@ Defined in: shared/src/App.tsx:64
 activeSection: string = SECTIONS.HOME
 ```
 
-Defined in: shared/src/App.tsx:66
+Defined in: shared/src/App.tsx:65
 
 ---
 
@@ -202,7 +202,7 @@ Defined in: shared/src/App.tsx:66
 onBottom: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:68
+Defined in: shared/src/App.tsx:67
 
 ---
 
@@ -212,7 +212,7 @@ Defined in: shared/src/App.tsx:68
 currentViewTag: string
 ```
 
-Defined in: shared/src/App.tsx:70
+Defined in: shared/src/App.tsx:69
 
 ---
 
@@ -222,7 +222,7 @@ Defined in: shared/src/App.tsx:70
 _aboutTop: number = 600
 ```
 
-Defined in: shared/src/App.tsx:73
+Defined in: shared/src/App.tsx:72
 
 ---
 
@@ -232,7 +232,7 @@ Defined in: shared/src/App.tsx:73
 _contactTop: number = 1500
 ```
 
-Defined in: shared/src/App.tsx:74
+Defined in: shared/src/App.tsx:73
 
 ---
 
@@ -242,7 +242,7 @@ Defined in: shared/src/App.tsx:74
 _sectionsMeasured: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:75
+Defined in: shared/src/App.tsx:74
 
 ---
 
@@ -252,7 +252,7 @@ Defined in: shared/src/App.tsx:75
 _lastMeasureAttempt: number = 0
 ```
 
-Defined in: shared/src/App.tsx:76
+Defined in: shared/src/App.tsx:75
 
 ---
 
@@ -262,7 +262,7 @@ Defined in: shared/src/App.tsx:76
 _scrollH: number = 0
 ```
 
-Defined in: shared/src/App.tsx:78
+Defined in: shared/src/App.tsx:77
 
 Cached document height — refreshed by updateSectionTops on body resize.
 
@@ -274,7 +274,7 @@ Cached document height — refreshed by updateSectionTops on body resize.
 _loadedLang: string | null = null;
 ```
 
-Defined in: shared/src/App.tsx:79
+Defined in: shared/src/App.tsx:78
 
 ---
 
@@ -286,7 +286,7 @@ _introLoader:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:80
+Defined in: shared/src/App.tsx:79
 
 ---
 
@@ -298,7 +298,7 @@ _pageBackdrop:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:82
+Defined in: shared/src/App.tsx:81
 
 Dithered WebGL lobe field behind every route — null until boot mounts it.
 
@@ -310,7 +310,7 @@ Dithered WebGL lobe field behind every route — null until boot mounts it.
 _docObserver: ResizeObserver | null = null;
 ```
 
-Defined in: shared/src/App.tsx:84
+Defined in: shared/src/App.tsx:83
 
 Watches document height so onBottom/activeSection never go stale.
 
@@ -322,7 +322,7 @@ Watches document height so onBottom/activeSection never go stale.
 _scrollRaf: number = 0
 ```
 
-Defined in: shared/src/App.tsx:86
+Defined in: shared/src/App.tsx:85
 
 Pending rAF coalescing burst scroll events into one checkScroll per frame.
 
@@ -334,7 +334,7 @@ Pending rAF coalescing burst scroll events into one checkScroll per frame.
 _bootCleanups: () => void[] = [];
 ```
 
-Defined in: shared/src/App.tsx:93
+Defined in: shared/src/App.tsx:92
 
 Singleton-scope subscription disposers armed by mountAppShell —
 router.subscribe and the cyrillic-font store subscriber live on
@@ -4404,7 +4404,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get modal(): ModalObject;
 ```
 
-Defined in: shared/src/App.tsx:100
+Defined in: shared/src/App.tsx:99
 
 Current modal descriptor from the store ({ open, class, transform }).
 
@@ -4422,7 +4422,7 @@ Current modal descriptor from the store ({ open, class, transform }).
 get locale(): string;
 ```
 
-Defined in: shared/src/App.tsx:105
+Defined in: shared/src/App.tsx:104
 
 Active locale code (en, pt, gl, …).
 
@@ -4955,7 +4955,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: shared/src/App.tsx:115
+Defined in: shared/src/App.tsx:114
 
 Lifecycle: runs once when <app-root> connects to the DOM.
 Applies persisted preferences, boots data loading, wires the router
@@ -4978,7 +4978,7 @@ modal/dialog/HUD chunks so they aren't on the critical path.
 onDestroy(): void;
 ```
 
-Defined in: shared/src/App.tsx:120
+Defined in: shared/src/App.tsx:119
 
 Lifecycle: releases the intro loader, page backdrop + document observer when the element disconnects.
 
@@ -4998,7 +4998,7 @@ Lifecycle: releases the intro loader, page backdrop + document observer when the
 onStoreUpdate(): void;
 ```
 
-Defined in: shared/src/App.tsx:144
+Defined in: shared/src/App.tsx:143
 
 Store-subscription callback: reloads locale data when the language
 changes and re-applies modal open/close state to the shell.
@@ -5019,7 +5019,7 @@ changes and re-applies modal open/close state to the shell.
 _updateModalState(): void;
 ```
 
-Defined in: shared/src/App.tsx:166
+Defined in: shared/src/App.tsx:165
 
 Syncs modal state into the DOM without a full re-render:
 
@@ -5041,7 +5041,7 @@ Syncs modal state into the DOM without a full re-render:
 initInputListeners(): void;
 ```
 
-Defined in: shared/src/App.tsx:177
+Defined in: shared/src/App.tsx:176
 
 Tracks the input method ('pointer' vs 'touch') in the store so styles
 can suppress sticky hover states on touch devices. Prefers the unified
@@ -5061,7 +5061,7 @@ imagery shouldn't be right-click-saved or dragged).
 loadData(): void;
 ```
 
-Defined in: shared/src/App.tsx:186
+Defined in: shared/src/App.tsx:185
 
 Loads the locale's translation nodes (APP, slugs, components) via the
 static-first SWR layer and pushes them into the store + already-mounted
@@ -5079,7 +5079,7 @@ children. Skips nodes already cached for the current locale.
 updateSectionTops(): void;
 ```
 
-Defined in: shared/src/App.tsx:196
+Defined in: shared/src/App.tsx:195
 
 Measures the document offsets of the #about and #contact section markers
 inside the home view's shadow DOM (deepQuerySelector pierces it) and
@@ -5098,7 +5098,7 @@ _sectionsMeasured false so checkScroll retries lazily.
 checkScroll(): void;
 ```
 
-Defined in: shared/src/App.tsx:206
+Defined in: shared/src/App.tsx:205
 
 Scroll handler: computes near-bottom state and the active home section
 (home/about/contact) from measured tops, then pushes both to <app-nav>
@@ -5117,7 +5117,7 @@ No-ops on non-home routes except still feeding the nav its state.
 _updateViewContent(to?, _from?): void;
 ```
 
-Defined in: shared/src/App.tsx:215
+Defined in: shared/src/App.tsx:214
 
 Reconciles #view-outlet with the target route's view tag. If the same
 view type is already mounted (e.g. project→project), delegates to its
@@ -5146,7 +5146,7 @@ onRouteParamChange instead of remounting; otherwise flips the view.
 _flipToView(outlet, _to?): Promise<void>;
 ```
 
-Defined in: shared/src/App.tsx:226
+Defined in: shared/src/App.tsx:225
 
 Swaps the outlet's child for a new route view element. Dynamically
 imports the route chunk first (each route is a separate lazy chunk),
@@ -5176,7 +5176,7 @@ first-mount take the instant-swap path.
 render(): Element;
 ```
 
-Defined in: shared/src/App.tsx:234
+Defined in: shared/src/App.tsx:233
 
 JSX template: persistent chrome + routed outlet. The view tag is a
 dynamic component (CurrentView = this.currentViewTag).
@@ -5197,7 +5197,7 @@ dynamic component (CurrentView = this.currentViewTag).
 onUpdated(): void;
 ```
 
-Defined in: shared/src/App.tsx:296
+Defined in: shared/src/App.tsx:293
 
 Lifecycle: after each re-render, re-pushes translations and modal state into children.
 

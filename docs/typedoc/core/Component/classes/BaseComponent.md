@@ -30,7 +30,6 @@ relies on being uniform:
 - [`LangDialog`](../../../website/components/dialogs/LangDialog/classes/LangDialog.md)
 - [`PreferencesModal`](../../../website/components/dialogs/PreferencesModal/classes/PreferencesModal.md)
 - [`SearchModal`](../../../website/components/dialogs/SearchModal/classes/SearchModal.md)
-- [`CookieBanner`](../../../website/components/feedback/CookieBanner/classes/CookieBanner.md)
 - [`SiteToast`](../../../website/components/feedback/SiteToast/classes/SiteToast.md)
 - [`AboutSection`](../../../website/components/home/AboutSection/classes/AboutSection.md)
 - [`AwardsMentions`](../../../website/components/home/AwardsMentions/classes/AwardsMentions.md)

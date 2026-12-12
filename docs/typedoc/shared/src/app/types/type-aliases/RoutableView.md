@@ -8,7 +8,7 @@
 type RoutableView = Element & object
 ```
 
-Defined in: shared/src/app/types.ts:43
+Defined in: shared/src/app/types.ts:40
 
 A mounted view element that may implement onRouteParamChange — the
 outlet calls it when a same-tag route updates params (project→project

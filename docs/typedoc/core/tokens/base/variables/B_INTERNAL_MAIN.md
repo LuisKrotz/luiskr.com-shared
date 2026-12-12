@@ -8,6 +8,6 @@
 const _B_INTERNAL_MAIN: 'internal-main'
 ```
 
-Defined in: core/tokens/base.ts:390
+Defined in: core/tokens/base.ts:385
 
 BEM block fragment "b internal main" — composed by the token groups below into full class names.

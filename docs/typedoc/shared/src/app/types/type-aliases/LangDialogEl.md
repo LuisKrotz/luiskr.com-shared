@@ -8,7 +8,7 @@
 type LangDialogEl = HTMLElement & object
 ```
 
-Defined in: shared/src/app/types.ts:33
+Defined in: shared/src/app/types.ts:30
 
 <lang-dialog> reached through the shell — only the open flag is driven.
 

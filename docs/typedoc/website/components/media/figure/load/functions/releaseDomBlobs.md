@@ -8,7 +8,7 @@
 function releaseDomBlobs(fig): void
 ```
 
-Defined in: website/components/media/figure/load.ts:273
+Defined in: website/components/media/figure/load.ts:314
 
 Releases every display-sized object URL a figure still holds — called
 from onDestroy so the blob store can't grow across route changes. An

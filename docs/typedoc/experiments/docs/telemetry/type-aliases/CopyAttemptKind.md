@@ -8,6 +8,6 @@
 type CopyAttemptKind = 'copy' | 'cut' | 'printscreen' | 'print' | 'contextmenu'
 ```
 
-Defined in: experiments/docs/telemetry.ts:27
+Defined in: experiments/docs/telemetry.ts:25
 
 Guard surfaces that generate telemetry — each maps to one event type.

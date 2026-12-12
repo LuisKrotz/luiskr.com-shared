@@ -1080,7 +1080,6 @@ _Shared primitives every surface builds on — no direct UI._
 | [`carousel.ts`](core/tokens/classes/carousel.md)               | Custom carousel class tokens (project/related carousels) —        |
 | [`cms.ts`](core/tokens/classes/cms.md)                         | CMS shell class tokens — token group.                             |
 | [`contact.ts`](core/tokens/classes/contact.md)                 | Contact section class tokens — token group.                       |
-| [`cookies.ts`](core/tokens/classes/cookies.md)                 | Cookie banner class tokens — token group.                         |
 | [`docs.ts`](core/tokens/classes/docs.md)                       | Docs-portal class tokens — BEM block `docs` + modifiers.          |
 | [`draw-text.ts`](core/tokens/classes/draw-text.md)             | DrawText word/char reveal class tokens — grouped subset of        |
 | [`effects.ts`](core/tokens/classes/effects.md)                 | Ambient effect canvas class tokens — fluid background,            |
@@ -1121,7 +1120,6 @@ _Shared primitives every surface builds on — no direct UI._
 | [`about.ts`](core/tokens/css/about.md)               | About-section CSS custom-property names — grouped subset    |
 | [`card-stack.ts`](core/tokens/css/card-stack.md)     | Card-stack CSS custom-property names — grouped subset       |
 | [`carousel.ts`](core/tokens/css/carousel.md)         | Carousel-related CSS custom-property names — grouped subset |
-| [`cookies.ts`](core/tokens/css/cookies.md)           | Cookie-banner CSS custom-property names — grouped subset of |
 | [`field.ts`](core/tokens/css/field.md)               | Backdrop-field palette CSS custom-property names — the      |
 | [`genie.ts`](core/tokens/css/genie.md)               | Genie-transition origin CSS custom-property names — grouped |
 | [`menu.ts`](core/tokens/css/menu.md)                 | Menu ink CSS custom-property names — grouped subset of      |
@@ -1281,7 +1279,6 @@ _Shared primitives every surface builds on — no direct UI._
 | [`card-stack.ts`](core/tokens/selectors/card-stack.md)       | Card-stack deck selector tokens — token group.           |
 | [`carousel.ts`](core/tokens/selectors/carousel.md)           | Custom carousel selector tokens — grouped subset of      |
 | [`common.ts`](core/tokens/selectors/common.md)               | Generic/shared selector tokens — grouped subset of       |
-| [`cookies.ts`](core/tokens/selectors/cookies.md)             | Cookie banner selector tokens — token group.             |
 | [`docs.ts`](core/tokens/selectors/docs.md)                   | Docs-portal query-selector tokens — grouped subset of    |
 | [`draw-text.ts`](core/tokens/selectors/draw-text.md)         | DrawText selector tokens — token group.                  |
 | [`loader.ts`](core/tokens/selectors/loader.md)               | Intro loader selector tokens — grouped subset of         |
@@ -2428,11 +2425,10 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                              | What it does                                                      |
-| ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`CookieBanner.tsx`](website/components/feedback/CookieBanner.md) | &lt;cookie-banner&gt; — consent notice bar: accept/decline        |
-| [`SiteToast.tsx`](website/components/feedback/SiteToast.md)       | &lt;site-toast&gt; — the in-page notification surface             |
-| [`StatsHud.tsx`](website/components/feedback/StatsHud.md)         | &lt;stats-hud&gt; — the stats-for-nerds overlay: a compact HUD in |
+| File                                                        | What it does                                                      |
+| ----------------------------------------------------------- | ----------------------------------------------------------------- |
+| [`SiteToast.tsx`](website/components/feedback/SiteToast.md) | &lt;site-toast&gt; — the in-page notification surface             |
+| [`StatsHud.tsx`](website/components/feedback/StatsHud.md)   | &lt;stats-hud&gt; — the stats-for-nerds overlay: a compact HUD in |
 
 ## Entry points
 
@@ -2769,6 +2765,22 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
+| File                                                                       | What it does |
+| -------------------------------------------------------------------------- | ------------ |
+| [`luiskr_nav_glyph.js`](website/public/wasm/nav-glyph/luiskr_nav_glyph.md) | —            |
+
+## Entry points
+
+_Boot surfaces: what the user sees first on each bundle._
+
+| File                                                                       | What it does |
+| -------------------------------------------------------------------------- | ------------ |
+| [`luiskr_ring_fill.js`](website/public/wasm/ring-fill/luiskr_ring_fill.md) | —            |
+
+## Entry points
+
+_Boot surfaces: what the user sees first on each bundle._
+
 | File                                                                          | What it does |
 | ----------------------------------------------------------------------------- | ------------ |
 | [`luiskr_ring_sheen.js`](website/public/wasm/ring-sheen/luiskr_ring_sheen.md) | —            |
@@ -2912,7 +2924,6 @@ _Boot surfaces: what the user sees first on each bundle._
 | [`sections-aboutsection.test.js`](website/tests/components/home/sections-aboutsection.test.md)     | Split from sections.test.js — covers the "AboutSection" describe. |
 | [`sections-awardsmentions.test.js`](website/tests/components/home/sections-awardsmentions.test.md) | Split from sections.test.js — covers the "AwardsMentions"         |
 | [`sections-contactsection.test.js`](website/tests/components/home/sections-contactsection.test.md) | Split from sections.test.js — covers the "ContactSection"         |
-| [`sections-cookiebanner.test.js`](website/tests/components/home/sections-cookiebanner.test.md)     | Split from sections.test.js — covers the "CookieBanner" describe. |
 
 ## Entry points
 
@@ -3008,17 +3019,13 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                                                                              | What it does                                                                    |
-| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`cookie-banner-define-guard-tails.test.js`](website/tests/coverage/components/feedback/cookie-banner-define-guard-tails.test.md) | Coverage tail for feedback/CookieBanner.tsx — the                               |
-| [`cookiebanner-banner-space.test.js`](website/tests/coverage/components/feedback/cookiebanner-banner-space.test.md)               | Coverage tail for CookieBanner's --cookie-banner-h                              |
-| [`cookiebanner-tails-test-js.test.js`](website/tests/coverage/components/feedback/cookiebanner-tails-test-js.test.md)             | Split from coverage-tails.test.js — covers the "CookieBanner tails" describe.   |
-| [`cookiebanner-tails.test.js`](website/tests/coverage/components/feedback/cookiebanner-tails.test.md)                             | Split from coverage-tails-4.test.js — covers the "CookieBanner tails" describe. |
-| [`print-chrome-wrapup-tails.test.js`](website/tests/coverage/components/feedback/print-chrome-wrapup-tails.test.md)               | Coverage tails for feedback/CookieBanner.tsx +                                  |
-| [`site-toast-dismiss-timer-tails.test.js`](website/tests/coverage/components/feedback/site-toast-dismiss-timer-tails.test.md)     | Coverage tail for feedback/SiteToast.tsx — the _dismiss                         |
-| [`statshud-defined-tails.test.js`](website/tests/coverage/components/feedback/statshud-defined-tails.test.md)                     | Coverage tail for components/feedback/StatsHud.tsx — the                        |
-| [`statshud-engine-feed-tails.test.js`](website/tests/coverage/components/feedback/statshud-engine-feed-tails.test.md)             | Coverage tails for StatsHud's conditional statsEngine feed —                    |
-| [`statshud-tiers-tails.test.js`](website/tests/coverage/components/feedback/statshud-tiers-tails.test.md)                         | Coverage tails for StatsHud's render-side tier bands and the                    |
+| File                                                                                                                          | What it does                                                 |
+| ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| [`print-chrome-wrapup-tails.test.js`](website/tests/coverage/components/feedback/print-chrome-wrapup-tails.test.md)           | Coverage tails for feedback/SiteToast.tsx — the              |
+| [`site-toast-dismiss-timer-tails.test.js`](website/tests/coverage/components/feedback/site-toast-dismiss-timer-tails.test.md) | Coverage tail for feedback/SiteToast.tsx — the _dismiss      |
+| [`statshud-defined-tails.test.js`](website/tests/coverage/components/feedback/statshud-defined-tails.test.md)                 | Coverage tail for components/feedback/StatsHud.tsx — the     |
+| [`statshud-engine-feed-tails.test.js`](website/tests/coverage/components/feedback/statshud-engine-feed-tails.test.md)         | Coverage tails for StatsHud's conditional statsEngine feed — |
+| [`statshud-tiers-tails.test.js`](website/tests/coverage/components/feedback/statshud-tiers-tails.test.md)                     | Coverage tails for StatsHud's render-side tier bands and the |
 
 ## Entry points
 

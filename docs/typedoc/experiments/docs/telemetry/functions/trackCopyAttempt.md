@@ -8,7 +8,7 @@
 function trackCopyAttempt(kind, path): void
 ```
 
-Defined in: experiments/docs/telemetry.ts:49
+Defined in: experiments/docs/telemetry.ts:47
 
 Posts one copy-attempt record. Fire-and-forget: the guard never blocks
 the UI on the POST (beacon for unload safety, fetch keepalive fallback).

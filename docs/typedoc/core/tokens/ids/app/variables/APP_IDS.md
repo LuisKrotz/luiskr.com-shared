@@ -21,7 +21,6 @@ const APP_IDS: Readonly<{
   SF_MUSIC_LIST: 'sf-music-list'
   NAV_MENU_PANEL: 'nav-menu-panel'
   NAV_MENU_TITLE: 'nav-menu-title'
-  COOKIES_INFO: 'cookies-info'
   ROUTE_SEARCH_LIST: 'route-search-list'
   ROUTE_SEARCH_INPUT: 'route-search-input'
   SEARCH_MODAL_TITLE: 'search-modal-title'

@@ -11,7 +11,6 @@
 ## Type Aliases
 
 - [AppNavEl](type-aliases/AppNavEl.md)
-- [CookieBannerEl](type-aliases/CookieBannerEl.md)
 - [PrefModalEl](type-aliases/PrefModalEl.md)
 - [LangDialogEl](type-aliases/LangDialogEl.md)
 - [SearchModalEl](type-aliases/SearchModalEl.md)

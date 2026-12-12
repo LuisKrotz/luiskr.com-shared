@@ -8,7 +8,7 @@
 function onAuthChange(callback): Promise<Unsubscribe>
 ```
 
-Defined in: core/firebase.ts:395
+Defined in: core/firebase.ts:394
 
 Subscribes to auth state after lazily loading firebase/auth.
 First resolves a pending redirect sign-in (the signInWithGoogle popup
