@@ -244,6 +244,22 @@ describe('splitComponentSheet — synchronous mobile base + lazy wider tiers', (
     expect(guarded).toEqual(['(width>=767px)'])
   })
 
+  test('a pinned wider block becomes fixed-position text for earlier wider blocks', () => {
+    const css =
+      '@media (width>=1279px){.shared{m:1}}' +
+      '@media (width>=2559px){.shared{m:2}.pin{p:2}}' +
+      '@media (width>=375px){.pin{p:3}}'
+    const { base, tiers, guarded } = splitComponentSheet(css)
+
+    // The mobile `.pin` rule immobilizes the wide block through `.pin`.
+    // If the desktop block still moved after base, its `.shared` rule
+    // would incorrectly beat the wide block's later `.shared` tie. The
+    // fixed-point guard keeps both wider blocks in source order.
+    expect(base).toBe(css)
+    expect(tiers).toEqual({})
+    expect(guarded).toEqual(['(width>=1279px)', '(width>=2559px)'])
+  })
+
   test('sheets with no media rules return untouched base and no tiers', () => {
     const css = '.a{x:0}.b{y:1}'
     const { base, tiers, print } = splitComponentSheet(css)
