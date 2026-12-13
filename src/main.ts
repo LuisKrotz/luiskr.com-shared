@@ -266,17 +266,11 @@ const start = async () => {
     // Print hooks — pure listeners, but the module only matters on paper.
     // Its rcss-print dependency wave measured inside the LCP request graph,
     // so even the dynamic import waits for an idle slice instead of
-    // competing with the route's first content fetch. Awaiting keeps the
-    // boot promise settled over the deferred wave, so a test's teardown
-    // can never race a pending dynamic import inside it.
-    await deferIdle(() =>
+    // competing with the route's first content fetch. Keep the promise so
+    // bootPromise still settles over the deferred wave, but do not let that
+    // idle wait stand in front of the interactive mount below.
+    const printReady = deferIdle(() =>
       import('@core/utils/print/print.js').then(({ initPrintSupport }) => initPrintSupport())
-    )
-
-    // Idle asset prefetch — warms the route's CDN media into the cache
-    // while the tab is hidden; pure listener, off the critical path.
-    await import('@core/utils/media/idle-prefetch.js').then(({ initIdlePrefetch }) =>
-      initIdlePrefetch()
     )
 
     // Mount custom element root
@@ -301,6 +295,14 @@ const start = async () => {
         setTimeout(() => clearInterval(retryTimer), 3000)
       }
     }
+
+    await printReady
+
+    // Idle asset prefetch — warms the route's CDN media into the cache
+    // while the tab is hidden; pure listener, off the critical path.
+    await import('@core/utils/media/idle-prefetch.js').then(({ initIdlePrefetch }) =>
+      initIdlePrefetch()
+    )
   })
 }
 
