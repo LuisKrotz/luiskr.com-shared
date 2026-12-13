@@ -33,6 +33,7 @@ import { CMS_PATH_RE, CMS_SECURITY_HEADERS, SITE_SECURITY_HEADERS } from './secu
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const DIST_DIR = fileURLToPath(new URL('../../../dist', import.meta.url))
+const DIST_ROOT = path.resolve(DIST_DIR)
 const CERT_DIR = fileURLToPath(new URL('../../../cms/dev/https', import.meta.url))
 const KEY_FILE = path.join(CERT_DIR, 'localhost-key.pem')
 const CERT_FILE = path.join(CERT_DIR, 'localhost.pem')
@@ -89,13 +90,35 @@ const ensureCert = () => {
 }
 
 /**
+ * Normalizes an origin-form URL path before it is allowed near the
+ * filesystem. Backslashes are rejected because Windows treats them as
+ * separators even though they are ordinary URL characters elsewhere.
+ * @param {string} reqPath Decoded pathname.
+ * @returns {string | null} Normalized absolute URL path, or null.
+ */
+const normalizeRequestPath = (reqPath) => {
+  if (!reqPath.startsWith('/') || reqPath.includes('\\') || reqPath.includes('\0')) return null
+
+  return path.posix.normalize(reqPath)
+}
+
+/**
  * Resolves a request path to a dist file the way Firebase Hosting does:
- * `/dir/` → `/dir/index.html`. Returns null when nothing matches.
+ * `/dir/` → `/dir/index.html`. Returns null when nothing matches or the
+ * normalized path escapes the dist root.
  * @param {string} reqPath Decoded pathname.
  * @returns {string | null} Absolute file path, or null.
  */
 const resolveFile = (reqPath) => {
-  const candidate = path.join(DIST_DIR, reqPath.endsWith('/') ? `${reqPath}index.html` : reqPath)
+  const normalized = normalizeRequestPath(reqPath)
+
+  if (!normalized) return null
+
+  const withIndex = normalized.endsWith('/') ? `${normalized}index.html` : normalized
+  const relative = withIndex.replace(/^\/+/, '')
+  const candidate = path.resolve(DIST_ROOT, relative)
+
+  if (candidate !== DIST_ROOT && !candidate.startsWith(`${DIST_ROOT}${path.sep}`)) return null
 
   return existsSync(candidate) && statSync(candidate).isFile() ? candidate : null
 }
@@ -106,13 +129,15 @@ const resolveFile = (reqPath) => {
  * extensionless non-trailing-slash path 301s to `<path>/` when that
  * directory index exists on disk.
  * @param {string} reqPath Decoded pathname.
- * @returns {boolean} True when the request should redirect to `${reqPath}/`.
+ * @returns {string | null} Normalized path to redirect to, or null.
  */
-const shouldRedirect = (reqPath) => {
-  if (reqPath.length <= 1 || reqPath.endsWith('/')) return false
-  if ((reqPath.split('/').pop() || '').includes('.')) return false
+const redirectPath = (reqPath) => {
+  const normalized = normalizeRequestPath(reqPath)
 
-  return resolveFile(`${reqPath}/`) !== null
+  if (!normalized || normalized.length <= 1 || normalized.endsWith('/')) return null
+  if ((normalized.split('/').pop() || '').includes('.')) return null
+
+  return resolveFile(`${normalized}/`) !== null ? normalized : null
 }
 
 /**
@@ -189,7 +214,14 @@ const reportPortConflict = (detail) => {
  */
 const selfCheckLocalhost = () => {
   const request = httpsGet(
-    { hostname: 'localhost', port: PORT, path: '/', rejectUnauthorized: false, timeout: 5000 },
+    {
+      hostname: 'localhost',
+      port: PORT,
+      path: '/',
+      ca: readFileSync(CERT_FILE),
+      servername: 'localhost',
+      timeout: 5000,
+    },
     (res) => {
       res.resume()
 
@@ -230,10 +262,13 @@ const server = () => {
 
       if (cacheControl) res.setHeader('Cache-Control', cacheControl)
 
-      if (shouldRedirect(reqPath)) {
-        const query = rawUrl.split('?')[1]
+      const redirect = redirectPath(reqPath)
 
-        res.writeHead(301, { Location: `${reqPath}/${query ? `?${query}` : ''}` })
+      if (redirect) {
+        const query = rawUrl.split('?')[1]
+        const location = `${redirect.replace(/^\/+/, '/')}/`
+
+        res.writeHead(301, { Location: `${location}${query ? `?${query}` : ''}` })
         res.end()
         return
       }
