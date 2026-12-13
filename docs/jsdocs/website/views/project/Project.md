@@ -118,4 +118,6 @@ JSX template for the view's shadow DOM.
 
 ### (module scope)
 
-Lifecycle: re-binds carousels/modal after re-render.
+Lifecycle: re-binds carousels/modal after re-render. Each layout pass
+gets its own frame so the combined reads/writes cannot monopolize a
+240Hz frame budget on large projects.
