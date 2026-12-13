@@ -211,7 +211,11 @@ async function run() {
   const manifest = remoteManifest || cachedManifest
 
   if (manifest) {
-    if (remoteManifest) persistMediaManifest(META_DIR, remoteManifest)
+    // Persist even when the listing came from cache: offline builds must
+    // still emit the covers-only probe alongside the full inventory, and
+    // a cache written before that split otherwise leaves the home probe
+    // missing despite already containing every cover key.
+    persistMediaManifest(META_DIR, manifest)
 
     console.log(`Media manifest: ${manifest.size} ${remoteManifest ? 'bucket' : 'cached'} objects`)
   } else {
