@@ -24,7 +24,7 @@
 
 import { createSecureServer } from 'node:http2'
 import { get as httpsGet } from 'node:https'
-import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { execSync } from 'node:child_process'
 import { brotliCompressSync, gzipSync } from 'node:zlib'
 import path from 'node:path'
@@ -49,6 +49,41 @@ const PROBE_HEADER = 'x-preview-instance'
 
 /** Per-process marker value; the probe compares it against PROBE_HEADER. */
 const INSTANCE_TOKEN = String(process.pid)
+
+/**
+ * Builds the clean-URL redirect table from the emitted dist tree itself.
+ * Keys are extensionless directory paths (`/portfolio/melissa`), values
+ * the canonical trailing-slash forms. Keeping the values server-generated
+ * — never string-manipulated request input — both constrains redirects to
+ * real prerendered routes and prevents a request path from becoming a
+ * Location header value.
+ * @param {string} root Absolute dist root.
+ * @returns {Map<string, string>} Slashless path → trailing-slash path.
+ */
+const scanCleanUrlRedirects = (root) => {
+  const redirects = new Map()
+
+  if (!existsSync(root)) return redirects
+
+  const walk = (dir, urlPath) => {
+    if (urlPath && existsSync(path.join(dir, 'index.html'))) {
+      redirects.set(urlPath, `${urlPath}/`)
+    }
+
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue
+
+      walk(path.join(dir, entry.name), `${urlPath}/${entry.name}`)
+    }
+  }
+
+  walk(root, '')
+
+  return redirects
+}
+
+/** Server-generated redirect table; request input selects a key only. */
+const CLEAN_URL_REDIRECTS = scanCleanUrlRedirects(DIST_ROOT)
 
 /**
  * Content-Types for every artifact class under dist/. Kept local to this
@@ -140,7 +175,7 @@ const redirectPath = (reqPath) => {
   if (!normalized || normalized.length <= 1 || normalized.endsWith('/')) return null
   if ((normalized.split('/').pop() || '').includes('.')) return null
 
-  return resolveFile(`${normalized}/`) !== null ? normalized : null
+  return CLEAN_URL_REDIRECTS.get(normalized) || null
 }
 
 /**
@@ -269,9 +304,8 @@ const server = () => {
 
       if (redirect) {
         const query = rawUrl.split('?')[1]
-        const location = new URL(`${redirect}/`, 'https://localhost').pathname
 
-        res.writeHead(301, { Location: `${location}${query ? `?${query}` : ''}` })
+        res.writeHead(301, { Location: `${redirect}${query ? `?${query}` : ''}` })
         res.end()
         return
       }
