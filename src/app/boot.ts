@@ -71,6 +71,13 @@ export function mountAppShell(c: AppRoot): void {
   // Pointer/touch detection + media context-menu guards (see input.ts).
   c.initInputListeners()
 
+  // Adopt the static veil before the rest of shell wiring: the loader is
+  // independent of the routed view, and every listener/subscription below
+  // is time the visitor would otherwise spend looking at a frozen 0% veil.
+  // Static import keeps adoption synchronous — the former dynamic fetch
+  // sat between mount and veil removal and stretched Speed Index.
+  c._introLoader = new IntroLoader(document.body)
+
   // The covers-only manifest normally already entered the critical boot
   // wave from main.ts; this call is the shell-level backstop and dedupes
   // onto that fetch. The multi-MB full inventory waits for window load
@@ -381,10 +388,4 @@ export function mountAppShell(c: AppRoot): void {
       }
     )
   }
-
-  // Static import: the intro-loader chunk's dynamic fetch used to sit
-  // between mount and veil removal — the veil could only lift once that
-  // extra hop landed, stretching Speed Index under throttle. The ~1.4KB
-  // module rides the entry graph instead, so adoption is synchronous.
-  c._introLoader = new IntroLoader(document.body)
 }
