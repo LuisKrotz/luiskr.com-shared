@@ -160,7 +160,7 @@ describe('main.js afterFirstPaint tails', () => {
     expect(instances.length).toBe(0)
   })
 
-  test('non-paint entries leave the deferral armed until the bounded timer', async () => {
+  test('non-paint entries yield to the always-armed frame fallback', async () => {
     jest.useFakeTimers()
     jest.resetModules()
     ensureApp()
@@ -174,14 +174,14 @@ describe('main.js afterFirstPaint tails', () => {
 
       await jest.advanceTimersByTimeAsync(100)
 
-      expect(window.router).toBeUndefined()
+      // The observer did not fire, but the double-frame arm — not the
+      // 800ms paint-less ceiling — is the active-engine fallback.
+      expect(window.router).toBeTruthy()
+      expect(instances.every((ob) => ob.disconnected)).toBe(true)
 
       await jest.advanceTimersByTimeAsync(800)
 
       await bootPromise
-
-      expect(window.router).toBeTruthy()
-      expect(instances.every((ob) => ob.disconnected)).toBe(true)
     } finally {
       restore()
       jest.useRealTimers()

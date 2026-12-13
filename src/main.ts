@@ -79,8 +79,6 @@ const afterFirstPaint = (cb: () => unknown): Promise<unknown> =>
       resolve(Promise.resolve().then(cb))
     }
 
-    let observing = false
-
     if (typeof PerformanceObserver !== TYPE_STRINGS.UNDEFINED) {
       observer = new PerformanceObserver((list) => {
         if (list.getEntries().some((entry) => entry.name === 'first-contentful-paint')) {
@@ -90,14 +88,16 @@ const afterFirstPaint = (cb: () => unknown): Promise<unknown> =>
 
       try {
         observer.observe({ type: 'paint', buffered: true })
-
-        observing = true
       } catch {
         // 'paint' entry type unsupported — the frame/timer arms carry the boot.
       }
     }
 
-    if (!observing) requestAnimationFrame(() => requestAnimationFrame(run))
+    // Always keep the pre-observer double-frame arm active: WebKit can
+    // accept a paint observer without ever delivering first-contentful-paint,
+    // which would otherwise serialize the whole app mount behind the timer
+    // below and hold the intro veil past the mobile boot budget.
+    requestAnimationFrame(() => requestAnimationFrame(run))
 
     setTimeout(run, FIRST_PAINT_BOOT_MS)
   })
