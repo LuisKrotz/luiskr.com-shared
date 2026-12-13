@@ -6,5 +6,6 @@
 
 ## Functions
 
+- [forceBadgeMediaLoad](functions/forceBadgeMediaLoad.md)
 - [setupObserver](functions/setupObserver.md)
 - [onResize](functions/onResize.md)

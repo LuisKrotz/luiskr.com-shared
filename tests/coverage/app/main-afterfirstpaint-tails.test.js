@@ -210,6 +210,7 @@ describe('main.js afterFirstPaint tails', () => {
       warmBootstrap: () => {
         throw warmError
       },
+      warmBootstrapProjects: () => {},
     }))
 
     const { instances, restore } = installFakePO()
@@ -229,6 +230,7 @@ describe('main.js afterFirstPaint tails', () => {
       restore()
       jest.unstable_mockModule('@core/utils/data/db.js', () => ({
         warmBootstrap: () => {},
+        warmBootstrapProjects: () => {},
       }))
     }
   })

@@ -545,6 +545,25 @@ if (fs.existsSync(swPath)) {
     `{url:"index.html",revision:"${htmlHash}"}`
   )
 
+  // Navigations must race the network before the precached shell: the
+  // default createHandlerBoundToURL route is cache-first, so after a
+  // deploy a returning tab can boot the old HTML, request chunks the new
+  // hosting revision no longer carries, and Chrome reports them as
+  // module-MIME failures when the SPA catch-all answers HTML. Falling
+  // back to the precached shell preserves offline navigation without
+  // pinning online visitors to a stale deploy.
+  const navigationRouteRe =
+    /e\.registerRoute\(new e\.NavigationRoute\(e\.createHandlerBoundToURL\("index\.html"\),\{denylist:(\[[^\n]+?\])\}\)\)/
+
+  const navigationRoute = sw.match(navigationRouteRe)
+
+  if (!navigationRoute) throw new Error('could not locate generated navigation route')
+
+  sw = sw.replace(
+    navigationRouteRe,
+    'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request);if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
+  )
+
   // Only re-emit siblings that already exist — an uncompressed SW keeps
   // its served shape rather than gaining .br/.gz it never had.
   if (fs.existsSync(`${swPath}.br`) && fs.existsSync(`${swPath}.gz`)) {

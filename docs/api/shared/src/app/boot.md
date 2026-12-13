@@ -15,6 +15,9 @@ Schedules non-urgent work during idle time; falls back to a short
 setTimeout on engines without requestIdleCallback. Evaluated per call
 so the probe always reflects the live environment.
 
+- `@param` cb Work to run in the idle slice.
+- `@returns` Promise settling with the callback's completion.
+
 ### `mountAppShell`
 
 Mounts app shell.

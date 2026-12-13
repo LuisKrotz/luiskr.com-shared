@@ -13,6 +13,7 @@ import { ROUTE_NAMES } from '@core/tokens/routes/names.js'
 import { MEDIA_QUERIES } from '@core/tokens/primitives.js'
 import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { PREFETCH_CONFIG } from '@core/tokens/motion/prefetch.js'
 import { THEME } from '@core/tokens/theme/theme.js'
 import store from '@core/store.js'
 import router from '@core/router/router.js'
@@ -34,18 +35,24 @@ import { viewportWidth } from '@core/utils/dom.js'
  * Schedules non-urgent work during idle time; falls back to a short
  * setTimeout on engines without requestIdleCallback. Evaluated per call
  * so the probe always reflects the live environment.
+ * @param cb Work to run in the idle slice.
+ * @returns Promise settling with the callback's completion.
  */
-export function deferIdle(cb: () => void): void {
-  // requestIdleCallback exists only on the window (and only in some
-  // engines); both conditions probe per call so hot-swapped test
-  // environments resolve the right arm.
-  if (typeof window !== TYPE_STRINGS.UNDEFINED && window.requestIdleCallback) {
-    window.requestIdleCallback(cb)
-  } else {
-    // Fallback — 100 ms approximates an idle slice without starving
-    // the work indefinitely on engines that lack the API.
-    setTimeout(cb, 100)
-  }
+export function deferIdle(cb: () => unknown): Promise<unknown> {
+  return new Promise<void>((resolve) => {
+    const run = () => resolve()
+
+    // requestIdleCallback exists only on the window (and only in some
+    // engines); both conditions probe per call so hot-swapped test
+    // environments resolve the right arm.
+    if (typeof window !== TYPE_STRINGS.UNDEFINED && window.requestIdleCallback) {
+      window.requestIdleCallback(run, { timeout: PREFETCH_CONFIG.IDLE_TIMEOUT })
+    } else {
+      // Fallback — the shared prefetch delay approximates an idle slice
+      // without starving the work indefinitely on engines that lack the API.
+      setTimeout(run, PREFETCH_CONFIG.FALLBACK_DELAY)
+    }
+  }).then(cb)
 }
 
 /**
@@ -300,9 +307,20 @@ export function mountAppShell(c: AppRoot): void {
     // Document growth re-measures — image loads and locale fan-outs
     // push #contact further down after the initial measure.
     c._docObserver = new ResizeObserver(() => {
-      c.updateSectionTops()
+      // ResizeObserver notifications run inside the layout pipeline;
+      // measuring synchronously there both forces a reflow and can feed
+      // the "loop completed with undelivered notifications" error when
+      // the writes resize the observed body. Coalesce the work into the
+      // next animation frame, mirroring the scroll path above.
+      if (!c._docRaf) {
+        c._docRaf = requestAnimationFrame(() => {
+          c._docRaf = 0
 
-      c.checkScroll()
+          c.updateSectionTops()
+
+          c.checkScroll()
+        })
+      }
     })
 
     c._docObserver.observe(document.body)

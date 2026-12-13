@@ -83,6 +83,8 @@ export class AppRoot extends BaseComponent {
   _docObserver: ResizeObserver | null = null
   /** Pending rAF coalescing burst scroll events into one checkScroll per frame. */
   _scrollRaf = 0
+  /** Pending rAF coalescing document-growth observer notifications out of the ResizeObserver task. */
+  _docRaf = 0
   /**
    * Singleton-scope subscription disposers armed by mountAppShell —
    * router.subscribe and the cyrillic-font store subscriber live on
@@ -134,6 +136,10 @@ export class AppRoot extends BaseComponent {
 
       this._scrollRaf = 0
     }
+
+    cancelAnimationFrame(this._docRaf)
+
+    this._docRaf = 0
   }
 
   /**

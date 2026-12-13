@@ -8,7 +8,7 @@
 function mountAppShell(c): void
 ```
 
-Defined in: shared/src/app/boot.ts:55
+Defined in: shared/src/app/boot.ts:62
 
 Mounts app shell.
 

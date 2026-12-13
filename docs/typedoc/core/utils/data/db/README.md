@@ -11,4 +11,5 @@
 ## Functions
 
 - [warmBootstrap](functions/warmBootstrap.md)
+- [warmBootstrapProjects](functions/warmBootstrapProjects.md)
 - [fetchFirebaseDb](functions/fetchFirebaseDb.md)

@@ -8,7 +8,7 @@
 function restorePrint(host): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/print.ts:40
+Defined in: website/components/carousel/mentions-deck/print.ts:43
 
 Tears the printable form down: the poser gate drops and applyPoses()
 re-writes the strip geometry print.ts stripped (its exit pass also

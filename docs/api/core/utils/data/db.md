@@ -28,10 +28,30 @@ database.json (per-locale lazy chunks). Returns undefined when the path is
 not covered (non-translation paths, unknown locale) so the caller falls
 back to the network.
 
+### `warmBootstrapPart`
+
+Starts downloading one snapshot chunk for a locale right away so the first
+render does not wait for an extra network hop after the route chunk.
+
+- `@param` locale Locale whose snapshot chunk should load.
+- `@param` part Snapshot partition to warm (`core` or `projects`).
+
 ### `warmBootstrap`
 
 Starts downloading the core snapshot chunk for a locale right away so the
 first render does not wait for an extra network hop after the route chunk.
+
+- `@param` locale Locale whose core snapshot chunk should load.
+
+### `warmBootstrapProjects`
+
+Starts downloading the projects snapshot chunk for a locale right away.
+Project data is part of the critical render path on home/project routes;
+warming it beside the route chunk removes the serialized dynamic-import
+hop that otherwise leaves the skeleton mounted for another network round
+trip and reintroduces the content as a layout shift.
+
+- `@param` locale Locale whose projects snapshot chunk should load.
 
 ### `_readLocalCache`
 

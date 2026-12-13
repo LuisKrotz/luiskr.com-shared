@@ -112,6 +112,16 @@ describe('utils tails', () => {
     expect(cb).not.toThrow()
   })
 
+  test('deferIdle — callback throws reject the returned promise', async () => {
+    const failure = new Error('idle callback failed')
+
+    await expect(
+      deferIdle(() => {
+        throw failure
+      })
+    ).rejects.toBe(failure)
+  })
+
   test('mountAppShell — deferred scroll bookkeeping runs on idle', async () => {
     const c = {
       initInputListeners: jest.fn(),

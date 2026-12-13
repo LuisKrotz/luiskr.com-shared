@@ -31,13 +31,14 @@ import '@core/store.js'
 import './App.js'
 import '@core/utils/wasm/wasm-css.js'
 import { detectLangFromPath, LANG_SLUGS } from '@core/i18n.js'
-import { warmBootstrap } from '@core/utils/data/db.js'
+import { warmBootstrap, warmBootstrapProjects } from '@core/utils/data/db.js'
 import { startRouteWarming } from '@core/utils/motion/route-warmer.js'
 import { initGlobalErrorHandlers } from '@core/utils/notify.js'
 import { runDebugActions } from '@core/debug/params.js'
 import { READER_CLASSES } from '@core/tokens/classes/reader.js'
 import { A11Y_CLASSES } from '@core/tokens/classes/a11y.js'
 import { demoteReaderH1 } from '@core/locale/reader-content.js'
+import { deferIdle } from './app/boot.js'
 
 /**
  * Absolute bound for waiting on the first-paint signal — a suppressed
@@ -120,10 +121,14 @@ const warmCriticalPath = (
   warmBootstrap(locale)
 
   if (!segments.length || segments[0] === aboutSlug || segments[0] === contactSlug) {
+    warmBootstrapProjects(locale)
+
     return import('@website/views/home/Home.js')
   }
 
   if (segments[0] === ROUTE_PATHS.PORTFOLIO_SEGMENT) {
+    warmBootstrapProjects(locale)
+
     return import('@website/views/project/Project.js')
   }
 
@@ -258,10 +263,15 @@ const start = async () => {
     // subsequent navigations resolve from the module cache instantly.
     startRouteWarming()
 
-    // Print hooks — pure listeners, but the module only matters on paper,
-    // so it loads off the critical path with the rest of the deferrals.
-    // Awaited: a floating dynamic import can outlive the test's registry.
-    await import('@core/utils/print/print.js').then(({ initPrintSupport }) => initPrintSupport())
+    // Print hooks — pure listeners, but the module only matters on paper.
+    // Its rcss-print dependency wave measured inside the LCP request graph,
+    // so even the dynamic import waits for an idle slice instead of
+    // competing with the route's first content fetch. Awaiting keeps the
+    // boot promise settled over the deferred wave, so a test's teardown
+    // can never race a pending dynamic import inside it.
+    await deferIdle(() =>
+      import('@core/utils/print/print.js').then(({ initPrintSupport }) => initPrintSupport())
+    )
 
     // Idle asset prefetch — warms the route's CDN media into the cache
     // while the tab is hidden; pure listener, off the critical path.
@@ -296,7 +306,16 @@ const start = async () => {
 
 /**
  * Boot promise — resolves once the full start sequence (Safari lazy chunk,
- * router init, mount/retry arming) has run. Tests await this so async boot
- * work never continues past a test boundary into a torn-down registry.
+ * router init, mount/retry arming) has run. `allSettled` keeps a warm-chain
+ * rejection from settling the boot early while the mount path still owns a
+ * pending idle import; the first rejection is then rethrown so failure
+ * semantics stay unchanged. Tests await this so async boot work never
+ * continues past a test boundary into a torn-down registry.
  */
-export const bootPromise = Promise.all([start(), warmReady]).then(() => {})
+export const bootPromise = Promise.allSettled([start(), warmReady]).then((settled) => {
+  const failure = settled.find(
+    (result): result is PromiseRejectedResult => result.status === 'rejected'
+  )
+
+  if (failure) throw failure.reason
+})

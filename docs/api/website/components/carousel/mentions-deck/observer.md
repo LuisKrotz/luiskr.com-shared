@@ -7,6 +7,17 @@
 
 ## Members
 
+### `forceBadgeMediaLoad`
+
+Forces already-lazy badge images through the native loader once the deck
+itself reaches the viewport edge. Re-setting the same resolved `src`
+re-runs the image update algorithm on engines that do not re-evaluate a
+nested transformed lazy image when only `loading` changes (the iOS Low
+Power Mode failure mode documented at the render site).
+
+- `@param` host The MentionsDeck element.
+- `@returns` {void}
+
 ### `setupObserver`
 
 Autoplay only runs while ≥50% of the deck is on screen (threshold

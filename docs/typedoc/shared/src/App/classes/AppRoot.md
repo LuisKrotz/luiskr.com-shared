@@ -21,7 +21,7 @@ scoped listeners, store subscription, _updateDom re-render pipeline).
 new AppRoot(): AppRoot;
 ```
 
-Defined in: shared/src/App.tsx:94
+Defined in: shared/src/App.tsx:96
 
 #### Returns
 
@@ -328,13 +328,25 @@ Pending rAF coalescing burst scroll events into one checkScroll per frame.
 
 ---
 
+### \_docRaf
+
+```ts
+_docRaf: number = 0
+```
+
+Defined in: shared/src/App.tsx:87
+
+Pending rAF coalescing document-growth observer notifications out of the ResizeObserver task.
+
+---
+
 ### \_bootCleanups
 
 ```ts
 _bootCleanups: () => void[] = [];
 ```
 
-Defined in: shared/src/App.tsx:92
+Defined in: shared/src/App.tsx:94
 
 Singleton-scope subscription disposers armed by mountAppShell —
 router.subscribe and the cyrillic-font store subscriber live on
@@ -4404,7 +4416,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get modal(): ModalObject;
 ```
 
-Defined in: shared/src/App.tsx:99
+Defined in: shared/src/App.tsx:101
 
 Current modal descriptor from the store ({ open, class, transform }).
 
@@ -4422,7 +4434,7 @@ Current modal descriptor from the store ({ open, class, transform }).
 get locale(): string;
 ```
 
-Defined in: shared/src/App.tsx:104
+Defined in: shared/src/App.tsx:106
 
 Active locale code (en, pt, gl, …).
 
@@ -4955,7 +4967,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: shared/src/App.tsx:114
+Defined in: shared/src/App.tsx:116
 
 Lifecycle: runs once when <app-root> connects to the DOM.
 Applies persisted preferences, boots data loading, wires the router
@@ -4978,7 +4990,7 @@ modal/dialog/HUD chunks so they aren't on the critical path.
 onDestroy(): void;
 ```
 
-Defined in: shared/src/App.tsx:119
+Defined in: shared/src/App.tsx:121
 
 Lifecycle: releases the intro loader, page backdrop + document observer when the element disconnects.
 
@@ -4998,7 +5010,7 @@ Lifecycle: releases the intro loader, page backdrop + document observer when the
 onStoreUpdate(): void;
 ```
 
-Defined in: shared/src/App.tsx:143
+Defined in: shared/src/App.tsx:149
 
 Store-subscription callback: reloads locale data when the language
 changes and re-applies modal open/close state to the shell.
@@ -5019,7 +5031,7 @@ changes and re-applies modal open/close state to the shell.
 _updateModalState(): void;
 ```
 
-Defined in: shared/src/App.tsx:165
+Defined in: shared/src/App.tsx:171
 
 Syncs modal state into the DOM without a full re-render:
 
@@ -5041,7 +5053,7 @@ Syncs modal state into the DOM without a full re-render:
 initInputListeners(): void;
 ```
 
-Defined in: shared/src/App.tsx:176
+Defined in: shared/src/App.tsx:182
 
 Tracks the input method ('pointer' vs 'touch') in the store so styles
 can suppress sticky hover states on touch devices. Prefers the unified
@@ -5061,7 +5073,7 @@ imagery shouldn't be right-click-saved or dragged).
 loadData(): void;
 ```
 
-Defined in: shared/src/App.tsx:185
+Defined in: shared/src/App.tsx:191
 
 Loads the locale's translation nodes (APP, slugs, components) via the
 static-first SWR layer and pushes them into the store + already-mounted
@@ -5079,7 +5091,7 @@ children. Skips nodes already cached for the current locale.
 updateSectionTops(): void;
 ```
 
-Defined in: shared/src/App.tsx:195
+Defined in: shared/src/App.tsx:201
 
 Measures the document offsets of the #about and #contact section markers
 inside the home view's shadow DOM (deepQuerySelector pierces it) and
@@ -5098,7 +5110,7 @@ _sectionsMeasured false so checkScroll retries lazily.
 checkScroll(): void;
 ```
 
-Defined in: shared/src/App.tsx:205
+Defined in: shared/src/App.tsx:211
 
 Scroll handler: computes near-bottom state and the active home section
 (home/about/contact) from measured tops, then pushes both to <app-nav>
@@ -5117,7 +5129,7 @@ No-ops on non-home routes except still feeding the nav its state.
 _updateViewContent(to?, _from?): void;
 ```
 
-Defined in: shared/src/App.tsx:214
+Defined in: shared/src/App.tsx:220
 
 Reconciles #view-outlet with the target route's view tag. If the same
 view type is already mounted (e.g. project→project), delegates to its
@@ -5146,7 +5158,7 @@ onRouteParamChange instead of remounting; otherwise flips the view.
 _flipToView(outlet, _to?): Promise<void>;
 ```
 
-Defined in: shared/src/App.tsx:225
+Defined in: shared/src/App.tsx:231
 
 Swaps the outlet's child for a new route view element. Dynamically
 imports the route chunk first (each route is a separate lazy chunk),
@@ -5176,7 +5188,7 @@ first-mount take the instant-swap path.
 render(): Element;
 ```
 
-Defined in: shared/src/App.tsx:233
+Defined in: shared/src/App.tsx:239
 
 JSX template: persistent chrome + routed outlet. The view tag is a
 dynamic component (CurrentView = this.currentViewTag).
@@ -5197,7 +5209,7 @@ dynamic component (CurrentView = this.currentViewTag).
 onUpdated(): void;
 ```
 
-Defined in: shared/src/App.tsx:293
+Defined in: shared/src/App.tsx:299
 
 Lifecycle: after each re-render, re-pushes translations and modal state into children.
 

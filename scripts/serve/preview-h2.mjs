@@ -144,6 +144,7 @@ const CACHE_RULES = [
   [/^\/(?:service-worker|registerSW)\.js$/, 'no-cache'],
   [/\.(?:png|jpe?g|gif|svg|webp|avif|ico)$/, 'public, max-age=31536000, immutable'],
   [/\.html$/, 'public, max-age=0, must-revalidate'],
+  [/^\/(?:|(?:[^/]+\/)*[^/.]+)$/, 'public, max-age=0, must-revalidate'],
   [/\/\.well-known\/|\/ai-catalog\.json$|\/llms\.txt$|\/auth\.md$/, 'public, max-age=3600'],
 ]
 

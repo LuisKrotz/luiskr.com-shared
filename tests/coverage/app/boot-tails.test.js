@@ -29,8 +29,16 @@ describe('app boot tails', () => {
     // Capture the ResizeObserver callback so the body-growth path can be
     // driven deterministically instead of racing happy-dom's resize loop.
     const savedRO = globalThis.ResizeObserver
+    const savedRaf = globalThis.requestAnimationFrame
+    const rafCallbacks = []
     let roCb = null
     let observedEl = null
+
+    globalThis.requestAnimationFrame = (cb) => {
+      rafCallbacks.push(cb)
+
+      return rafCallbacks.length
+    }
 
     globalThis.ResizeObserver = class {
       constructor(cb) {
@@ -68,16 +76,31 @@ describe('app boot tails', () => {
       expect(c._updateViewContent).toHaveBeenCalled()
       expect(observedEl).toBe(document.body)
 
-      // Document growth re-runs the scroll bookkeeping — this is what
-      // keeps first-load nav ink correct once async content arrives.
+      // Document growth re-runs the scroll bookkeeping on the next
+      // animation frame — duplicate observer notifications inside the
+      // same burst coalesce into one layout read.
+      const measureBaseline = c.updateSectionTops.mock.calls.length
+      const scrollBaseline = c.checkScroll.mock.calls.length
+      const rafBaseline = rafCallbacks.length
+
+      roCb()
       roCb()
 
-      expect(c.checkScroll).toHaveBeenCalled()
+      expect(rafCallbacks).toHaveLength(rafBaseline + 1)
+      expect(c.updateSectionTops).toHaveBeenCalledTimes(measureBaseline)
+
+      rafCallbacks[rafBaseline]()
+
+      expect(c.updateSectionTops).toHaveBeenCalledTimes(measureBaseline + 1)
+      expect(c.checkScroll).toHaveBeenCalledTimes(scrollBaseline + 1)
     } finally {
       router.currentRoute = prevRoute
 
       if (savedRO === undefined) delete globalThis.ResizeObserver
       else globalThis.ResizeObserver = savedRO
+
+      if (savedRaf === undefined) delete globalThis.requestAnimationFrame
+      else globalThis.requestAnimationFrame = savedRaf
     }
   })
 

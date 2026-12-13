@@ -15,6 +15,12 @@ Levels that gate the run when not covered by the reviewed baseline.
 
 XPath fragment accessibility-checker emits for nodes inside a shadow root.
 
+### `APP_SHELL_SELECTOR`
+
+Mounted application shell — absent while the prerendered SEO fallback owns
+#app. The CMS is a separate bundle whose auth watchdog mounts the login or
+dashboard element instead of the public site's app-root.
+
 ### `SHADOW_UNRELIABLE_RULES`
 
 Rules whose computed paint walk is unreliable across shadow-root boundaries.
