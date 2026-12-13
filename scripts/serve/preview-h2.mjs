@@ -289,7 +289,19 @@ const server = () => {
     },
     (req, res) => {
       const rawUrl = req.url || '/'
-      const reqPath = decodeURIComponent(rawUrl.split('?')[0])
+
+      let reqPath
+
+      try {
+        reqPath = decodeURIComponent(rawUrl.split('?')[0])
+      } catch {
+        // Malformed percent-encoding is a client error, not a reason to
+        // take down the preview process mid-run.
+        res.writeHead(400)
+        res.end()
+        return
+      }
+
       const headers = CMS_PATH_RE.test(reqPath) ? CMS_SECURITY_HEADERS : SITE_SECURITY_HEADERS
 
       for (const [key, value] of Object.entries(headers)) res.setHeader(key, value)
