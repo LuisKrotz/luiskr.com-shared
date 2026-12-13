@@ -98,8 +98,11 @@ const ensureCert = () => {
  */
 const normalizeRequestPath = (reqPath) => {
   if (!reqPath.startsWith('/') || reqPath.includes('\\') || reqPath.includes('\0')) return null
+  if (reqPath.split('/').includes('..')) return null
 
-  return path.posix.normalize(reqPath)
+  const normalized = path.posix.normalize(reqPath)
+
+  return /^\/[^/]/.test(normalized) || normalized === '/' ? normalized : null
 }
 
 /**
@@ -266,7 +269,7 @@ const server = () => {
 
       if (redirect) {
         const query = rawUrl.split('?')[1]
-        const location = `${redirect.replace(/^\/+/, '/')}/`
+        const location = new URL(`${redirect}/`, 'https://localhost').pathname
 
         res.writeHead(301, { Location: `${location}${query ? `?${query}` : ''}` })
         res.end()
