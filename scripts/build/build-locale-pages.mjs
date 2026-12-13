@@ -634,7 +634,7 @@ let lcpManifest = null
  * @returns {{desktop:string,mobile:string}|null} Runtime-selected preload URLs.
  */
 const runtimeCoverPreloads = (bestSrc) => {
-  if (!bestSrc.startsWith(CDN_BASE)) return null
+  if (!bestSrc || !bestSrc.startsWith(CDN_BASE)) return null
 
   let key = dec(bestSrc.slice(CDN_BASE.length))
   const uncompressedStem = `${MEDIA.MOZ}${MEDIA.Q100}`
