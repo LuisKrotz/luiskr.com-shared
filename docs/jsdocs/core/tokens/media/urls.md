@@ -19,6 +19,10 @@ contract immutable at runtime.
 
 Build-time bucket key list — same-origin JSON, gates webp/webm <source> emission.
 
+### `COVER_MEDIA_MANIFEST`
+
+Covers-only key list — tiny critical probe the cardstack can await before the full inventory.
+
 ### `SOCIAL_URLS`
 
 Frozen social URL map — sole declaration site for these tokens; consumers read members and

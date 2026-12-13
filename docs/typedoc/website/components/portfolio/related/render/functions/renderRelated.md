@@ -8,7 +8,7 @@
 function renderRelated(host): Element
 ```
 
-Defined in: website/components/portfolio/related/render.tsx:233
+Defined in: website/components/portfolio/related/render.tsx:268
 
 JSX template for the component's shadow DOM.
 

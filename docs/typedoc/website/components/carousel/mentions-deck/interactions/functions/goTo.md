@@ -8,7 +8,7 @@
 function goTo(host, idx): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/interactions.ts:39
+Defined in: website/components/carousel/mentions-deck/interactions.ts:40
 
 Moves the strip's virtual front to `idx` — ring-normalized, so out-of-range
 indices wrap like a carousel loop does. The pose write runs with CSS

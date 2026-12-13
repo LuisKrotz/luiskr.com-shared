@@ -191,8 +191,8 @@ describe('splitDocumentSheet — cumulative document sheets', () => {
   })
 })
 
-describe('splitComponentSheet — base + lazy tiers', () => {
-  test('pure min-width blocks move to cumulative tiers in source order', () => {
+describe('splitComponentSheet — synchronous mobile base + lazy wider tiers', () => {
+  test('mobile blocks stay in base while wider blocks move to cumulative tiers', () => {
     const css =
       '.a{color:red}' +
       '@media (width>=319px){.b{m:0}}' +
@@ -201,9 +201,9 @@ describe('splitComponentSheet — base + lazy tiers', () => {
 
     const { base, tiers } = splitComponentSheet(css)
 
-    expect(base).toBe('.a{color:red}')
-    expect(tiers.mobile).toContain('.b{m:0}')
-    expect(tiers.tablet).toContain('.b{m:0}')
+    expect(base).toBe('.a{color:red}@media (width>=319px){.b{m:0}}')
+    expect(tiers.mobile).toBeUndefined()
+    expect(tiers.tablet).not.toContain('.b{m:0}')
     expect(tiers.tablet).toContain('.d{m:0}')
     // No desktop-class blocks → the desktop key is omitted; the runtime
     // falls back to the highest defined lower tier.
@@ -223,12 +223,25 @@ describe('splitComponentSheet — base + lazy tiers', () => {
     expect(guarded).toEqual(['(width>=767px)'])
   })
 
-  test('empty tiers collapse — mobile-only content defines no tablet/desktop keys', () => {
+  test('mobile-only content stays synchronous and defines no lazy keys', () => {
     const css = '.a{x:0}@media (width>=375px){.b{m:0}}'
-    const { tiers } = splitComponentSheet(css)
+    const { base, tiers } = splitComponentSheet(css)
 
-    expect(Object.keys(tiers)).toEqual(['mobile'])
-    expect(tiers.mobile).toContain('.b{m:0}')
+    expect(base).toBe(css)
+    expect(tiers).toEqual({})
+  })
+
+  test('a wider moved block stays in base when a later synchronous mobile block shares its selector', () => {
+    const css = '@media (width>=767px){.same{m:1}}@media (width>=375px){.same{m:0}}'
+    const { base, tiers, guarded } = splitComponentSheet(css)
+
+    // Moving the tablet block after the mobile block would flip the tie
+    // on tablet widths — both media queries match there and source order
+    // decides. The mobile block is fixed-position synchronous base now,
+    // so the wider block must stay with it.
+    expect(base).toBe(css)
+    expect(tiers).toEqual({})
+    expect(guarded).toEqual(['(width>=767px)'])
   })
 
   test('sheets with no media rules return untouched base and no tiers', () => {

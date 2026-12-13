@@ -64,6 +64,36 @@ so a '%XX'-encoded URL must decode before `manifest.has`. Malformed
 escapes (a '%' not followed by two hex digits) make decodeURI throw, so
 those short-circuit to the raw form.
 
+### `SCRIPTING_ENABLED_MEDIA`
+
+Media condition matching only script-enabled browsers. A leading
+`<source>` with this condition lets the crawler/no-JS fallback `<img>`
+keep the real asset in the emitted HTML while a JS-enabled browser
+selects a dimension-correct transparent SVG and never fetches the
+parked reader mirror's media. Media Queries Level 5 defines the
+`scripting` feature specifically for this scripting-state split.
+
+### `svgDataUri`
+
+Dimension-correct transparent SVG data URI for the scripting-enabled
+`<source>` — mirrors core/utils/dom.ts svgPlaceholder(), which cannot
+be imported here because that module's runtime alias graph is not
+resolvable by the standalone Node builder.
+
+- `@param` {number} w intrinsic width in px
+- `@param` {number} h intrinsic height in px
+- `@returns` {string} encoded SVG data URI
+
+### `scriptingSource`
+
+Leading picture source that redirects only script-enabled browsers to
+the transparent intrinsic-size SVG. No-JS readers and non-executing
+crawlers fall through to the real responsive sources and fallback img.
+
+- `@param` {number} w intrinsic width in px
+- `@param` {number} h intrinsic height in px
+- `@returns` {string} picture source markup
+
 ### `DESCRIPTION_SOURCE_MAX`
 
 Source markup needed to extract a ≤500-character description snippet.
@@ -229,6 +259,22 @@ Last bucket manifest handed to prefetchLcpThumbs() — localize() runs
 after it in every build path, so stashing the set here keeps the
 localize signature unchanged while still letting the veil <img> bind
 the smallest proven variant via lcpThumbUrlOf.
+
+### `runtimeCoverPreloads`
+
+Resolves the runtime cover preload pair behind one parked best-quality
+cover URL. Static crawl markup deliberately points at the uncompressed
+original for indexing, but the mounted cardstack paints its manifest-
+proven kodak LQIP first — that light layer is the LCP candidate while
+the expensive ladder stays hidden behind it. Preloading the crawler URL
+or a high-quality rung measured as an unused/unmatched fetch. The
+returned URLs mirror coverVariants()/render.tsx against the same bucket
+manifest, so the hint warms the bytes the browser really selects for
+the visible thumb. Null means the input is not a CDN jpg cover and the
+historic static URL should be kept.
+
+- `@param` {string} bestSrc Parked markup's best-quality cover URL (jpg or proven webp).
+- `@returns` {{desktop:string,mobile:string}|null} Runtime-selected preload URLs.
 
 ### `mediaFigureOf`
 

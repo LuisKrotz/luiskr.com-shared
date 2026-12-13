@@ -7,6 +7,8 @@
 ```ts
 const DATA_ATTRS: Readonly<{
   DATA_INDEX: 'data-index'
+  DATA_SRC: 'data-src'
+  DATA_SRCSET: 'data-srcset'
   DATA_LANG: 'data-lang'
   DATA_FLAG: 'data-flag'
   DATA_SWITCH: 'data-switch'

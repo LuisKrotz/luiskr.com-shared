@@ -29,6 +29,33 @@ contract for the carousel's dense-pixel render.
 - `@param` item The media item (mutates a shallow copy's `size` only).
 - `@returns` A copy with the scaled `size` + recorded `naturalSize`, or the item unchanged.
 
+### `scaledItemsCache`
+
+Scaled-array cache keyed by the CMS row — render-time preconfiguration
+and the binder must pass the SAME array reference into configure() or the
+component treats the second call as new data and renders twice.
+
+### `carouselItemsForViewport`
+
+Resolves the exact item array one media element should receive at the
+current viewport. Desktop carousel rows downscale through the display
+ladder once per source row; mosaic rows and narrow viewports keep the
+CMS array untouched.
+
+- `@param` view Project view owning the viewport-dependent grouping rules.
+- `@param` items CMS media rows for one carousel/mosaic.
+- `@returns` The original row array or its cached scaled counterpart.
+
+### `configureProjectCarousel`
+
+Pushes one section row into a carousel/mosaic element. Shared by the
+render-time eager preconfiguration and the post-mount binder so both use
+identical scaling, folder, and forceActive semantics.
+
+- `@param` view Project view owning translations and grouping rules.
+- `@param` c Target media element.
+- `@param` items CMS media rows for the element.
+
 ### `bindProjectCarousels`
 
 Binds project carousels.

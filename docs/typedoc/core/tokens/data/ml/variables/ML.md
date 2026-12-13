@@ -43,7 +43,6 @@ const ML: Readonly<{
   DIAGRAM_DEFER_MS: 24
   MIN_ES_TIER: 2025
   TIER_PREFIX: 'es'
-  TIER_ESNEXT: 'esnext'
   WINDOW_TIER: '__LK_TIER'
 }>
 ```

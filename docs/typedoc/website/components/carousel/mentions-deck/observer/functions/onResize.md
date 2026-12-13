@@ -8,7 +8,7 @@
 function onResize(host): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/observer.ts:83
+Defined in: website/components/carousel/mentions-deck/observer.ts:102
 
 Refits on container resize — re-measures the card box and rewrites
 poses against the new geometry without animation.

@@ -117,14 +117,17 @@ originally sat earlier — a shared selector would flip the tie on paper
 
 Splits a component `?inline`-style sheet into an embedded base plus
 lazily-delivered width-class tiers. Base keeps every part that is not a
-pure min-width media block; each tier string is the source-ordered join
-of moved media blocks up to that class — adopted after the base sheet,
-so the only relocation hazard is a later KEPT part sharing a selector:
-those blocks stay in base. Tiers whose cumulative content adds nothing
-over the previous class are omitted (the runtime falls back to the
-highest defined lower tier). `@media print`/`@page` parts move into
-`print` — fetched and adopted only for paper output — under the same
-selector guard.
+pure min-width media block, and mobile-class min-width blocks stay in
+their original positions there: those rules match every wider viewport
+too, so lazy delivery bought no bytes and cost a first-paint restyle.
+Each lazy tier string is the source-ordered join of moved media blocks
+from tablet up to that class — adopted after the base sheet, so the
+only relocation hazard is a later KEPT part sharing a selector: those
+blocks stay in base. Tiers whose cumulative content adds nothing over
+the previous class are omitted (the runtime falls back to the highest
+defined lower tier). `@media print`/`@page` parts move into `print` —
+fetched and adopted only for paper output — under the same selector
+guard.
 
 - `@param` {string} css compiled component stylesheet text.
 - `@returns` {{base:string, tiers:Record<string,string>, print:string, guarded:string[]}}

@@ -27,22 +27,22 @@ travels through them, and how the codebase documents itself.
                               └─────────────┘
 ```
 
-| Module                         | Role                                                                                                             | Story                                                                                    |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| `shared/`                      | **The operation** — `<app-root>` shell, workspace registry, 12-tier build matrix, the verify/test/docs toolchain | [README](../README.md) · [portal](/docs/shared/README.md)                                |
-| `core/`                        | **The platform** — JSX runtime, component base, store, router, i18n, tokens, WebGL widgets, WASM pool            | [README](../../core/README.md) · [portal](/docs/core/README.md)                          |
-| `website/`                     | **The public site** — home/project/legal/404 views + every component and effect                                  | [README](../../website/README.md) · [portal](/docs/website/README.md)                    |
-| `cms/`                         | **The admin** — Firebase editors per content node, localhost media converter, deploy-info viewer                 | [README](../../cms/README.md) · [portal](/docs/cms/README.md)                            |
-| `experiments/docs`             | **The docs portal** — browsable docs/reports/coverage/source via a lazy manifest                                 | [README](../../experiments/docs/README.md) · [portal](/docs/docs-exp/README.md)          |
-| `experiments/earth-playground` | **Earth Playground** — WebGPU Earth, atmosphere, moon, post chain, live panel                                    | [README](../../experiments/earth-playground/README.md) · [portal](/docs/earth/README.md) |
-| `experiments/star-field`       | **Star Field** — Solar System → Milky Way → observable universe; 134 bodies + 139k-record catalog                | [README](../../experiments/star-field/README.md) · [portal](/docs/starfield/README.md)   |
-| `desktop/`                     | **The shell** — Electron wrapper serving `dist/` on a local port; per-OS installers                              | [README](../../desktop/README.md) · [portal](/docs/desktop/README.md)                    |
+| Module                         | Role                                                                                                            | Story                                                                                    |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `shared/`                      | **The operation** — `<app-root>` shell, workspace registry, 5-tier build matrix, the verify/test/docs toolchain | [README](../README.md) · [portal](/docs/shared/README.md)                                |
+| `core/`                        | **The platform** — JSX runtime, component base, store, router, i18n, tokens, WebGL widgets, WASM pool           | [README](../../core/README.md) · [portal](/docs/core/README.md)                          |
+| `website/`                     | **The public site** — home/project/legal/404 views + every component and effect                                 | [README](../../website/README.md) · [portal](/docs/website/README.md)                    |
+| `cms/`                         | **The admin** — Firebase editors per content node, localhost media converter, deploy-info viewer                | [README](../../cms/README.md) · [portal](/docs/cms/README.md)                            |
+| `experiments/docs`             | **The docs portal** — browsable docs/reports/coverage/source via a lazy manifest                                | [README](../../experiments/docs/README.md) · [portal](/docs/docs-exp/README.md)          |
+| `experiments/earth-playground` | **Earth Playground** — WebGPU Earth, atmosphere, moon, post chain, live panel                                   | [README](../../experiments/earth-playground/README.md) · [portal](/docs/earth/README.md) |
+| `experiments/star-field`       | **Star Field** — Solar System → Milky Way → observable universe; 134 bodies + 139k-record catalog               | [README](../../experiments/star-field/README.md) · [portal](/docs/starfield/README.md)   |
+| `desktop/`                     | **The shell** — Electron wrapper serving `dist/` on a local port; per-OS installers                             | [README](../../desktop/README.md) · [portal](/docs/desktop/README.md)                    |
 
 ## The shape of a request
 
 1. `index.html` boots `shared/scripts/build/browser-loader.js` — an ES5
    script that walks the ES feature ladder newest→oldest and loads the best
-   bundle tier (`esnext` down to the `es2016` IIFE).
+   module bundle tier (`es2026` down to the `es2022` floor).
 2. The tier's entry runs `shared/src/main.ts`: side-effect imports (service
    worker, global styles, router, store, `<app-root>`), then parallel warm-up
    — the locale's baked snapshot + the likely route chunk fetch before mount.

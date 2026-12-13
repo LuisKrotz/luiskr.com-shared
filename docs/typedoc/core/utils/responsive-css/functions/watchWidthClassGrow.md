@@ -8,7 +8,7 @@
 function watchWidthClassGrow(cb): () => void
 ```
 
-Defined in: core/utils/responsive-css.ts:114
+Defined in: core/utils/responsive-css.ts:115
 
 Shared upward-crossing watcher: at most three matchMedia listeners
 (tablet/desktop/wide gates — mobile has no upward signal since every

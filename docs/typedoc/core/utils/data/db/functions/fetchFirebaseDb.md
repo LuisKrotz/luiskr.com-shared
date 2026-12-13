@@ -8,7 +8,7 @@
 function fetchFirebaseDb(path, onUpdate?): Promise<DbSnapshot>
 ```
 
-Defined in: core/utils/data/db.ts:207
+Defined in: core/utils/data/db.ts:221
 
 Reads a database node.
 

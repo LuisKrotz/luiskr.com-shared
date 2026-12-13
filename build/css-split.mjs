@@ -17,8 +17,12 @@
  *     text with future-class media blocks dropped in place, so rule order
  *     is fully preserved — zero cascade risk by construction.
  *   - `splitComponentSheet(css)` → {base, tiers:{cls→css}, print} for
- *     ?tiers component modules: base keeps every non-bucketed part; each
- *     tier holds the source-ordered media blocks up to its class and is
+ *     ?tiers component modules: base keeps every non-bucketed part plus
+ *     the mobile-class min-width blocks IN PLACE. The mobile tier is
+ *     universal — every wider viewport also matches those nested
+ *     min-width rules — so lazy-adopting it only produced a predictable
+ *     first-paint restyle/CLS on phones. Each lazy tier holds the
+ *     source-ordered media blocks from tablet up to its class and is
  *     adopted AFTER the base sheet. A moved block whose selectors
  *     reappear in a later kept part stays in base — that is the only
  *     position where reordered adoption could flip a same-specificity
@@ -382,7 +386,16 @@ const laterKeptText = (parts, i, bucket) =>
     .filter((q) => {
       if (bucket === 'print') return !isPrintPart(q)
       if (q.kind !== 'media') return true
-      return minWidthOf(q.query) === null && q.query !== 'print'
+
+      const qx = minWidthOf(q.query)
+
+      if (qx === null) return q.query !== 'print'
+
+      // Mobile-class width parts now stay synchronously in base, so a
+      // later one is just as much a cascade-conflict hazard as a later
+      // non-media rule. Wider parts still join the moving tier and do not
+      // count as fixed-position text here.
+      return classForMinWidth(qx) === 'mobile'
     })
     .map((q) => q.text)
     .join('')
@@ -390,14 +403,17 @@ const laterKeptText = (parts, i, bucket) =>
 /**
  * Splits a component `?inline`-style sheet into an embedded base plus
  * lazily-delivered width-class tiers. Base keeps every part that is not a
- * pure min-width media block; each tier string is the source-ordered join
- * of moved media blocks up to that class — adopted after the base sheet,
- * so the only relocation hazard is a later KEPT part sharing a selector:
- * those blocks stay in base. Tiers whose cumulative content adds nothing
- * over the previous class are omitted (the runtime falls back to the
- * highest defined lower tier). `@media print`/`@page` parts move into
- * `print` — fetched and adopted only for paper output — under the same
- * selector guard.
+ * pure min-width media block, and mobile-class min-width blocks stay in
+ * their original positions there: those rules match every wider viewport
+ * too, so lazy delivery bought no bytes and cost a first-paint restyle.
+ * Each lazy tier string is the source-ordered join of moved media blocks
+ * from tablet up to that class — adopted after the base sheet, so the
+ * only relocation hazard is a later KEPT part sharing a selector: those
+ * blocks stay in base. Tiers whose cumulative content adds nothing over
+ * the previous class are omitted (the runtime falls back to the highest
+ * defined lower tier). `@media print`/`@page` parts move into `print` —
+ * fetched and adopted only for paper output — under the same selector
+ * guard.
  * @param {string} css compiled component stylesheet text.
  * @returns {{base:string, tiers:Record<string,string>, print:string, guarded:string[]}}
  */
@@ -441,10 +457,19 @@ export const splitComponentSheet = (css) => {
       continue
     }
 
-    moved.push({
-      rank: WIDTH_CLASSES.findIndex((c) => c.name === classForMinWidth(px)),
-      text: p.text,
-    })
+    const rank = WIDTH_CLASSES.findIndex((c) => c.name === classForMinWidth(px))
+
+    // Mobile-class min-width rules are universal in the cumulative
+    // cascade: tablet/desktop/wide viewports match them too. Keeping them
+    // in-place in the synchronous base preserves exact source order and
+    // removes the otherwise guaranteed phone restyle when the lazy sheet
+    // arrived after first paint.
+    if (rank === 0) {
+      kept.push(p.text)
+      continue
+    }
+
+    moved.push({ rank, text: p.text })
   }
 
   const tiers = {}

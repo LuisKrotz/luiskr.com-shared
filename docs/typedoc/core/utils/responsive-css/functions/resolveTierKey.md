@@ -8,7 +8,7 @@
 function resolveTierKey(tiers, cls): 'mobile' | 'tablet' | 'desktop' | 'wide' | undefined
 ```
 
-Defined in: core/utils/responsive-css.ts:75
+Defined in: core/utils/responsive-css.ts:76
 
 Resolves which tier key to load for a viewport class: the highest
 defined tier at or below it. Cumulative content means a higher key

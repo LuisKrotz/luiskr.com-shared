@@ -8,7 +8,7 @@
 function smallMediaBox(boxWidthCssPx): boolean
 ```
 
-Defined in: core/utils/media/policy.ts:79
+Defined in: core/utils/media/policy.ts:98
 
 Whether a rendered media box is small enough that the 768px-wide
 `-mobile` derivative stem already over-resolves it — at ≤768 CSS px

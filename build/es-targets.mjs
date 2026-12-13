@@ -21,21 +21,6 @@
  */
 export const ES_TARGETS = [
   {
-    name: 'esnext',
-    label: 'ESNext — untransformed bleeding edge (engines shipping stage-4+ APIs ahead of ES2026)',
-    viteTarget: 'esnext',
-    terserEcma: 2026,
-    cssTarget: 'esnext',
-    format: 'module',
-    test: [
-      `typeof RegExp.escape === 'function'`,
-      `typeof Set.prototype.union === 'function'`,
-      `typeof Iterator === 'function'`,
-      `typeof Float16Array === 'function'`,
-      `typeof Math.sumPrecise === 'function'`,
-    ],
-  },
-  {
     name: 'es2026',
     label: 'ES2026 / ESNext — default, zero prefixes, modern browsers + Lighthouse',
     viteTarget: 'esnext',

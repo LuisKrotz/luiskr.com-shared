@@ -8,7 +8,7 @@
 function videoAutoplayAllowed(): boolean
 ```
 
-Defined in: core/utils/media/policy.ts:65
+Defined in: core/utils/media/policy.ts:66
 
 Whether muted autoplay may attach sources and start playback. A low
 budget treats video like reduced-motion: the poster stays painted and

@@ -8,7 +8,7 @@
 function syncVideoPlayback(fig): void
 ```
 
-Defined in: website/components/media/figure/video.ts:97
+Defined in: website/components/media/figure/video.ts:100
 
 Store change → start/stop playback to match autoplay + visibility.
 An open expand modal, nav menu, or preferences/language dialog puts

@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [website/components/portfolio/Related](../README.md) / PortfolioRelated
 
-Defined in: website/components/portfolio/Related.tsx:41
+Defined in: website/components/portfolio/Related.tsx:42
 
 The PortfolioRelated — related class.
 
@@ -20,7 +20,7 @@ The PortfolioRelated — related class.
 new PortfolioRelated(): PortfolioRelated;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:64
+Defined in: website/components/portfolio/Related.tsx:65
 
 #### Returns
 
@@ -40,7 +40,7 @@ protected _componentStyles:
   | TieredStyles;
 ```
 
-Defined in: core/Component.ts:100
+Defined in: core/Component.ts:102
 
 Component-local SCSS — either the `?inline` css text or a `?tiers`
 {base, tiers} module whose base is adopted synchronously while the
@@ -58,7 +58,7 @@ viewport's cumulative media tier loads lazily.
 protected _eventDisposers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:147
+Defined in: core/Component.ts:149
 
 Disposers for listeners added via addScopedListener(). Drained in
 disconnectedCallback so elements never leak listeners across mounts —
@@ -80,7 +80,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 protected _storeUnsubscribers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:153
+Defined in: core/Component.ts:155
 
 Unsubscribe callbacks from store.subscribe(). Drained on disconnect so a
 detached element stops receiving store pushes and can be GC'd.
@@ -101,7 +101,7 @@ detached element stops receiving store pushes and can be GC'd.
 _isMounted: boolean = false
 ```
 
-Defined in: core/Component.ts:160
+Defined in: core/Component.ts:162
 
 Whether the element is currently connected. Read by the store-subscription
 wrapper to skip onStoreUpdate on detached elements (a store push arriving
@@ -119,7 +119,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 protected _styleNode: Element | HTMLStyleElement | null = null;
 ```
 
-Defined in: core/Component.ts:163
+Defined in: core/Component.ts:165
 
 The `<style>` fallback node, only populated on engines without constructable stylesheets.
 
@@ -135,7 +135,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 _contentNode: Element | HTMLElement | null = null;
 ```
 
-Defined in: core/Component.ts:170
+Defined in: core/Component.ts:172
 
 Persistent content wrapper inside the shadow root. _updateDom swaps only
 this node's children — the style mechanism stays untouched (see file
@@ -153,7 +153,7 @@ header for why that split exists).
 state: ComponentState = {}
 ```
 
-Defined in: core/Component.ts:173
+Defined in: core/Component.ts:175
 
 Reactive state bag — written only through setState() so updates always re-render.
 
@@ -169,7 +169,7 @@ Reactive state bag — written only through setState() so updates always re-rend
 translations: RelatedTranslations = {}
 ```
 
-Defined in: website/components/portfolio/Related.tsx:42
+Defined in: website/components/portfolio/Related.tsx:43
 
 ---
 
@@ -179,7 +179,7 @@ Defined in: website/components/portfolio/Related.tsx:42
 homePortfolio: HomeItem[] = [];
 ```
 
-Defined in: website/components/portfolio/Related.tsx:44
+Defined in: website/components/portfolio/Related.tsx:45
 
 ---
 
@@ -189,7 +189,7 @@ Defined in: website/components/portfolio/Related.tsx:44
 _unsubRouter: (() => void) | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:46
+Defined in: website/components/portfolio/Related.tsx:47
 
 ---
 
@@ -199,7 +199,7 @@ Defined in: website/components/portfolio/Related.tsx:46
 _unsubManifest: (() => void) | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:48
+Defined in: website/components/portfolio/Related.tsx:49
 
 ---
 
@@ -211,7 +211,7 @@ _ringSession:
   | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:50
+Defined in: website/components/portfolio/Related.tsx:51
 
 ---
 
@@ -221,7 +221,7 @@ Defined in: website/components/portfolio/Related.tsx:50
 _ringEl: Element | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:52
+Defined in: website/components/portfolio/Related.tsx:53
 
 ---
 
@@ -231,7 +231,7 @@ Defined in: website/components/portfolio/Related.tsx:52
 _loadedCovers: Map<string, string>
 ```
 
-Defined in: website/components/portfolio/Related.tsx:54
+Defined in: website/components/portfolio/Related.tsx:55
 
 ---
 
@@ -241,7 +241,7 @@ Defined in: website/components/portfolio/Related.tsx:54
 _listEl: Element | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:56
+Defined in: website/components/portfolio/Related.tsx:57
 
 ---
 
@@ -251,7 +251,7 @@ Defined in: website/components/portfolio/Related.tsx:56
 _listReorderTimer: number | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:58
+Defined in: website/components/portfolio/Related.tsx:59
 
 ---
 
@@ -261,7 +261,7 @@ Defined in: website/components/portfolio/Related.tsx:58
 _listReorderNode: Element | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:60
+Defined in: website/components/portfolio/Related.tsx:61
 
 ---
 
@@ -271,7 +271,7 @@ Defined in: website/components/portfolio/Related.tsx:60
 _listReorderContainer: Element | null = null;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:62
+Defined in: website/components/portfolio/Related.tsx:63
 
 ---
 
@@ -4332,7 +4332,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get storage(): string;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:87
+Defined in: website/components/portfolio/Related.tsx:88
 
 CDN base URL for project media.
 
@@ -4350,7 +4350,7 @@ CDN base URL for project media.
 get projectsList(): RelatedCard[];
 ```
 
-Defined in: website/components/portfolio/Related.tsx:96
+Defined in: website/components/portfolio/Related.tsx:97
 
 Maps the DB `related.projects` rows into display-ready cards — see
 related/match.ts for the fuzzy link/image/title join against the
@@ -4536,7 +4536,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 optional onInit(): void;
 ```
 
-Defined in: core/Component.ts:180
+Defined in: core/Component.ts:182
 
 Lifecycle hooks — declared on the base so `?.()` calls are type-safe and
 subclasses get a documented override point. Order on first connect:
@@ -4558,7 +4558,7 @@ onInit → _renderInitial → onMounted → onUpdated.
 setState(updater): void;
 ```
 
-Defined in: core/Component.ts:219
+Defined in: core/Component.ts:221
 
 Set partial state and re-render content (NOT styles). Accepts either a
 patch object or a React-style updater function — the function form is
@@ -4592,7 +4592,7 @@ Partial state patch, or (prevState) => patch.
 connectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:237
+Defined in: core/Component.ts:239
 
 DOM insertion — runs onInit (data setup), the one-time style/content
 build (_renderInitial), then onMounted + onUpdated so a first render is
@@ -4617,7 +4617,7 @@ every branch below is written to be idempotent on re-mount.
 disconnectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:253
+Defined in: core/Component.ts:255
 
 DOM removal — tears down in reverse order: scoped listeners, store
 subscriptions, the skeleton shimmer sync for this element, then the
@@ -4641,7 +4641,7 @@ subscribe() rather than rendering into a disconnecting root.
 $<T>(selector): T | null;
 ```
 
-Defined in: core/Component.ts:275
+Defined in: core/Component.ts:277
 
 Safe scoped querySelector inside Shadow Root. Returns null instead of
 throwing when the shadow root is absent (detached construction in tests).
@@ -4678,7 +4678,7 @@ First matching element or null.
 $$<T>(selector): T[];
 ```
 
-Defined in: core/Component.ts:286
+Defined in: core/Component.ts:288
 
 Safe scoped querySelectorAll inside Shadow Root — materialized into a
 real Array so callers get .map/.filter/forEach (NodeList lacks some
@@ -4721,7 +4721,7 @@ addScopedListener(
 ): void;
 ```
 
-Defined in: core/Component.ts:301
+Defined in: core/Component.ts:303
 
 Scoped event listener with automatic lifecycle cleanup.
 Prevents duplicate listeners: the DOM itself dedupes identical
@@ -4771,7 +4771,7 @@ Passive/capture/once options forwarded verbatim.
 subscribe(store): void;
 ```
 
-Defined in: core/Component.ts:322
+Defined in: core/Component.ts:324
 
 Subscribe to store changes with automatic lifecycle cleanup. The wrapper
 gates on _isMounted: a store push landing while the element is detached
@@ -4802,7 +4802,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 protected _renderInitial(): void;
 ```
 
-Defined in: core/Component.ts:353
+Defined in: core/Component.ts:355
 
 Initial render: injects styles ONCE and creates the content node.
 Called exactly once from connectedCallback() — but on re-mount the shadow
@@ -4825,7 +4825,7 @@ paths reuse existing nodes instead of duplicating them.
 _updateDom(): void;
 ```
 
-Defined in: core/Component.ts:611
+Defined in: core/Component.ts:622
 
 Update content without touching the style node.
 Only the content wrapper is replaced — the <style> node
@@ -4850,7 +4850,7 @@ tracked element on every state change).
 protected _applyRenderOutput(output): void;
 ```
 
-Defined in: core/Component.ts:638
+Defined in: core/Component.ts:649
 
 Applies the render output (DOM Node, DocumentFragment, or HTML string) to the content wrapper.
 Three accepted shapes, resolved in priority order:
@@ -4885,7 +4885,7 @@ Render result from render().
 _onListKeydown(e): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:73
+Defined in: website/components/portfolio/Related.tsx:74
 
 Arrow-key steps while focus sits inside the conveyor — ↓ advances,
 ↑ rewinds. preventDefault stops the key from scrolling the page
@@ -4909,7 +4909,7 @@ under the user's hand.
 _advanceList(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:108
+Defined in: website/components/portfolio/Related.tsx:109
 
 One conveyor step: the first unfolded row folds (1fr→0fr + inert), the
 first folded row after the window unfolds. The DOM invariant is
@@ -4930,7 +4930,7 @@ expand-from-collapsed accordion motion as every other step.
 _scheduleListReorder(container, node): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:168
+Defined in: website/components/portfolio/Related.tsx:171
 
 Moves a just-folded node to the list tail once its 0fr collapse has
 finished (REORDER_DELAY is sized past the .6s fold). A second step
@@ -4964,7 +4964,7 @@ The folded row to append to the tail.
 _stepList(dir): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:191
+Defined in: website/components/portfolio/Related.tsx:194
 
 One manual conveyor step: +1 runs _advanceList (top row folds, next
 unfolds); −1 runs _retreatList — the most recently folded row (the
@@ -4995,7 +4995,7 @@ window).
 _retreatList(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:200
+Defined in: website/components/portfolio/Related.tsx:203
 
 The reverse fold — see _stepList.
 
@@ -5011,7 +5011,7 @@ The reverse fold — see _stepList.
 _flushListReorder(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:240
+Defined in: website/components/portfolio/Related.tsx:245
 
 Lands the pending collapsed-node move (watchdog or early flush).
 
@@ -5027,7 +5027,7 @@ Lands the pending collapsed-node move (watchdog or early flush).
 _syncList(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:266
+Defined in: website/components/portfolio/Related.tsx:271
 
 Rebinds the conveyor key handler whenever a render recreates the
 list node — the plain bind dies with the detached node. A list that
@@ -5046,7 +5046,7 @@ is bound there.
 onMounted(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:288
+Defined in: website/components/portfolio/Related.tsx:293
 
 Lifecycle: seeds translations from the store (they may already be
 loaded by the view), kicks the SWR fetch for the two DB nodes it
@@ -5069,7 +5069,7 @@ re-runs the fuzzy match against the new page's related list.
 onDestroy(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:310
+Defined in: website/components/portfolio/Related.tsx:315
 
 Lifecycle: removes the router subscription + conveyor state.
 
@@ -5089,7 +5089,7 @@ Lifecycle: removes the router subscription + conveyor state.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:333
+Defined in: website/components/portfolio/Related.tsx:338
 
 #### Returns
 
@@ -5107,7 +5107,7 @@ Defined in: website/components/portfolio/Related.tsx:333
 onUpdated(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:341
+Defined in: website/components/portfolio/Related.tsx:346
 
 #### Returns
 
@@ -5125,7 +5125,7 @@ Defined in: website/components/portfolio/Related.tsx:341
 _syncAnimDescs(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:356
+Defined in: website/components/portfolio/Related.tsx:361
 
 Binds animation descriptions to the animated nodes the render just
 produced — every related row's hover lift. Must run post-render
@@ -5145,7 +5145,7 @@ WCAG failure. Re-rendered nodes are re-bound; idempotent on repeats.
 _syncRingSheen(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:368
+Defined in: website/components/portfolio/Related.tsx:373
 
 Keeps the instanced ring-sheen overlay bound to the live
 `.related-list` node — renders recreate the strip, so a session
@@ -5164,7 +5164,7 @@ WebGPU the mount is a no-op and the CSS pseudo rings stay.
 fetchData(): void;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:397
+Defined in: website/components/portfolio/Related.tsx:402
 
 Fires two SWR reads in parallel: the home page node (for the
 portfoliolist join table) and the components/related node — see
@@ -5182,7 +5182,7 @@ related/data.ts.
 render(): Element;
 ```
 
-Defined in: website/components/portfolio/Related.tsx:403
+Defined in: website/components/portfolio/Related.tsx:408
 
 JSX template for the component's shadow DOM.
 

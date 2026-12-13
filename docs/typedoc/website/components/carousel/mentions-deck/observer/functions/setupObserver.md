@@ -8,7 +8,7 @@
 function setupObserver(host): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/observer.ts:40
+Defined in: website/components/carousel/mentions-deck/observer.ts:54
 
 Autoplay only runs while ≥50% of the deck is on screen (threshold
 [0, 0.5] gives a clean two-state signal); below that or under

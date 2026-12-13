@@ -8,7 +8,7 @@
 function onDotClick(host, idx): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/interactions.ts:58
+Defined in: website/components/carousel/mentions-deck/interactions.ts:61
 
 Dot-nav click — jumps straight to the picked card.
 

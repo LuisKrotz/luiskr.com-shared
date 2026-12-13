@@ -62,6 +62,7 @@ import { htmlToPlainText } from './html-text.mjs'
 import { GENERIC_DIMENSIONS } from '../../../core/tokens/media/dimensions.ts'
 import { MEDIA } from '../../../core/tokens/media/suffixes.ts'
 import { MEDIA_ATTRS } from '../../../core/tokens/attrs/media.ts'
+import { SVG_STRINGS } from '../../../core/tokens/strings/svg.ts'
 import { LOCALE_TAGS } from '../../../core/tokens/locales.ts'
 import { SP_CONTROL_GROUPS } from '../../../core/tokens/playground/control-groups.ts'
 import {
@@ -246,6 +247,41 @@ const dec = (u) => (u.includes('%') && !/%(?![0-9a-fA-F]{2})/.test(u) ? decodeUR
 // `./strings/chars.js`, which the standalone Node loader can't
 // resolve, so the query is mirrored, not imported).
 const MOBILE_MEDIA = '(max-width: 768px)'
+
+/**
+ * Media condition matching only script-enabled browsers. A leading
+ * `<source>` with this condition lets the crawler/no-JS fallback `<img>`
+ * keep the real asset in the emitted HTML while a JS-enabled browser
+ * selects a dimension-correct transparent SVG and never fetches the
+ * parked reader mirror's media. Media Queries Level 5 defines the
+ * `scripting` feature specifically for this scripting-state split.
+ */
+const SCRIPTING_ENABLED_MEDIA = '(scripting: enabled)'
+
+/**
+ * Dimension-correct transparent SVG data URI for the scripting-enabled
+ * `<source>` — mirrors core/utils/dom.ts svgPlaceholder(), which cannot
+ * be imported here because that module's runtime alias graph is not
+ * resolvable by the standalone Node builder.
+ * @param {number} w intrinsic width in px
+ * @param {number} h intrinsic height in px
+ * @returns {string} encoded SVG data URI
+ */
+const svgDataUri = (w, h) =>
+  `${SVG_STRINGS.SVG_DATA_URI_PREFIX}${encodeURIComponent(
+    `<svg xmlns="${SVG_STRINGS.SVG_XMLNS}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"></svg>`
+  )}`
+
+/**
+ * Leading picture source that redirects only script-enabled browsers to
+ * the transparent intrinsic-size SVG. No-JS readers and non-executing
+ * crawlers fall through to the real responsive sources and fallback img.
+ * @param {number} w intrinsic width in px
+ * @param {number} h intrinsic height in px
+ * @returns {string} picture source markup
+ */
+const scriptingSource = (w, h) =>
+  `<source media="${SCRIPTING_ENABLED_MEDIA}" srcset="${esc(svgDataUri(w, h))}">`
 
 /** Source markup needed to extract a ≤500-character description snippet. */
 const DESCRIPTION_SOURCE_MAX = 16384
@@ -584,6 +620,83 @@ const LCP_THUMBS = new Map()
 let lcpManifest = null
 
 /**
+ * Resolves the runtime cover preload pair behind one parked best-quality
+ * cover URL. Static crawl markup deliberately points at the uncompressed
+ * original for indexing, but the mounted cardstack paints its manifest-
+ * proven kodak LQIP first — that light layer is the LCP candidate while
+ * the expensive ladder stays hidden behind it. Preloading the crawler URL
+ * or a high-quality rung measured as an unused/unmatched fetch. The
+ * returned URLs mirror coverVariants()/render.tsx against the same bucket
+ * manifest, so the hint warms the bytes the browser really selects for
+ * the visible thumb. Null means the input is not a CDN jpg cover and the
+ * historic static URL should be kept.
+ * @param {string} bestSrc Parked markup's best-quality cover URL (jpg or proven webp).
+ * @returns {{desktop:string,mobile:string}|null} Runtime-selected preload URLs.
+ */
+const runtimeCoverPreloads = (bestSrc) => {
+  if (!bestSrc.startsWith(CDN_BASE)) return null
+
+  let key = dec(bestSrc.slice(CDN_BASE.length))
+  const uncompressedStem = `${MEDIA.MOZ}${MEDIA.Q100}`
+
+  // mediaFigure() emits the uncompressed indexing variant; coverVariants()
+  // receives the CMS original stem instead. Rewriting only the quality
+  // marker recovers that stem without touching legacy unladdered covers.
+  // lcpImageOf() can hand either the jpg or its manifest-proven webp —
+  // normalize both before probing the thumb matrix.
+  const uncompressed = [MEDIA.EXT, MEDIA.WEBP_EXT]
+    .map((ext) => `${uncompressedStem}${ext}`)
+    .find((suffix) => key.endsWith(suffix))
+
+  if (uncompressed) key = `${key.slice(0, -uncompressed.length)}${MEDIA.EXT}`
+
+  if (key.endsWith(MEDIA.WEBP_EXT)) {
+    key = `${key.slice(0, -MEDIA.WEBP_EXT.length)}${MEDIA.EXT}`
+  }
+
+  if (!key.endsWith(MEDIA.EXT)) return null
+
+  const stem = key.slice(0, -MEDIA.EXT.length)
+
+  const url = (jpgKey) => enc(`${CDN_BASE}${jpgKey}`)
+
+  const webpUrl = (jpgKey) => {
+    const webpKey = `${jpgKey.slice(0, -MEDIA.EXT.length)}${MEDIA.WEBP_EXT}`
+
+    return lcpManifest?.has(webpKey) ? url(webpKey) : CHAR_STRINGS.EMPTY
+  }
+
+  // Mirrors coverVariants(): the thumb jpg is the runtime's <img>
+  // fallback; its webp sibling becomes the unscoped <source>. The original
+  // cover is the no-thumb fallback and is trusted because the CMS points
+  // at it directly.
+  const thumbKey = `${stem}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`
+  const hasThumb = Boolean(lcpManifest?.has(thumbKey))
+  const desktopKey = hasThumb ? thumbKey : key
+
+  // Both bucket generations occur in the wild: newer passes append
+  // `-mobile` after the thumb quality tag, legacy passes prefix the whole
+  // quality ladder on the `<stem>-mobile` derivative. coverVariants()
+  // prefers the modern spelling and falls back to the legacy object.
+  const mobileModernKey = `${stem}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.EXT}`
+  const mobileLegacyKey = `${stem}${MEDIA.MOBILE_SUFFIX}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`
+  const mobileKey = lcpManifest?.has(mobileModernKey)
+    ? mobileModernKey
+    : lcpManifest?.has(mobileLegacyKey)
+      ? mobileLegacyKey
+      : CHAR_STRINGS.EMPTY
+  const mobileJpg = mobileKey ? url(mobileKey) : CHAR_STRINGS.EMPTY
+  const mobileWebp = mobileKey ? webpUrl(mobileKey) : CHAR_STRINGS.EMPTY
+  const desktopJpg = url(desktopKey)
+  const desktopWebp = webpUrl(desktopKey)
+
+  return {
+    desktop: desktopWebp || desktopJpg,
+    mobile: mobileWebp || mobileJpg || desktopWebp || desktopJpg,
+  }
+}
+
+/**
  * First parked <figure> that carries paintable media — link-only
  * attachment figures (a bare <a> + figcaption) are skipped so LCP
  * detection binds the figure the browser will actually paint.
@@ -659,6 +772,11 @@ const lcpThumbCandidatesOf = function* (url, manifest) {
           `${stem}${MEDIA.THUMB_EXT}`,
         ]
       : [
+          // Modern mobile spelling first (quality tag, then -mobile),
+          // then the legacy prefixed-mobile generation — the same probe
+          // order coverVariants() uses at runtime.
+          `${imgStem}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.WEBP_EXT}`,
+          `${imgStem}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.EXT}`,
           `${imgStem}${MEDIA.MOBILE_SUFFIX}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.WEBP_EXT}`,
           `${imgStem}${MEDIA.MOBILE_SUFFIX}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
           `${imgStem}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.WEBP_EXT}`,
@@ -1053,14 +1171,37 @@ export function localize(
 
   const posterImg = firstFigure.match(/<img[^>]* src="([^"]+\.mp4\.jpg-thumb\.jpg)"/)?.[1] || ''
 
+  // Scripting-only data-SVG sources are network sentinels, not real
+  // candidates — the first responsive source after them is the mobile
+  // tier the preload must warm.
+  const realMediaSourceSrcset = (figure) => {
+    for (const tag of figure.match(/<source\b[^>]*>/g) || []) {
+      if (tag.includes(SCRIPTING_ENABLED_MEDIA) || !tag.includes(' media=')) continue
+
+      const srcset = tag.match(/srcset="([^"]+)"/)?.[1]
+
+      if (srcset) return srcset
+    }
+
+    return ''
+  }
+
   const lcpPreload = posterImg || lcpImage
 
   // Mobile preload for the figure's own media-scoped <source> — parked
   // video pictures carry none, so the runtime's scaled poster tier is
   // bound separately below.
-  const lcpMobile = lcpPreload
-    ? firstFigure.match(/<source media="[^"]*" srcset="([^"]+)"/)?.[1] || ''
-    : ''
+  const lcpMobile = lcpPreload ? realMediaSourceSrcset(firstFigure) : ''
+
+  // Home cover figures are crawler-quality URLs, while the runtime
+  // cardstack opens on ladder rungs. Rebind only that cover case — project
+  // media figures and video posters keep the precise static poster logic.
+  const coverRuntime =
+    !posterImg && content?.includes('<section id="portfolio"')
+      ? runtimeCoverPreloads(lcpPreload)
+      : null
+  const lcpDesktopPreload = coverRuntime?.desktop || lcpPreload
+  const lcpMobilePreload = coverRuntime?.mobile || lcpMobile
 
   // Runtime video-poster mirror of prefersScaledVideo(): the scaled tier
   // wins when `box × dpr ≤ mediaWidth ÷ 2`. The media query spells that
@@ -1092,6 +1233,41 @@ export function localize(
       ].join(', ')
     : ''
 
+  // Home's circular fan visibly projects the active card plus both ring
+  // neighbors. The first figure's cover already owns the primary preload;
+  // warm the next and circular-previous covers too — the previous neighbor
+  // is the final list item, and it measured as the real LCP resource even
+  // though it only enters the DOM after mount.
+  const ringFigures = (() => {
+    const section = content?.match(/<section id="portfolio"[\s\S]*?<\/section>/)?.[0] || ''
+    const figures = (section.match(/<figure[\s\S]*?<\/figure>/g) || []).filter((figure) =>
+      /<img|<source|<video/.test(figure)
+    )
+
+    if (figures.length < 2) return []
+
+    return [...new Set([figures[1], figures[figures.length - 1]])]
+  })()
+
+  const ringPreloads = ringFigures.flatMap((figure) => {
+    const src = figure.match(/<img[^>]* src="([^"]+)"/)?.[1] || ''
+    const staticMobile = realMediaSourceSrcset(figure)
+    const runtime = src ? runtimeCoverPreloads(src) : null
+    const desktop = runtime?.desktop || src
+    const mobile = runtime?.mobile || staticMobile
+
+    if (!desktop) return []
+
+    return [
+      `  <link rel="preload" as="image" href="${esc(desktop)}"${mobile ? ` media="not ${MOBILE_MEDIA}"` : ''} fetchpriority="high">`,
+      ...(mobile
+        ? [
+            `  <link rel="preload" as="image" href="${esc(mobile)}" media="${MOBILE_MEDIA}" fetchpriority="high">`,
+          ]
+        : []),
+    ]
+  })
+
   // Veil LQIP source: the inlined thumb data-URI, else the resolved
   // variant URL when the payload oversizes the inline cap (bytes >MAX
   // still lands while the boot graph streams), else the ladder's
@@ -1122,7 +1298,7 @@ export function localize(
   // media-less routes, inherit an LQIP the --painted contract forbids).
   out = out
     .replace(/<img class="intro-loader-lqip[^"]*"[^>]*>/g, '')
-    .replace(/^[ \t]*<link rel="preload" as="image"[^>]*>\n?/gm, '')
+    .replace(/<link rel="preload" as="image"[^>]*>\n?/g, '')
 
   if (lcpPaint) {
     // The veil paints the first figure's own still, so it inherits that
@@ -1146,10 +1322,10 @@ export function localize(
     // exists — on non-scaled phones (high-dpr boxes) poster[0] is still
     // the runtime pick, and desktop media selection is identical.
     const preloads = [
-      `  <link rel="preload" as="image" href="${esc(lcpPreload)}"${lcpMobile && !scaledHint ? ` media="not ${MOBILE_MEDIA}"` : ''} fetchpriority="high">`,
-      ...(lcpMobile
+      `  <link rel="preload" as="image" href="${esc(lcpDesktopPreload)}"${lcpMobilePreload && !scaledHint ? ` media="not ${MOBILE_MEDIA}"` : ''} fetchpriority="high">`,
+      ...(lcpMobilePreload
         ? [
-            `  <link rel="preload" as="image" href="${esc(lcpMobile)}" media="${MOBILE_MEDIA}" fetchpriority="high">`,
+            `  <link rel="preload" as="image" href="${esc(lcpMobilePreload)}" media="${MOBILE_MEDIA}" fetchpriority="high">`,
           ]
         : []),
       ...(scaledHint
@@ -1157,9 +1333,10 @@ export function localize(
             `  <link rel="preload" as="image" href="${esc(scaledPoster)}" media="${scaledMedia}" fetchpriority="high">`,
           ]
         : []),
+      ...ringPreloads,
     ]
 
-    out = out.replace(/(<link rel="modulepreload")/, `${preloads.join('\n  ')}\n  $1`)
+    out = out.replace(/(<link rel="modulepreload")/, `${[...new Set(preloads)].join('\n  ')}\n  $1`)
   }
 
   // og:locale + hreflang alternates + x-default, inserted before </head>.
@@ -1921,15 +2098,19 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     if (!source) return ''
 
     const label = esc(m.label || '')
-    const wh = dimsAttr(m.size?.[0], m.size?.[1])
+    const mediaW = m.size?.[0] || GENERIC_DIMENSIONS.DEFAULT_WIDTH
+    const mediaH = m.size?.[1] || GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+    const wh = dimsAttr(mediaW, mediaH)
+    const scriptingTier = scriptingSource(mediaW, mediaH)
 
     // Video figures mirror as the poster <img>, not a <video>: the parked
-    // article is inert (controls could never run anyway), a poster attr
-    // fetches at parse even inside a content-visibility:hidden subtree —
-    // ~100+ eager thumbs per media-heavy page — while the lazy offscreen
-    // img costs zero requests and still shows the same still to no-JS
-    // readers, AI agents, and print. The playable URL stays discoverable
-    // through the figcaption link + deep-link target.
+    // article is inert (controls could never run anyway), while a poster
+    // attr or responsive img candidate can still fetch even inside a
+    // content-visibility:hidden subtree. scriptingTier is therefore the
+    // first candidate for JS-enabled browsers — it carries the same
+    // intrinsic ratio but no network cost — while no-JS readers fall
+    // through to the real poster/image sources. The playable URL stays
+    // discoverable through the figcaption link + deep-link target.
     const mobileSrc = !isVideo ? mobileTier(source) : { jpg: '', webp: '' }
 
     // Scaled-poster tier for video figures — the runtime <video> picks
@@ -1953,7 +2134,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
 
     const media = isVideo
       ? thumb
-        ? `<picture>${scaledPoster ? `<source media="${MOBILE_MEDIA}" srcset="${esc(scaledPoster)}">` : ''}${webpSibling(thumb) ? `<source srcset="${esc(webpSibling(thumb))}" type="image/webp">` : ''}<img src="${esc(thumb)}" alt="${label}" loading="lazy" decoding="async"${wh}></picture>`
+        ? `<picture>${scriptingTier}${scaledPoster ? `<source media="${MOBILE_MEDIA}" srcset="${esc(scaledPoster)}">` : ''}${webpSibling(thumb) ? `<source srcset="${esc(webpSibling(thumb))}" type="image/webp">` : ''}<img src="${esc(thumb)}" alt="${label}" loading="lazy" decoding="async"${wh}></picture>`
         : ''
       : // Inside the labelled deep-link the image is decorative — the
         // anchor's aria-label + figcaption already carry the name. The
@@ -1962,7 +2143,7 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
         // empty alt="" as missing text.
         // <source> order matters: the media-scoped mobile tier leads so
         // ≤768px viewports pick it before the unscoped webp/original.
-        `<picture>${mobileSrc.webp ? `<source media="${MOBILE_MEDIA}" srcset="${esc(mobileSrc.webp)}" type="image/webp">` : ''}${mobileSrc.jpg ? `<source media="${MOBILE_MEDIA}" srcset="${esc(mobileSrc.jpg)}">` : ''}${webpSibling(source) ? `<source srcset="${esc(webpSibling(source))}" type="image/webp">` : ''}<img src="${esc(source)}" alt="${label}" loading="lazy" decoding="async"${wh}></picture>`
+        `<picture>${scriptingTier}${mobileSrc.webp ? `<source media="${MOBILE_MEDIA}" srcset="${esc(mobileSrc.webp)}" type="image/webp">` : ''}${mobileSrc.jpg ? `<source media="${MOBILE_MEDIA}" srcset="${esc(mobileSrc.jpg)}">` : ''}${webpSibling(source) ? `<source srcset="${esc(webpSibling(source))}" type="image/webp">` : ''}<img src="${esc(source)}" alt="${label}" loading="lazy" decoding="async"${wh}></picture>`
 
     // The deep-link anchor wraps bare media — no text content — so it
     // carries the caption as its accessible name (axe link-name).
@@ -2006,14 +2187,16 @@ export async function buildLocalePages(distDir = path.join(ROOT, 'dist'), templa
     const coverWebp = mediaManifest?.has(`${coverKey.slice(0, -4)}.webp`)
       ? enc(`${CDN_BASE}${coverKey.slice(0, -4)}.webp`)
       : ''
-    const coverWh = dimsAttr(i.width?.[0], i.height?.[0])
+    const coverW = i.width?.[0] || GENERIC_DIMENSIONS.DEFAULT_WIDTH
+    const coverH = i.height?.[0] || GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+    const coverWh = dimsAttr(coverW, coverH)
     // The card link's own text (h3 + caption) already names the image,
     // but the parked article is aria-hidden so the label alt never
     // reaches screen readers — it answers audit crawlers that report an
     // empty alt="" as missing text.
     const coverMobile = coverSrc ? mobileTier(coverSrc) : { jpg: '', webp: '' }
     const img = coverSrc
-      ? `<figure><picture>${coverMobile.webp ? `<source media="${MOBILE_MEDIA}" srcset="${esc(coverMobile.webp)}" type="image/webp">` : ''}${coverMobile.jpg ? `<source media="${MOBILE_MEDIA}" srcset="${esc(coverMobile.jpg)}">` : ''}${coverWebp ? `<source srcset="${esc(coverWebp)}" type="image/webp">` : ''}<img src="${esc(coverSrc)}" alt="${esc(i.label || '')}" loading="lazy" decoding="async"${coverWh}></picture><figcaption>${esc(i.label || '')}</figcaption></figure>`
+      ? `<figure><picture>${scriptingSource(coverW, coverH)}${coverMobile.webp ? `<source media="${MOBILE_MEDIA}" srcset="${esc(coverMobile.webp)}" type="image/webp">` : ''}${coverMobile.jpg ? `<source media="${MOBILE_MEDIA}" srcset="${esc(coverMobile.jpg)}">` : ''}${coverWebp ? `<source srcset="${esc(coverWebp)}" type="image/webp">` : ''}<img src="${esc(coverSrc)}" alt="${esc(i.label || '')}" loading="lazy" decoding="async"${coverWh}></picture><figcaption>${esc(i.label || '')}</figcaption></figure>`
       : ''
     const desc = i.description ? `<p>${i.description}</p>` : ''
 

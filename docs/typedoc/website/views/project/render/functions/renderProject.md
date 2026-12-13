@@ -8,7 +8,7 @@
 function renderProject(c): Element
 ```
 
-Defined in: website/views/project/render.tsx:57
+Defined in: website/views/project/render.tsx:59
 
 Renders project.
 

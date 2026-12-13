@@ -16,7 +16,7 @@ const MOSAIC_DIMENSIONS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/media/dimensions.ts:115
+Defined in: core/tokens/media/dimensions.ts:123
 
 Frozen mosaic dimension map — sole declaration site for these tokens; consumers read
 members and never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes

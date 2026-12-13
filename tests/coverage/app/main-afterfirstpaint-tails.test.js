@@ -9,6 +9,7 @@
 import { describe, test, expect, jest } from '@jest/globals'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
 import { APP_IDS } from '@core/tokens/ids/app.js'
+import { STATE_CLASSES } from '@core/tokens/classes/state.js'
 
 jest.unstable_mockModule('@core/utils/service-worker.js', () => ({
   registerSiteServiceWorker: jest.fn(),
@@ -129,6 +130,34 @@ describe('main.js afterFirstPaint tails', () => {
     } finally {
       restore()
     }
+  })
+
+  test('intro-skip mounts immediately instead of waiting for a hidden veil', async () => {
+    jest.useFakeTimers()
+    jest.resetModules()
+    ensureApp()
+    document.documentElement.classList.add(STATE_CLASSES.INTRO_SKIP)
+
+    const { instances, restore } = installFakePO()
+
+    try {
+      const { bootPromise } = await import('@/main.js')
+
+      await jest.advanceTimersByTimeAsync(0)
+
+      // No paint entry and nowhere near FIRST_PAINT_BOOT_MS — the skipped
+      // veil means the mount gate is already open.
+      expect(window.router).toBeTruthy()
+
+      await jest.advanceTimersByTimeAsync(800)
+      await bootPromise
+    } finally {
+      document.documentElement.classList.remove(STATE_CLASSES.INTRO_SKIP)
+      restore()
+      jest.useRealTimers()
+    }
+
+    expect(instances.length).toBe(0)
   })
 
   test('non-paint entries leave the deferral armed until the bounded timer', async () => {

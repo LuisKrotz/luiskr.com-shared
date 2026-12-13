@@ -682,24 +682,27 @@ _Shared primitives every surface builds on — no direct UI._
 
 _Shared primitives every surface builds on — no direct UI._
 
-| File                                                                                                           | What it does                                                                 |
-| -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`burn-types-tails.test.js`](core/tests/coverage/utils/burn-types-tails.test.md)                               | Coverage tail for utils/burn/types.ts — the shared                           |
-| [`dom-arm-guard-tails.test.js`](core/tests/coverage/utils/dom-arm-guard-tails.test.md)                         | Coverage tails for the residual-input guard in core/utils/dom.ts —           |
-| [`dom-utils-tails.test.js`](core/tests/coverage/utils/dom-utils-tails.test.md)                                 | Split from coverage-tails-5.test.js — covers the "dom-utils tails" describe. |
-| [`media-manifest-encode-tails.test.js`](core/tests/coverage/utils/media-manifest-encode-tails.test.md)         | Coverage tail for the percent-decoded lookup arm of                          |
-| [`media-manifest-failed-tails.test.js`](core/tests/coverage/utils/media-manifest-failed-tails.test.md)         | Coverage tail for the manifest fetch-failure arm — the                       |
-| [`media-manifest-onmanifest-tails.test.js`](core/tests/coverage/utils/media-manifest-onmanifest-tails.test.md) | Coverage tail for onMediaManifest — the arrival-subscription                 |
-| [`media-manifest-tails-2.test.js`](core/tests/coverage/utils/media-manifest-tails-2.test.md)                   | Second coverage tail for utils/media/manifest.ts — the                       |
-| [`media-manifest-tails-3.test.js`](core/tests/coverage/utils/media-manifest-tails-3.test.md)                   | Third coverage tail for utils/media/manifest.ts — the                        |
-| [`media-manifest-tails-4.test.js`](core/tests/coverage/utils/media-manifest-tails-4.test.md)                   | Fourth coverage tail for utils/media/manifest.ts —                           |
-| [`media-manifest-tails.test.js`](core/tests/coverage/utils/media-manifest-tails.test.md)                       | Coverage tail for utils/media/manifest.ts — the runtime gate                 |
-| [`media-tails.test.js`](core/tests/coverage/utils/media-tails.test.md)                                         | Split from coverage-tails-4.test.js — covers the "media tails" describe.     |
-| [`media-utils-tails.test.js`](core/tests/coverage/utils/media-utils-tails.test.md)                             | Split from coverage-tails.test.js — covers the "media utils tails" describe. |
-| [`responsive-css-tails.test.js`](core/tests/coverage/utils/responsive-css-tails.test.md)                       | Coverage tails for core/utils/responsive-css.ts — the                        |
-| [`service-worker-tails.test.js`](core/tests/coverage/utils/service-worker-tails.test.md)                       | Coverage tail for utils/service-worker.ts — the local                        |
-| [`share-gallery-tails.test.js`](core/tests/coverage/utils/share-gallery-tails.test.md)                         | Coverage for core/utils/share-gallery.ts — the playground                    |
-| [`string-tails.test.js`](core/tests/coverage/utils/string-tails.test.md)                                       | Coverage tails for core/utils/string.ts — iterated HTML                      |
+| File                                                                                                                 | What it does                                                                 |
+| -------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| [`burn-types-tails.test.js`](core/tests/coverage/utils/burn-types-tails.test.md)                                     | Coverage tail for utils/burn/types.ts — the shared                           |
+| [`dom-arm-guard-tails.test.js`](core/tests/coverage/utils/dom-arm-guard-tails.test.md)                               | Coverage tails for the residual-input guard in core/utils/dom.ts —           |
+| [`dom-utils-tails.test.js`](core/tests/coverage/utils/dom-utils-tails.test.md)                                       | Split from coverage-tails-5.test.js — covers the "dom-utils tails" describe. |
+| [`media-manifest-cover-failure-tails.test.js`](core/tests/coverage/utils/media-manifest-cover-failure-tails.test.md) | Coverage tail for the covers-only probe failure contract —                   |
+| [`media-manifest-cover-tails.test.js`](core/tests/coverage/utils/media-manifest-cover-tails.test.md)                 | Coverage tail for the covers-only manifest probe — success,                  |
+| [`media-manifest-encode-tails.test.js`](core/tests/coverage/utils/media-manifest-encode-tails.test.md)               | Coverage tail for the percent-decoded lookup arm of                          |
+| [`media-manifest-failed-tails.test.js`](core/tests/coverage/utils/media-manifest-failed-tails.test.md)               | Coverage tail for the manifest fetch-failure arm — the                       |
+| [`media-manifest-onmanifest-tails.test.js`](core/tests/coverage/utils/media-manifest-onmanifest-tails.test.md)       | Coverage tail for onMediaManifest — the arrival-subscription                 |
+| [`media-manifest-tails-2.test.js`](core/tests/coverage/utils/media-manifest-tails-2.test.md)                         | Second coverage tail for utils/media/manifest.ts — the                       |
+| [`media-manifest-tails-3.test.js`](core/tests/coverage/utils/media-manifest-tails-3.test.md)                         | Third coverage tail for utils/media/manifest.ts — the                        |
+| [`media-manifest-tails-4.test.js`](core/tests/coverage/utils/media-manifest-tails-4.test.md)                         | Fourth coverage tail for utils/media/manifest.ts —                           |
+| [`media-manifest-tails.test.js`](core/tests/coverage/utils/media-manifest-tails.test.md)                             | Coverage tail for utils/media/manifest.ts — the runtime gate                 |
+| [`media-tails.test.js`](core/tests/coverage/utils/media-tails.test.md)                                               | Split from coverage-tails-4.test.js — covers the "media tails" describe.     |
+| [`media-utils-tails.test.js`](core/tests/coverage/utils/media-utils-tails.test.md)                                   | Split from coverage-tails.test.js — covers the "media utils tails" describe. |
+| [`reader-hero-dims-tails.test.js`](core/tests/coverage/utils/reader-hero-dims-tails.test.md)                         | Coverage tails for the prerendered-reader hero dimension handoff.            |
+| [`responsive-css-tails.test.js`](core/tests/coverage/utils/responsive-css-tails.test.md)                             | Coverage tails for core/utils/responsive-css.ts — the                        |
+| [`service-worker-tails.test.js`](core/tests/coverage/utils/service-worker-tails.test.md)                             | Coverage tail for utils/service-worker.ts — the local                        |
+| [`share-gallery-tails.test.js`](core/tests/coverage/utils/share-gallery-tails.test.md)                               | Coverage for core/utils/share-gallery.ts — the playground                    |
+| [`string-tails.test.js`](core/tests/coverage/utils/string-tails.test.md)                                             | Coverage tails for core/utils/string.ts — iterated HTML                      |
 
 ## Core engine
 
@@ -1366,18 +1369,19 @@ _Shared primitives every surface builds on — no direct UI._
 
 _Shared primitives every surface builds on — no direct UI._
 
-| File                                                | What it does                                                |
-| --------------------------------------------------- | ----------------------------------------------------------- |
-| [`aspect.ts`](core/utils/aspect.md)                 | Aspect-ratio math shared by media layout code — keeps boxes |
-| [`dom.ts`](core/utils/dom.md)                       | Shadow-piercing DOM queries + the SVG placeholder helper.   |
-| [`index.ts`](core/utils/index.md)                   | Barrel export — one import surface for the shared core      |
-| [`media.ts`](core/utils/media.md)                   | Media-URL builders — the single place where CDN filename    |
-| [`notify.ts`](core/utils/notify.md)                 | User-facing notification service                            |
-| [`responsive-css.ts`](core/utils/responsive-css.md) | Runtime half of the breakpoint stylesheet split (?tiers).   |
-| [`schema.ts`](core/utils/schema.md)                 | JSON-LD structured-data builders (Schema.org entities for   |
-| [`service-worker.ts`](core/utils/service-worker.md) | —                                                           |
-| [`share-gallery.ts`](core/utils/share-gallery.md)   | Runtime playground share-capture rotation                   |
-| [`string.ts`](core/utils/string.md)                 | Small pure string transforms — HTML stripping for           |
+| File                                                    | What it does                                                |
+| ------------------------------------------------------- | ----------------------------------------------------------- |
+| [`aspect.ts`](core/utils/aspect.md)                     | Aspect-ratio math shared by media layout code — keeps boxes |
+| [`dom.ts`](core/utils/dom.md)                           | Shadow-piercing DOM queries + the SVG placeholder helper.   |
+| [`index.ts`](core/utils/index.md)                       | Barrel export — one import surface for the shared core      |
+| [`media.ts`](core/utils/media.md)                       | Media-URL builders — the single place where CDN filename    |
+| [`notify.ts`](core/utils/notify.md)                     | User-facing notification service                            |
+| [`reader-hero-dims.ts`](core/utils/reader-hero-dims.md) | Reader-to-runtime hero dimension handoff — prerendered      |
+| [`responsive-css.ts`](core/utils/responsive-css.md)     | Runtime half of the breakpoint stylesheet split (?tiers).   |
+| [`schema.ts`](core/utils/schema.md)                     | JSON-LD structured-data builders (Schema.org entities for   |
+| [`service-worker.ts`](core/utils/service-worker.md)     | —                                                           |
+| [`share-gallery.ts`](core/utils/share-gallery.md)       | Runtime playground share-capture rotation                   |
+| [`string.ts`](core/utils/string.md)                     | Small pure string transforms — HTML stripping for           |
 
 ## Core engine
 
@@ -2486,6 +2490,7 @@ _Boot surfaces: what the user sees first on each bundle._
 | [`gestures.ts`](website/components/home/cardstack/gestures.md)         | —            |
 | [`info.ts`](website/components/home/cardstack/info.md)                 | —            |
 | [`interactions.ts`](website/components/home/cardstack/interactions.md) | —            |
+| [`media.ts`](website/components/home/cardstack/media.md)               | —            |
 | [`print.ts`](website/components/home/cardstack/print.md)               | —            |
 | [`render.tsx`](website/components/home/cardstack/render.md)            | —            |
 | [`timer.ts`](website/components/home/cardstack/timer.md)               | —            |
@@ -2624,6 +2629,7 @@ _Boot surfaces: what the user sees first on each bundle._
 | -------------------------------------------------------------- | ------------ |
 | [`data.ts`](website/components/portfolio/related/data.md)      | —            |
 | [`match.ts`](website/components/portfolio/related/match.md)    | —            |
+| [`media.ts`](website/components/portfolio/related/media.md)    | —            |
 | [`render.tsx`](website/components/portfolio/related/render.md) | —            |
 | [`types.ts`](website/components/portfolio/related/types.md)    | —            |
 

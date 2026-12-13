@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [core/utils/media/manifest](../README.md) / CoverRung
 
-Defined in: core/utils/media/manifest.ts:169
+Defined in: core/utils/media/manifest.ts:285
 
 One proven rung on a progressive-cover quality ladder — the jpg URL
 plus its webp sibling ('' when the manifest can't prove it).
@@ -17,7 +17,7 @@ plus its webp sibling ('' when the manifest can't prove it).
 jpg: string
 ```
 
-Defined in: core/utils/media/manifest.ts:171
+Defined in: core/utils/media/manifest.ts:287
 
 Proven .jpg variant URL for the tier.
 
@@ -29,6 +29,6 @@ Proven .jpg variant URL for the tier.
 webp: string
 ```
 
-Defined in: core/utils/media/manifest.ts:173
+Defined in: core/utils/media/manifest.ts:289
 
 Proven .webp sibling, '' when the manifest can't prove it.

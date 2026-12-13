@@ -163,6 +163,12 @@ const runJob = (url, outPath) =>
 /** Lighthouse explanation emitted only when the robots resource cannot be fetched. */
 const ROBOTS_FETCH_EXPLANATION = 'Lighthouse was unable to download a robots.txt file'
 
+/** Base delay before a retry; multiplied by the attempt number. */
+const RETRY_BASE_DELAY_MS = 800
+
+/** Random retry spread so simultaneous worker failures do not relaunch in lockstep. */
+const RETRY_JITTER_MS = 700
+
 /**
  * Detects a robots.txt probe failure in a completed Lighthouse report. The
  * probe uses Chrome's `Network.loadNetworkResource` with a two-second cap;
@@ -193,7 +199,7 @@ const robotsFetchFailed = (outPath) => {
  * @param {number} attempts total attempts allowed
  * @returns {Promise<void>} resolves on the first successful attempt
  */
-const runJobWithRetry = async (url, outPath, attempts = 3) => {
+const runJobWithRetry = async (url, outPath, attempts = 4) => {
   for (let i = 1; i <= attempts; i++) {
     try {
       await runJob(url, outPath)
@@ -205,6 +211,13 @@ const runJobWithRetry = async (url, outPath, attempts = 3) => {
       return
     } catch (err) {
       if (i === attempts) throw err
+
+      // Immediate relaunches reproduce the same cold-start contention that
+      // caused NO_NAVSTART/renderer flakes. Back off per attempt and jitter
+      // the workers so retries do not stampede the preview/CPU together.
+      const delay = RETRY_BASE_DELAY_MS * i + Math.floor(Math.random() * RETRY_JITTER_MS)
+
+      await new Promise((resolve) => setTimeout(resolve, delay))
     }
   }
 }

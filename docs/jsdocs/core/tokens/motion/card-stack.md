@@ -365,6 +365,15 @@ the deck shows); engines without RO would hold the deck hidden
 forever without this timer. Sized past a couple of frames so a
 real RO delivery always wins the race to the reveal.
 
+### `FONT_REVEAL_TIMEOUT_MS`
+
+Maximum wait (ms) for document fonts before revealing the measured
+deck. Font-final metrics are preferable, but the stylesheet can pull
+several variable families over slow networks; hiding the whole
+coverflow until every face settles turns that font latency into a
+multi-second blank/LCP. Past this bound the small late-font refit is
+the better tradeoff.
+
 ### `TIMER_INSET`
 
 Border-light inset (px) — the lit band hugs the card's edge this

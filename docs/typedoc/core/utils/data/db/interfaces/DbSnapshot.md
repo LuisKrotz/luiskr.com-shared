@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [core/utils/data/db](../README.md) / DbSnapshot
 
-Defined in: core/utils/data/db.ts:20
+Defined in: core/utils/data/db.ts:21
 
 Minimal Firebase-style snapshot shape callers consume.
 
@@ -16,7 +16,7 @@ Minimal Firebase-style snapshot shape callers consume.
 exists: () => boolean
 ```
 
-Defined in: core/utils/data/db.ts:21
+Defined in: core/utils/data/db.ts:22
 
 #### Returns
 
@@ -30,7 +30,7 @@ Defined in: core/utils/data/db.ts:21
 val: () => unknown
 ```
 
-Defined in: core/utils/data/db.ts:22
+Defined in: core/utils/data/db.ts:23
 
 #### Returns
 

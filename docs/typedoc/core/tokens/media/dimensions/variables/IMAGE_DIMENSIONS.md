@@ -8,6 +8,7 @@
 const IMAGE_DIMENSIONS: Readonly<{
   MAX_DECODE_PIXELS: number
   SMALL_BOX_PX: 768
+  DOWNSCALE_QUALITY_SKIP: 2
 }>
 ```
 

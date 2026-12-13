@@ -8,7 +8,7 @@
 function mediaRungs(stem): CoverRung[]
 ```
 
-Defined in: core/utils/media/manifest.ts:240
+Defined in: core/utils/media/manifest.ts:356
 
 Fully manifest-gated quality ladder for an extensionless media stem
 (`folder/pic` — the figure/video grammar where derived files are

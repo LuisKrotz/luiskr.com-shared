@@ -8,7 +8,7 @@
 function onMediaManifest(cb): () => void
 ```
 
-Defined in: core/utils/media/manifest.ts:106
+Defined in: core/utils/media/manifest.ts:196
 
 Fires `cb` when the manifest lands — components that rendered
 originals-only pictures subscribe here and re-render so proven

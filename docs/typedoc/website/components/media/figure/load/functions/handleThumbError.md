@@ -8,7 +8,7 @@
 function handleThumbError(fig, event): void
 ```
 
-Defined in: website/components/media/figure/load.ts:138
+Defined in: website/components/media/figure/load.ts:152
 
 Recovers a failed thumb paint without ever leaving the browser's broken
 image glyph visible: an unproven optimistic thumb first falls back to the

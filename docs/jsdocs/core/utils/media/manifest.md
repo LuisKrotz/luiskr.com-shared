@@ -17,6 +17,18 @@ Parsed bucket key set — null until (or unless) the manifest fetch lands.
 
 In-flight fetch dedupe — multiple boot callers share one request.
 
+### `coverKeys`
+
+Parsed covers-only key set — the tiny critical probe that can land long before the full inventory.
+
+### `coverPending`
+
+In-flight covers-only fetch dedupe.
+
+### `coverFailed`
+
+Covers-only fetch-failure latch, paired with `failed` for the full inventory.
+
 ### `failed`
 
 Fetch-failure latch — true once the manifest request rejects and the
@@ -33,11 +45,26 @@ each subscriber re-renders on arrival so manifest-proven thumb/webp
 rungs replace the heavy fallbacks. Drained on fire — one-shot by
 design: the manifest never invalidates after it loads.
 
+### `coverListeners`
+
+Covers-only arrival subscribers — the cardstack rebuilds as soon as its small probe lands.
+
 ### `initMediaManifest`
 
 Fetches the bucket key manifest once; resolves immediately on repeat
 calls. Fire-and-forget at boot — renders that happen before it lands
-simply emit no <source>, which is the safe path.
+simply emit no <source>, which is the safe path. The multi-MB inventory
+is deliberately low-priority so idle revalidation cannot crowd the
+critical cover ladder.
+
+### `initCoverManifest`
+
+Fetches the covers-only key manifest once. This probe is deliberately
+tiny enough to sit on the cardstack critical path: the full bucket
+inventory is multi-MB and stays idle-deferred, but without derivative
+knowledge the first visible cover either waits for that inventory or
+falls back to a multi-MB original. Once the full inventory exists this
+becomes a no-op because it already contains every cover key.
 
 ### `mediaManifestReady`
 
@@ -53,6 +80,20 @@ unmanifested" (emit the original — no variants exist to wait for).
 
 - `@returns` true once the fetch rejected; cleared on a later success.
 
+### `coverManifestReady`
+
+Whether cover derivative knowledge is available — either through the
+tiny covers-only probe or through the full inventory, which subsumes it.
+
+### `coverManifestFailed`
+
+Whether cover probing settled into failure. Paired with
+`coverManifestReady()` it lets media surfaces distinguish "still
+unknown" from "no manifest can arrive, so the original is the only
+renderable asset".
+
+- `@returns` true once the covers-only or full-inventory request rejected.
+
 ### `onMediaManifest`
 
 Fires `cb` when the manifest lands — components that rendered
@@ -64,6 +105,16 @@ detaches the listener — call it in disconnectedCallback/onDestroy so
 nothing re-renders a torn-down element.
 
 - `@param` cb Re-render callback, one-shot.
+- `@returns` Unsubscribe disposer.
+
+### `onCoverManifest`
+
+Fires `cb` when cover derivative knowledge lands. Full-inventory
+knowledge counts as already arrived because it contains every cover
+key; otherwise the covers-only probe is the signal. The returned
+disposer detaches the listener during component teardown.
+
+- `@param` cb Re-render callback.
 - `@returns` Unsubscribe disposer.
 
 ### `mediaKeyExists`

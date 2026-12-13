@@ -8,7 +8,7 @@
 function warmBootstrap(locale): void
 ```
 
-Defined in: core/utils/data/db.ts:124
+Defined in: core/utils/data/db.ts:125
 
 Starts downloading the core snapshot chunk for a locale right away so the
 first render does not wait for an extra network hop after the route chunk.

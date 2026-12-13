@@ -11,7 +11,7 @@ const URL_MARKERS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/media/urls.ts:41
+Defined in: core/tokens/media/urls.ts:43
 
 Frozen link-marker map — substring/protocol probes used to classify CMS
 link rows (e.g. components/contact line1) without hardcoding the checks

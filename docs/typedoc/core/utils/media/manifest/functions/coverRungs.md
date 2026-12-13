@@ -8,7 +8,7 @@
 function coverRungs(stemJpg): CoverRung[]
 ```
 
-Defined in: core/utils/media/manifest.ts:219
+Defined in: core/utils/media/manifest.ts:335
 
 Builds the ascending upgrade ladder for one `covers/<stem>.jpg` URL —
 every derivative rung is `mediaKeyExists`-proven so a swapped-in src

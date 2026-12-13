@@ -56,6 +56,9 @@ Chains polyfill scripts so each executes before the next is fetched.
 ### `injectCss`
 
 Appends the tier stylesheet to <head>; returns the node for upgrades.
+The optional ready callback is attached BEFORE insertion — cached or
+synchronous test doubles may complete immediately, and a handler added
+after insertion could miss that event.
 
 ### `injectPrintCss`
 
@@ -90,6 +93,9 @@ blocks in place, so a re-grow needs no refetch.
 ### `bootCss`
 
 Injects the viewport's cumulative sheet and arms its grow watchers.
+Returns whether a screen sheet is in flight; `ready` fires once that
+sheet applies or fails. The print sheet is deliberately excluded — its
+media inertness must not delay the interactive boot.
 
 ### `showFallback`
 

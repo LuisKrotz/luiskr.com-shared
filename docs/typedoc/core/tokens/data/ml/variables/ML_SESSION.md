@@ -11,7 +11,7 @@ const ML_SESSION: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/data/ml.ts:117
+Defined in: core/tokens/data/ml.ts:116
 
 ORT session-option literal names — the `executionProviders` array and
 `graphOptimizationLevel` enum value live here so no string is repeated

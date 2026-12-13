@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../README.md) / [core/utils/responsive-css](../README.md) / TieredStyles
 
-Defined in: core/utils/responsive-css.ts:33
+Defined in: core/utils/responsive-css.ts:34
 
 The `?tiers` module shape: embedded base text plus cumulative tier
 loaders keyed by the highest class they cover (sparse — the runtime
@@ -21,7 +21,7 @@ screen, live for paper output only.
 base: string
 ```
 
-Defined in: core/utils/responsive-css.ts:34
+Defined in: core/utils/responsive-css.ts:35
 
 ---
 
@@ -31,7 +31,7 @@ Defined in: core/utils/responsive-css.ts:34
 tiers: Partial<Record<WidthClass, TierLoader>>
 ```
 
-Defined in: core/utils/responsive-css.ts:35
+Defined in: core/utils/responsive-css.ts:36
 
 ---
 
@@ -41,4 +41,4 @@ Defined in: core/utils/responsive-css.ts:35
 optional print?: TierLoader;
 ```
 
-Defined in: core/utils/responsive-css.ts:36
+Defined in: core/utils/responsive-css.ts:37

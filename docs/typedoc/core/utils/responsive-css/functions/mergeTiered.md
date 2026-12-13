@@ -8,7 +8,7 @@
 function mergeTiered(...parts): TieredStyles
 ```
 
-Defined in: core/utils/responsive-css.ts:172
+Defined in: core/utils/responsive-css.ts:173
 
 Merges several `?tiers` imports into one TieredStyles — the multi-sheet
 equivalent of the old `` `${a}\n${b}` `` concat (MediaFigure). Bases are

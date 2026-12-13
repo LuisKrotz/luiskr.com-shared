@@ -21,6 +21,7 @@
 import fs from 'node:fs'
 
 import { MEDIA } from '../../../core/tokens/media/suffixes.ts'
+import { DB_PATHS } from '../../../core/tokens/routes/paths.ts'
 
 /** Object-name prefix every public media asset lives under on the bucket. */
 export const MEDIA_PREFIX = 'public/_v3/'
@@ -202,9 +203,21 @@ export async function fetchMediaManifest() {
  * so the synchronous locale-page generator can reload it without network.
  */
 export function persistMediaManifest(metaDir, manifest) {
+  const sorted = [...manifest].sort()
+
   fs.writeFileSync(
     `${metaDir}/media-manifest.json`,
-    `${JSON.stringify([...manifest].sort(), null, 1)}\n`,
+    `${JSON.stringify(sorted, null, 1)}\n`,
+    'utf-8'
+  )
+
+  // The cardstack needs derivative knowledge before its first visible
+  // cover can mount. Shipping only the covers/ keys keeps that critical
+  // probe tiny while the multi-MB complete inventory stays idle-deferred
+  // for figures, videos, print, and prefetch surfaces.
+  fs.writeFileSync(
+    `${metaDir}/cover-manifest.json`,
+    `${JSON.stringify(sorted.filter((key) => key.startsWith(DB_PATHS.COVERS)))}\n`,
     'utf-8'
   )
 }

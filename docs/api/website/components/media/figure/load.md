@@ -48,6 +48,25 @@ and the <img> would collapse to the ~300×150 default replaced size under
 `width:auto`, so carousel placeholders keep their natural box before any
 bytes arrive (zero-CLS without shipping a real image).
 
+### `promoteDeferredThumb`
+
+Promotes a viewport-gated thumb from its transparent intrinsic SVG to the
+real CDN URL carried in `data-src`. The observer owns the timing; once
+promoted, the attribute leaves so repeated print/load paths can't restart
+or downgrade the same request.
+
+- `@param` fig Media figure whose thumb layer may be deferred.
+
+### `promoteDeferredTracks`
+
+Promotes a video's deferred text tracks. Offscreen figures carry the
+track URLs in `data-src` because Chromium fetches every manifested
+caption/description file at mount even when the video itself has no
+source and may never be reached; the viewport/playback gates copy them
+into `src` only when the video can actually be consumed.
+
+- `@param` fig Media figure whose video tracks should become live.
+
 ### `warmFirstRung`
 
 CDN warm ordering — fires a detached fetch of the FIRST ladder rung
@@ -93,6 +112,17 @@ full-width climb as pure waste.
 - `@param` stem Emission-encoded extensionless media stem.
 - `@param` boxWidthCssPx Rendered figure width (0 = pre-layout → full stem).
 - `@returns` Proven ascending rungs — may be empty (manifest absent).
+
+### `extremeThumbOutresolvesBox`
+
+Whether an extreme full-page capture's painted q3 thumb already
+out-resolves its rendered device box enough that climbing compression
+quality cannot add visible detail. The ladder rungs keep full source
+dimensions, so the source/box ratio — not the qNN suffix — decides the
+ceiling. Heroes are excluded because their first-paint surface is large.
+
+- `@param` fig Media figure whose natural and rendered boxes are compared.
+- `@returns` true when the thumb is already visually sufficient.
 
 ### (module scope)
 

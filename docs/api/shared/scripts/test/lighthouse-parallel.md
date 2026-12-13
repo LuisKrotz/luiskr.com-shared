@@ -37,6 +37,14 @@ report straight into .lighthouseci/ in lhci's lhr-* naming.
 
 Lighthouse explanation emitted only when the robots resource cannot be fetched.
 
+### `RETRY_BASE_DELAY_MS`
+
+Base delay before a retry; multiplied by the attempt number.
+
+### `RETRY_JITTER_MS`
+
+Random retry spread so simultaneous worker failures do not relaunch in lockstep.
+
 ### `robotsFetchFailed`
 
 Detects a robots.txt probe failure in a completed Lighthouse report. The

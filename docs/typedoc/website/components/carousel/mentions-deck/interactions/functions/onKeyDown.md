@@ -8,7 +8,7 @@
 function onKeyDown(host, e): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/interactions.ts:80
+Defined in: website/components/carousel/mentions-deck/interactions.ts:83
 
 ArrowLeft/ArrowRight step the strip. Other keys pass through — Enter lands
 on the card anchors as a native click handled by the click path.

@@ -14,7 +14,7 @@
  *      inlined ES5 loader (scripts/build/browser-loader.js) + the tier/polyfill
  *      manifest, so every visitor downloads only the bundle their engine
  *      can execute. Modern browsers and Lighthouse get the default
- *      es2026/esnext bundle with zero polyfills and zero prefixes.
+ *      es2026 bundle with zero polyfills and zero prefixes.
  *
  * Invoked by `yarn build` AFTER the prebuild verify gate passes.
  */
@@ -549,9 +549,11 @@ if (fs.existsSync(swPath)) {
   // default createHandlerBoundToURL route is cache-first, so after a
   // deploy a returning tab can boot the old HTML, request chunks the new
   // hosting revision no longer carries, and Chrome reports them as
-  // module-MIME failures when the SPA catch-all answers HTML. Falling
-  // back to the precached shell preserves offline navigation without
-  // pinning online visitors to a stale deploy.
+  // module-MIME failures when the SPA catch-all answers HTML. no-cache
+  // also bypasses the HTTP cache's legacy max-age shell — otherwise the
+  // network-first fetch can replay the same stale HTML without touching
+  // the network. Falling back to the precached shell preserves offline
+  // navigation without pinning online visitors to a stale deploy.
   const navigationRouteRe =
     /e\.registerRoute\(new e\.NavigationRoute\(e\.createHandlerBoundToURL\("index\.html"\),\{denylist:(\[[^\n]+?\])\}\)\)/
 
@@ -566,7 +568,7 @@ if (fs.existsSync(swPath)) {
   if (navigationRoute) {
     sw = sw.replace(
       navigationRouteRe,
-      'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request);if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
+      'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request,{cache:"no-cache"});if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
     )
   }
 

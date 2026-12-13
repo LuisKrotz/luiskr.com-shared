@@ -12,9 +12,13 @@
 ## Functions
 
 - [initMediaManifest](functions/initMediaManifest.md)
+- [initCoverManifest](functions/initCoverManifest.md)
 - [mediaManifestReady](functions/mediaManifestReady.md)
 - [mediaManifestFailed](functions/mediaManifestFailed.md)
+- [coverManifestReady](functions/coverManifestReady.md)
+- [coverManifestFailed](functions/coverManifestFailed.md)
 - [onMediaManifest](functions/onMediaManifest.md)
+- [onCoverManifest](functions/onCoverManifest.md)
 - [mediaKeyExists](functions/mediaKeyExists.md)
 - [webpIfExists](functions/webpIfExists.md)
 - [webmIfExists](functions/webmIfExists.md)
