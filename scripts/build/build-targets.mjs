@@ -557,12 +557,18 @@ if (fs.existsSync(swPath)) {
 
   const navigationRoute = sw.match(navigationRouteRe)
 
-  if (!navigationRoute) throw new Error('could not locate generated navigation route')
+  const networkFirstNavigation = sw.includes('throw new Error("navigation "+(n?n.status:0))')
 
-  sw = sw.replace(
-    navigationRouteRe,
-    'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request);if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
-  )
+  if (!navigationRoute && !networkFirstNavigation) {
+    throw new Error('could not locate generated navigation route')
+  }
+
+  if (navigationRoute) {
+    sw = sw.replace(
+      navigationRouteRe,
+      'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request);if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
+    )
+  }
 
   // Only re-emit siblings that already exist — an uncompressed SW keeps
   // its served shape rather than gaining .br/.gz it never had.
