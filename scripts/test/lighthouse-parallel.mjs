@@ -11,8 +11,9 @@
  * Worker count is RAM/CPU-derived rather than "all cores": every job owns a
  * full Chrome instance (~0.5–1.5 GB) and shares the host's CPU, so uncapped
  * parallelism both OOMs the box AND inflates the observed main-thread times
- * Lantern simulates from. The cap leaves headroom so scores stay comparable
- * to the serial run. LK_LH_WORKERS overrides for other hosts.
+ * Lantern simulates from. The default pool stays at two workers because wider
+ * parallel Chrome launches intermittently lose the navstart trace even when
+ * the host has spare RAM; LK_LH_WORKERS overrides for hosts that tolerate it.
  *
  * Each job writes the same plain `lhr-<ts>-<idx>.json` shape `lhci collect`
  * emits; `lhci assert` (invoked right after by build.mjs) reads them
@@ -242,7 +243,7 @@ try {
       tasks.length,
       Math.floor(os.cpus().length / 2),
       Math.floor(os.freemem() / (2 * 1024 ** 3)),
-      Number.parseInt(process.env.LK_LH_WORKERS ?? '', 10) || 8
+      Number.parseInt(process.env.LK_LH_WORKERS ?? '', 10) || 2
     )
   )
 
