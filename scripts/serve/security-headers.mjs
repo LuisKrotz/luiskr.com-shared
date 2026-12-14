@@ -16,6 +16,8 @@
  * third-party auth iframes cannot declare COEP, so /cms keeps the
  * default `unsafe-none` context — behavior identical to before.
  */
+import { readFileSync } from 'node:fs'
+
 export const COOP = 'Cross-Origin-Opener-Policy'
 
 /** Header name for the embedder policy — mirrors COOP above. */
@@ -36,14 +38,53 @@ export const CMS_COEP_VALUE = 'unsafe-none'
 /** Routes that must stay non-isolated (CMS auth iframes + popups). */
 export const CMS_PATH_RE = /^\/cms(?:\/|$)/
 
-/** Security headers applied to site routes — the isolation pair. */
+/**
+ * Reads the production edge header set out of firebase.json's `**` block so
+ * the dev/preview servers mirror the deployed policy exactly — one source
+ * of truth, no drift when the edge headers change. Only header keys the
+ * edge stamps on every route are mirrored; path-scoped blocks (/cms,
+ * /docs-content) stay firebase-only because the dev servers don't serve
+ * those surfaces with distinct policies.
+ * @returns Record of header name → value from the hosting catch-all block.
+ */
+const edgeHeaders = () => {
+  const firebaseJson = JSON.parse(
+    readFileSync(new URL('../../../firebase.json', import.meta.url), 'utf8')
+  )
+
+  const catchAll = (firebaseJson.hosting?.headers || []).find((block) => block.source === '**')
+
+  const headers = Object.fromEntries((catchAll?.headers || []).map((h) => [h.key, h.value]))
+
+  // Vite's HMR socket is a ws://localhost-connecting client — the edge CSP's
+  // connect-src has no websocket sources because production never opens one.
+  // Appending loopback ws entries mirrors dev reality without weakening the
+  // deployed policy (this object never leaves the dev/preview servers).
+  if (headers['Content-Security-Policy']) {
+    headers['Content-Security-Policy'] = headers['Content-Security-Policy'].replace(
+      /connect-src/,
+      'connect-src ws://localhost:* ws://127.0.0.1:*'
+    )
+  }
+
+  return headers
+}
+
+/**
+ * Security headers applied to site routes — the full production edge set
+ * (CSP, HSTS, frame/transport/policy headers) with the isolation pair.
+ * HSTS is inert here: browsers only honor it over HTTPS, and the dev/preview
+ * servers are plain HTTP.
+ */
 export const SITE_SECURITY_HEADERS = {
+  ...edgeHeaders(),
   [COOP]: SITE_COOP_VALUE,
   [COEP]: SITE_COEP_VALUE,
 }
 
 /** Headers applied to CMS routes — keeps popup auth + iframes working. */
 export const CMS_SECURITY_HEADERS = {
+  ...edgeHeaders(),
   [COOP]: CMS_COOP_VALUE,
   [COEP]: CMS_COEP_VALUE,
 }
