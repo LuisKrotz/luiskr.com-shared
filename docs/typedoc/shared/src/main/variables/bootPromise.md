@@ -8,7 +8,7 @@
 const bootPromise: Promise<void>
 ```
 
-Defined in: shared/src/main.ts:349
+Defined in: shared/src/main.ts:343
 
 Boot promise — resolves once the full start sequence (Safari lazy chunk,
 router init, mount/retry arming) has run. `allSettled` keeps a warm-chain

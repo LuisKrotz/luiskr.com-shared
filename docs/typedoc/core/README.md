@@ -972,12 +972,6 @@ Re-exports [CACHE_CONFIG](tokens/media/cache/variables/CACHE_CONFIG.md)
 
 ---
 
-### IDLE\_PREFETCH
-
-Re-exports [IDLE_PREFETCH](tokens/media/cache/variables/IDLE_PREFETCH.md)
-
----
-
 ### COVER\_DIMENSIONS
 
 Re-exports [COVER_DIMENSIONS](tokens/media/dimensions/variables/COVER_DIMENSIONS.md)

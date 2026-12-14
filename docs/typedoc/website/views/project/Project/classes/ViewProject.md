@@ -20,7 +20,7 @@ The ViewProject — project class.
 new ViewProject(): ViewProject;
 ```
 
-Defined in: website/views/project/Project.tsx:63
+Defined in: website/views/project/Project.tsx:64
 
 #### Returns
 
@@ -242,6 +242,16 @@ _descFontsWired: boolean = false
 ```
 
 Defined in: website/views/project/Project.tsx:61
+
+---
+
+### \_postRenderPassesPending
+
+```ts
+_postRenderPassesPending: boolean = false
+```
+
+Defined in: website/views/project/Project.tsx:62
 
 ---
 
@@ -4302,7 +4312,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get modal(): ModalObject;
 ```
 
-Defined in: website/views/project/Project.tsx:69
+Defined in: website/views/project/Project.tsx:70
 
 The store's modal descriptor.
 
@@ -4835,7 +4845,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:75
+Defined in: website/views/project/Project.tsx:76
 
 Lifecycle: loads project data and binds observers.
 
@@ -4855,7 +4865,7 @@ Lifecycle: loads project data and binds observers.
 onDestroy(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:100
+Defined in: website/views/project/Project.tsx:101
 
 Lifecycle: tears down listeners + WebGL close widget.
 
@@ -4875,7 +4885,7 @@ Lifecycle: tears down listeners + WebGL close widget.
 updateRobotsMeta(noindex): void;
 ```
 
-Defined in: website/views/project/Project.tsx:114
+Defined in: website/views/project/Project.tsx:115
 
 Toggles the noindex meta for draft/hidden projects.
 
@@ -4897,7 +4907,7 @@ Toggles the noindex meta for draft/hidden projects.
 sectionItemHeight(section): string;
 ```
 
-Defined in: website/views/project/Project.tsx:125
+Defined in: website/views/project/Project.tsx:126
 
 Reserves a section's media height BEFORE the carousel mounts: the
 same formula the carousel uses — first item's aspect ratio × 100vw,
@@ -4923,7 +4933,7 @@ when the real carousel takes over.
 onRouteParamChange(to): void;
 ```
 
-Defined in: website/views/project/Project.tsx:131
+Defined in: website/views/project/Project.tsx:132
 
 Router hook — project→project navigations reload data without remounting.
 
@@ -4946,7 +4956,7 @@ Router hook — project→project navigations reload data without remounting.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:137
+Defined in: website/views/project/Project.tsx:138
 
 Re-syncs modal DOM + reloads on locale change.
 
@@ -4966,7 +4976,7 @@ Re-syncs modal DOM + reloads on locale change.
 _updateModalDOM(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:146
+Defined in: website/views/project/Project.tsx:147
 
 Syncs the expand dialog imperatively (store → DOM, no re-render —
 re-rendering would destroy every mounted carousel). See
@@ -4984,7 +4994,7 @@ project/modal-dom.tsx.
 initProject(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:152
+Defined in: website/views/project/Project.tsx:153
 
 Initializes the resolved project record for the current route.
 
@@ -5000,7 +5010,7 @@ Initializes the resolved project record for the current route.
 loadData(wait?): void;
 ```
 
-Defined in: website/views/project/Project.tsx:158
+Defined in: website/views/project/Project.tsx:159
 
 Fetches the project node for the route's slug via SWR (optionally deferred).
 
@@ -5022,7 +5032,7 @@ Fetches the project node for the route's slug via SWR (optionally deferred).
 textDelay(items): number;
 ```
 
-Defined in: website/views/project/Project.tsx:168
+Defined in: website/views/project/Project.tsx:169
 
 Per-character delay that makes the whole text block land in a fixed
 1500ms budget: delay = 1500ms ÷ totalChars (via calcDrawTextDelay),
@@ -5047,7 +5057,7 @@ window — long copy gets fast chars, short copy gets deliberate ones.
 textOffset(items, idx): number;
 ```
 
-Defined in: website/views/project/Project.tsx:178
+Defined in: website/views/project/Project.tsx:179
 
 Cumulative start offset for the idx-th paragraph: sums the character
 count of every preceding paragraph × the shared per-char delay, so
@@ -5076,7 +5086,7 @@ one continuous type-in across <h3>/<p> boundaries.
 isLandscapeGroup(group): boolean;
 ```
 
-Defined in: website/views/project/Project.tsx:184
+Defined in: website/views/project/Project.tsx:185
 
 Whether a media group renders in landscape layout.
 
@@ -5098,7 +5108,7 @@ Whether a media group renders in landscape layout.
 isMosaicGroup(group): boolean;
 ```
 
-Defined in: website/views/project/Project.tsx:190
+Defined in: website/views/project/Project.tsx:191
 
 Whether a media group's height variation swaps it to the mosaic wall.
 
@@ -5120,7 +5130,7 @@ Whether a media group's height variation swaps it to the mosaic wall.
 sectionMosaicHeight(section): string;
 ```
 
-Defined in: website/views/project/Project.tsx:199
+Defined in: website/views/project/Project.tsx:200
 
 Mosaic-wall height estimate for a section — published on the section
 wrapper as --media-mosaic-height so a deferred <media-mosaic> reserves
@@ -5144,7 +5154,7 @@ its final packed box (zero-CLS, same skyline math the component runs).
 _syncTitleMarquee(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:205
+Defined in: website/views/project/Project.tsx:206
 
 Post-render/resize pass: fits the title repetitions to the viewport and sizes the marquee duration.
 
@@ -5160,7 +5170,7 @@ Post-render/resize pass: fits the title repetitions to the viewport and sizes th
 _fitDescriptionSizes(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:215
+Defined in: website/views/project/Project.tsx:216
 
 Post-render/resize/reveal pass: stamps the single-paragraph
 description promotions (--xl one-liner / --md longer) from measured
@@ -5178,7 +5188,7 @@ line counts. See project/layout.ts.
 checkAutoOpenModal(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:225
+Defined in: website/views/project/Project.tsx:226
 
 Deep-link opener: /portfolio/<project>/<media-slug> URLs (written by
 MediaFigure.openModal) resolve the slug against every media item's
@@ -5197,7 +5207,7 @@ expanded image lands back on the expanded view.
 _bindCarousels(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:231
+Defined in: website/views/project/Project.tsx:232
 
 Initializes the section carousels after render.
 
@@ -5213,7 +5223,7 @@ Initializes the section carousels after render.
 render(): Element;
 ```
 
-Defined in: website/views/project/Project.tsx:237
+Defined in: website/views/project/Project.tsx:238
 
 JSX template for the view's shadow DOM.
 
@@ -5233,9 +5243,11 @@ JSX template for the view's shadow DOM.
 onUpdated(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:243
+Defined in: website/views/project/Project.tsx:248
 
-Lifecycle: re-binds carousels/modal after re-render.
+Lifecycle: re-binds carousels/modal after re-render. Each layout pass
+gets its own frame so the combined reads/writes cannot monopolize a
+240Hz frame budget on large projects.
 
 #### Returns
 

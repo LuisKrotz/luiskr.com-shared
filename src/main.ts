@@ -320,12 +320,6 @@ const start = async () => {
     }
 
     await printReady
-
-    // Idle asset prefetch — warms the route's CDN media into the cache
-    // while the tab is hidden; pure listener, off the critical path.
-    await import('@core/utils/media/idle-prefetch.js').then(({ initIdlePrefetch }) =>
-      initIdlePrefetch()
-    )
   }
 
   if (

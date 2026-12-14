@@ -166,6 +166,14 @@ Localized llms.txt — swaps the intro line for the locale's about text.
 
 Localized ai-catalog — entry URLs get the /<loc> prefix (docs stay EN).
 
+### `CHINA_AI_CRAWLERS`
+
+China-operated AI/training crawlers. Search engines keep the normal
+`User-agent: *` crawl path below; these mixed search/training agents are
+excluded because their media fan-out creates object-storage egress cost.
+robots.txt is a policy signal, not edge enforcement — Cloudflare Bot
+Management/WAF remains the enforcing layer for non-compliant crawlers.
+
 ### `robotsDoc`
 
 Emits root or localized crawl policy with its sitemap discovery URLs.

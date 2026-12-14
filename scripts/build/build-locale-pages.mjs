@@ -4568,6 +4568,7 @@ const STATIC_REWRITES = Object.freeze([
   { source: '/.well-known/ai-catalog.json', destination: '/meta/.well-known/ai-catalog.json' },
   { source: '/.well-known/ard.json', destination: '/meta/.well-known/ard.json' },
   { source: '/.well-known/api-catalog', destination: '/meta/.well-known/api-catalog' },
+  { source: '/.well-known/security.txt', destination: '/meta/.well-known/security.txt' },
   { source: '/openapi.json', destination: '/meta/openapi.json' },
   { source: '/auth.md', destination: '/meta/auth.md' },
   {

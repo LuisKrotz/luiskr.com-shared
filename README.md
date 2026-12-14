@@ -163,6 +163,7 @@ wait upstream (or accept the risk), the repo vendors replacements under
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `local-modules/braces/`      | GHSA on `braces <=3.0.3` — recursive `{{{{…}}}}` nesting exhausted the call stack before range/limit checks ran. Patched so parse/expand iterates safely.    |
 | `local-modules/extract-zip/` | Unmaintained; two advisories — unvalidated symlink path traversal and an overwrite vulnerability. This drop-in validates every entry against the target dir. |
+| `local-modules/minimatch/`   | Security-fixed minimatch 11 fork restoring the v10 `matchOne` API that TypeDoc's directory walker still requires.                                            |
 | `local-modules/sprintf-js/`  | Vendored utility with its own helpers.                                                                                                                       |
 
 ---

@@ -398,7 +398,6 @@
 - [core/utils/media](core/utils/media/README.md)
 - [core/utils/media/accessibility](core/utils/media/accessibility/README.md)
 - [core/utils/media/group](core/utils/media/group/README.md)
-- [core/utils/media/idle-prefetch](core/utils/media/idle-prefetch/README.md)
 - [core/utils/media/local-media-cache](core/utils/media/local-media-cache/README.md)
 - [core/utils/media/manifest](core/utils/media/manifest/README.md)
 - [core/utils/media/policy](core/utils/media/policy/README.md)

@@ -757,7 +757,6 @@ _Shared primitives every surface builds on — no direct UI._
 | File                                                                                                     | What it does                                                                           |
 | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | [`accessibility-tails.test.js`](core/tests/coverage/utils/media/accessibility-tails.test.md)             | Coverage for core/utils/media/accessibility.ts — the naming                            |
-| [`idle-prefetch-tails.test.js`](core/tests/coverage/utils/media/idle-prefetch-tails.test.md)             | Coverage tails for utils/media/idle-prefetch.ts — the                                  |
 | [`local-media-cache-tails-2.test.js`](core/tests/coverage/utils/media/local-media-cache-tails-2.test.md) | Split from coverage-tails-4.test.js — covers the "local-media-cache tails 2" describe. |
 | [`local-media-cache-tails.test.js`](core/tests/coverage/utils/media/local-media-cache-tails.test.md)     | Split from coverage-tails-2.test.js — covers the "local-media-cache tails" describe.   |
 | [`media-policy-tails.test.js`](core/tests/coverage/utils/media/media-policy-tails.test.md)               | Coverage for core/utils/media/policy.ts — the connection- and                          |
@@ -1570,7 +1569,6 @@ _Shared primitives every surface builds on — no direct UI._
 | --------------------------------------------------------------- | ----------------------------------------------------------- |
 | [`accessibility.ts`](core/utils/media/accessibility.md)         | Accessibility metadata URL builders — the single naming     |
 | [`group.ts`](core/utils/media/group.md)                         | Media-group shape predicates shared by the project view and |
-| [`idle-prefetch.ts`](core/utils/media/idle-prefetch.md)         | Background asset warming while the tab is hidden.           |
 | [`local-media-cache.ts`](core/utils/media/local-media-cache.md) | Three-tier media cache: in-memory Map (object URLs) →       |
 | [`manifest.ts`](core/utils/media/manifest.md)                   | Runtime knowledge of which CDN objects exist, backed by the |
 | [`policy.ts`](core/utils/media/policy.md)                       | Connection- and box-aware media budgets                     |
@@ -2139,6 +2137,17 @@ _Boot surfaces: what the user sees first on each bundle._
 | File                                                                               | What it does |
 | ---------------------------------------------------------------------------------- | ------------ |
 | [`extract-zip.test.js`](shared/local-modules/extract-zip/test/extract-zip.test.md) | —            |
+
+## Entry points
+
+_Boot surfaces: what the user sees first on each bundle._
+
+| File                                                                                | What it does |
+| ----------------------------------------------------------------------------------- | ------------ |
+| [`assert-valid-pattern.js`](shared/local-modules/minimatch/assert-valid-pattern.md) | —            |
+| [`escape.js`](shared/local-modules/minimatch/escape.md)                             | —            |
+| [`index.js`](shared/local-modules/minimatch/index.md)                               | —            |
+| [`unescape.js`](shared/local-modules/minimatch/unescape.md)                         | —            |
 
 ## Entry points
 

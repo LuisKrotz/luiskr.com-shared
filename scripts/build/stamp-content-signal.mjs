@@ -5,20 +5,18 @@
  * into every `dist` robots.txt before upload.
  *
  * The declaration lives at deploy time, not in source: the live site
- * explicitly ALLOWS AI training, search and agent input — the HTTP
- * `Content-Signal` header in firebase.json carries the draft-signal
- * `ai-train=yes, search=yes, ai-input=yes`, and the build emits a
- * full-content replica surface under `/llm/` (generate-llm-pages.mjs)
- * plus `<route>.md`/`.json` siblings so agents can consume every page
- * without executing the SPA.
+ * explicitly allows search and agent input while reserving AI-training
+ * rights — the HTTP `Content-Signal` header in firebase.json carries the
+ * draft-signal `ai-train=no, search=yes, ai-input=yes`, and the build
+ * emits a full-content replica surface under `/llm/`
+ * (generate-llm-pages.mjs) plus `<route>.md`/`.json` siblings so agents
+ * can consume every page without executing the SPA.
  *
- * The stamp is a spec-safe comment block (robots.txt has no allow
- * directive — absence of Disallow IS the allow), and it doubles as the
- * cleanup pass: any legacy `# ai-opt-out:*` block list stamped by an
- * earlier revision is removed so re-deploys can never republish the old
- * GPTBot/ClaudeBot/CCBot Disallow groups. Idempotent — repeated deploys
- * leave files untouched; `--revert` (postdeploy) removes the marker so
- * the tree stays clean.
+ * The stamp is a spec-safe comment block and doubles as the cleanup pass:
+ * any legacy `# ai-opt-out:*` block list stamped by an earlier revision is
+ * removed so re-deploys can never republish the old GPTBot/ClaudeBot/CCBot
+ * Disallow groups. Idempotent — repeated deploys leave files untouched;
+ * `--revert` (postdeploy) removes the marker so the tree stays clean.
  */
 
 import fs from 'node:fs'
@@ -37,7 +35,7 @@ const LEGACY_BEGIN = '# ai-opt-out:begin'
 const LEGACY_END = '# ai-opt-out:end'
 
 /** The stamped block — marker-delimited for idempotency + clean revert. */
-const BLOCK = `${BLOCK_BEGIN}\n# Content-Signal: ai-train=yes, search=yes, ai-input=yes\n# Full-content Markdown + JSON replicas of every page live under /llm/\n# (and as <route>.md / <route>.json siblings); see /llms.txt for the index.\n${BLOCK_END}\n`
+const BLOCK = `${BLOCK_BEGIN}\n# Content-Signal: ai-train=no, search=yes, ai-input=yes\n# Full-content Markdown + JSON replicas of every page live under /llm/\n# (and as <route>.md / <route>.json siblings); see /llms.txt for the index.\n${BLOCK_END}\n`
 
 /**
  * Recursively collects every robots.txt under a directory.

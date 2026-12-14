@@ -70,6 +70,12 @@ The app is an SPA, but the crawl surface is fully enumerated at build time:
   rewrites mapping public paths to those documents.
 - `shared/tests/governance/seo-route-parity.test.js` pins the committed
   artifacts, `firebase.json` rewrites, and slug table in sync.
+- `robots.txt` keeps the crawl surface open to search engines while disallowing
+  known China-operated AI/training crawlers whose media fan-out creates
+  object-storage egress cost. `/.well-known/security.txt` publishes the RFC
+  9116 vulnerability-disclosure contact. Both are crawl/policy signals, not edge
+  enforcement: bot or geography enforcement still belongs to Cloudflare
+  Bot Management/WAF and to the media-delivery architecture.
 
 ## How the docs are made
 

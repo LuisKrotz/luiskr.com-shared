@@ -971,9 +971,40 @@ async function run() {
     }
   }
 
+  /**
+   * China-operated AI/training crawlers. Search engines keep the normal
+   * `User-agent: *` crawl path below; these mixed search/training agents are
+   * excluded because their media fan-out creates object-storage egress cost.
+   * robots.txt is a policy signal, not edge enforcement — Cloudflare Bot
+   * Management/WAF remains the enforcing layer for non-compliant crawlers.
+   */
+  const CHINA_AI_CRAWLERS = [
+    'Bytespider',
+    'Bytedance',
+    'Doubao',
+    'Baiduspider',
+    'PetalBot',
+    'Kimi',
+    'Moonshot',
+    'DeepSeek',
+    'Qwen',
+    'Tongyi',
+    'ChatGLM',
+    'GLM',
+    'Pangu',
+    'Yuanbao',
+    'Hunyuan',
+    'YiBot',
+    'MiniMax',
+    'iFlytek',
+  ]
+
   /** Emits root or localized crawl policy with its sitemap discovery URLs. */
-  const robotsDoc = (sitemapUrl, extraUrls = []) =>
-    `User-agent: *\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
+  const robotsDoc = (sitemapUrl, extraUrls = []) => {
+    const chinaAiBlock = `${CHINA_AI_CRAWLERS.map((agent) => `User-agent: ${agent}`).join('\n')}\nDisallow: /\n\n`
+
+    return `${chinaAiBlock}User-agent: *\nAllow: /\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
+  }
 
   fs.writeFileSync(path.join(META_DIR, 'sitemap-en.xml'), sitemapDoc(enUrls), 'utf-8')
 
