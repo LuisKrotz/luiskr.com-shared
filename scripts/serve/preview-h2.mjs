@@ -26,7 +26,8 @@ import { createSecureServer } from 'node:http2'
 import { get as httpsGet } from 'node:https'
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { execSync } from 'node:child_process'
-import { brotliCompressSync, gzipSync } from 'node:zlib'
+import { brotliCompress, gzip } from 'node:zlib'
+import { promisify } from 'node:util'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { CMS_PATH_RE, CMS_SECURITY_HEADERS, SITE_SECURITY_HEADERS } from './security-headers.mjs'
@@ -46,6 +47,12 @@ const PORT = Number(process.env.PORT || process.argv.find((a) => /^\d{4,5}$/.tes
  * selfCheckLocalhost for why that proof is needed.
  */
 const PROBE_HEADER = 'x-preview-instance'
+
+/** Threadpool-bound compressors keep large dynamic encodes off the h2 event loop. */
+const brotliCompressAsync = promisify(brotliCompress)
+
+/** Threadpool-bound gzip compressor used when br is not accepted. */
+const gzipAsync = promisify(gzip)
 
 /** Per-process marker value; the probe compares it against PROBE_HEADER. */
 const INSTANCE_TOKEN = String(process.pid)
@@ -287,7 +294,7 @@ const server = () => {
       cert: readFileSync(CERT_FILE),
       allowHTTP1: true,
     },
-    (req, res) => {
+    async (req, res) => {
       const rawUrl = req.url || '/'
 
       let reqPath
@@ -360,7 +367,7 @@ const server = () => {
         if (!compressed) {
           const body = readFileSync(filePath)
 
-          compressed = encoding === 'br' ? brotliCompressSync(body) : gzipSync(body)
+          compressed = await (encoding === 'br' ? brotliCompressAsync(body) : gzipAsync(body))
 
           DYNAMIC_COMPRESSION.set(key, compressed)
         }
