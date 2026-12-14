@@ -270,17 +270,21 @@ function collectScrollFrames(scrollMs) {
   const doc = document.scrollingElement || document.documentElement
   const target = doc.scrollHeight - innerHeight
 
-  const step = () => {
-    const p = (performance.now() - t0) / scrollMs
+  return new Promise((resolve) => {
+    const step = () => {
+      const p = (performance.now() - t0) / scrollMs
 
-    doc.scrollTop = Math.min(target, target * p)
+      doc.scrollTop = Math.min(target, target * p)
 
-    if (p < 1) requestAnimationFrame(step)
-  }
+      if (p < 1) {
+        requestAnimationFrame(step)
+      } else {
+        resolve(frames)
+      }
+    }
 
-  requestAnimationFrame(step)
-
-  return new Promise((resolve) => setTimeout(() => resolve(frames), scrollMs))
+    requestAnimationFrame(step)
+  })
 }
 
 // Headless rAF is vsync-locked to the host display's refresh — no
