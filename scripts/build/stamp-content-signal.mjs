@@ -35,7 +35,7 @@ const LEGACY_BEGIN = '# ai-opt-out:begin'
 const LEGACY_END = '# ai-opt-out:end'
 
 /** The stamped block — marker-delimited for idempotency + clean revert. */
-const BLOCK = `${BLOCK_BEGIN}\n# Content-Signal: ai-train=no, search=yes, ai-input=yes\n# Full-content Markdown + JSON replicas of every page live under /llm/\n# (and as <route>.md / <route>.json siblings); see /llms.txt for the index.\n${BLOCK_END}\n`
+const BLOCK = `${BLOCK_BEGIN}\n# Full-content Markdown + JSON replicas of every page live under /llm/\n# (and as <route>.md / <route>.json siblings); see /llms.txt for the index.\n${BLOCK_END}\n`
 
 /**
  * Recursively collects every robots.txt under a directory.

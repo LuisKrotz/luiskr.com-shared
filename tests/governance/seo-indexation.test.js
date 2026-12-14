@@ -128,7 +128,9 @@ describe('SEO indexation contract', () => {
     }
 
     expect(robots).toMatch(/User-agent: iFlytek\nDisallow: \//)
-    expect(robots).toContain('User-agent: *\nAllow: /')
+    expect(robots).toContain(
+      'User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=yes\nAllow: /'
+    )
   })
 
   test('security.txt is present, current, canonical, and served as cacheable plain text', () => {

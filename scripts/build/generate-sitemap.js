@@ -1003,7 +1003,7 @@ async function run() {
   const robotsDoc = (sitemapUrl, extraUrls = []) => {
     const chinaAiBlock = `${CHINA_AI_CRAWLERS.map((agent) => `User-agent: ${agent}`).join('\n')}\nDisallow: /\n\n`
 
-    return `${chinaAiBlock}User-agent: *\nAllow: /\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
+    return `${chinaAiBlock}User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=yes\nAllow: /\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
   }
 
   fs.writeFileSync(path.join(META_DIR, 'sitemap-en.xml'), sitemapDoc(enUrls), 'utf-8')
