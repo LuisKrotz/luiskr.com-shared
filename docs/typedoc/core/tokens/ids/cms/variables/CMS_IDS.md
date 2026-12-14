@@ -1,13 +1,13 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/ids/cms](../README.md) / CMS\_IDS
 
 ```ts
 const CMS_IDS: Readonly<{
-  CMS_ROOT: "cms";
-}>;
+  CMS_ROOT: 'cms'
+}>
 ```
 
 Defined in: core/tokens/ids/cms.ts:13

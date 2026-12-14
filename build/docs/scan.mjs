@@ -43,7 +43,17 @@ export const DOC_ROOTS = Object.freeze([
     skip: ['docs', 'local-modules'],
   },
   { root: 'core', dir: 'core', label: 'Core Module', kind: 'source' },
-  { root: 'website', dir: 'website', label: 'Website Module', kind: 'source' },
+  {
+    root: 'website',
+    dir: 'website',
+    label: 'Website Module',
+    kind: 'source',
+    // public/ is generated/static web payload (notably multi-megabyte
+    // per-locale sitemaps and URL lists). Those files are served at their
+    // real meta URLs; rendering copies as docs pages multiplies the build's
+    // peak heap without adding documentation value.
+    skip: ['public'],
+  },
   { root: 'cms', dir: 'cms', label: 'CMS Module', kind: 'source' },
   {
     root: 'earth',
@@ -251,6 +261,25 @@ const mergeCaseCollisions = (nodes) => {
 }
 
 /**
+ * Canonical public form of one manifest-relative path. Directory segments
+ * lowercase so case-collided generated trees (`App/` vs `app/`) produce the
+ * same route on case-sensitive Linux checkouts and case-folding Windows
+ * checkouts; the file segment keeps its publishable spelling. The file `id`
+ * uses the same canonical public path as the payload URL, while
+ * resolveFileId maps that canonical id back to the physical source file.
+ * @param {string} rel Manifest-root-relative filesystem path.
+ * @param {boolean} isFile Whether the final segment names a file.
+ * @returns {string} Canonical public manifest path.
+ */
+const canonicalPublicPath = (rel, isFile) =>
+  rel
+    .split('/')
+    .map((segment, index, parts) =>
+      isFile && index === parts.length - 1 ? segment : segment.toLowerCase()
+    )
+    .join('/')
+
+/**
  * Recursively scans one directory into manifest nodes. Hidden entries and
  * SKIP_DIRS are dropped before descent; files are sorted dirs-first, then
  * alphabetically, matching the site-wide recursive-traversal convention.
@@ -284,7 +313,7 @@ const scanDir = (absDir, baseDir, root, topSkip) => {
         dirs.push({
           type: 'dir',
           name: entry.name,
-          path: `${root}/${path.relative(baseDir, abs).replaceAll(path.sep, '/')}`,
+          path: `${root}/${canonicalPublicPath(path.relative(baseDir, abs).replaceAll(path.sep, '/'), false)}`,
           children,
         })
       }
@@ -298,8 +327,8 @@ const scanDir = (absDir, baseDir, root, topSkip) => {
       files.push({
         type: 'file',
         name: entry.name,
-        path: `${root}/${rel}`,
-        id: `${root}:${rel}`,
+        path: `${root}/${canonicalPublicPath(rel, true)}`,
+        id: `${root}:${canonicalPublicPath(rel, true)}`,
         format,
         size: stat.size,
         mtime: stat.mtime.toISOString(),
@@ -344,6 +373,41 @@ export const scanManifest = (repoRoot) => {
 }
 
 /**
+ * Resolves a root-relative path case-insensitively, preferring exact casing
+ * at every segment but backtracking into case variants when a merged public
+ * route names children unique to another casing (`App/classes` beneath the
+ * canonical `app` route). Recursion keeps the search confined to directory
+ * children already inside the validated publishable root.
+ * @param {string} baseDir Absolute publishable root directory.
+ * @param {string} rel Root-relative canonical path.
+ * @returns {string|null} Physical absolute path, or null when absent.
+ */
+const resolveCaseFoldedPath = (baseDir, rel) => {
+  const walk = (cursor, segments) => {
+    if (!segments.length) return fs.existsSync(cursor) ? cursor : null
+
+    if (!fs.existsSync(cursor) || !fs.statSync(cursor).isDirectory()) return null
+
+    const [segment, ...rest] = segments
+    const folded = segment.toLowerCase()
+    const matches = fs
+      .readdirSync(cursor)
+      .filter((entry) => entry.toLowerCase() === folded)
+      .sort((a, b) => Number(b === segment) - Number(a === segment))
+
+    for (const match of matches) {
+      const found = walk(path.join(cursor, match), rest)
+
+      if (found) return found
+    }
+
+    return null
+  }
+
+  return walk(baseDir, rel.split('/'))
+}
+
+/**
  * Resolves a manifest `id` ('<root>:<relpath>') back to an absolute path,
  * with the exclusion rules re-applied so a guessed id cannot escape the
  * published tree (defense-in-depth next to route sanitization).
@@ -379,9 +443,27 @@ export const resolveFileId = (repoRoot, id) => {
 
   const absDir = path.resolve(repoRoot, decl.dir)
 
-  const abs = path.resolve(absDir, rel)
+  let abs = path.resolve(absDir, rel)
 
-  if (!abs.startsWith(absDir + path.sep) || !fs.existsSync(abs)) return null
+  if (!abs.startsWith(absDir + path.sep)) return null
+
+  // Canonical public ids lowercase directory segments. On case-sensitive
+  // hosts the physical segments can still be mixed-case (generated typedoc
+  // trees intentionally merge `App`/`app`), so missing exact paths resolve
+  // through a bounded case-insensitive walk inside the validated root.
+  if (!fs.existsSync(abs)) {
+    const folded = resolveCaseFoldedPath(absDir, rel)
+
+    if (!folded) return null
+
+    abs = folded
+  }
+
+  if (!fs.existsSync(abs)) return null
+
+  // Case-folding filesystems accept the canonical lowercase path directly;
+  // realpath restores the physical casing so callers read the intended file.
+  abs = fs.realpathSync(abs)
 
   const base = path.basename(abs).toLowerCase()
 

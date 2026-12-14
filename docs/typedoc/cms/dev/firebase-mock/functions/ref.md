@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/dev/firebase-mock](../README.md) / ref
 
 ```ts
-function ref(_db, path?): MockRef;
+function ref(_db, path?): MockRef
 ```
 
 Defined in: cms/dev/firebase-mock.ts:91

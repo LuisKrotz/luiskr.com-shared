@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/switch-slider/paint-2d](../README.md) / SwitchSliderPaintState
 
@@ -13,87 +13,87 @@ Everything the 2D paint pass needs from the slider instance.
 ### dpr
 
 ```ts
-dpr: number;
+dpr: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:11
 
-***
+---
 
 ### width
 
 ```ts
-width: number;
+width: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:12
 
-***
+---
 
 ### height
 
 ```ts
-height: number;
+height: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:13
 
-***
+---
 
 ### currentP
 
 ```ts
-currentP: number;
+currentP: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:14
 
-***
+---
 
 ### startTime
 
 ```ts
-startTime: number;
+startTime: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:15
 
-***
+---
 
 ### knobX
 
 ```ts
-knobX: number;
+knobX: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:16
 
-***
+---
 
 ### contextType
 
 ```ts
-contextType: string;
+contextType: string
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:17
 
-***
+---
 
 ### canvasWidth
 
 ```ts
-canvasWidth: number;
+canvasWidth: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:18
 
-***
+---
 
 ### canvasHeight
 
 ```ts
-canvasHeight: number;
+canvasHeight: number
 ```
 
 Defined in: core/utils/canvas/widgets/switch-slider/paint-2d.ts:19

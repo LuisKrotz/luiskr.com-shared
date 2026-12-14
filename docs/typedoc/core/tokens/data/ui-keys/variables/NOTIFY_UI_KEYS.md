@@ -14,6 +14,6 @@ const NOTIFY_UI_KEYS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/data/ui-keys.ts:163
+Defined in: core/tokens/data/ui-keys.ts:151
 
 Notifies ui keys.

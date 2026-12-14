@@ -8,6 +8,6 @@
 const _K_POINTERENTER: 'pointerenter' = 'pointerenter'
 ```
 
-Defined in: core/tokens/base.ts:654
+Defined in: core/tokens/base.ts:645
 
 Token key "k pointerenter" — single source for the repeated literal.

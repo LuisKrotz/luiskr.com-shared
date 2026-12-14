@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scene](../README.md) / setupStarScene
 
 ```ts
-function setupStarScene(
-   s, 
-   THREE, 
-   skyTex
-): void;
+function setupStarScene(s, THREE, skyTex): void
 ```
 
 Defined in: experiments/star-field/engine/scene.ts:91

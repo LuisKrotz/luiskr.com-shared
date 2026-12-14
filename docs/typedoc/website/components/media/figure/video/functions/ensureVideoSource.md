@@ -8,7 +8,7 @@
 function ensureVideoSource(fig, vid): void
 ```
 
-Defined in: website/components/media/figure/video.ts:18
+Defined in: website/components/media/figure/video.ts:19
 
 Sets the <source> src on a video element when it becomes playable.
 

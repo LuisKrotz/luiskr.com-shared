@@ -1,20 +1,20 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/strings/input](../README.md) / INPUT\_STRINGS
 
 ```ts
 const INPUT_STRINGS: Readonly<{
-  MOUSE: "mouse";
-  PEN: "pen";
-  TOUCH: "touch";
-  POINTER: "pointer";
-  POINTERENTER: "pointerenter";
-  TOUCHSTART: "touchstart";
-  ONTOUCHSTART: "ontouchstart";
-  FOCUS: "focus";
-}>;
+  MOUSE: 'mouse'
+  PEN: 'pen'
+  TOUCH: 'touch'
+  POINTER: 'pointer'
+  POINTERENTER: 'pointerenter'
+  TOUCHSTART: 'touchstart'
+  ONTOUCHSTART: 'ontouchstart'
+  FOCUS: 'focus'
+}>
 ```
 
 Defined in: core/tokens/strings/input.ts:14

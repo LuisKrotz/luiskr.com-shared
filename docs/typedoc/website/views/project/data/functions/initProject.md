@@ -8,7 +8,7 @@
 function initProject(view): void
 ```
 
-Defined in: website/views/project/data.ts:77
+Defined in: website/views/project/data.ts:92
 
 Initializes the resolved project record for the current route.
 

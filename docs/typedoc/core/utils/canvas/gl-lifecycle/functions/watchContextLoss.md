@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-lifecycle](../README.md) / watchContextLoss
 
 ```ts
-function watchContextLoss(canvas, onLost): EventListener;
+function watchContextLoss(canvas, onLost): EventListener
 ```
 
 Defined in: core/utils/canvas/gl-lifecycle.ts:30

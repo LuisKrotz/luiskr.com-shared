@@ -19,7 +19,7 @@ XML namespaces emitted on every <urlset>.
 
 ### `escXml`
 
-Escapes text for XML element bodies (media titles/descriptions).
+Escapes text for XML element bodies and double-quoted attributes.
 
 ### `encLoc`
 
@@ -109,7 +109,7 @@ gates on; undated nodes omit it rather than inventing one.
 
 ### `projectPageTags`
 
-Aggregated media tags for a project page — cover + every item,
+Aggregated media tags for a project page — every rendered item,
 deduped by resolved asset URL. `loc` binds image:license to the
 locale's own license page.
 
@@ -165,6 +165,14 @@ Localized llms.txt — swaps the intro line for the locale's about text.
 ### `localizedCatalog`
 
 Localized ai-catalog — entry URLs get the /<loc> prefix (docs stay EN).
+
+### `CHINA_AI_CRAWLERS`
+
+China-operated AI/training crawlers. Search engines keep the normal
+`User-agent: *` crawl path below; these mixed search/training agents are
+excluded because their media fan-out creates object-storage egress cost.
+robots.txt is a policy signal, not edge enforcement — Cloudflare Bot
+Management/WAF remains the enforcing layer for non-compliant crawlers.
 
 ### `robotsDoc`
 

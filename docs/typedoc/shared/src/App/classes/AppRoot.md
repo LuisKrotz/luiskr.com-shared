@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../README.md) / [shared/src/App](../README.md) / AppRoot
 
-Defined in: shared/src/App.tsx:60
+Defined in: shared/src/App.tsx:59
 
 Application shell element. Extends the shared BaseComponent (shadow DOM,
 scoped listeners, store subscription, _updateDom re-render pipeline).
@@ -21,7 +21,7 @@ scoped listeners, store subscription, _updateDom re-render pipeline).
 new AppRoot(): AppRoot;
 ```
 
-Defined in: shared/src/App.tsx:95
+Defined in: shared/src/App.tsx:96
 
 #### Returns
 
@@ -41,7 +41,7 @@ protected _componentStyles:
   | TieredStyles;
 ```
 
-Defined in: core/Component.ts:100
+Defined in: core/Component.ts:102
 
 Component-local SCSS — either the `?inline` css text or a `?tiers`
 {base, tiers} module whose base is adopted synchronously while the
@@ -59,7 +59,7 @@ viewport's cumulative media tier loads lazily.
 protected _eventDisposers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:147
+Defined in: core/Component.ts:149
 
 Disposers for listeners added via addScopedListener(). Drained in
 disconnectedCallback so elements never leak listeners across mounts —
@@ -81,7 +81,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 protected _storeUnsubscribers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:153
+Defined in: core/Component.ts:155
 
 Unsubscribe callbacks from store.subscribe(). Drained on disconnect so a
 detached element stops receiving store pushes and can be GC'd.
@@ -102,7 +102,7 @@ detached element stops receiving store pushes and can be GC'd.
 _isMounted: boolean = false
 ```
 
-Defined in: core/Component.ts:160
+Defined in: core/Component.ts:162
 
 Whether the element is currently connected. Read by the store-subscription
 wrapper to skip onStoreUpdate on detached elements (a store push arriving
@@ -120,7 +120,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 protected _styleNode: Element | HTMLStyleElement | null = null;
 ```
 
-Defined in: core/Component.ts:163
+Defined in: core/Component.ts:165
 
 The `<style>` fallback node, only populated on engines without constructable stylesheets.
 
@@ -136,7 +136,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 _contentNode: Element | HTMLElement | null = null;
 ```
 
-Defined in: core/Component.ts:170
+Defined in: core/Component.ts:172
 
 Persistent content wrapper inside the shadow root. _updateDom swaps only
 this node's children — the style mechanism stays untouched (see file
@@ -154,7 +154,7 @@ header for why that split exists).
 state: ComponentState = {}
 ```
 
-Defined in: core/Component.ts:173
+Defined in: core/Component.ts:175
 
 Reactive state bag — written only through setState() so updates always re-render.
 
@@ -172,7 +172,7 @@ translations:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:62
+Defined in: shared/src/App.tsx:61
 
 ---
 
@@ -182,7 +182,7 @@ Defined in: shared/src/App.tsx:62
 routeLoading: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:64
+Defined in: shared/src/App.tsx:63
 
 ---
 
@@ -192,7 +192,7 @@ Defined in: shared/src/App.tsx:64
 activeSection: string = SECTIONS.HOME
 ```
 
-Defined in: shared/src/App.tsx:66
+Defined in: shared/src/App.tsx:65
 
 ---
 
@@ -202,7 +202,7 @@ Defined in: shared/src/App.tsx:66
 onBottom: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:68
+Defined in: shared/src/App.tsx:67
 
 ---
 
@@ -212,7 +212,7 @@ Defined in: shared/src/App.tsx:68
 currentViewTag: string
 ```
 
-Defined in: shared/src/App.tsx:70
+Defined in: shared/src/App.tsx:69
 
 ---
 
@@ -222,7 +222,7 @@ Defined in: shared/src/App.tsx:70
 _aboutTop: number = 600
 ```
 
-Defined in: shared/src/App.tsx:73
+Defined in: shared/src/App.tsx:72
 
 ---
 
@@ -232,7 +232,7 @@ Defined in: shared/src/App.tsx:73
 _contactTop: number = 1500
 ```
 
-Defined in: shared/src/App.tsx:74
+Defined in: shared/src/App.tsx:73
 
 ---
 
@@ -242,7 +242,7 @@ Defined in: shared/src/App.tsx:74
 _sectionsMeasured: boolean = false
 ```
 
-Defined in: shared/src/App.tsx:75
+Defined in: shared/src/App.tsx:74
 
 ---
 
@@ -252,7 +252,7 @@ Defined in: shared/src/App.tsx:75
 _lastMeasureAttempt: number = 0
 ```
 
-Defined in: shared/src/App.tsx:76
+Defined in: shared/src/App.tsx:75
 
 ---
 
@@ -262,7 +262,7 @@ Defined in: shared/src/App.tsx:76
 _scrollH: number = 0
 ```
 
-Defined in: shared/src/App.tsx:78
+Defined in: shared/src/App.tsx:77
 
 Cached document height — refreshed by updateSectionTops on body resize.
 
@@ -274,7 +274,7 @@ Cached document height — refreshed by updateSectionTops on body resize.
 _loadedLang: string | null = null;
 ```
 
-Defined in: shared/src/App.tsx:79
+Defined in: shared/src/App.tsx:78
 
 ---
 
@@ -286,7 +286,7 @@ _introLoader:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:80
+Defined in: shared/src/App.tsx:79
 
 ---
 
@@ -298,7 +298,7 @@ _pageBackdrop:
   | null = null;
 ```
 
-Defined in: shared/src/App.tsx:82
+Defined in: shared/src/App.tsx:81
 
 Dithered WebGL lobe field behind every route — null until boot mounts it.
 
@@ -310,7 +310,7 @@ Dithered WebGL lobe field behind every route — null until boot mounts it.
 _docObserver: ResizeObserver | null = null;
 ```
 
-Defined in: shared/src/App.tsx:84
+Defined in: shared/src/App.tsx:83
 
 Watches document height so onBottom/activeSection never go stale.
 
@@ -322,9 +322,21 @@ Watches document height so onBottom/activeSection never go stale.
 _scrollRaf: number = 0
 ```
 
-Defined in: shared/src/App.tsx:86
+Defined in: shared/src/App.tsx:85
 
 Pending rAF coalescing burst scroll events into one checkScroll per frame.
+
+---
+
+### \_docRaf
+
+```ts
+_docRaf: number = 0
+```
+
+Defined in: shared/src/App.tsx:87
+
+Pending rAF coalescing document-growth observer notifications out of the ResizeObserver task.
 
 ---
 
@@ -334,7 +346,7 @@ Pending rAF coalescing burst scroll events into one checkScroll per frame.
 _bootCleanups: () => void[] = [];
 ```
 
-Defined in: shared/src/App.tsx:93
+Defined in: shared/src/App.tsx:94
 
 Singleton-scope subscription disposers armed by mountAppShell —
 router.subscribe and the cyrillic-font store subscriber live on
@@ -4404,7 +4416,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get modal(): ModalObject;
 ```
 
-Defined in: shared/src/App.tsx:100
+Defined in: shared/src/App.tsx:101
 
 Current modal descriptor from the store ({ open, class, transform }).
 
@@ -4422,7 +4434,7 @@ Current modal descriptor from the store ({ open, class, transform }).
 get locale(): string;
 ```
 
-Defined in: shared/src/App.tsx:105
+Defined in: shared/src/App.tsx:106
 
 Active locale code (en, pt, gl, …).
 
@@ -4606,7 +4618,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 optional onInit(): void;
 ```
 
-Defined in: core/Component.ts:180
+Defined in: core/Component.ts:182
 
 Lifecycle hooks — declared on the base so `?.()` calls are type-safe and
 subclasses get a documented override point. Order on first connect:
@@ -4628,7 +4640,7 @@ onInit → _renderInitial → onMounted → onUpdated.
 setState(updater): void;
 ```
 
-Defined in: core/Component.ts:219
+Defined in: core/Component.ts:221
 
 Set partial state and re-render content (NOT styles). Accepts either a
 patch object or a React-style updater function — the function form is
@@ -4662,7 +4674,7 @@ Partial state patch, or (prevState) => patch.
 connectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:237
+Defined in: core/Component.ts:239
 
 DOM insertion — runs onInit (data setup), the one-time style/content
 build (_renderInitial), then onMounted + onUpdated so a first render is
@@ -4687,7 +4699,7 @@ every branch below is written to be idempotent on re-mount.
 disconnectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:253
+Defined in: core/Component.ts:255
 
 DOM removal — tears down in reverse order: scoped listeners, store
 subscriptions, the skeleton shimmer sync for this element, then the
@@ -4711,7 +4723,7 @@ subscribe() rather than rendering into a disconnecting root.
 $<T>(selector): T | null;
 ```
 
-Defined in: core/Component.ts:275
+Defined in: core/Component.ts:277
 
 Safe scoped querySelector inside Shadow Root. Returns null instead of
 throwing when the shadow root is absent (detached construction in tests).
@@ -4748,7 +4760,7 @@ First matching element or null.
 $$<T>(selector): T[];
 ```
 
-Defined in: core/Component.ts:286
+Defined in: core/Component.ts:288
 
 Safe scoped querySelectorAll inside Shadow Root — materialized into a
 real Array so callers get .map/.filter/forEach (NodeList lacks some
@@ -4791,7 +4803,7 @@ addScopedListener(
 ): void;
 ```
 
-Defined in: core/Component.ts:301
+Defined in: core/Component.ts:303
 
 Scoped event listener with automatic lifecycle cleanup.
 Prevents duplicate listeners: the DOM itself dedupes identical
@@ -4841,7 +4853,7 @@ Passive/capture/once options forwarded verbatim.
 subscribe(store): void;
 ```
 
-Defined in: core/Component.ts:322
+Defined in: core/Component.ts:324
 
 Subscribe to store changes with automatic lifecycle cleanup. The wrapper
 gates on _isMounted: a store push landing while the element is detached
@@ -4872,7 +4884,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 protected _renderInitial(): void;
 ```
 
-Defined in: core/Component.ts:353
+Defined in: core/Component.ts:355
 
 Initial render: injects styles ONCE and creates the content node.
 Called exactly once from connectedCallback() — but on re-mount the shadow
@@ -4895,7 +4907,7 @@ paths reuse existing nodes instead of duplicating them.
 _updateDom(): void;
 ```
 
-Defined in: core/Component.ts:611
+Defined in: core/Component.ts:622
 
 Update content without touching the style node.
 Only the content wrapper is replaced — the <style> node
@@ -4920,7 +4932,7 @@ tracked element on every state change).
 protected _applyRenderOutput(output): void;
 ```
 
-Defined in: core/Component.ts:638
+Defined in: core/Component.ts:649
 
 Applies the render output (DOM Node, DocumentFragment, or HTML string) to the content wrapper.
 Three accepted shapes, resolved in priority order:
@@ -4955,7 +4967,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: shared/src/App.tsx:115
+Defined in: shared/src/App.tsx:116
 
 Lifecycle: runs once when <app-root> connects to the DOM.
 Applies persisted preferences, boots data loading, wires the router
@@ -4978,7 +4990,7 @@ modal/dialog/HUD chunks so they aren't on the critical path.
 onDestroy(): void;
 ```
 
-Defined in: shared/src/App.tsx:120
+Defined in: shared/src/App.tsx:121
 
 Lifecycle: releases the intro loader, page backdrop + document observer when the element disconnects.
 
@@ -4998,7 +5010,7 @@ Lifecycle: releases the intro loader, page backdrop + document observer when the
 onStoreUpdate(): void;
 ```
 
-Defined in: shared/src/App.tsx:144
+Defined in: shared/src/App.tsx:149
 
 Store-subscription callback: reloads locale data when the language
 changes and re-applies modal open/close state to the shell.
@@ -5019,7 +5031,7 @@ changes and re-applies modal open/close state to the shell.
 _updateModalState(): void;
 ```
 
-Defined in: shared/src/App.tsx:166
+Defined in: shared/src/App.tsx:171
 
 Syncs modal state into the DOM without a full re-render:
 
@@ -5041,7 +5053,7 @@ Syncs modal state into the DOM without a full re-render:
 initInputListeners(): void;
 ```
 
-Defined in: shared/src/App.tsx:177
+Defined in: shared/src/App.tsx:182
 
 Tracks the input method ('pointer' vs 'touch') in the store so styles
 can suppress sticky hover states on touch devices. Prefers the unified
@@ -5061,7 +5073,7 @@ imagery shouldn't be right-click-saved or dragged).
 loadData(): void;
 ```
 
-Defined in: shared/src/App.tsx:186
+Defined in: shared/src/App.tsx:191
 
 Loads the locale's translation nodes (APP, slugs, components) via the
 static-first SWR layer and pushes them into the store + already-mounted
@@ -5079,7 +5091,7 @@ children. Skips nodes already cached for the current locale.
 updateSectionTops(): void;
 ```
 
-Defined in: shared/src/App.tsx:196
+Defined in: shared/src/App.tsx:201
 
 Measures the document offsets of the #about and #contact section markers
 inside the home view's shadow DOM (deepQuerySelector pierces it) and
@@ -5098,7 +5110,7 @@ _sectionsMeasured false so checkScroll retries lazily.
 checkScroll(): void;
 ```
 
-Defined in: shared/src/App.tsx:206
+Defined in: shared/src/App.tsx:211
 
 Scroll handler: computes near-bottom state and the active home section
 (home/about/contact) from measured tops, then pushes both to <app-nav>
@@ -5117,7 +5129,7 @@ No-ops on non-home routes except still feeding the nav its state.
 _updateViewContent(to?, _from?): void;
 ```
 
-Defined in: shared/src/App.tsx:215
+Defined in: shared/src/App.tsx:220
 
 Reconciles #view-outlet with the target route's view tag. If the same
 view type is already mounted (e.g. project→project), delegates to its
@@ -5146,7 +5158,7 @@ onRouteParamChange instead of remounting; otherwise flips the view.
 _flipToView(outlet, _to?): Promise<void>;
 ```
 
-Defined in: shared/src/App.tsx:226
+Defined in: shared/src/App.tsx:231
 
 Swaps the outlet's child for a new route view element. Dynamically
 imports the route chunk first (each route is a separate lazy chunk),
@@ -5176,7 +5188,7 @@ first-mount take the instant-swap path.
 render(): Element;
 ```
 
-Defined in: shared/src/App.tsx:234
+Defined in: shared/src/App.tsx:239
 
 JSX template: persistent chrome + routed outlet. The view tag is a
 dynamic component (CurrentView = this.currentViewTag).
@@ -5197,7 +5209,7 @@ dynamic component (CurrentView = this.currentViewTag).
 onUpdated(): void;
 ```
 
-Defined in: shared/src/App.tsx:296
+Defined in: shared/src/App.tsx:299
 
 Lifecycle: after each re-render, re-pushes translations and modal state into children.
 

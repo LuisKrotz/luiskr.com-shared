@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/playground-editor/data](../README.md) / saveAll
 
 ```ts
-function saveAll(ed): Promise<void>;
+function saveAll(ed): Promise<void>
 ```
 
 Defined in: cms/playground-editor/data.ts:62

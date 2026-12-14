@@ -8,7 +8,7 @@
 function mediaManifestFailed(): boolean
 ```
 
-Defined in: core/utils/media/manifest.ts:91
+Defined in: core/utils/media/manifest.ts:162
 
 Whether the manifest request settled into failure. Paired with
 `mediaManifestReady()` it lets renders tell "manifest still in flight"

@@ -8,7 +8,7 @@
 const _K_ACTIVE: 'active' = 'active'
 ```
 
-Defined in: core/tokens/base.ts:559
+Defined in: core/tokens/base.ts:550
 
 Shared key token `active` — single source for a literal repeated across modules
 (zero-hardcoding rule 5).

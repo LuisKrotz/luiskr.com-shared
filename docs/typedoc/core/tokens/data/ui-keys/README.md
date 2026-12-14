@@ -8,7 +8,6 @@
 
 - [SECTION\_UI\_KEYS](variables/SECTION_UI_KEYS.md)
 - [NAV\_UI\_KEYS](variables/NAV_UI_KEYS.md)
-- [COOKIE\_UI\_KEYS](variables/COOKIE_UI_KEYS.md)
 - [PREF\_UI\_KEYS](variables/PREF_UI_KEYS.md)
 - [CAROUSEL\_UI\_KEYS](variables/CAROUSEL_UI_KEYS.md)
 - [STATS\_UI\_KEYS](variables/STATS_UI_KEYS.md)

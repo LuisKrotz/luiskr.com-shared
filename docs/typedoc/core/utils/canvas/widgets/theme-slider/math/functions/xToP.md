@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/theme-slider/math](../README.md) / xToP
 
 ```ts
-function xToP(host, x): number;
+function xToP(host, x): number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/math.ts:74

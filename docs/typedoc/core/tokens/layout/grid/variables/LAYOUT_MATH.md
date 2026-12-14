@@ -1,13 +1,13 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/layout/grid](../README.md) / LAYOUT\_MATH
 
 ```ts
 const LAYOUT_MATH: Readonly<{
-  ASPECT_FALLBACK: 1.777;
-}>;
+  ASPECT_FALLBACK: 1.777
+}>
 ```
 
 Defined in: core/tokens/layout/grid.ts:95

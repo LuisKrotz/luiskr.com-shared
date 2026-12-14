@@ -1,8 +1,8 @@
 # `core\utils\canvas\widgets\close-button\init.ts`
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\close-button\init.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\close-button\init.ts`      |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -45,6 +45,7 @@ Attempts the WebGPU wasm close button (~48KB artifact, own
 GPUDevice). MANUAL drive: this class keeps its own eased-channel
 loop, so the bridge only initializes the surface. On any failure
 initRest() runs the exact previous path (WebGL → CSS X).
+
 - `@param` host The button whose canvas the wasm widget should claim.
 
 ### `initRest`
@@ -52,6 +53,7 @@ initRest() runs the exact previous path (WebGL → CSS X).
 The classic boot tail — context-loss watch → WebGL attempt → CSS-X
 fallback → events + loop. Runs directly on no-WebGPU browsers and
 after a wasm mount failure.
+
 - `@param` host The button to bring up on the classic path.
 
 ### `initWebGL`

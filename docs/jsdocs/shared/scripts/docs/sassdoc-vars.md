@@ -1,8 +1,8 @@
 # `shared\scripts\docs\sassdoc-vars.mjs`
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\docs\sassdoc-vars.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\docs\sassdoc-vars.mjs`              |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

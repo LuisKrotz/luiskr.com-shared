@@ -1,16 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scale](../README.md) / sfGalacticPos
 
 ```ts
-function sfGalacticPos(
-   lDeg, 
-   bDeg, 
-   distLy, 
-   tilt
-): [number, number, number];
+function sfGalacticPos(lDeg, bDeg, distLy, tilt): [number, number, number]
 ```
 
 Defined in: experiments/star-field/engine/scale.ts:75

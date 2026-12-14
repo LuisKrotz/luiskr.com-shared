@@ -160,6 +160,16 @@ describe('browser-loader — tier + polyfill selection', () => {
     expect(head.find((n) => n.src === '/v/es2022/app.js')).toBeTruthy()
   })
 
+  test('a legacy target without css still boots its bundle directly', () => {
+    const manifest = mkManifest()
+
+    delete manifest.targets[0].css
+
+    const { head } = runLoader(TEST_UA.CHROME, manifest)
+
+    expect(head.find((n) => n.src === '/v/es2026/app.js')).toBeTruthy()
+  })
+
   test('runs during <head> parsing — document.body is null, nothing must throw', () => {
     const { head, docEl } = runLoader(TEST_UA.CHROME, mkManifest(), { hasBody: false })
 

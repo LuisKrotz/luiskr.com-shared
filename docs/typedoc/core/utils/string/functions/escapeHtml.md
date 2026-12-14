@@ -8,7 +8,7 @@
 function escapeHtml(str): string
 ```
 
-Defined in: core/utils/string.ts:114
+Defined in: core/utils/string.ts:224
 
 Escapes HTML-significant characters for safe insertion into innerHTML or
 double-quoted attributes. `&` must be replaced first so the entities

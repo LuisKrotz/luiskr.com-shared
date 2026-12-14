@@ -40,7 +40,7 @@ protected _componentStyles:
   | TieredStyles;
 ```
 
-Defined in: core/Component.ts:100
+Defined in: core/Component.ts:102
 
 Component-local SCSS — either the `?inline` css text or a `?tiers`
 {base, tiers} module whose base is adopted synchronously while the
@@ -58,7 +58,7 @@ viewport's cumulative media tier loads lazily.
 protected _eventDisposers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:147
+Defined in: core/Component.ts:149
 
 Disposers for listeners added via addScopedListener(). Drained in
 disconnectedCallback so elements never leak listeners across mounts —
@@ -80,7 +80,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 protected _storeUnsubscribers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:153
+Defined in: core/Component.ts:155
 
 Unsubscribe callbacks from store.subscribe(). Drained on disconnect so a
 detached element stops receiving store pushes and can be GC'd.
@@ -101,7 +101,7 @@ detached element stops receiving store pushes and can be GC'd.
 _isMounted: boolean = false
 ```
 
-Defined in: core/Component.ts:160
+Defined in: core/Component.ts:162
 
 Whether the element is currently connected. Read by the store-subscription
 wrapper to skip onStoreUpdate on detached elements (a store push arriving
@@ -119,7 +119,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 protected _styleNode: Element | HTMLStyleElement | null = null;
 ```
 
-Defined in: core/Component.ts:163
+Defined in: core/Component.ts:165
 
 The `<style>` fallback node, only populated on engines without constructable stylesheets.
 
@@ -135,7 +135,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 _contentNode: Element | HTMLElement | null = null;
 ```
 
-Defined in: core/Component.ts:170
+Defined in: core/Component.ts:172
 
 Persistent content wrapper inside the shadow root. _updateDom swaps only
 this node's children — the style mechanism stays untouched (see file
@@ -153,7 +153,7 @@ header for why that split exists).
 state: ComponentState = {}
 ```
 
-Defined in: core/Component.ts:173
+Defined in: core/Component.ts:175
 
 Reactive state bag — written only through setState() so updates always re-render.
 
@@ -4386,7 +4386,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 optional onInit(): void;
 ```
 
-Defined in: core/Component.ts:180
+Defined in: core/Component.ts:182
 
 Lifecycle hooks — declared on the base so `?.()` calls are type-safe and
 subclasses get a documented override point. Order on first connect:
@@ -4408,7 +4408,7 @@ onInit → _renderInitial → onMounted → onUpdated.
 optional onMounted(): void;
 ```
 
-Defined in: core/Component.ts:181
+Defined in: core/Component.ts:183
 
 #### Returns
 
@@ -4426,7 +4426,7 @@ Defined in: core/Component.ts:181
 optional onStoreUpdate(_store): void;
 ```
 
-Defined in: core/Component.ts:183
+Defined in: core/Component.ts:185
 
 #### Parameters
 
@@ -4450,7 +4450,7 @@ Defined in: core/Component.ts:183
 setState(updater): void;
 ```
 
-Defined in: core/Component.ts:219
+Defined in: core/Component.ts:221
 
 Set partial state and re-render content (NOT styles). Accepts either a
 patch object or a React-style updater function — the function form is
@@ -4484,7 +4484,7 @@ Partial state patch, or (prevState) => patch.
 connectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:237
+Defined in: core/Component.ts:239
 
 DOM insertion — runs onInit (data setup), the one-time style/content
 build (_renderInitial), then onMounted + onUpdated so a first render is
@@ -4509,7 +4509,7 @@ every branch below is written to be idempotent on re-mount.
 disconnectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:253
+Defined in: core/Component.ts:255
 
 DOM removal — tears down in reverse order: scoped listeners, store
 subscriptions, the skeleton shimmer sync for this element, then the
@@ -4533,7 +4533,7 @@ subscribe() rather than rendering into a disconnecting root.
 $<T>(selector): T | null;
 ```
 
-Defined in: core/Component.ts:275
+Defined in: core/Component.ts:277
 
 Safe scoped querySelector inside Shadow Root. Returns null instead of
 throwing when the shadow root is absent (detached construction in tests).
@@ -4570,7 +4570,7 @@ First matching element or null.
 $$<T>(selector): T[];
 ```
 
-Defined in: core/Component.ts:286
+Defined in: core/Component.ts:288
 
 Safe scoped querySelectorAll inside Shadow Root — materialized into a
 real Array so callers get .map/.filter/forEach (NodeList lacks some
@@ -4613,7 +4613,7 @@ addScopedListener(
 ): void;
 ```
 
-Defined in: core/Component.ts:301
+Defined in: core/Component.ts:303
 
 Scoped event listener with automatic lifecycle cleanup.
 Prevents duplicate listeners: the DOM itself dedupes identical
@@ -4663,7 +4663,7 @@ Passive/capture/once options forwarded verbatim.
 subscribe(store): void;
 ```
 
-Defined in: core/Component.ts:322
+Defined in: core/Component.ts:324
 
 Subscribe to store changes with automatic lifecycle cleanup. The wrapper
 gates on _isMounted: a store push landing while the element is detached
@@ -4694,7 +4694,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 protected _renderInitial(): void;
 ```
 
-Defined in: core/Component.ts:353
+Defined in: core/Component.ts:355
 
 Initial render: injects styles ONCE and creates the content node.
 Called exactly once from connectedCallback() — but on re-mount the shadow
@@ -4717,7 +4717,7 @@ paths reuse existing nodes instead of duplicating them.
 _updateDom(): void;
 ```
 
-Defined in: core/Component.ts:611
+Defined in: core/Component.ts:622
 
 Update content without touching the style node.
 Only the content wrapper is replaced — the <style> node
@@ -4742,7 +4742,7 @@ tracked element on every state change).
 protected _applyRenderOutput(output): void;
 ```
 
-Defined in: core/Component.ts:638
+Defined in: core/Component.ts:649
 
 Applies the render output (DOM Node, DocumentFragment, or HTML string) to the content wrapper.
 Three accepted shapes, resolved in priority order:

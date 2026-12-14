@@ -8,7 +8,7 @@
 function sanitizeAttrString(attrStr): string
 ```
 
-Defined in: core/utils/string.ts:136
+Defined in: core/utils/string.ts:246
 
 Strips the executable surface from a raw HTML attribute string. Tokenizers
 that re-emit authored markup (draw-text char spans) pass attribute text

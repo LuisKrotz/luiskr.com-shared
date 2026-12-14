@@ -19,6 +19,14 @@ the token contract immutable at runtime.
 
 `data-index` — generic positional index (lists, slides).
 
+### `DATA_SRC`
+
+`data-src` — deferred media URL copied into `src` when its surface enters the visible ring.
+
+### `DATA_SRCSET`
+
+`data-srcset` — deferred responsive candidate copied into `srcset` when its surface enters the visible ring.
+
 ### `DATA_LANG`
 
 `data-lang` — locale marker stamped by language UI rows.

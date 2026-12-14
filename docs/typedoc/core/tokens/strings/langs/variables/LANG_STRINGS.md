@@ -1,27 +1,27 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/strings/langs](../README.md) / LANG\_STRINGS
 
 ```ts
 const LANG_STRINGS: Readonly<{
-  EN: "en";
-  BR: "br";
-  PT: "pt";
-  ES: "es";
-  DE: "de";
-  FR: "fr";
-  IT: "it";
-  RU: "ru";
-  HRX: "hrx";
-  HRK: "hrk";
-  CAS: "cas";
-  RIV: "riv";
-  GN: "gn";
-  TLI: "tli";
-  TLN: "tln";
-}>;
+  EN: 'en'
+  BR: 'br'
+  PT: 'pt'
+  ES: 'es'
+  DE: 'de'
+  FR: 'fr'
+  IT: 'it'
+  RU: 'ru'
+  HRX: 'hrx'
+  HRK: 'hrk'
+  CAS: 'cas'
+  RIV: 'riv'
+  GN: 'gn'
+  TLI: 'tli'
+  TLN: 'tln'
+}>
 ```
 
 Defined in: core/tokens/strings/langs.ts:11

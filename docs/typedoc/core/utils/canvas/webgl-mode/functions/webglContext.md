@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/webgl-mode](../README.md) / webglContext
 
 ```ts
 function webglContext(
-   canvas, 
-   attrs?, 
-   alsoWebGL2?
-): WebGLRenderingContext | WebGL2RenderingContext | null;
+  canvas,
+  attrs?,
+  alsoWebGL2?
+): WebGLRenderingContext | WebGL2RenderingContext | null
 ```
 
 Defined in: core/utils/canvas/webgl-mode.ts:69

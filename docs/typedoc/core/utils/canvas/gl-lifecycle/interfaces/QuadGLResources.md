@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-lifecycle](../README.md) / QuadGLResources
 
@@ -13,27 +13,27 @@ Minimal surface every quad-based widget/renderer exposes for teardown.
 ### gl
 
 ```ts
-gl: WebGLRenderingContext | WebGL2RenderingContext | null;
+gl: WebGLRenderingContext | WebGL2RenderingContext | null
 ```
 
 Defined in: core/utils/canvas/gl-lifecycle.ts:19
 
-***
+---
 
 ### program
 
 ```ts
-program: WebGLProgram | null;
+program: WebGLProgram | null
 ```
 
 Defined in: core/utils/canvas/gl-lifecycle.ts:20
 
-***
+---
 
 ### quadBuffer
 
 ```ts
-quadBuffer: WebGLBuffer | null;
+quadBuffer: WebGLBuffer | null
 ```
 
 Defined in: core/utils/canvas/gl-lifecycle.ts:21

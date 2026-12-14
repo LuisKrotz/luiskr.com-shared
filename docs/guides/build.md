@@ -1,6 +1,6 @@
 # Build (vite.config.js + shared/scripts/build/build.mjs)
 
-Rolldown-powered Vite driven by a **12-tier ES build matrix** — every visitor
+Rolldown-powered Vite driven by a **5-tier ES build matrix** — every visitor
 receives the newest syntax tier their engine can execute, plus only the
 polyfills their engine actually lacks.
 
@@ -16,7 +16,7 @@ older-engine compatibility is delivered exclusively by this build matrix
 flowchart TB
     BUILD["yarn build"] --> PRE{"prebuild:<br/>yarn verify"}
     PRE -->|"fail"| STOP["no dist emitted"]
-    PRE -->|"pass"| MATRIX["build-targets.mjs<br/>12 vite builds, LK_TARGET per tier"]
+    PRE -->|"pass"| MATRIX["build-targets.mjs<br/>5 vite builds, LK_TARGET per tier"]
     MATRIX --> POLY["IIFE bundles per<br/>POLYFILLS group"]
     MATRIX --> HTML["rewrite dist/index.html<br/>inline ES5 loader + __LK manifest"]
     POLY --> HTML
@@ -28,23 +28,21 @@ Then at request time the inlined loader dispatches the visitor's engine:
 ```mermaid
 flowchart TD
     BOOT["browser-loader.js (ES5, inlined)"] --> LADDER{"feature ladder<br/>newest → oldest"}
-    LADDER -->|"probe passes<br/>(module + import() + syntax)"| TIER["inject tier css + bundle"]
-    LADDER -->|"no module support<br/>but ES2015 syntax"| IIFE["es2016 iife bundle"]
-    LADDER -->|"every tier fails<br/>(IE11-class)"| DEAD["please-update notice"]
+    LADDER -->|"probe passes<br/>(module + import() + syntax)"| TIER["inject tier css + module bundle"]
+    LADDER -->|"every tier fails<br/>(pre-ES2022)"| DEAD["please-update notice"]
     TIER --> GATES{"polyfill guards<br/>POLYFILL_ORDER"}
-    GATES -->|"failing guards only"| PF["fetch es-core / fetch /<br/>webcomponents / io / ro / dom / cssvars"]
-    PF & IIFE --> APP["app boots"]
+    GATES -->|"failing guards only"| PF["fetch es-core / fetch / polyfills /<br/>dom / webcomponents / io / ro / cssvars"]
+    PF --> APP["app boots"]
 ```
 
 `yarn build` runs the complete `yarn verify` gate in `prebuild`, then
 `shared/scripts/build/build.mjs` orchestrates the production outputs:
 
 1. `shared/scripts/build/build-targets.mjs` runs one `vite build` per tier (`LK_TARGET` env selects the tier config).
-   Module tiers emit `dist/v/<tier>/assets/{index-*.js,index-*.css}`; the
-   `es2016` tier is a self-contained IIFE classic bundle (no code splitting —
-   a Rolldown IIFE limitation) for browsers with ES2015-era syntax but no
-   `type=module` support (EdgeHTML ≤18, Safari ≤10.3, Samsung ≤7).
-   The default tier (`es2026`) additionally owns `dist/index.html`,
+   Every tier emits native ES modules under `dist/v/<tier>/assets/`; there
+   is no pre-ES2022 application tier — older engines receive the loader's
+   update notice rather than a polyfilled half-boot. The default tier
+   (`es2026`) additionally owns `dist/index.html`,
    `dist/cms/index.html`, `public/` assets and the service worker.
 2. One Rolldown IIFE bundle per entry in `POLYFILLS` →
    `dist/assets/polyfills/<name>-<hash>.js`.
@@ -53,20 +51,13 @@ flowchart TD
    `window.__LK` manifest of every tier's `{js,css,module,tests,default}`
    and each polyfill's `{file,guard}`.
 
-| Tier               | Transform               | Format   | Flagship probes                              |
-| ------------------ | ----------------------- | -------- | -------------------------------------------- |
-| `esnext`           | `esnext` / css `esnext` | module   | `Float16Array`, `Math.sumPrecise` (stage-4+) |
-| `es2026` (default) | `esnext` / css `esnext` | module   | `RegExp.escape`, `Set#union`, `Iterator`     |
-| `es2025`           | `es2025`                | module   | `Set#union`, `Object.groupBy`                |
-| `es2024`           | `es2024`                | module   | `Object.groupBy`, `Promise.withResolvers`    |
-| `es2023`           | `es2023`                | module   | `toSorted`, `findLast`                       |
-| `es2022`           | `es2022`                | module   | `Object.hasOwn`, `.at`, private fields       |
-| `es2021`           | `es2021`                | module   | `replaceAll`, `Promise.any`, `??=`           |
-| `es2020`           | `es2020`                | module   | `?.`, `??`, `allSettled`                     |
-| `es2019`           | `es2019`                | module   | `flat`, `fromEntries`, optional catch        |
-| `es2018`           | `es2018`                | module   | async iteration, `finally`, lookbehind       |
-| `es2017`           | `es2017`                | module   | async/await, `Object.values`, `padStart`     |
-| `es2016`           | `es2015`                | **iife** | `includes`, `**`                             |
+| Tier               | Transform               | Format | Flagship probes                           |
+| ------------------ | ----------------------- | ------ | ----------------------------------------- |
+| `es2026` (default) | `esnext` / css `esnext` | module | `RegExp.escape`, `Set#union`, `Iterator`  |
+| `es2025`           | `es2025`                | module | `Set#union`, `Object.groupBy`             |
+| `es2024`           | `es2024`                | module | `Object.groupBy`, `Promise.withResolvers` |
+| `es2023`           | `es2023`                | module | `toSorted`, `findLast`                    |
+| `es2022` (floor)   | `es2022`                | module | `Object.hasOwn`, `.at`, private fields    |
 
 The default `es2026` bundle carries **zero prefixes and zero polyfills** —
 Lighthouse and modern browsers never download legacy code.
@@ -83,11 +74,11 @@ into `index.html`, minified to `ecma:5` by Terser:
 2. **Polyfill gates** — each `POLYFILLS` group's `guard` is probed; only the
    failing groups are fetched, chained in `POLYFILL_ORDER` (core shims first).
 3. **Tier boot** — injects the tier stylesheet (skipped for `es2026`, already
-   lazy-linked in `<head>`) then the bundle as `type=module` or classic.
+   lazy-linked in `<head>`) then the bundle as `type=module`.
 
-Engines failing every tier (e.g. IE11, which lacks ES2015 **syntax** — no
-polyfill can parse `class`/`const` — and Shadow DOM) receive a minimal
-"please update" notice rather than a broken half-boot.
+Engines failing every tier receive a minimal "please update" notice rather
+than a broken half-boot: the application floor is ES2022 modules (iOS 16 /
+Chrome 93), and syntax that old engines cannot parse cannot be polyfilled.
 
 ### Polyfill groups (`core/legacy-polyfills/`)
 
@@ -95,6 +86,7 @@ polyfill can parse `class`/`const` — and Shadow DOM) receive a minimal
 | --------------- | ------------------------------------------------------------------ | -------------------------------- |
 | `es-core`       | Promise/Symbol/Map/Object.assign missing                           | `core-js` minified bundle        |
 | `fetch`         | `fetch` missing                                                    | `whatwg-fetch`                   |
+| `polyfills`     | structuredClone/Object.hasOwn/`.at`/queueMicrotask/inert missing   | hand-rolled baseline shims       |
 | `webcomponents` | `customElements`/`attachShadow` missing                            | `@webcomponents/webcomponentsjs` |
 | `io`            | `IntersectionObserver` missing                                     | `intersection-observer`          |
 | `ro`            | `ResizeObserver` missing                                           | `resize-observer-polyfill`       |
@@ -106,7 +98,7 @@ lack; modern engines fetch zero bytes of polyfill.
 
 ### Iteration knobs
 
-- `LK_ONLY=esnext,es2016` — build just those tiers (dev loop).
+- `LK_ONLY=es2026,es2022` — build just those tiers (dev loop).
 - `LK_ONLY=_none` — skip all vite builds; regenerate only polyfills,
   manifest and `index.html` injection.
 - `LK_KEEP_DIST=1` — don't empty `dist/` (used when building a subset).
@@ -121,8 +113,7 @@ per tier: `app-<hash>.css` + `.map` (unreferenced by the manifest — a
 debug artifact). The map chains Sass → lightningcss via `inputSourceMap`
 and rewrites `sources` to repo-relative `core/sass/**` paths, so minified
 CSS resolves to real `.scss` lines without leaking the build machine's
-filesystem layout. For iife tiers with no vite CSS, `emitCss` produces
-the served `index-<hash>.css` + map the same way.
+filesystem layout.
 
 ## i18n snapshot plugin
 
@@ -162,12 +153,16 @@ objects.
   (never hand-edit `firebase.json` rewrites — the next build regenerates
   them); the `Link` discovery headers and the per-path Content-Type
   overrides live in `firebase.json` `headers` (not generated).
-- `uses-responsive-images` is a known Lighthouse gap: the bucket has only
-  full-size originals; adding `covers/*-640.jpg` variants + `srcset` is the
-  pending fix.
-- PWA: `vite-plugin-pwa` emits the service worker; route chunks are precached.
-  `build-targets.mjs` re-stamps the `index.html` precache revision after the
-  loader is injected so the SW serves the rewritten document.
+- `uses-responsive-images` remains a Lighthouse gap only where bucket
+  originals still lack sized/modern derivatives (notably the award PNG
+  archive); cover images already use the manifest-proven q50/q75/original/
+  uncompressed ladders plus mobile stems.
+- PWA: `vite-plugin-pwa` emits the service worker. Precache is deliberately
+  shell-only; hashed route chunks use runtime CacheFirst so a rolling deploy
+  cannot fail activation on hundreds of chunk fetches. `build-targets.mjs`
+  re-stamps the `index.html` precache revision after the loader is injected
+  and rewrites navigation serving to network-first with the precached shell
+  as the offline fallback.
 
 ## Outputs that matter
 

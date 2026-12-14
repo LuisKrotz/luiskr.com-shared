@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/devlog](../README.md) / DevLogEntry
 
@@ -13,26 +13,26 @@ One buffered diagnostic entry.
 ### t
 
 ```ts
-t: number;
+t: number
 ```
 
 Defined in: core/devlog.ts:15
 
 Unix-ms timestamp of the call.
 
-***
+---
 
 ### level
 
 ```ts
-level: string;
+level: string
 ```
 
 Defined in: core/devlog.ts:17
 
 'warn' | 'error' | 'info' — from LOG_LEVELS.
 
-***
+---
 
 ### parts
 

@@ -8,7 +8,7 @@
 const _B_CARD_STACK_DOT: 'card-stack-dot'
 ```
 
-Defined in: core/tokens/base.ts:535
+Defined in: core/tokens/base.ts:526
 
 BEM block fragment `card-stack-dot` — each nav dot's class + selector
 tokens compose from this fragment (zero-hardcoding rule 9).

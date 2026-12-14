@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/browser/detect](../README.md) / BrowserInfo
 
@@ -28,7 +28,7 @@ navigator.gpu absent/flag-gated — the app skips the WebGPU init path.
 
 [`BrowserQuirks`](../../browsers/interfaces/BrowserQuirks.md).[`webgpu`](../../browsers/interfaces/BrowserQuirks.md#webgpu)
 
-***
+---
 
 ### lowGpu?
 
@@ -44,22 +44,22 @@ Mostly mid-range SoCs — renderers may start at reduced resolution scale.
 
 [`BrowserQuirks`](../../browsers/interfaces/BrowserQuirks.md).[`lowGpu`](../../browsers/interfaces/BrowserQuirks.md#lowgpu)
 
-***
+---
 
 ### name
 
 ```ts
-name: string;
+name: string
 ```
 
 Defined in: core/browser/detect.ts:30
 
-***
+---
 
 ### major
 
 ```ts
-major: number;
+major: number
 ```
 
 Defined in: core/browser/detect.ts:31

@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/store/state](../README.md) / MentionsState
 
@@ -14,12 +14,12 @@ section renders its skeleton until the fetch resolves.
 ### title
 
 ```ts
-title: string | null;
+title: string | null
 ```
 
 Defined in: core/store/state.ts:52
 
-***
+---
 
 ### items
 

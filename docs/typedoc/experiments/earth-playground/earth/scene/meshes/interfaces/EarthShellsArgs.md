@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/scene/meshes](../README.md) / EarthShellsArgs
 
@@ -13,27 +13,27 @@ Everything the Earth builder needs from the engine instance.
 ### THREE
 
 ```ts
-THREE: __module;
+THREE: __module
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:25
 
-***
+---
 
 ### TSL
 
 ```ts
-TSL: __module;
+TSL: __module
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:26
 
-***
+---
 
 ### mats
 
 ```ts
-mats: object;
+mats: object
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:27
@@ -41,51 +41,51 @@ Defined in: experiments/earth-playground/earth/scene/meshes.ts:27
 #### MeshPhysicalNodeMaterial
 
 ```ts
-MeshPhysicalNodeMaterial: typeof MeshPhysicalNodeMaterial;
+MeshPhysicalNodeMaterial: typeof MeshPhysicalNodeMaterial
 ```
 
 #### MeshBasicNodeMaterial
 
 ```ts
-MeshBasicNodeMaterial: typeof MeshBasicNodeMaterial;
+MeshBasicNodeMaterial: typeof MeshBasicNodeMaterial
 ```
 
-***
+---
 
 ### maxAniso
 
 ```ts
-maxAniso: number;
+maxAniso: number
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:31
 
-***
+---
 
 ### loader
 
 ```ts
-loader: TextureLoader | null;
+loader: TextureLoader | null
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:32
 
-***
+---
 
 ### sunDir
 
 ```ts
-sunDir: UniformNode<"vec3", Vector3> | null;
+sunDir: UniformNode<'vec3', Vector3> | null
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:33
 
-***
+---
 
 ### moonPos
 
 ```ts
-moonPos: UniformNode<"vec3", Vector3> | null;
+moonPos: UniformNode<'vec3', Vector3> | null
 ```
 
 Defined in: experiments/earth-playground/earth/scene/meshes.ts:34

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/tokens/base](../README.md) / \_B\_NOT\_FOUND
 
 ```ts
-const _B_NOT_FOUND: "not-found" = 'not-found';
+const _B_NOT_FOUND: 'not-found' = 'not-found'
 ```
 
 Defined in: core/tokens/base.ts:42

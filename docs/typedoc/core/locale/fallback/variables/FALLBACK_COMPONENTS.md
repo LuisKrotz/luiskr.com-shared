@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/locale/fallback](../README.md) / FALLBACK\_COMPONENTS
 
 ```ts
-const FALLBACK_COMPONENTS: Record<string, unknown> = FALLBACK.components;
+const FALLBACK_COMPONENTS: Record<string, unknown> = FALLBACK.components
 ```
 
 Defined in: core/locale/fallback.ts:64

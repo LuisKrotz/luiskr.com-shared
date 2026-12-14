@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/utils/aspect](../README.md) / calcAspectScaled
 
 ```ts
-function calcAspectScaled(
-   width, 
-   height, 
-   maxWidth
-): number;
+function calcAspectScaled(width, height, maxWidth): number
 ```
 
 Defined in: core/utils/aspect.ts:18

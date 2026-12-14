@@ -8,7 +8,7 @@
 const _B_ROUTE_SEARCH: 'route-search' = 'route-search'
 ```
 
-Defined in: core/tokens/base.ts:181
+Defined in: core/tokens/base.ts:176
 
 BEM block fragment `route-search` — the not-found route-search component's
 tag + class names compose from this single declaration (zero-hardcoding

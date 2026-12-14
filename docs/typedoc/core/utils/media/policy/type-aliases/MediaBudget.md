@@ -8,7 +8,7 @@
 type MediaBudget = typeof MEDIA_BUDGET.LOW | typeof MEDIA_BUDGET.MEDIUM | typeof MEDIA_BUDGET.FULL
 ```
 
-Defined in: core/utils/media/policy.ts:21
+Defined in: core/utils/media/policy.ts:22
 
 Media spend tier for the current connection:
 low — saveData or ≤2g: never autoplay video, first rung only

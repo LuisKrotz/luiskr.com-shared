@@ -77,7 +77,7 @@ Media descriptor inside project `sections` (and the project cover).
 
 ### (module scope)
 
-Project translation slice the Article/VideoObject builders read — cover drives both image variants and the optional VideoObject.
+Project translation slice the Article/media builders read — cover drives the hero image and, on its own deep link, the hero watch-page media entity.
 
 ### (module scope)
 
@@ -155,9 +155,21 @@ objects, so a matched node is yielded rather than descended into.
 
 ### `firstSectionText`
 
-First text string in the nested sections array — the same paragraph
-the project view promotes to the meta description, reused here so
-Article/VideoObject descriptions match the emitted page text.
+Text strings in the nested sections array, flattened in document order —
+the project view promotes this copy to the meta description, reused here
+so Article/VideoObject descriptions match the emitted page text. The
+compactor downstream applies the SERP character budget; aggregating the
+lead paragraphs prevents a one-sentence intro from becoming a thin snippet.
+
+### `projectDescriptionFor`
+
+Project description shared by Article and media watch entities. Media-only
+sections carry no paragraph text, so the fallback keeps crawlers from
+receiving an empty required description on an otherwise valid watch page.
+
+- `@param` project Localized project translation node.
+- `@param` title Plain-text project title.
+- `@returns` SERP-sized section copy, or a project-specific case-study summary.
 
 ### `videoObjectFor`
 
@@ -343,6 +355,11 @@ Dossier gallery media — only source-backed assets enter the graph.
 
 ### (module scope)
 
+ISO acquisition stamp for the dossier's downloaded media — emitted as
+VideoObject.uploadDate (the date the copy entered this site's catalog).
+
+### (module scope)
+
 Locale code — resolved to BCP-47 via LOCALE_TAGS.
 
 ### (module scope)
@@ -405,11 +422,12 @@ duplicating the slug walk.
 
 Complete project-page JSON-LD graph — the route base (Org + WebSite
 
-- WebPage + breadcrumb) plus the project Article, a media ItemList
+- WebPage + breadcrumb) plus the project Article and a media ItemList
   whose entries deep-link to the emitted /portfolio/<p>/<media> URLs
-  (Google's carousel surface), and one VideoObject per section video
-  alongside the cover video the Article builder already emits. When a
-  `mediaSlug` deep link is active the graph recenters on that media:
+  (Google's carousel surface). Parent project pages deliberately declare
+  no VideoObject: they are mixed-media case studies, not watch pages, so
+  only the media deep link carries video markup. When a `mediaSlug` deep
+  link is active the graph recenters on that media:
   the WebPage gets the media URL + label + its own asset, a third crumb
   level appears, and a dedicated ImageObject/VideoObject leads the
   graph — matching the static media pages the generator emits.
@@ -434,6 +452,7 @@ is the only docs locale, so `inLanguage` is fixed to `en`.
 
 - `@param` docsPath Manifest-relative path ('' → the portal root).
 - `@param` node Resolved manifest node (null at the root / on misses).
+- `@param` description Node-specific meta description mirrored onto the page entity.
 - `@returns` JSON-LD entities for updateJsonLd().
 
 ### `updateJsonLd`

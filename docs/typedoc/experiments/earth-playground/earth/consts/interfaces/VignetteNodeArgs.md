@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/earth/consts](../README.md) / VignetteNodeArgs
 
@@ -20,37 +20,37 @@ typed so the Fn body gets the fluent vec/float node surface.
 ### color
 
 ```ts
-color: Node<"vec4">;
+color: Node<'vec4'>
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:50
 
-***
+---
 
 ### uv
 
 ```ts
-uv: Node<"vec2">;
+uv: Node<'vec2'>
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:51
 
-***
+---
 
 ### darkness
 
 ```ts
-darkness: Node<"float">;
+darkness: Node<'float'>
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:52
 
-***
+---
 
 ### offset
 
 ```ts
-offset: Node<"float">;
+offset: Node<'float'>
 ```
 
 Defined in: experiments/earth-playground/earth/consts.ts:53

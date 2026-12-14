@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-media-threads](../README.md) / MediaSegment
 
@@ -13,14 +13,14 @@ One byte-range fetch request for parallel segment download.
 ### url
 
 ```ts
-url: string;
+url: string
 ```
 
 Defined in: core/utils/wasm/wasm-media-threads.ts:64
 
 URL of the resource (same file, different ranges).
 
-***
+---
 
 ### byteStart?
 
@@ -32,7 +32,7 @@ Defined in: core/utils/wasm/wasm-media-threads.ts:66
 
 Inclusive start offset — defaults to 0 when omitted.
 
-***
+---
 
 ### byteEnd?
 

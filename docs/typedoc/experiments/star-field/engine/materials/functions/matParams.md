@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/materials](../README.md) / matParams
 
 ```ts
-function matParams<T>(opts): T;
+function matParams<T>(opts): T
 ```
 
 Defined in: experiments/star-field/engine/materials.ts:17
@@ -17,7 +17,7 @@ safe to spread into any `*Material` parameter object.
 
 ### T
 
-`T` *extends* `Record`\<`string`, `unknown`\>
+`T` _extends_ `Record`\<`string`, `unknown`\>
 
 ## Parameters
 

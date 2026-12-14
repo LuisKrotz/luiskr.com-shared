@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/about/types](../README.md) / emailToGravatarHash
 
 ```ts
-function emailToGravatarHash(email): Promise<string>;
+function emailToGravatarHash(email): Promise<string>
 ```
 
 Defined in: cms/about/types.ts:49

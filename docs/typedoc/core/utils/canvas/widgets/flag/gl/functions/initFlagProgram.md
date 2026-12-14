@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/flag/gl](../README.md) / initFlagProgram
 
 ```ts
-function initFlagProgram(renderer, gl): boolean;
+function initFlagProgram(renderer, gl): boolean
 ```
 
 Defined in: core/utils/canvas/widgets/flag/gl.ts:102

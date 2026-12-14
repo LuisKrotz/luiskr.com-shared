@@ -77,8 +77,8 @@ specifier is a token-level constant for jest module mocking.
 
 Modern-tier gate — ML inference is a progressive enhancement reserved
 for es2025+ bundles. The loader stamps `window.__LK_TIER` with the
-picked tier name ('esnext' always qualifies; `es<year>` qualifies at
-`ML.MIN_ES_TIER` and up). When the stamp is absent (dev server,
+picked tier name (`es<year>` qualifies at `ML.MIN_ES_TIER` and up).
+When the stamp is absent (dev server,
 prerender, tests) ML stays allowed — the EP capability probes remain
 the real gate. A stamped older tier returns false so the ~1MB ORT
 chunk is never fetched and callers keep their heuristic paths with

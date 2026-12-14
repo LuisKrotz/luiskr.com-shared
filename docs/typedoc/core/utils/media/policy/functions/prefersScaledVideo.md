@@ -8,7 +8,7 @@
 function prefersScaledVideo(mediaWidth, boxWidthCssPx): boolean
 ```
 
-Defined in: core/utils/media/policy.ts:126
+Defined in: core/utils/media/policy.ts:145
 
 Whether the `-scaledown-2x` video tier already over-resolves the
 rendered box — scaled sources are half-resolution, so when

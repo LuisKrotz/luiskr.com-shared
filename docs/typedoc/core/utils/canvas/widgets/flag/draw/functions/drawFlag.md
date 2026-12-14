@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/flag/draw](../README.md) / drawFlag
 
 ```ts
-function drawFlag(
-   renderer, 
-   flag, 
-   time
-): boolean;
+function drawFlag(renderer, flag, time): boolean
 ```
 
 Defined in: core/utils/canvas/widgets/flag/draw.ts:17

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/loaders/menu-background/theme](../README.md) / sampleTheme
 
 ```ts
-function sampleTheme(host): void;
+function sampleTheme(host): void
 ```
 
 Defined in: core/utils/canvas/loaders/menu-background/theme.ts:20

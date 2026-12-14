@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/browser/detect](../README.md) / browserInfo
 
 ```ts
-function browserInfo(): BrowserInfo;
+function browserInfo(): BrowserInfo
 ```
 
 Defined in: core/browser/detect.ts:68

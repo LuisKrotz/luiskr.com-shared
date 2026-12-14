@@ -63,11 +63,6 @@ Nav menu overlay — aria-controls target for the burger toggles.
 Nav menu overlay title — aria-labelledby target for the open menu
 navigation landmark.
 
-### `COOKIES_INFO`
-
-Cookie-banner message text — aria-labelledby target giving the
-consent aside a _visible_ label (aria-label alone is invisible).
-
 ### `ROUTE_SEARCH_LIST`
 
 Route-search listbox — the combobox's aria-controls target.

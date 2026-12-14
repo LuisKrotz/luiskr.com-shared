@@ -8,7 +8,7 @@
 function setMediaModalTrigger(fn): void
 ```
 
-Defined in: website/components/media/modal-trigger.ts:24
+Defined in: website/components/media/modal-trigger.ts:26
 
 Registers the focus-restore closure for the current modal open.
 

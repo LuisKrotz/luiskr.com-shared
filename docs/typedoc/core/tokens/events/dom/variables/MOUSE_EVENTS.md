@@ -1,21 +1,21 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/events/dom](../README.md) / MOUSE\_EVENTS
 
 ```ts
 const MOUSE_EVENTS: Readonly<{
-  CLICK: "click";
-  MOUSEENTER: "mouseenter";
-  MOUSELEAVE: "mouseleave";
-  MOUSEOVER: "mouseover";
-  MOUSEOUT: "mouseout";
-  MOUSEDOWN: "mousedown";
-  MOUSEUP: "mouseup";
-  WHEEL: "wheel";
-  CONTEXTMENU: "contextmenu";
-}>;
+  CLICK: 'click'
+  MOUSEENTER: 'mouseenter'
+  MOUSELEAVE: 'mouseleave'
+  MOUSEOVER: 'mouseover'
+  MOUSEOUT: 'mouseout'
+  MOUSEDOWN: 'mousedown'
+  MOUSEUP: 'mouseup'
+  WHEEL: 'wheel'
+  CONTEXTMENU: 'contextmenu'
+}>
 ```
 
 Defined in: core/tokens/events/dom.ts:14

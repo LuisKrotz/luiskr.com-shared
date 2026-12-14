@@ -8,7 +8,7 @@
 const __wbindgen_export2: (a, b, c, d) => number
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:13
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:28
 
 ## Parameters
 

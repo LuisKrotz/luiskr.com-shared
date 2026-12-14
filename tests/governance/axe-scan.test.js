@@ -19,7 +19,6 @@ import { AppNav } from '@website/components/nav/AppNav.js'
 import { AboutSection } from '@website/components/home/AboutSection.js'
 import { ContactSection } from '@website/components/home/ContactSection.js'
 import { AwardsMentions } from '@website/components/home/AwardsMentions.js'
-import { CookieBanner } from '@website/components/feedback/CookieBanner.js'
 import { HomeMosaic } from '@website/components/home/HomeMosaic.js'
 import { PreferencesModal } from '@website/components/dialogs/PreferencesModal.js'
 import { LangDialog } from '@website/components/dialogs/LangDialog.js'
@@ -238,14 +237,7 @@ describe('Axe Accessibility Scan — WCAG 2.x (axe-core)', () => {
         },
       ]
 
-      mountInPageShell([
-        about,
-        new ContactSection(),
-        awards,
-        mosaic,
-        new LegalFooter(),
-        new CookieBanner(),
-      ])
+      mountInPageShell([about, new ContactSection(), awards, mosaic, new LegalFooter()])
       mountEl(new AppNav())
 
       await flushMicrotasks()

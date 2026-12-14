@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/tokens/base](../README.md) / \_B\_CMS\_PARA
 
 ```ts
-const _B_CMS_PARA: "cms-para";
+const _B_CMS_PARA: 'cms-para'
 ```
 
 Defined in: cms/tokens/base.ts:50

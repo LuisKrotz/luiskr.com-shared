@@ -13,7 +13,7 @@ type TierLoader = () => Promise<
 >
 ```
 
-Defined in: core/utils/responsive-css.ts:23
+Defined in: core/utils/responsive-css.ts:24
 
 A lazily-imported tier module — resolves to the tier's css text.
 

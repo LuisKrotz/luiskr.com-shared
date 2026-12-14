@@ -8,7 +8,7 @@
 const _B_EXPAND_MODAL_MEDIA_ITEM: 'expand-modal-media-item'
 ```
 
-Defined in: core/tokens/base.ts:364
+Defined in: core/tokens/base.ts:359
 
 BEM block fragment `…` — declared once here; every domain class token composes from this
 fragment (zero-hardcoding rule 9).

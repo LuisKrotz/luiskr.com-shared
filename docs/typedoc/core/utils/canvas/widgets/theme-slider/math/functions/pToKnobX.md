@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/theme-slider/math](../README.md) / pToKnobX
 
 ```ts
-function pToKnobX(host, p): number;
+function pToKnobX(host, p): number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/math.ts:40

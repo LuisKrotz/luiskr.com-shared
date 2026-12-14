@@ -53,6 +53,14 @@ heaviest rungs (original + uncompressed). Matches the 768px
 `-mobile` cover tier: a box this small can never resolve the extra
 resolution a top rung carries, so the bytes are pure waste.
 
+### `DOWNSCALE_QUALITY_SKIP`
+
+Downscale factor at which the already-painted q3 thumb is visually
+indistinguishable in its box: the CDN quality rungs keep the source's
+full pixel dimensions, so once the source is at least 2× the rendered
+device box on both axes, climbing compression quality buys no visible
+detail after browser downsampling and only multiplies transfer/decode.
+
 ### `VIDEO_DIMENSIONS`
 
 Frozen video dimension map — sole declaration site for these tokens; consumers read

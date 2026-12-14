@@ -13,6 +13,10 @@ Split from routes-deep-coverage.test.js — covers the "ViewHome branches" descr
 
 Timer flush — view-branch renders settle within a tick or two.
 
+### `waitForMockCall`
+
+Polls a mock until a deferred browser callback has had time to run under parallel load.
+
 ### `origFetch`
 
 Saved globalThis.fetch — the mock is installed per test, restored after.

@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/about/types](../README.md) / AboutData
 
@@ -13,26 +13,26 @@ The about-page CMS document shape persisted in Firebase.
 ### title
 
 ```ts
-title: string;
+title: string
 ```
 
 Defined in: cms/about/types.ts:25
 
 Page heading.
 
-***
+---
 
 ### profilePicture
 
 ```ts
-profilePicture: string;
+profilePicture: string
 ```
 
 Defined in: cms/about/types.ts:27
 
 Gravatar/profile image URL.
 
-***
+---
 
 ### col1
 
@@ -44,7 +44,7 @@ Defined in: cms/about/types.ts:29
 
 Left bio column — paragraph strings.
 
-***
+---
 
 ### col2
 
@@ -56,19 +56,19 @@ Defined in: cms/about/types.ts:31
 
 Right bio column — paragraph strings.
 
-***
+---
 
 ### mentions
 
 ```ts
-mentions: string;
+mentions: string
 ```
 
 Defined in: cms/about/types.ts:33
 
 Mentions section intro copy.
 
-***
+---
 
 ### mention\_items
 

@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / core/utils/data/db
 
@@ -11,4 +11,5 @@
 ## Functions
 
 - [warmBootstrap](functions/warmBootstrap.md)
+- [warmBootstrapProjects](functions/warmBootstrapProjects.md)
 - [fetchFirebaseDb](functions/fetchFirebaseDb.md)

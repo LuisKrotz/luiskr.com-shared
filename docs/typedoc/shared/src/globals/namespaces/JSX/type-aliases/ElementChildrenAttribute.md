@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [shared/src/globals](../../../README.md) / [JSX](../README.md) / ElementChildrenAttribute
 
 ```ts
-type ElementChildrenAttribute = object;
+type ElementChildrenAttribute = object
 ```
 
 Defined in: shared/src/globals.d.ts:24
@@ -15,7 +15,7 @@ Defined in: shared/src/globals.d.ts:24
 ### children
 
 ```ts
-children: unknown;
+children: unknown
 ```
 
 Defined in: shared/src/globals.d.ts:24

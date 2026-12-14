@@ -72,12 +72,6 @@ Re-exports [CONTACT_CLASSES](contact/variables/CONTACT_CLASSES.md)
 
 ---
 
-### COOKIE\_CLASSES
-
-Re-exports [COOKIE_CLASSES](cookies/variables/COOKIE_CLASSES.md)
-
----
-
 ### DRAW\_TEXT\_CLASSES
 
 Re-exports [DRAW_TEXT_CLASSES](draw-text/variables/DRAW_TEXT_CLASSES.md)

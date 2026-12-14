@@ -13,7 +13,7 @@ const A11Y_UI_KEYS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/data/ui-keys.ts:181
+Defined in: core/tokens/data/ui-keys.ts:169
 
 Frozen a11y ui key map — sole declaration site for these tokens; consumers read members
 and never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes the

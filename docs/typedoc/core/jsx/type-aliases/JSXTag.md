@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/jsx](../README.md) / JSXTag
 
 ```ts
-type JSXTag<P> = string | JSXComponent<P>;
+type JSXTag<P> = string | JSXComponent<P>
 ```
 
 Defined in: core/jsx.ts:31

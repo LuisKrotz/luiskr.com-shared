@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/devlog](../README.md) / getDevLog
 
 ```ts
-function getDevLog(): DevLogEntry[];
+function getDevLog(): DevLogEntry[]
 ```
 
 Defined in: core/devlog.ts:64

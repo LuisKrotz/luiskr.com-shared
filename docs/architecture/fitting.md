@@ -123,8 +123,6 @@ Every async surface reserves its **final** box before content exists:
 - Cover skeletons carry the same `aspect-ratio` + `max-height` as the
   real cover.
 - `media-mosaic` reserves `--media-mosaic-height` until the first pack.
-- `cookie-banner` reserves `--cookie-banner-h` on the document so its
-  dismissal doesn't shift the page.
 - `route-search` clamps list height to `--rs-list-avail` — short
   windows show fewer complete rows, never a half-clipped row.
 - Card/awards skeletons repeat the chrome rows (55px bars, 34px dots)

@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/selectors/mosaic](../README.md) / MOSAIC\_SELECTORS
 
 ```ts
 const MOSAIC_SELECTORS: Readonly<{
-  HOME_MOSAIC: ".home-mosaic";
-  HOME_MOSAIC_ITEM: ".home-mosaic-item";
-}>;
+  HOME_MOSAIC: '.home-mosaic'
+  HOME_MOSAIC_ITEM: '.home-mosaic-item'
+}>
 ```
 
 Defined in: core/tokens/selectors/mosaic.ts:13

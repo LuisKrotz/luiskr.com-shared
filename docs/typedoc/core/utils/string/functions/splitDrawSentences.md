@@ -8,7 +8,7 @@
 function splitDrawSentences(text): string[]
 ```
 
-Defined in: core/utils/string.ts:232
+Defined in: core/utils/string.ts:342
 
 Splits a paragraph into sentence runs for staged draw-text reveals.
 A boundary is terminal punctuation (. ! ? …) followed by whitespace —

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / updateEarthSpin
 
 ```ts
-function updateEarthSpin(s, __namedParameters?): void;
+function updateEarthSpin(s, __namedParameters?): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:104

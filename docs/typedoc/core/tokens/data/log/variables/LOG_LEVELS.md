@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/data/log](../README.md) / LOG\_LEVELS
 
 ```ts
 const LOG_LEVELS: Readonly<{
-  WARN: "warn";
-  ERROR: "error";
-  INFO: "info";
-}>;
+  WARN: 'warn'
+  ERROR: 'error'
+  INFO: 'info'
+}>
 ```
 
 Defined in: core/tokens/data/log.ts:16

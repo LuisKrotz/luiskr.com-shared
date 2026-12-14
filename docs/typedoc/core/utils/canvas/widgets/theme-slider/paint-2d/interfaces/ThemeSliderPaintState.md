@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/theme-slider/paint-2d](../README.md) / ThemeSliderPaintState
 
@@ -13,47 +13,47 @@ Everything the 2D paint pass needs from the slider instance.
 ### width
 
 ```ts
-width: number;
+width: number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/paint-2d.ts:12
 
-***
+---
 
 ### height
 
 ```ts
-height: number;
+height: number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/paint-2d.ts:13
 
-***
+---
 
 ### currentP
 
 ```ts
-currentP: number;
+currentP: number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/paint-2d.ts:14
 
-***
+---
 
 ### knobX
 
 ```ts
-knobX: number;
+knobX: number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/paint-2d.ts:15
 
-***
+---
 
 ### startTime
 
 ```ts
-startTime: number;
+startTime: number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/paint-2d.ts:16

@@ -122,6 +122,35 @@ describe('SEO indexation contract', () => {
     expect(lines).not.toContain('Disallow: /docs/')
   })
 
+  test('robots.txt excludes high-cost China AI crawlers without closing the crawl surface', () => {
+    for (const agent of ['Bytespider', 'Baiduspider', 'DeepSeek', 'Kimi', 'Qwen']) {
+      expect(robots).toContain(`User-agent: ${agent}`)
+    }
+
+    expect(robots).toMatch(/User-agent: iFlytek\nDisallow: \//)
+    expect(robots).toContain(
+      'User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=yes\nAllow: /'
+    )
+  })
+
+  test('security.txt is present, current, canonical, and served as cacheable plain text', () => {
+    const security = read(
+      path.join(ROOT_DIR, 'website', 'public', 'meta', '.well-known', 'security.txt')
+    )
+    const expires = security.match(/^Expires: (\S+)$/m)?.[1]
+
+    expect(security).toMatch(/^Contact: mailto:/m)
+    expect(expires).toBeDefined()
+    expect(Date.parse(expires)).toBeGreaterThan(Date.now())
+    expect(security).toContain(`Canonical: ${SITE}/.well-known/security.txt`)
+    expect(headerMap.get('/.well-known/security.txt')?.['Content-Type']).toContain('text/plain')
+    expect(headerMap.get('/.well-known/security.txt')?.['Cache-Control']).toContain('max-age=3600')
+    expect(firebase.hosting?.rewrites).toContainEqual({
+      source: '/.well-known/security.txt',
+      destination: '/meta/.well-known/security.txt',
+    })
+  })
+
   test('all localized page and project nodes have search-theme metadata', () => {
     const database = JSON.parse(read(path.join(ROOT_DIR, 'database.json')))
 

@@ -2,10 +2,10 @@
 
 Seeded diffraction-spike starburst — the optical cross
 
-| | |
-|---|---|
-| **Source** | `src/experiments\star-field\engine\bodies\procedural\spikes.ts` |
-| **UX surface** | Boot surfaces: what the user sees first on each bundle. |
+|                |                                                                 |
+| -------------- | --------------------------------------------------------------- |
+| **Source**     | `src/experiments\star-field\engine\bodies\procedural\spikes.ts` |
+| **UX surface** | Boot surfaces: what the user sees first on each bundle.         |
 
 ## Members
 
@@ -17,6 +17,7 @@ Half-turn divisor mapping ray index → angle.
 
 Paints one spike ray — a radial gradient squeezed along its length so
 the streak keeps a gaussian cross-section and melts at both ends.
+
 - `@param` ctx 2d context.
 - `@param` mid Canvas center in px.
 - `@param` ang Ray angle in radians.
@@ -31,6 +32,7 @@ Generates a seeded diffraction-spike sprite — six primary rays (the
 hexagonal cross of a segmented mirror) plus a fainter, shorter second
 cross rotated a quarter-turn offset so the burst reads optical, not
 drawn. A tight center knot anchors the burst on the photosphere.
+
 - `@param` THREE The three.js module.
 - `@param` def Star def (color = spike tint, id = seed).
 - `@returns` A CanvasTexture for the spike sprite map, or undefined.

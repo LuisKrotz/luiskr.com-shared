@@ -8,7 +8,7 @@
 function renderCardStack(host): Element
 ```
 
-Defined in: website/components/home/cardstack/render.tsx:427
+Defined in: website/components/home/cardstack/render.tsx:485
 
 JSX template for the component's shadow DOM.
 

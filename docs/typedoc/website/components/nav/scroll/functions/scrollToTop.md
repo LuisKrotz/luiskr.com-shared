@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [website/components/nav/scroll](../README.md) / scrollToTop
 
 ```ts
-function scrollToTop(host): void;
+function scrollToTop(host): void
 ```
 
 Defined in: website/components/nav/scroll.ts:81

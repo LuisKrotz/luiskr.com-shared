@@ -8,7 +8,7 @@
 function onCardClick(host, _item, idx): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/interactions.ts:70
+Defined in: website/components/carousel/mentions-deck/interactions.ts:73
 
 Card activation — a side card click brings it to the front (the strip
 affordance); the front card needs no handling — its anchor navigates

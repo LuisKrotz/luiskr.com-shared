@@ -29,11 +29,13 @@ timing, and the bounded timer covers suppressed paints.
 ### `warmCriticalPath`
 
 Warms the critical path — the locale's data snapshot and the likely
-route chunk — once the first frame has painted. Pathname parsing runs
-at eval (a missing slug map must still reject the boot promise); only
-the fetches defer — they are not needed until mount (~600ms+), so
-firing them during parse just floods the LCP-critical request queue.
-Two rAFs puts the work after frame one instead of racing it.
+route chunk — as soon as the entry module evaluates. The core snapshot
+and route module are inputs every visible route needs; the full project
+snapshot warms only when the landing route renders project internals.
+Deferring these inputs behind
+the splash screen's first paint measured as a serialized multi-second
+waterfall before the mounted view could even request its media. They are
+small, parallel module requests, so they belong in the boot graph.
 
 - `@param` {string} locale - resolved locale slug for warmBootstrap
 - `@param` {string[]} segments - pathname segments minus the locale prefix
@@ -43,6 +45,10 @@ Two rAFs puts the work after frame one instead of racing it.
 ### `warmReady`
 
 Deferred warm chain — bootPromise awaits it so tests can't tear down mid-import.
+
+### `bootRouteSegments`
+
+Locale-stripped route segments captured once for warm-up and reader handoff.
 
 ### `mount`
 
@@ -63,5 +69,8 @@ root (with a bounded retry loop for slow DOMContentLoaded edge cases).
 ### `bootPromise`
 
 Boot promise — resolves once the full start sequence (Safari lazy chunk,
-router init, mount/retry arming) has run. Tests await this so async boot
-work never continues past a test boundary into a torn-down registry.
+router init, mount/retry arming) has run. `allSettled` keeps a warm-chain
+rejection from settling the boot early while the mount path still owns a
+pending idle import; the first rejection is then rethrown so failure
+semantics stay unchanged. Tests await this so async boot work never
+continues past a test boundary into a torn-down registry.

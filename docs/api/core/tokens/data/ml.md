@@ -96,11 +96,11 @@ Render-time threshold (ms) above which a diagram defers to idle.
 Minimum ES bundle tier for ML inference — the enhancements are
 modern-browser-only progressive layers; the loader-stamped tier
 (window.__LK_TIER) below this year never fetches the ORT chunk and
-keeps the heuristic path. 'esnext' always qualifies.
+keeps the heuristic path.
 
 ### `TIER_PREFIX`
 
-Tier-name prefix and the non-numeric newest tier name.
+Tier-name prefix.
 
 ### `WINDOW_TIER`
 

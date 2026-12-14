@@ -1,21 +1,21 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/updates](../README.md) / updateEarthColorGrading
 
 ```ts
-function updateEarthColorGrading(s, __namedParameters?): void;
+function updateEarthColorGrading(s, __namedParameters?): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/updates.ts:46
 
 Live-tweak the color-grade node. Every arg mirrors straight into a TSL
 uniform; see makePostNodes for the per-term math.
-  contrast      - multiplier around mid-grey (1 = neutral)
-  saturation    - lerp weight between luma and color
-  blackLevel    - floor subtracted before output
-  blueGreenBoost - extra gain on G+B channels
+contrast - multiplier around mid-grey (1 = neutral)
+saturation - lerp weight between luma and color
+blackLevel - floor subtracted before output
+blueGreenBoost - extra gain on G+B channels
 
 ## Parameters
 

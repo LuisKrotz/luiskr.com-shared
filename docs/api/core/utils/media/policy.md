@@ -36,6 +36,18 @@ budget treats video like reduced-motion: the poster stays painted and
 no stream bytes are fetched — a 14 MB muted loop can never become the
 LCP tax on a metered connection.
 
+### `carouselThumbNeedsEager`
+
+Whether carousel thumbs need the legacy eager-load workaround. WebKit
+on iOS/iPadOS can leave lazy images inside transformed horizontal
+strips permanently unscheduled; Chromium/Firefox honor native lazy
+loading there, so they keep the network and decode work bounded to
+the strip's visible neighbourhood. iPadOS desktop mode uses a
+Macintosh UA, detected by the multi-touch signal already tokenized
+beside the browser patterns.
+
+- `@returns` True only for WebKit-family iOS form factors.
+
 ### `smallMediaBox`
 
 Whether a rendered media box is small enough that the 768px-wide

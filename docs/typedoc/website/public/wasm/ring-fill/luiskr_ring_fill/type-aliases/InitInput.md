@@ -8,4 +8,4 @@
 type InitInput = RequestInfo | URL | Response | BufferSource | WebAssembly.Module
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:61
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:78

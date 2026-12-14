@@ -2,9 +2,9 @@
 
 Generates docs/api/*.md from the JSDoc across the workspace —
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\docs\gen-docs.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\docs\gen-docs.mjs`                  |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -40,3 +40,7 @@ Escapes angle brackets so <element-name> isn't swallowed as raw HTML.
 ### `areaMeta`
 
 Longest-prefix AREA_META lookup so deeper module dirs inherit their parent's UX note.
+
+### `portablePath`
+
+Converts host filesystem separators to the portable URL/markdown form.

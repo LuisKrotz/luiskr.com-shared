@@ -2,9 +2,9 @@
 
 Coverage for core/utils/ml/super-res.ts — input gating,
 
-| | |
-|---|---|
-| **Source** | `src/core\tests\coverage\utils\ml\super-res.test.js` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tests\coverage\utils\ml\super-res.test.js`      |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

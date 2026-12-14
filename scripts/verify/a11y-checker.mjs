@@ -4,9 +4,11 @@
  * accessibility-checker pass over every emitted page in dist/.
  *
  * The checker drives real headless Chrome via puppeteer, so custom
- * elements render and shadow DOM is fully evaluated — this is the
- * production-DOM complement to the happy-dom axe governance suite
- * (shared/tests/governance/axe-scan.test.js).
+ * elements render in the production DOM — the runtime complement to the
+ * happy-dom axe governance suite (shared/tests/governance/axe-scan.test.js).
+ * Its paint engine is not reliable across shadow-root boundaries, so the
+ * one affected color-contrast rule is filtered there and left to the axe
+ * and compiled-token contrast gates.
  *
  * Flow: walks dist for index.html files → serves dist on a loopback
  * port (file:// can't execute module scripts or fetch in headless
@@ -45,16 +47,13 @@
  * potentialviolation (needs human verification), and recommendation /
  * manual (informational). Recommendations gate too — accepted ones are
  * baselined like potentials. Some potentials are unfixable-by-design —
- * the engine cannot resolve colors across shadow boundaries (every
- * shadow-DOM text node reports "both detected as #000000"), asks for
- * visible labels on intentionally icon-only controls, or asks to verify
- * captions on muted ambient videos. Those are reviewed once and recorded
- * in experiments/docs/reports/a11y-baseline.json (per-route
- * ruleId+path-shape+ordinal fingerprints). The gate still fails on
+ * the engine asks for visible labels on intentionally icon-only controls
+ * or asks to verify captions on muted ambient videos. Those are reviewed
+ * once and recorded in experiments/docs/reports/a11y-baseline.json as
+ * per-route rule sets (DOM ordinals shift under the media ladder, so
+ * element-path fingerprints cannot be stable). The gate still fails on
  * every finding that is NOT in the baseline — so any new violation OR
- * new potential blocks, and nothing is silently suppressed: removing a
- * baselined element leaves a stale fingerprint that is flagged in the
- * report for cleanup but does not fail the run.
+ * new potential rule blocks, and nothing is silently suppressed.
  */
 
 import fs from 'node:fs'
@@ -68,6 +67,8 @@ import {
   CMS_PATH_RE,
   CMS_SECURITY_HEADERS,
   SITE_SECURITY_HEADERS,
+  indexDistFiles,
+  lookupDistFile,
 } from '../serve/security-headers.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
@@ -79,6 +80,36 @@ const ARTIFACT_DIR = path.join(ROOT, 'reports', 'accessibility')
 
 /** Levels that gate the run when not covered by the reviewed baseline. */
 const GATING_LEVELS = new Set(['violation', 'potentialviolation', 'recommendation'])
+
+/** XPath fragment accessibility-checker emits for nodes inside a shadow root. */
+const SHADOW_XPATH_MARKER = '#document-fragment'
+
+/**
+ * Mounted application shell — absent while the prerendered SEO fallback owns
+ * #app. The CMS is a separate bundle whose auth watchdog mounts the login or
+ * dashboard element instead of the public site's app-root.
+ */
+const APP_SHELL_SELECTOR = 'app-root, view-admin-login, view-cms-dashboard'
+
+/** Rules whose computed paint walk is unreliable across shadow-root boundaries. */
+const SHADOW_UNRELIABLE_RULES = new Set(['text_contrast_sufficient'])
+
+/**
+ * Whether one finding is a known shadow-DOM paint false positive. IBM's
+ * checker inherits foreground/background through the flattened light-DOM
+ * ancestry instead of the shadow host chain, so it reports dark-on-light
+ * shadow text as nearly invisible even when Chromium's computed style is
+ * high-contrast. Contrast remains independently gated by the mounted-surface
+ * axe scan and the compiled-token AAA contrast test; dropping these engine
+ * artifacts here keeps this report signal-only without weakening either of
+ * those gates. The XPath is the checker-emitted `path.dom` form.
+ * @param {object} finding accessibility-checker finding
+ * @returns {boolean} true when the finding cannot be trusted in shadow DOM
+ */
+const isShadowUnreliableFinding = (finding) =>
+  finding?.ruleId &&
+  SHADOW_UNRELIABLE_RULES.has(finding.ruleId) &&
+  String(finding.path?.dom || finding.xpath || '').includes(SHADOW_XPATH_MARKER)
 
 /**
  * Review granularity for one route's baseline entry: `{ruleId: count}` —
@@ -231,23 +262,13 @@ const canonicalRoutes = (routes) => {
 /** Starts the loopback static server for dist/. Resolves with {server, base}. */
 const serveDist = () =>
   new Promise((resolve, reject) => {
+    const files = indexDistFiles(DIST_DIR)
     const server = http.createServer((req, res) => {
       try {
         const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname)
-        const rel = urlPath.replace(/^\/+/, '')
-        let file = path.join(DIST_DIR, rel)
+        const file = lookupDistFile(files, urlPath)
 
-        if (!file.startsWith(DIST_DIR)) {
-          res.writeHead(403).end()
-
-          return
-        }
-
-        if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
-          file = path.join(file, 'index.html')
-        }
-
-        if (!fs.existsSync(file)) {
+        if (!file) {
           res.writeHead(404).end()
 
           return
@@ -386,6 +407,20 @@ const main = async () => {
         // module bundle has parsed+executed; every app-boot delay after
         // that is covered by the settle waits below.
         await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 })
+
+        // Legal/article pages ship a painted inert SEO fallback before the
+        // module bundle boots. That fallback has no intro veil, so the
+        // loader wait alone can scan the wrong document under CPU
+        // contention; wait for the real custom-element shell first. The
+        // bounded lapse still lets the post-load mounted probe retry/fail
+        // honestly instead of hanging the whole scan.
+        await page
+          .waitForFunction(
+            (selector) => !!document.querySelector(selector),
+            { timeout: 60000 },
+            APP_SHELL_SELECTOR
+          )
+          .catch(() => {})
 
         // Settle: the boot veil lifts when the app finishes mounting —
         // that is the state a real user (and Readability) sees. Bounded
@@ -580,10 +615,11 @@ const main = async () => {
 
           const mounted = await page
             .evaluate(
-              () =>
+              (selector) =>
                 document.title.length > 0 &&
                 document.documentElement.hasAttribute('lang') &&
-                document.querySelectorAll('body *').length > 20
+                !!document.querySelector(selector),
+              APP_SHELL_SELECTOR
             )
             .catch(() => false)
 
@@ -593,8 +629,16 @@ const main = async () => {
         }
 
         const { report } = await getCompliance(page, label)
-        const results = report?.results || []
-        const counts = { violation: 0, potentialviolation: 0, recommendation: 0, manual: 0 }
+        const rawResults = report?.results || []
+        const unreliable = rawResults.filter(isShadowUnreliableFinding)
+        const results = rawResults.filter((finding) => !isShadowUnreliableFinding(finding))
+        const counts = {
+          violation: 0,
+          potentialviolation: 0,
+          recommendation: 0,
+          manual: 0,
+          unreliable: unreliable.length,
+        }
         const reviewed = baselineRoute(baseline[route])
 
         for (const r of results) {
@@ -653,7 +697,15 @@ const main = async () => {
 
       return t
     },
-    { violation: 0, potentialviolation: 0, recommendation: 0, manual: 0, gated: 0, errors: 0 }
+    {
+      violation: 0,
+      potentialviolation: 0,
+      recommendation: 0,
+      manual: 0,
+      unreliable: 0,
+      gated: 0,
+      errors: 0,
+    }
   )
 
   totals.errors = pages.filter((p) => p.error).length

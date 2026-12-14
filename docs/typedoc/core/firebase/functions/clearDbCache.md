@@ -8,7 +8,7 @@
 function clearDbCache(): void
 ```
 
-Defined in: core/firebase.ts:542
+Defined in: core/firebase.ts:541
 
 Drops the in-memory REST cache (sessionStorage entries persist).
 

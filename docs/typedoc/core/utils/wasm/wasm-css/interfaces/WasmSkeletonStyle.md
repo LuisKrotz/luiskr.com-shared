@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-css](../README.md) / WasmSkeletonStyle
 
@@ -13,43 +13,43 @@ Skeleton-placeholder style tuple produced by calcWasmSkeletonStyle.
 ### width
 
 ```ts
-width: string;
+width: string
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:25
 
 CSS width — `${n}px` for numeric input, passthrough for strings.
 
-***
+---
 
 ### height
 
 ```ts
-height: string;
+height: string
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:27
 
 CSS height — `${n}px` for numeric input, passthrough for strings.
 
-***
+---
 
 ### borderRadius
 
 ```ts
-borderRadius: string;
+borderRadius: string
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:29
 
 CSS border-radius — a var() token reference.
 
-***
+---
 
 ### display
 
 ```ts
-display: string;
+display: string
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:31

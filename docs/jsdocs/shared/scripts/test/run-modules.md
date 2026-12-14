@@ -2,9 +2,9 @@
 
 Runs the Jest suite of every module workspace — shared,
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\test\run-modules.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\test\run-modules.mjs`               |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -32,6 +32,7 @@ Jest workers granted to each concurrent suite.
 Runs one module's jest suite with piped stdio — output is buffered and
 replayed under the module banner on exit so concurrent suites never
 interleave report lines.
+
 - `@param` {string} name module name (banner + failure list)
 - `@param` {string} config jest.config.mjs path relative to root
 - `@returns` {Promise<boolean>} resolves true when the suite passed

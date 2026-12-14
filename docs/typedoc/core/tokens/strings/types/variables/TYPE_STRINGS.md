@@ -1,18 +1,18 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/strings/types](../README.md) / TYPE\_STRINGS
 
 ```ts
 const TYPE_STRINGS: Readonly<{
-  UNDEFINED: "undefined";
-  FUNCTION: "function";
-  OBJECT: "object";
-  STRING: "string";
-  BOOLEAN: "boolean";
-  NUMBER: "number";
-}>;
+  UNDEFINED: 'undefined'
+  FUNCTION: 'function'
+  OBJECT: 'object'
+  STRING: 'string'
+  BOOLEAN: 'boolean'
+  NUMBER: 'number'
+}>
 ```
 
 Defined in: core/tokens/strings/types.ts:11

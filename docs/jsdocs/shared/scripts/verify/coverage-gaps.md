@@ -1,8 +1,8 @@
 # `shared\scripts\verify\coverage-gaps.mjs`
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\verify\coverage-gaps.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\verify\coverage-gaps.mjs`           |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members

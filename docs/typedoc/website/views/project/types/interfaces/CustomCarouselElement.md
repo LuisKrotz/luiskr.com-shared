@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [website/views/project/types](../README.md) / CustomCarouselElement
 
-Defined in: website/views/project/types.ts:62
+Defined in: website/views/project/types.ts:63
 
 Structural contract for <custom-carousel> — the view calls
 `configure()` after upgrading, so the type exposes just that method (an
@@ -4719,7 +4719,7 @@ HTMLElement.style
 configure(_opts): void;
 ```
 
-Defined in: website/views/project/types.ts:63
+Defined in: website/views/project/types.ts:64
 
 #### Parameters
 

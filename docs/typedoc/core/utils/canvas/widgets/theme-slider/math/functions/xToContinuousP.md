@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/theme-slider/math](../README.md) / xToContinuousP
 
 ```ts
-function xToContinuousP(
-   host, 
-   x, 
-   rectWidth?
-): number;
+function xToContinuousP(host, x, rectWidth?): number
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/math.ts:54

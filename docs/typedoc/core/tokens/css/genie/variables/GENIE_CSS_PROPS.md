@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/css/genie](../README.md) / GENIE\_CSS\_PROPS
 
 ```ts
 const GENIE_CSS_PROPS: Readonly<{
-  GENIE_X: "--genie-x";
-  GENIE_Y: "--genie-y";
-}>;
+  GENIE_X: '--genie-x'
+  GENIE_Y: '--genie-y'
+}>
 ```
 
 Defined in: core/tokens/css/genie.ts:12

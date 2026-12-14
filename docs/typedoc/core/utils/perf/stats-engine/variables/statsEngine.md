@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/perf/stats-engine](../README.md) / statsEngine
 
 ```ts
-const statsEngine: StatsEngine;
+const statsEngine: StatsEngine
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:201

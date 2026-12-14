@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/setup/renderer-setup](../README.md) / initEarthRenderer
 
 ```ts
-function initEarthRenderer(s, WebGPURenderer): Promise<boolean>;
+function initEarthRenderer(s, WebGPURenderer): Promise<boolean>
 ```
 
 Defined in: experiments/earth-playground/earth/setup/renderer-setup.ts:22
@@ -22,7 +22,7 @@ creation is poisoned) and retries with forceWebGL.
 
 ### WebGPURenderer
 
-*typeof* `WebGPURenderer`
+_typeof_ `WebGPURenderer`
 
 ## Returns
 

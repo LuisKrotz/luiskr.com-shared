@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/tokens/base](../README.md) / \_B\_PREF
 
 ```ts
-const _B_PREF: "pref" = 'pref';
+const _B_PREF: 'pref' = 'pref'
 ```
 
 Defined in: core/tokens/base.ts:29

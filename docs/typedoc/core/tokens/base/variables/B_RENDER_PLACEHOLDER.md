@@ -8,6 +8,6 @@
 const _B_RENDER_PLACEHOLDER: 'render-placeholder'
 ```
 
-Defined in: core/tokens/base.ts:224
+Defined in: core/tokens/base.ts:219
 
 BEM block fragment "b render placeholder" — composed by the token groups below into full class names.

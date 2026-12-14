@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [core/utils/perf/stats/flush](../README.md) / startFlushInterval
 
 ```ts
-function startFlushInterval(engine): void;
+function startFlushInterval(engine): void
 ```
 
 Defined in: core/utils/perf/stats/flush.ts:22

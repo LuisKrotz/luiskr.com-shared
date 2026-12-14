@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / finish
 
 ```ts
-function finish(host): void;
+function finish(host): void
 ```
 
 Defined in: cms/media-convert/job.ts:125

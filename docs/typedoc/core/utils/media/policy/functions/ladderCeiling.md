@@ -8,7 +8,7 @@
 function ladderCeiling(rungCount, boxWidthCssPx): number
 ```
 
-Defined in: core/utils/media/policy.ts:98
+Defined in: core/utils/media/policy.ts:117
 
 Highest ladder index the climb may reach. Rung order is fixed
 (q50 → q75 → original → uncompressed), so the ceiling counts DOWN

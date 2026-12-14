@@ -8,7 +8,7 @@
 function generateStarBodySchema(options): Record<string, unknown>[]
 ```
 
-Defined in: core/utils/schema.ts:753
+Defined in: core/utils/schema.ts:773
 
 Star-field body JSON-LD graph — the route base (with a Home →
 Star Field → body crumb) plus an Article whose `about` Thing carries

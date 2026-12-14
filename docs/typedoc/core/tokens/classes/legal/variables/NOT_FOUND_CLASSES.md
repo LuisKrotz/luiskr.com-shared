@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/legal](../README.md) / NOT\_FOUND\_CLASSES
 
 ```ts
 const NOT_FOUND_CLASSES: Readonly<{
-  NOT_FOUND: "not-found";
-  NOT_FOUND_TITLE: "not-found-title";
-  NOT_FOUND_SUBTITLE: "not-found-subtitle";
-  NOT_FOUND_LINK: "not-found-link";
-}>;
+  NOT_FOUND: 'not-found'
+  NOT_FOUND_TITLE: 'not-found-title'
+  NOT_FOUND_SUBTITLE: 'not-found-subtitle'
+  NOT_FOUND_LINK: 'not-found-link'
+}>
 ```
 
 Defined in: core/tokens/classes/legal.ts:23

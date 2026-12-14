@@ -2,9 +2,9 @@
 
 Scene-shell and fallback parameters — the skybox radius,
 
-| | |
-|---|---|
-| **Source** | `src/core\tokens\starfield\params\scene.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\tokens\starfield\params\scene.ts`               |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

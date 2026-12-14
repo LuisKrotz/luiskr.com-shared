@@ -1,18 +1,18 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/attrs/microdata](../README.md) / MICRODATA\_VALUES
 
 ```ts
 const MICRODATA_VALUES: Readonly<{
-  TYPE_TECH_ARTICLE: "https://schema.org/TechArticle";
-  TYPE_COLLECTION_PAGE: "https://schema.org/CollectionPage";
-  PROP_NAME: "name";
-  PROP_URL: "url";
-  PROP_DATE_MODIFIED: "dateModified";
-  PROP_ARTICLE_BODY: "articleBody";
-}>;
+  TYPE_TECH_ARTICLE: 'https://schema.org/TechArticle'
+  TYPE_COLLECTION_PAGE: 'https://schema.org/CollectionPage'
+  PROP_NAME: 'name'
+  PROP_URL: 'url'
+  PROP_DATE_MODIFIED: 'dateModified'
+  PROP_ARTICLE_BODY: 'articleBody'
+}>
 ```
 
 Defined in: core/tokens/attrs/microdata.ts:34

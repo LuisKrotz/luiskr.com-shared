@@ -1,8 +1,8 @@
 # `cms\deploy-info\data.ts`
 
-| | |
-|---|---|
-| **Source** | `src/cms\deploy-info\data.ts` |
+|                |                                                 |
+| -------------- | ----------------------------------------------- |
+| **Source**     | `src/cms\deploy-info\data.ts`                   |
 | **UX surface** | Admin bundle — editors for every database node. |
 
 ## Members

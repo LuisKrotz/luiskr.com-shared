@@ -2,9 +2,9 @@
 
 ML-driven adaptive render quality for the WebGL/three.js
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\ml\frame-time.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\ml\frame-time.ts`                         |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -65,6 +65,7 @@ Current suggested quality — read by the resize/pixel-ratio path.
 Records one frame's wall time and, every INFER_EVERY frames, kicks
 an async inference. Never awaits — the rAF tick stays synchronous;
 the predicted quality lands whenever the EP answers.
+
 - `@param` ms The frame's duration in milliseconds.
 
 ### (module scope)

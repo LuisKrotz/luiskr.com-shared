@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/perf/stats-engine](../README.md) / StatsEngine
 
@@ -26,146 +26,146 @@ new StatsEngine(): StatsEngine;
 ### \_fps
 
 ```ts
-_fps: number = 0;
+_fps: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:44
 
 Last computed FPS value.
 
-***
+---
 
 ### \_frameCount
 
 ```ts
-_frameCount: number = 0;
+_frameCount: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:46
 
 Frames counted in the current rolling window.
 
-***
+---
 
 ### \_lastFrameTime
 
 ```ts
-_lastFrameTime: number;
+_lastFrameTime: number
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:48
 
 Window start stamp for the FPS calc.
 
-***
+---
 
 ### \_networkBytes
 
 ```ts
-_networkBytes: number = 0;
+_networkBytes: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:50
 
 Bytes seen this window from resource-timing entries.
 
-***
+---
 
 ### \_networkBytesPerSec
 
 ```ts
-_networkBytesPerSec: number = 0;
+_networkBytesPerSec: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:52
 
 Derived bytes/sec over the window.
 
-***
+---
 
 ### \_networkBytesWindow
 
 ```ts
-_networkBytesWindow: number = 0;
+_networkBytesWindow: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:54
 
 Byte counter for the current window.
 
-***
+---
 
 ### \_networkWindowStart
 
 ```ts
-_networkWindowStart: number;
+_networkWindowStart: number
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:56
 
 Window start stamp for the network calc.
 
-***
+---
 
 ### \_pendingRequests
 
 ```ts
-_pendingRequests: number = 0;
+_pendingRequests: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:58
 
 In-flight fetch counter (patched window.fetch drives it).
 
-***
+---
 
 ### \_requestCount
 
 ```ts
-_requestCount: number = 0;
+_requestCount: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:60
 
 Lifetime fetch count.
 
-***
+---
 
 ### \_memoryMB
 
 ```ts
-_memoryMB: number = 0;
+_memoryMB: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:62
 
 Last read JS heap in MB.
 
-***
+---
 
 ### \_cpuPercent
 
 ```ts
-_cpuPercent: number = 0;
+_cpuPercent: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:64
 
 CPU load — estimated from long-task busy time in the flush window.
 
-***
+---
 
 ### \_longTaskBusyMs
 
 ```ts
-_longTaskBusyMs: number = 0;
+_longTaskBusyMs: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:66
 
 Accumulated longtask busy ms for the current flush window.
 
-***
+---
 
 ### \_longTaskObserver
 
@@ -177,19 +177,19 @@ Defined in: core/utils/perf/stats-engine.ts:68
 
 The 'longtask' PerformanceObserver (null where unsupported).
 
-***
+---
 
 ### \_latencyMs
 
 ```ts
-_latencyMs: number = 0;
+_latencyMs: number = 0
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:70
 
 Latency — rolling average of fetch round-trip times (last 10 requests).
 
-***
+---
 
 ### \_latencySamples
 
@@ -201,7 +201,7 @@ Defined in: core/utils/perf/stats-engine.ts:72
 
 Rolling latency samples feeding _latencyMs.
 
-***
+---
 
 ### \_rafId
 
@@ -213,19 +213,19 @@ Defined in: core/utils/perf/stats-engine.ts:74
 
 rAF handle for the FPS loop.
 
-***
+---
 
 ### \_observers
 
 ```ts
-_observers: Set<StatsObserver>;
+_observers: Set<StatsObserver>
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:76
 
 Subscribed metric callbacks.
 
-***
+---
 
 ### \_observer
 
@@ -237,7 +237,7 @@ Defined in: core/utils/perf/stats-engine.ts:78
 
 The 'resource' PerformanceObserver (network sampler).
 
-***
+---
 
 ### \_flushId
 
@@ -249,12 +249,12 @@ Defined in: core/utils/perf/stats-engine.ts:80
 
 The aggregating flush setInterval handle.
 
-***
+---
 
 ### \_running
 
 ```ts
-_running: boolean = false;
+_running: boolean = false
 ```
 
 Defined in: core/utils/perf/stats-engine.ts:82
@@ -286,7 +286,7 @@ Subscriber receiving each StatsSnapshot.
 
 `void`
 
-***
+---
 
 ### unsubscribe()
 
@@ -311,7 +311,7 @@ The callback to remove.
 
 `void`
 
-***
+---
 
 ### getSnapshot()
 
@@ -327,7 +327,7 @@ Point-in-time metrics object the HUD renders (fps, net, cpu, mem, latency).
 
 [`StatsSnapshot`](../interfaces/StatsSnapshot.md)
 
-***
+---
 
 ### \_start()
 
@@ -343,7 +343,7 @@ Boots all four samplers (FPS loop, network, longtask, flush timer).
 
 `void`
 
-***
+---
 
 ### \_startFpsLoop()
 
@@ -359,7 +359,7 @@ Counts rAF ticks and derives frames/second on a rolling 1s window.
 
 `void`
 
-***
+---
 
 ### \_startNetworkObserver()
 
@@ -375,7 +375,7 @@ Resource-timing observer + global fetch patch (see stats/network.ts).
 
 `void`
 
-***
+---
 
 ### \_startLongTaskObserver()
 
@@ -391,7 +391,7 @@ Long-task CPU observer (see stats/network.ts).
 
 `void`
 
-***
+---
 
 ### \_startFlushInterval()
 
@@ -407,7 +407,7 @@ Aggregating flush interval (see stats/flush.ts).
 
 `void`
 
-***
+---
 
 ### \_stop()
 
@@ -423,7 +423,7 @@ Cancels the rAF loop, disconnects observers, clears the flush timer.
 
 `void`
 
-***
+---
 
 ### trackRequestStart()
 
@@ -439,7 +439,7 @@ Manual in-flight counter increment for non-fetch request paths.
 
 `void`
 
-***
+---
 
 ### trackRequestEnd()
 

@@ -8,7 +8,7 @@
 function mediaSlugSeq(seen, label): string
 ```
 
-Defined in: core/utils/string.ts:266
+Defined in: core/utils/string.ts:376
 
 Assigns the canonical deep-link slug for one media item within a
 project's traversal. Distinct captions can collapse to the same slug

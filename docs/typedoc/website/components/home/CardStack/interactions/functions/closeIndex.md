@@ -8,7 +8,7 @@
 function closeIndex(host): void
 ```
 
-Defined in: website/components/home/cardstack/interactions.ts:177
+Defined in: website/components/home/cardstack/interactions.ts:190
 
 Closes the index overlay — a no-op when already closed.
 

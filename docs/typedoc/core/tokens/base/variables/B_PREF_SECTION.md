@@ -8,7 +8,7 @@
 const _B_PREF_SECTION: 'pref-section'
 ```
 
-Defined in: core/tokens/base.ts:421
+Defined in: core/tokens/base.ts:416
 
 BEM block fragment `…` — declared once here; every domain class token composes from this
 fragment (zero-hardcoding rule 9).

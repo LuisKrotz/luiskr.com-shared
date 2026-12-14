@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/media/flag-texture](../README.md) / FLAG\_TEXTURE
 
 ```ts
 const FLAG_TEXTURE: Readonly<{
-  WIDTH: 512;
-  HEIGHT: 256;
-}>;
+  WIDTH: 512
+  HEIGHT: 256
+}>
 ```
 
 Defined in: core/tokens/media/flag-texture.ts:11

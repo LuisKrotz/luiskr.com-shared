@@ -274,4 +274,52 @@ describe('browser-loader — viewport css class selection', () => {
 
     expect(head.find((n) => n.media === 'print')).toBeFalsy()
   })
+
+  test('the bundle waits for the screen sheet so the app cannot mount unstyled', () => {
+    const head = []
+    const docEl = {
+      attrs: {},
+      setAttribute(k, v) {
+        this.attrs[k] = v
+      },
+    }
+    const document = {
+      documentElement: docEl,
+      head: { appendChild: (c) => head.push(c) },
+      body: { appendChild: () => {} },
+      getElementById: () => null,
+      createElement: (tag) => {
+        const el = {
+          attrs: {},
+          setAttribute(k, v) {
+            this.attrs[k] = v
+          },
+          appendChild() {},
+        }
+
+        if (tag === 'script') el.noModule = true
+
+        return el
+      },
+    }
+
+    new Function('window', 'document', 'navigator', LOADER)(
+      { __LK: mkManifest(), matchMedia: undefined },
+      document,
+      { userAgent: TEST_UA.CHROME }
+    )
+
+    const screen = head.find((n) => n.rel === 'stylesheet')
+
+    expect(screen).toBeTruthy()
+    expect(head.find((n) => n.src === '/v/es2026/app.js')).toBeFalsy()
+
+    screen.onload()
+
+    expect(head.filter((n) => n.src === '/v/es2026/app.js')).toHaveLength(1)
+
+    screen.onerror()
+
+    expect(head.filter((n) => n.src === '/v/es2026/app.js')).toHaveLength(1)
+  })
 })

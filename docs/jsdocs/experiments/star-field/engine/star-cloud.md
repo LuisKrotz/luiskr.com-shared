@@ -2,9 +2,9 @@
 
 Real-catalogue deep field — decodes
 
-| | |
-|---|---|
-| **Source** | `src/experiments\star-field\engine\star-cloud.ts` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\star-field\engine\star-cloud.ts`       |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -18,6 +18,7 @@ RGB channel triple in 0–1 space.
 Unpacks a packed hex color into a normalized channel triple — pure
 math (no THREE.Color) so the identical code path runs inside the
 decode workers.
+
 - `@param` hex Packed color int.
 
 ### `lerpRgb`
@@ -30,6 +31,7 @@ Converts a B-V colour index into an [r,g,b] triple in 0–1 space.
 The HYG `ci` column runs roughly −0.4 (hot O stars) to +2.0 (cool M
 dwarfs); four tokenized stops interpolate linearly between spectral
 tints so no hardcoded colours leak into the loop.
+
 - `@param` ci B-V colour index of the star.
 - `@returns` `[r,g,b]` in linear 0–1 range.
 
@@ -43,6 +45,7 @@ NASA Exoplanet Archive planets, kind 2 — OpenNGC deep-sky objects.
 Positions convert heliocentric light-years to chart units through the
 shared `sfChartDist` three-tier compression; vertex colour follows
 the B-V spectral ramp for stars and kind tints for planets/DSOs.
+
 - `@param` f32 Record view (x,y,z,mag,ci,kind ×N).
 - `@param` pos xyz buffer — compacted output from index 0.
 - `@param` col rgb buffer (same).
@@ -57,6 +60,7 @@ vertex per catalogued object, vertex-colored by spectral ramp/kind
 tint and magnitude. The decode itself runs chunked across the WASM
 worker pool (SF_DECODE_DEEPFIELD) with `decodeRange` as the identical
 local fallback.
+
 - `@param` THREE The three.js module.
 - `@param` pos Decoded xyz buffer.
 - `@param` col Decoded rgb buffer.
@@ -71,6 +75,7 @@ decodes. The record decode dispatches chunked through the WASM worker
 pool (the raw payload rides structuredClone so the main thread keeps
 its buffer for the identical local fallback). No-ops on repeat calls,
 dispose, or fetch failure.
+
 - `@param` s Star engine state bag.
 - `@param` THREE The three.js module (lazy-loaded by bootstrap).
 
@@ -78,4 +83,5 @@ dispose, or fetch failure.
 
 Disposes the cloud geometry/material on engine teardown so a hot
 reload does not leak the 78k-point buffers.
+
 - `@param` s Star engine state bag.

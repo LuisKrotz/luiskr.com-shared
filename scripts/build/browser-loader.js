@@ -12,7 +12,8 @@
  *   2. Polyfill gates — each polyfill group is fetched ONLY when its guard
  *      API is actually missing. Modern browsers fetch zero polyfills.
  *   3. Tier assets — injects the tier's stylesheet, then the bundle
- *      (type=module or classic IIFE) once polyfills have executed.
+ *      (type=module or classic IIFE) once polyfills have executed AND the
+ *      screen sheet is applied, so the app can never mount unstyled.
  *
  * window.__LK is the injected manifest:
  *   { targets: [{name, js, css, module, tests:[str]}],
@@ -174,10 +175,19 @@
     })
   }
 
-  /** Appends the tier stylesheet to <head>; returns the node for upgrades. */
-  function injectCss(href) {
+  /**
+   * Appends the tier stylesheet to <head>; returns the node for upgrades.
+   * The optional ready callback is attached BEFORE insertion — cached or
+   * synchronous test doubles may complete immediately, and a handler added
+   * after insertion could miss that event.
+   */
+  function injectCss(href, ready) {
     var l = document.createElement('link')
     l.rel = 'stylesheet'
+    if (ready) {
+      l.onload = ready
+      l.onerror = ready
+    }
     l.href = href
     document.head.appendChild(l)
     return l
@@ -284,25 +294,32 @@
     for (k in gates) if (rank[k] > rank[link._lkClass]) arm(k)
   }
 
-  /** Injects the viewport's cumulative sheet and arms its grow watchers. */
-  function bootCss(css) {
+  /**
+   * Injects the viewport's cumulative sheet and arms its grow watchers.
+   * Returns whether a screen sheet is in flight; `ready` fires once that
+   * sheet applies or fails. The print sheet is deliberately excluded — its
+   * media inertness must not delay the interactive boot.
+   */
+  function bootCss(css, ready) {
     var name
 
-    if (!css) return
+    if (!css) return false
     if (typeof css === 'string') {
-      injectCss(css)
-      return
+      injectCss(css, ready)
+      return true
     }
 
     name = pickCssName()
 
-    var link = injectCss(css[name] || css.mobile)
+    var link = injectCss(css[name] || css.mobile, ready)
     link._lkClass = name
     watchCssGrowth(css, link)
 
     // Print rules ship as their own manifest entry — the media-gated link
     // stays out of the width-class selection path entirely.
     if (css.print) injectPrintCss(css.print)
+
+    return true
   }
 
   /** Graceful notice — reached by engines that fail every tier probe
@@ -313,8 +330,18 @@
       'style',
       'font-family:sans-serif;max-width:32em;margin:20vh auto;padding:1em;text-align:center'
     )
-    box.innerHTML =
-      '<p><strong>Luis Krötz</strong></p><p>This site needs a newer browser — please update Chrome, Edge, Firefox or Safari.</p>'
+    var titleLine = document.createElement('p')
+    var title = document.createElement('strong')
+    title.textContent = 'Luis Krötz'
+    titleLine.appendChild(title)
+
+    var copy = document.createElement('p')
+    copy.textContent =
+      'This site needs a newer browser — please update Chrome, Edge, Firefox or Safari.'
+
+    box.appendChild(titleLine)
+    box.appendChild(copy)
+
     var app = document.getElementById('app') || document.body || document.documentElement
     app.appendChild(box)
   }
@@ -329,19 +356,32 @@
     // pickCssName serves the single file covering the current viewport and
     // watchCssGrowth upgrades it on upward breakpoint crosses. String-form
     // css (legacy manifest) still gets a plain single link.
-    bootCss(tier.css)
-    var s = document.createElement('script')
-    if (tier.module) {
-      s.type = 'module'
-      s.src = tier.js
-    } else {
-      s.src = tier.js
-      s.defer = false
+    var booted = false
+
+    function appendBundle() {
+      if (booted) return
+      booted = true
+
+      var s = document.createElement('script')
+      if (tier.module) {
+        s.type = 'module'
+        s.src = tier.js
+      } else {
+        s.src = tier.js
+        s.defer = false
+      }
+      // This loader runs inside <head> during parsing — document.body does not
+      // exist yet. Appending to <head> is equivalent for execution (module
+      // scripts defer anyway, classic scripts run on load).
+      document.head.appendChild(s)
     }
-    // This loader runs inside <head> during parsing — document.body does not
-    // exist yet. Appending to <head> is equivalent for execution (module
-    // scripts defer anyway, classic scripts run on load).
-    document.head.appendChild(s)
+
+    // Modulepreload tags already started the bundle fetch during parsing, so
+    // holding only the executable script insertion behind the local screen
+    // sheet costs no extra fetch round-trip. Without this ordering the app
+    // can mount between stylesheet insertion and CSSOM application — the
+    // production flash of unstyled home/card media this gate prevents.
+    if (!bootCss(tier.css, appendBundle)) appendBundle()
   }
 
   // ── Boot sequence ──────────────────────────────────────────────

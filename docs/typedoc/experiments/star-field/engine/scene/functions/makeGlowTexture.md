@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scene](../README.md) / makeGlowTexture
 
 ```ts
-function makeGlowTexture(THREE): Texture<unknown, TextureEventMap> | undefined;
+function makeGlowTexture(THREE): Texture<unknown, TextureEventMap> | undefined
 ```
 
 Defined in: experiments/star-field/engine/scene.ts:27

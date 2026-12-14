@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_COLOR\_GRADING\_DEFAULTS
 
 ```ts
 const SP_COLOR_GRADING_DEFAULTS: Readonly<{
-  CONTRAST: 1;
-  SATURATION: 1.5;
-  BLACK_LEVEL: 0.015;
-  BLUE_GREEN_BOOST: 0;
-}>;
+  CONTRAST: 1
+  SATURATION: 1.5
+  BLACK_LEVEL: 0.015
+  BLUE_GREEN_BOOST: 0
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:13

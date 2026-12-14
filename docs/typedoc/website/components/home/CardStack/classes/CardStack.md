@@ -20,7 +20,7 @@ The CardStack — stacked featured-project deck.
 new CardStack(): CardStack;
 ```
 
-Defined in: website/components/home/CardStack.tsx:139
+Defined in: website/components/home/CardStack.tsx:140
 
 #### Returns
 
@@ -40,7 +40,7 @@ protected _componentStyles:
   | TieredStyles;
 ```
 
-Defined in: core/Component.ts:100
+Defined in: core/Component.ts:102
 
 Component-local SCSS — either the `?inline` css text or a `?tiers`
 {base, tiers} module whose base is adopted synchronously while the
@@ -58,7 +58,7 @@ viewport's cumulative media tier loads lazily.
 protected _eventDisposers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:147
+Defined in: core/Component.ts:149
 
 Disposers for listeners added via addScopedListener(). Drained in
 disconnectedCallback so elements never leak listeners across mounts —
@@ -80,7 +80,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 protected _storeUnsubscribers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:153
+Defined in: core/Component.ts:155
 
 Unsubscribe callbacks from store.subscribe(). Drained on disconnect so a
 detached element stops receiving store pushes and can be GC'd.
@@ -101,7 +101,7 @@ detached element stops receiving store pushes and can be GC'd.
 _isMounted: boolean = false
 ```
 
-Defined in: core/Component.ts:160
+Defined in: core/Component.ts:162
 
 Whether the element is currently connected. Read by the store-subscription
 wrapper to skip onStoreUpdate on detached elements (a store push arriving
@@ -119,7 +119,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 protected _styleNode: Element | HTMLStyleElement | null = null;
 ```
 
-Defined in: core/Component.ts:163
+Defined in: core/Component.ts:165
 
 The `<style>` fallback node, only populated on engines without constructable stylesheets.
 
@@ -135,7 +135,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 _contentNode: Element | HTMLElement | null = null;
 ```
 
-Defined in: core/Component.ts:170
+Defined in: core/Component.ts:172
 
 Persistent content wrapper inside the shadow root. _updateDom swaps only
 this node's children — the style mechanism stays untouched (see file
@@ -153,7 +153,7 @@ header for why that split exists).
 state: ComponentState = {}
 ```
 
-Defined in: core/Component.ts:173
+Defined in: core/Component.ts:175
 
 Reactive state bag — written only through setState() so updates always re-render.
 
@@ -555,10 +555,10 @@ Defined in: website/components/home/CardStack.tsx:116
 
 ---
 
-### \_unsubManifest
+### \_unsubCoverManifest
 
 ```ts
-_unsubManifest: (() => void) | null = null;
+_unsubCoverManifest: (() => void) | null = null;
 ```
 
 Defined in: website/components/home/CardStack.tsx:117
@@ -725,13 +725,23 @@ Defined in: website/components/home/CardStack.tsx:133
 
 ---
 
+### \_fontsTimer
+
+```ts
+_fontsTimer: number | null = null;
+```
+
+Defined in: website/components/home/CardStack.tsx:134
+
+---
+
 ### \_revealArmed
 
 ```ts
 _revealArmed: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:134
+Defined in: website/components/home/CardStack.tsx:135
 
 ---
 
@@ -741,7 +751,7 @@ Defined in: website/components/home/CardStack.tsx:134
 _fitMovedDeck: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:135
+Defined in: website/components/home/CardStack.tsx:136
 
 ---
 
@@ -751,7 +761,7 @@ Defined in: website/components/home/CardStack.tsx:135
 _revealForced: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:136
+Defined in: website/components/home/CardStack.tsx:137
 
 ---
 
@@ -761,7 +771,7 @@ Defined in: website/components/home/CardStack.tsx:136
 _revealTimer: number | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:137
+Defined in: website/components/home/CardStack.tsx:138
 
 ---
 
@@ -4822,7 +4832,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get processedItems(): CardStackItem[];
 ```
 
-Defined in: website/components/home/CardStack.tsx:188
+Defined in: website/components/home/CardStack.tsx:189
 
 ##### Returns
 
@@ -4834,7 +4844,7 @@ Defined in: website/components/home/CardStack.tsx:188
 set processedItems(val): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:164
+Defined in: website/components/home/CardStack.tsx:165
 
 Setter/getter — portfolio items pushed by the view.
 
@@ -4860,7 +4870,7 @@ get translations():
   | null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:214
+Defined in: website/components/home/CardStack.tsx:215
 
 ##### Returns
 
@@ -4873,7 +4883,7 @@ Defined in: website/components/home/CardStack.tsx:214
 set translations(val): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:194
+Defined in: website/components/home/CardStack.tsx:195
 
 Setter/getter — locale strings for the section labels.
 
@@ -4898,7 +4908,7 @@ Setter/getter — locale strings for the section labels.
 get deckItems(): CardStackItem[];
 ```
 
-Defined in: website/components/home/CardStack.tsx:220
+Defined in: website/components/home/CardStack.tsx:221
 
 The featured subset the deck fans (whole list when none flagged).
 
@@ -4916,7 +4926,7 @@ The featured subset the deck fans (whole list when none flagged).
 get storage(): string;
 ```
 
-Defined in: website/components/home/CardStack.tsx:226
+Defined in: website/components/home/CardStack.tsx:227
 
 CDN base URL for card media.
 
@@ -4934,7 +4944,7 @@ CDN base URL for card media.
 get _t(): Required<CardStackTranslations>;
 ```
 
-Defined in: website/components/home/CardStack.tsx:233
+Defined in: website/components/home/CardStack.tsx:234
 
 Resolved copy — live translations over the build-time English
 snapshot, so every label renders text before Firebase resolves.
@@ -5119,7 +5129,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 optional onStoreUpdate(_store): void;
 ```
 
-Defined in: core/Component.ts:183
+Defined in: core/Component.ts:185
 
 #### Parameters
 
@@ -5143,7 +5153,7 @@ Defined in: core/Component.ts:183
 setState(updater): void;
 ```
 
-Defined in: core/Component.ts:219
+Defined in: core/Component.ts:221
 
 Set partial state and re-render content (NOT styles). Accepts either a
 patch object or a React-style updater function — the function form is
@@ -5177,7 +5187,7 @@ Partial state patch, or (prevState) => patch.
 connectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:237
+Defined in: core/Component.ts:239
 
 DOM insertion — runs onInit (data setup), the one-time style/content
 build (_renderInitial), then onMounted + onUpdated so a first render is
@@ -5202,7 +5212,7 @@ every branch below is written to be idempotent on re-mount.
 disconnectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:253
+Defined in: core/Component.ts:255
 
 DOM removal — tears down in reverse order: scoped listeners, store
 subscriptions, the skeleton shimmer sync for this element, then the
@@ -5226,7 +5236,7 @@ subscribe() rather than rendering into a disconnecting root.
 $<T>(selector): T | null;
 ```
 
-Defined in: core/Component.ts:275
+Defined in: core/Component.ts:277
 
 Safe scoped querySelector inside Shadow Root. Returns null instead of
 throwing when the shadow root is absent (detached construction in tests).
@@ -5263,7 +5273,7 @@ First matching element or null.
 $$<T>(selector): T[];
 ```
 
-Defined in: core/Component.ts:286
+Defined in: core/Component.ts:288
 
 Safe scoped querySelectorAll inside Shadow Root — materialized into a
 real Array so callers get .map/.filter/forEach (NodeList lacks some
@@ -5306,7 +5316,7 @@ addScopedListener(
 ): void;
 ```
 
-Defined in: core/Component.ts:301
+Defined in: core/Component.ts:303
 
 Scoped event listener with automatic lifecycle cleanup.
 Prevents duplicate listeners: the DOM itself dedupes identical
@@ -5356,7 +5366,7 @@ Passive/capture/once options forwarded verbatim.
 subscribe(store): void;
 ```
 
-Defined in: core/Component.ts:322
+Defined in: core/Component.ts:324
 
 Subscribe to store changes with automatic lifecycle cleanup. The wrapper
 gates on _isMounted: a store push landing while the element is detached
@@ -5387,7 +5397,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 protected _renderInitial(): void;
 ```
 
-Defined in: core/Component.ts:353
+Defined in: core/Component.ts:355
 
 Initial render: injects styles ONCE and creates the content node.
 Called exactly once from connectedCallback() — but on re-mount the shadow
@@ -5410,7 +5420,7 @@ paths reuse existing nodes instead of duplicating them.
 _updateDom(): void;
 ```
 
-Defined in: core/Component.ts:611
+Defined in: core/Component.ts:622
 
 Update content without touching the style node.
 Only the content wrapper is replaced — the <style> node
@@ -5435,7 +5445,7 @@ tracked element on every state change).
 protected _applyRenderOutput(output): void;
 ```
 
-Defined in: core/Component.ts:638
+Defined in: core/Component.ts:649
 
 Applies the render output (DOM Node, DocumentFragment, or HTML string) to the content wrapper.
 Three accepted shapes, resolved in priority order:
@@ -5470,7 +5480,7 @@ Render result from render().
 onInit(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:150
+Defined in: website/components/home/CardStack.tsx:151
 
 Pre-render sizing pass — measure() runs once before the very first
 render so the skeleton pile (and the real cards' first paint) draw
@@ -5496,7 +5506,7 @@ first fit's correction is a few px, not a visible reflow.
 _dragTick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:156
+Defined in: website/components/home/CardStack.tsx:157
 
 The one-rAF-per-frame pose write armed by the drag path — a bound
 field so the gesture loop allocates zero closures per frame.
@@ -5513,7 +5523,7 @@ field so the gesture loop allocates zero closures per frame.
 onMounted(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:239
+Defined in: website/components/home/CardStack.tsx:240
 
 #### Returns
 
@@ -5531,7 +5541,7 @@ Defined in: website/components/home/CardStack.tsx:239
 onDestroy(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:274
+Defined in: website/components/home/CardStack.tsx:277
 
 Teardown hook — invoked once per disconnect by the base
 `disconnectedCallback`. Declared as a concrete no-op (unlike the
@@ -5556,7 +5566,7 @@ method.
 onUpdated(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:377
+Defined in: website/components/home/CardStack.tsx:386
 
 Re-caches card nodes + re-measures after every render, then republishes
 poses/chrome/index state against the fresh DOM.
@@ -5577,7 +5587,7 @@ poses/chrome/index state against the fresh DOM.
 _observeDeck(deck): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:469
+Defined in: website/components/home/CardStack.tsx:495
 
 Re-points the deck ResizeObserver at a (re-rendered) deck node. The
 stylesheet owns the deck box — a grid row that grows/shrinks with
@@ -5607,7 +5617,7 @@ The fresh deck element (null on skeleton-less renders).
 _deckResize(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:499
+Defined in: website/components/home/CardStack.tsx:525
 
 Deferred deck-resize work — runs one rAF after the RO fires so size
 writes never land inside the observer delivery turn.
@@ -5624,7 +5634,7 @@ writes never land inside the observer delivery turn.
 _settleDeck(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:551
+Defined in: website/components/home/CardStack.tsx:577
 
 A measured pose pass landed — marks the reveal's measurement half
 and defers to _maybeReveal. _deckResize (RO delivery) and the
@@ -5642,7 +5652,7 @@ RO-less _settleTimer race here; whichever lands first wins.
 _maybeReveal(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:569
+Defined in: website/components/home/CardStack.tsx:595
 
 Lift the --pending gate — two stages behind the halves. ARM runs
 once both are in (a measured pose pass AND document.fonts.ready, or
@@ -5669,7 +5679,7 @@ RO/timer/promise edges all converge here.
 measure(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:635
+Defined in: website/components/home/CardStack.tsx:661
 
 Deck measurement — see cardstack/deck.ts.
 
@@ -5685,7 +5695,7 @@ Deck measurement — see cardstack/deck.ts.
 applyPoses(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:641
+Defined in: website/components/home/CardStack.tsx:667
 
 Fan pose write — see cardstack/deck.ts.
 
@@ -5701,7 +5711,7 @@ Fan pose write — see cardstack/deck.ts.
 updateChrome(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:647
+Defined in: website/components/home/CardStack.tsx:673
 
 Counter/dots/a11y refresh — see cardstack/deck.ts.
 
@@ -5717,7 +5727,7 @@ Counter/dots/a11y refresh — see cardstack/deck.ts.
 goTo(idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:653
+Defined in: website/components/home/CardStack.tsx:679
 
 Navigate the fan to a deck index — see cardstack/interactions.ts.
 
@@ -5739,7 +5749,7 @@ Navigate the fan to a deck index — see cardstack/interactions.ts.
 onPrevClick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:659
+Defined in: website/components/home/CardStack.tsx:685
 
 Prev control.
 
@@ -5755,7 +5765,7 @@ Prev control.
 onNextClick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:665
+Defined in: website/components/home/CardStack.tsx:691
 
 Next control.
 
@@ -5771,7 +5781,7 @@ Next control.
 onDotClick(idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:671
+Defined in: website/components/home/CardStack.tsx:697
 
 Dot-nav click.
 
@@ -5793,7 +5803,7 @@ Dot-nav click.
 onCardClick(item, idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:677
+Defined in: website/components/home/CardStack.tsx:703
 
 Card activation — side cards reposition, front card navigates.
 
@@ -5819,7 +5829,7 @@ Card activation — side cards reposition, front card navigates.
 toggleIndex(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:683
+Defined in: website/components/home/CardStack.tsx:709
 
 Toggles the all-projects index overlay.
 
@@ -5835,7 +5845,7 @@ Toggles the all-projects index overlay.
 closeIndex(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:689
+Defined in: website/components/home/CardStack.tsx:715
 
 Closes the index overlay.
 
@@ -5851,7 +5861,7 @@ Closes the index overlay.
 onKeyDown(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:695
+Defined in: website/components/home/CardStack.tsx:721
 
 Delegated keydown — arrows step the fan, Escape closes the index.
 
@@ -5873,7 +5883,7 @@ Delegated keydown — arrows step the fan, Escape closes the index.
 onPointerDown(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:701
+Defined in: website/components/home/CardStack.tsx:727
 
 Pointer-down drag arm — see cardstack/gestures.ts.
 
@@ -5895,7 +5905,7 @@ Pointer-down drag arm — see cardstack/gestures.ts.
 onPointerMove(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:707
+Defined in: website/components/home/CardStack.tsx:733
 
 Pointer-move drag tracking — see cardstack/gestures.ts.
 
@@ -5917,7 +5927,7 @@ Pointer-move drag tracking — see cardstack/gestures.ts.
 onPointerEnd(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:713
+Defined in: website/components/home/CardStack.tsx:739
 
 Pointer-up/cancel settle — see cardstack/gestures.ts.
 
@@ -5939,7 +5949,7 @@ Pointer-up/cancel settle — see cardstack/gestures.ts.
 render(): Element;
 ```
 
-Defined in: website/components/home/CardStack.tsx:719
+Defined in: website/components/home/CardStack.tsx:745
 
 JSX template for the component's shadow DOM.
 

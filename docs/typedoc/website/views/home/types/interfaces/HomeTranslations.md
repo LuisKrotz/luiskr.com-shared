@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [website/views/home/types](../README.md) / HomeTranslations
 
@@ -21,7 +21,7 @@ nodes flow through the index signature.
 ### portfoliolist?
 
 ```ts
-optional portfoliolist?: 
+optional portfoliolist?:
   | PortfolioItem[]
 | Record<string, PortfolioItem>;
 ```

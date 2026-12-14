@@ -8,6 +8,6 @@
 const _B_SPP_SWITCH: 'sp-panel-switch'
 ```
 
-Defined in: core/tokens/base.ts:497
+Defined in: core/tokens/base.ts:488
 
 BEM block fragment "b spp switch" — composed by the token groups below into full class names.

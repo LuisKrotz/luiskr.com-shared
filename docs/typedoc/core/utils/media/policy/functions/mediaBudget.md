@@ -8,7 +8,7 @@
 function mediaBudget(): MediaBudget
 ```
 
-Defined in: core/utils/media/policy.ts:39
+Defined in: core/utils/media/policy.ts:40
 
 Reads the Network Information API when the engine exposes it —
 `navigator.connection` is Chromium-only, so Firefox/Safari always

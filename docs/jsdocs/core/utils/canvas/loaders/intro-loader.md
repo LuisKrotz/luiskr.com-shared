@@ -11,7 +11,7 @@ Boot loader overlay — same visual language as the
 
 ### `_DURATION_MS`
 
-Total boot animation budget (ms) — long enough for stages to read.
+Total boot animation budget (ms) — brief brand feedback, not a timed splash.
 
 ### `_HOLD_MS`
 
@@ -64,6 +64,8 @@ Steps percent + the localized stage line across the boot budget.
 ### `finish`
 
 Completes the loader: fades the overlay, retires it, calls onComplete.
+
+- `@param` fadeMs fade-out window before the veil is parked offscreen.
 
 ### `destroy`
 

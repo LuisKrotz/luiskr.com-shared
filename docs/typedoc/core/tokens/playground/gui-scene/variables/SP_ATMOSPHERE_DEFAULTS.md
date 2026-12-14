@@ -1,18 +1,18 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-scene](../README.md) / SP\_ATMOSPHERE\_DEFAULTS
 
 ```ts
 const SP_ATMOSPHERE_DEFAULTS: Readonly<{
-  MODE: "Airglow";
-  DENSITY: 20;
-  RAYLEIGH_COLOR: 3373055;
-  MIE_COLOR: 866122;
-  TWILIGHT_COLOR: 16733491;
-  AIRGLOW_COLOR: 4521813;
-}>;
+  MODE: 'Airglow'
+  DENSITY: 20
+  RAYLEIGH_COLOR: 3373055
+  MIE_COLOR: 866122
+  TWILIGHT_COLOR: 16733491
+  AIRGLOW_COLOR: 4521813
+}>
 ```
 
 Defined in: core/tokens/playground/gui-scene.ts:25

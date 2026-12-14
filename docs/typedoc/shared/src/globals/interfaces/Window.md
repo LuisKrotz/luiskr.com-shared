@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [shared/src/globals](../README.md) / Window
 
@@ -30,12 +30,12 @@ optional router?: Router;
 
 Defined in: shared/src/globals.d.ts:43
 
-***
+---
 
 ### onbeforexrselect
 
 ```ts
-onbeforexrselect: ((this, ev) => any) | null;
+onbeforexrselect: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/@types/webxr/index.d.ts:1237
@@ -51,12 +51,12 @@ at the time the input device's primary action is triggered.
 GlobalEventHandlers.onbeforexrselect
 ```
 
-***
+---
 
 ### onabort
 
 ```ts
-onabort: ((this, ev) => any) | null;
+onabort: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16764
@@ -69,12 +69,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16764
 GlobalEventHandlers.onabort
 ```
 
-***
+---
 
 ### onanimationcancel
 
 ```ts
-onanimationcancel: ((this, ev) => any) | null;
+onanimationcancel: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16766
@@ -87,12 +87,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16766
 GlobalEventHandlers.onanimationcancel
 ```
 
-***
+---
 
 ### onanimationend
 
 ```ts
-onanimationend: ((this, ev) => any) | null;
+onanimationend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16768
@@ -105,12 +105,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16768
 GlobalEventHandlers.onanimationend
 ```
 
-***
+---
 
 ### onanimationiteration
 
 ```ts
-onanimationiteration: ((this, ev) => any) | null;
+onanimationiteration: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16770
@@ -123,12 +123,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16770
 GlobalEventHandlers.onanimationiteration
 ```
 
-***
+---
 
 ### onanimationstart
 
 ```ts
-onanimationstart: ((this, ev) => any) | null;
+onanimationstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16772
@@ -141,12 +141,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16772
 GlobalEventHandlers.onanimationstart
 ```
 
-***
+---
 
 ### onauxclick
 
 ```ts
-onauxclick: ((this, ev) => any) | null;
+onauxclick: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16774
@@ -159,12 +159,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16774
 GlobalEventHandlers.onauxclick
 ```
 
-***
+---
 
 ### onbeforeinput
 
 ```ts
-onbeforeinput: ((this, ev) => any) | null;
+onbeforeinput: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16776
@@ -177,12 +177,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16776
 GlobalEventHandlers.onbeforeinput
 ```
 
-***
+---
 
 ### onbeforematch
 
 ```ts
-onbeforematch: ((this, ev) => any) | null;
+onbeforematch: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16778
@@ -195,12 +195,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16778
 GlobalEventHandlers.onbeforematch
 ```
 
-***
+---
 
 ### onbeforetoggle
 
 ```ts
-onbeforetoggle: ((this, ev) => any) | null;
+onbeforetoggle: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16780
@@ -213,12 +213,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16780
 GlobalEventHandlers.onbeforetoggle
 ```
 
-***
+---
 
 ### onblur
 
 ```ts
-onblur: ((this, ev) => any) | null;
+onblur: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16782
@@ -231,12 +231,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16782
 GlobalEventHandlers.onblur
 ```
 
-***
+---
 
 ### oncancel
 
 ```ts
-oncancel: ((this, ev) => any) | null;
+oncancel: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16784
@@ -249,12 +249,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16784
 GlobalEventHandlers.oncancel
 ```
 
-***
+---
 
 ### oncanplay
 
 ```ts
-oncanplay: ((this, ev) => any) | null;
+oncanplay: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16786
@@ -267,12 +267,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16786
 GlobalEventHandlers.oncanplay
 ```
 
-***
+---
 
 ### oncanplaythrough
 
 ```ts
-oncanplaythrough: ((this, ev) => any) | null;
+oncanplaythrough: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16788
@@ -285,12 +285,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16788
 GlobalEventHandlers.oncanplaythrough
 ```
 
-***
+---
 
 ### onchange
 
 ```ts
-onchange: ((this, ev) => any) | null;
+onchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16790
@@ -303,12 +303,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16790
 GlobalEventHandlers.onchange
 ```
 
-***
+---
 
 ### onclick
 
 ```ts
-onclick: ((this, ev) => any) | null;
+onclick: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16792
@@ -321,12 +321,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16792
 GlobalEventHandlers.onclick
 ```
 
-***
+---
 
 ### onclose
 
 ```ts
-onclose: ((this, ev) => any) | null;
+onclose: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16794
@@ -339,12 +339,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16794
 GlobalEventHandlers.onclose
 ```
 
-***
+---
 
 ### oncommand
 
 ```ts
-oncommand: ((this, ev) => any) | null;
+oncommand: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16796
@@ -357,12 +357,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16796
 GlobalEventHandlers.oncommand
 ```
 
-***
+---
 
 ### oncontextlost
 
 ```ts
-oncontextlost: ((this, ev) => any) | null;
+oncontextlost: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16798
@@ -375,12 +375,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16798
 GlobalEventHandlers.oncontextlost
 ```
 
-***
+---
 
 ### oncontextmenu
 
 ```ts
-oncontextmenu: ((this, ev) => any) | null;
+oncontextmenu: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16800
@@ -393,12 +393,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16800
 GlobalEventHandlers.oncontextmenu
 ```
 
-***
+---
 
 ### oncontextrestored
 
 ```ts
-oncontextrestored: ((this, ev) => any) | null;
+oncontextrestored: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16802
@@ -411,12 +411,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16802
 GlobalEventHandlers.oncontextrestored
 ```
 
-***
+---
 
 ### oncopy
 
 ```ts
-oncopy: ((this, ev) => any) | null;
+oncopy: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16804
@@ -429,12 +429,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16804
 GlobalEventHandlers.oncopy
 ```
 
-***
+---
 
 ### oncuechange
 
 ```ts
-oncuechange: ((this, ev) => any) | null;
+oncuechange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16806
@@ -447,12 +447,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16806
 GlobalEventHandlers.oncuechange
 ```
 
-***
+---
 
 ### oncut
 
 ```ts
-oncut: ((this, ev) => any) | null;
+oncut: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16808
@@ -465,12 +465,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16808
 GlobalEventHandlers.oncut
 ```
 
-***
+---
 
 ### ondblclick
 
 ```ts
-ondblclick: ((this, ev) => any) | null;
+ondblclick: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16810
@@ -483,12 +483,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16810
 GlobalEventHandlers.ondblclick
 ```
 
-***
+---
 
 ### ondrag
 
 ```ts
-ondrag: ((this, ev) => any) | null;
+ondrag: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16812
@@ -501,12 +501,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16812
 GlobalEventHandlers.ondrag
 ```
 
-***
+---
 
 ### ondragend
 
 ```ts
-ondragend: ((this, ev) => any) | null;
+ondragend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16814
@@ -519,12 +519,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16814
 GlobalEventHandlers.ondragend
 ```
 
-***
+---
 
 ### ondragenter
 
 ```ts
-ondragenter: ((this, ev) => any) | null;
+ondragenter: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16816
@@ -537,12 +537,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16816
 GlobalEventHandlers.ondragenter
 ```
 
-***
+---
 
 ### ondragleave
 
 ```ts
-ondragleave: ((this, ev) => any) | null;
+ondragleave: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16818
@@ -555,12 +555,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16818
 GlobalEventHandlers.ondragleave
 ```
 
-***
+---
 
 ### ondragover
 
 ```ts
-ondragover: ((this, ev) => any) | null;
+ondragover: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16820
@@ -573,12 +573,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16820
 GlobalEventHandlers.ondragover
 ```
 
-***
+---
 
 ### ondragstart
 
 ```ts
-ondragstart: ((this, ev) => any) | null;
+ondragstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16822
@@ -591,12 +591,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16822
 GlobalEventHandlers.ondragstart
 ```
 
-***
+---
 
 ### ondrop
 
 ```ts
-ondrop: ((this, ev) => any) | null;
+ondrop: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16824
@@ -609,12 +609,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16824
 GlobalEventHandlers.ondrop
 ```
 
-***
+---
 
 ### ondurationchange
 
 ```ts
-ondurationchange: ((this, ev) => any) | null;
+ondurationchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16826
@@ -627,12 +627,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16826
 GlobalEventHandlers.ondurationchange
 ```
 
-***
+---
 
 ### onemptied
 
 ```ts
-onemptied: ((this, ev) => any) | null;
+onemptied: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16828
@@ -645,12 +645,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16828
 GlobalEventHandlers.onemptied
 ```
 
-***
+---
 
 ### onended
 
 ```ts
-onended: ((this, ev) => any) | null;
+onended: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16830
@@ -663,12 +663,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16830
 GlobalEventHandlers.onended
 ```
 
-***
+---
 
 ### onerror
 
 ```ts
-onerror: OnErrorEventHandler;
+onerror: OnErrorEventHandler
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16832
@@ -681,12 +681,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16832
 GlobalEventHandlers.onerror
 ```
 
-***
+---
 
 ### onfocus
 
 ```ts
-onfocus: ((this, ev) => any) | null;
+onfocus: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16834
@@ -699,12 +699,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16834
 GlobalEventHandlers.onfocus
 ```
 
-***
+---
 
 ### onformdata
 
 ```ts
-onformdata: ((this, ev) => any) | null;
+onformdata: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16836
@@ -717,12 +717,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16836
 GlobalEventHandlers.onformdata
 ```
 
-***
+---
 
 ### ongotpointercapture
 
 ```ts
-ongotpointercapture: ((this, ev) => any) | null;
+ongotpointercapture: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16838
@@ -735,12 +735,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16838
 GlobalEventHandlers.ongotpointercapture
 ```
 
-***
+---
 
 ### oninput
 
 ```ts
-oninput: ((this, ev) => any) | null;
+oninput: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16840
@@ -753,12 +753,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16840
 GlobalEventHandlers.oninput
 ```
 
-***
+---
 
 ### oninvalid
 
 ```ts
-oninvalid: ((this, ev) => any) | null;
+oninvalid: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16842
@@ -771,12 +771,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16842
 GlobalEventHandlers.oninvalid
 ```
 
-***
+---
 
 ### onkeydown
 
 ```ts
-onkeydown: ((this, ev) => any) | null;
+onkeydown: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16844
@@ -789,12 +789,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16844
 GlobalEventHandlers.onkeydown
 ```
 
-***
+---
 
 ### ~~onkeypress~~
 
 ```ts
-onkeypress: ((this, ev) => any) | null;
+onkeypress: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16850
@@ -809,12 +809,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16850
 GlobalEventHandlers.onkeypress
 ```
 
-***
+---
 
 ### onkeyup
 
 ```ts
-onkeyup: ((this, ev) => any) | null;
+onkeyup: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16852
@@ -827,12 +827,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16852
 GlobalEventHandlers.onkeyup
 ```
 
-***
+---
 
 ### onload
 
 ```ts
-onload: ((this, ev) => any) | null;
+onload: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16854
@@ -845,12 +845,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16854
 GlobalEventHandlers.onload
 ```
 
-***
+---
 
 ### onloadeddata
 
 ```ts
-onloadeddata: ((this, ev) => any) | null;
+onloadeddata: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16856
@@ -863,12 +863,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16856
 GlobalEventHandlers.onloadeddata
 ```
 
-***
+---
 
 ### onloadedmetadata
 
 ```ts
-onloadedmetadata: ((this, ev) => any) | null;
+onloadedmetadata: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16858
@@ -881,12 +881,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16858
 GlobalEventHandlers.onloadedmetadata
 ```
 
-***
+---
 
 ### onloadstart
 
 ```ts
-onloadstart: ((this, ev) => any) | null;
+onloadstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16860
@@ -899,12 +899,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16860
 GlobalEventHandlers.onloadstart
 ```
 
-***
+---
 
 ### onlostpointercapture
 
 ```ts
-onlostpointercapture: ((this, ev) => any) | null;
+onlostpointercapture: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16862
@@ -917,12 +917,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16862
 GlobalEventHandlers.onlostpointercapture
 ```
 
-***
+---
 
 ### onmousedown
 
 ```ts
-onmousedown: ((this, ev) => any) | null;
+onmousedown: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16864
@@ -935,12 +935,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16864
 GlobalEventHandlers.onmousedown
 ```
 
-***
+---
 
 ### onmouseenter
 
 ```ts
-onmouseenter: ((this, ev) => any) | null;
+onmouseenter: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16866
@@ -953,12 +953,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16866
 GlobalEventHandlers.onmouseenter
 ```
 
-***
+---
 
 ### onmouseleave
 
 ```ts
-onmouseleave: ((this, ev) => any) | null;
+onmouseleave: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16868
@@ -971,12 +971,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16868
 GlobalEventHandlers.onmouseleave
 ```
 
-***
+---
 
 ### onmousemove
 
 ```ts
-onmousemove: ((this, ev) => any) | null;
+onmousemove: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16870
@@ -989,12 +989,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16870
 GlobalEventHandlers.onmousemove
 ```
 
-***
+---
 
 ### onmouseout
 
 ```ts
-onmouseout: ((this, ev) => any) | null;
+onmouseout: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16872
@@ -1007,12 +1007,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16872
 GlobalEventHandlers.onmouseout
 ```
 
-***
+---
 
 ### onmouseover
 
 ```ts
-onmouseover: ((this, ev) => any) | null;
+onmouseover: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16874
@@ -1025,12 +1025,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16874
 GlobalEventHandlers.onmouseover
 ```
 
-***
+---
 
 ### onmouseup
 
 ```ts
-onmouseup: ((this, ev) => any) | null;
+onmouseup: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16876
@@ -1043,12 +1043,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16876
 GlobalEventHandlers.onmouseup
 ```
 
-***
+---
 
 ### onpaste
 
 ```ts
-onpaste: ((this, ev) => any) | null;
+onpaste: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16878
@@ -1061,12 +1061,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16878
 GlobalEventHandlers.onpaste
 ```
 
-***
+---
 
 ### onpause
 
 ```ts
-onpause: ((this, ev) => any) | null;
+onpause: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16880
@@ -1079,12 +1079,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16880
 GlobalEventHandlers.onpause
 ```
 
-***
+---
 
 ### onplay
 
 ```ts
-onplay: ((this, ev) => any) | null;
+onplay: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16882
@@ -1097,12 +1097,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16882
 GlobalEventHandlers.onplay
 ```
 
-***
+---
 
 ### onplaying
 
 ```ts
-onplaying: ((this, ev) => any) | null;
+onplaying: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16884
@@ -1115,12 +1115,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16884
 GlobalEventHandlers.onplaying
 ```
 
-***
+---
 
 ### onpointercancel
 
 ```ts
-onpointercancel: ((this, ev) => any) | null;
+onpointercancel: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16886
@@ -1133,12 +1133,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16886
 GlobalEventHandlers.onpointercancel
 ```
 
-***
+---
 
 ### onpointerdown
 
 ```ts
-onpointerdown: ((this, ev) => any) | null;
+onpointerdown: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16888
@@ -1151,12 +1151,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16888
 GlobalEventHandlers.onpointerdown
 ```
 
-***
+---
 
 ### onpointerenter
 
 ```ts
-onpointerenter: ((this, ev) => any) | null;
+onpointerenter: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16890
@@ -1169,12 +1169,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16890
 GlobalEventHandlers.onpointerenter
 ```
 
-***
+---
 
 ### onpointerleave
 
 ```ts
-onpointerleave: ((this, ev) => any) | null;
+onpointerleave: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16892
@@ -1187,12 +1187,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16892
 GlobalEventHandlers.onpointerleave
 ```
 
-***
+---
 
 ### onpointermove
 
 ```ts
-onpointermove: ((this, ev) => any) | null;
+onpointermove: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16894
@@ -1205,12 +1205,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16894
 GlobalEventHandlers.onpointermove
 ```
 
-***
+---
 
 ### onpointerout
 
 ```ts
-onpointerout: ((this, ev) => any) | null;
+onpointerout: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16896
@@ -1223,12 +1223,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16896
 GlobalEventHandlers.onpointerout
 ```
 
-***
+---
 
 ### onpointerover
 
 ```ts
-onpointerover: ((this, ev) => any) | null;
+onpointerover: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16898
@@ -1241,12 +1241,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16898
 GlobalEventHandlers.onpointerover
 ```
 
-***
+---
 
 ### onpointerrawupdate
 
 ```ts
-onpointerrawupdate: ((this, ev) => any) | null;
+onpointerrawupdate: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16904
@@ -1261,12 +1261,12 @@ Available only in secure contexts.
 GlobalEventHandlers.onpointerrawupdate
 ```
 
-***
+---
 
 ### onpointerup
 
 ```ts
-onpointerup: ((this, ev) => any) | null;
+onpointerup: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16906
@@ -1279,12 +1279,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16906
 GlobalEventHandlers.onpointerup
 ```
 
-***
+---
 
 ### onprogress
 
 ```ts
-onprogress: ((this, ev) => any) | null;
+onprogress: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16908
@@ -1297,12 +1297,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16908
 GlobalEventHandlers.onprogress
 ```
 
-***
+---
 
 ### onratechange
 
 ```ts
-onratechange: ((this, ev) => any) | null;
+onratechange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16910
@@ -1315,12 +1315,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16910
 GlobalEventHandlers.onratechange
 ```
 
-***
+---
 
 ### onreset
 
 ```ts
-onreset: ((this, ev) => any) | null;
+onreset: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16912
@@ -1333,12 +1333,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16912
 GlobalEventHandlers.onreset
 ```
 
-***
+---
 
 ### onresize
 
 ```ts
-onresize: ((this, ev) => any) | null;
+onresize: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16914
@@ -1351,12 +1351,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16914
 GlobalEventHandlers.onresize
 ```
 
-***
+---
 
 ### onscroll
 
 ```ts
-onscroll: ((this, ev) => any) | null;
+onscroll: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16916
@@ -1369,12 +1369,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16916
 GlobalEventHandlers.onscroll
 ```
 
-***
+---
 
 ### onscrollend
 
 ```ts
-onscrollend: ((this, ev) => any) | null;
+onscrollend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16918
@@ -1387,12 +1387,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16918
 GlobalEventHandlers.onscrollend
 ```
 
-***
+---
 
 ### onsecuritypolicyviolation
 
 ```ts
-onsecuritypolicyviolation: ((this, ev) => any) | null;
+onsecuritypolicyviolation: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16920
@@ -1405,12 +1405,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16920
 GlobalEventHandlers.onsecuritypolicyviolation
 ```
 
-***
+---
 
 ### onseeked
 
 ```ts
-onseeked: ((this, ev) => any) | null;
+onseeked: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16922
@@ -1423,12 +1423,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16922
 GlobalEventHandlers.onseeked
 ```
 
-***
+---
 
 ### onseeking
 
 ```ts
-onseeking: ((this, ev) => any) | null;
+onseeking: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16924
@@ -1441,12 +1441,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16924
 GlobalEventHandlers.onseeking
 ```
 
-***
+---
 
 ### onselect
 
 ```ts
-onselect: ((this, ev) => any) | null;
+onselect: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16926
@@ -1459,12 +1459,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16926
 GlobalEventHandlers.onselect
 ```
 
-***
+---
 
 ### onselectionchange
 
 ```ts
-onselectionchange: ((this, ev) => any) | null;
+onselectionchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16928
@@ -1477,12 +1477,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16928
 GlobalEventHandlers.onselectionchange
 ```
 
-***
+---
 
 ### onselectstart
 
 ```ts
-onselectstart: ((this, ev) => any) | null;
+onselectstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16930
@@ -1495,12 +1495,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16930
 GlobalEventHandlers.onselectstart
 ```
 
-***
+---
 
 ### onslotchange
 
 ```ts
-onslotchange: ((this, ev) => any) | null;
+onslotchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16932
@@ -1513,12 +1513,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16932
 GlobalEventHandlers.onslotchange
 ```
 
-***
+---
 
 ### onstalled
 
 ```ts
-onstalled: ((this, ev) => any) | null;
+onstalled: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16934
@@ -1531,12 +1531,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16934
 GlobalEventHandlers.onstalled
 ```
 
-***
+---
 
 ### onsubmit
 
 ```ts
-onsubmit: ((this, ev) => any) | null;
+onsubmit: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16936
@@ -1549,12 +1549,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16936
 GlobalEventHandlers.onsubmit
 ```
 
-***
+---
 
 ### onsuspend
 
 ```ts
-onsuspend: ((this, ev) => any) | null;
+onsuspend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16938
@@ -1567,12 +1567,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16938
 GlobalEventHandlers.onsuspend
 ```
 
-***
+---
 
 ### ontimeupdate
 
 ```ts
-ontimeupdate: ((this, ev) => any) | null;
+ontimeupdate: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16940
@@ -1585,12 +1585,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16940
 GlobalEventHandlers.ontimeupdate
 ```
 
-***
+---
 
 ### ontoggle
 
 ```ts
-ontoggle: ((this, ev) => any) | null;
+ontoggle: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16942
@@ -1603,7 +1603,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16942
 GlobalEventHandlers.ontoggle
 ```
 
-***
+---
 
 ### ontouchcancel?
 
@@ -1621,7 +1621,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16944
 GlobalEventHandlers.ontouchcancel
 ```
 
-***
+---
 
 ### ontouchend?
 
@@ -1639,7 +1639,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16946
 GlobalEventHandlers.ontouchend
 ```
 
-***
+---
 
 ### ontouchmove?
 
@@ -1657,7 +1657,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16948
 GlobalEventHandlers.ontouchmove
 ```
 
-***
+---
 
 ### ontouchstart?
 
@@ -1675,12 +1675,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16950
 GlobalEventHandlers.ontouchstart
 ```
 
-***
+---
 
 ### ontransitioncancel
 
 ```ts
-ontransitioncancel: ((this, ev) => any) | null;
+ontransitioncancel: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16952
@@ -1693,12 +1693,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16952
 GlobalEventHandlers.ontransitioncancel
 ```
 
-***
+---
 
 ### ontransitionend
 
 ```ts
-ontransitionend: ((this, ev) => any) | null;
+ontransitionend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16954
@@ -1711,12 +1711,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16954
 GlobalEventHandlers.ontransitionend
 ```
 
-***
+---
 
 ### ontransitionrun
 
 ```ts
-ontransitionrun: ((this, ev) => any) | null;
+ontransitionrun: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16956
@@ -1729,12 +1729,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16956
 GlobalEventHandlers.ontransitionrun
 ```
 
-***
+---
 
 ### ontransitionstart
 
 ```ts
-ontransitionstart: ((this, ev) => any) | null;
+ontransitionstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16958
@@ -1747,12 +1747,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16958
 GlobalEventHandlers.ontransitionstart
 ```
 
-***
+---
 
 ### onvolumechange
 
 ```ts
-onvolumechange: ((this, ev) => any) | null;
+onvolumechange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16960
@@ -1765,12 +1765,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16960
 GlobalEventHandlers.onvolumechange
 ```
 
-***
+---
 
 ### onwaiting
 
 ```ts
-onwaiting: ((this, ev) => any) | null;
+onwaiting: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16962
@@ -1783,12 +1783,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16962
 GlobalEventHandlers.onwaiting
 ```
 
-***
+---
 
 ### ~~onwebkitanimationend~~
 
 ```ts
-onwebkitanimationend: ((this, ev) => any) | null;
+onwebkitanimationend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16968
@@ -1805,12 +1805,12 @@ This is a legacy alias of `onanimationend`.
 GlobalEventHandlers.onwebkitanimationend
 ```
 
-***
+---
 
 ### ~~onwebkitanimationiteration~~
 
 ```ts
-onwebkitanimationiteration: ((this, ev) => any) | null;
+onwebkitanimationiteration: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16974
@@ -1827,12 +1827,12 @@ This is a legacy alias of `onanimationiteration`.
 GlobalEventHandlers.onwebkitanimationiteration
 ```
 
-***
+---
 
 ### ~~onwebkitanimationstart~~
 
 ```ts
-onwebkitanimationstart: ((this, ev) => any) | null;
+onwebkitanimationstart: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16980
@@ -1849,12 +1849,12 @@ This is a legacy alias of `onanimationstart`.
 GlobalEventHandlers.onwebkitanimationstart
 ```
 
-***
+---
 
 ### ~~onwebkittransitionend~~
 
 ```ts
-onwebkittransitionend: ((this, ev) => any) | null;
+onwebkittransitionend: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16986
@@ -1871,12 +1871,12 @@ This is a legacy alias of `ontransitionend`.
 GlobalEventHandlers.onwebkittransitionend
 ```
 
-***
+---
 
 ### onwheel
 
 ```ts
-onwheel: ((this, ev) => any) | null;
+onwheel: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16988
@@ -1889,7 +1889,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:16988
 GlobalEventHandlers.onwheel
 ```
 
-***
+---
 
 ### ~~clientInformation~~
 
@@ -1905,7 +1905,7 @@ This is a legacy alias of `navigator`.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/navigator)
 
-***
+---
 
 ### closed
 
@@ -1919,7 +1919,7 @@ The **`Window.closed`** read-only property indicates whether the referenced wind
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/closed)
 
-***
+---
 
 ### cookieStore
 
@@ -1933,7 +1933,7 @@ The **`cookieStore`** read-only property of the Window interface returns a refer
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/cookieStore)
 
-***
+---
 
 ### customElements
 
@@ -1947,7 +1947,7 @@ The **`customElements`** read-only property of the Window interface returns a re
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/customElements)
 
-***
+---
 
 ### devicePixelRatio
 
@@ -1961,7 +1961,7 @@ The **`devicePixelRatio`** of Window interface returns the ratio of the resoluti
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/devicePixelRatio)
 
-***
+---
 
 ### document
 
@@ -1975,7 +1975,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41208
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/document)
 
-***
+---
 
 ### ~~event~~
 
@@ -1991,7 +1991,7 @@ The read-only Window property **`event`** returns the Event which is currently b
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/event)
 
-***
+---
 
 ### ~~external~~
 
@@ -2007,7 +2007,7 @@ The **`external`** property of the Window API returns an instance of the Externa
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/external)
 
-***
+---
 
 ### frameElement
 
@@ -2021,7 +2021,7 @@ The **`Window.frameElement`** property returns the element (such as <iframe> or 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/frameElement)
 
-***
+---
 
 ### frames
 
@@ -2035,7 +2035,7 @@ Returns the window itself, which is an array-like object, listing the direct sub
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/frames)
 
-***
+---
 
 ### history
 
@@ -2049,7 +2049,7 @@ The **`Window.history`** read-only property returns a reference to the History o
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/history)
 
-***
+---
 
 ### innerHeight
 
@@ -2063,7 +2063,7 @@ The read-only **`innerHeight`** property of the Window interface returns the int
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/innerHeight)
 
-***
+---
 
 ### innerWidth
 
@@ -2077,7 +2077,7 @@ The read-only Window property **`innerWidth`** returns the interior width of the
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/innerWidth)
 
-***
+---
 
 ### length
 
@@ -2091,7 +2091,7 @@ Returns the number of frames (either <frame> or <iframe> elements) in the window
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/length)
 
-***
+---
 
 ### locationbar
 
@@ -2105,7 +2105,7 @@ Returns the **`locationbar`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/locationbar)
 
-***
+---
 
 ### menubar
 
@@ -2119,12 +2119,12 @@ Returns the **`menubar`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/menubar)
 
-***
+---
 
 ### name
 
 ```ts
-name: string;
+name: string
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41283
@@ -2133,7 +2133,7 @@ The **`Window.name`** property gets/sets the name of the window's browsing conte
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/name)
 
-***
+---
 
 ### navigation
 
@@ -2147,7 +2147,7 @@ The **`navigation`** read-only property of the Window interface returns the curr
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/navigation)
 
-***
+---
 
 ### navigator
 
@@ -2161,12 +2161,12 @@ The **`Window.navigator`** read-only property returns a reference to the Navigat
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/navigator)
 
-***
+---
 
 ### ondevicemotion
 
 ```ts
-ondevicemotion: ((this, ev) => any) | null;
+ondevicemotion: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41301
@@ -2175,12 +2175,12 @@ Available only in secure contexts.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/devicemotion_event)
 
-***
+---
 
 ### ondeviceorientation
 
 ```ts
-ondeviceorientation: ((this, ev) => any) | null;
+ondeviceorientation: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41307
@@ -2189,12 +2189,12 @@ Available only in secure contexts.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/deviceorientation_event)
 
-***
+---
 
 ### ondeviceorientationabsolute
 
 ```ts
-ondeviceorientationabsolute: ((this, ev) => any) | null;
+ondeviceorientationabsolute: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41313
@@ -2203,12 +2203,12 @@ Available only in secure contexts.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/deviceorientationabsolute_event)
 
-***
+---
 
 ### ~~onorientationchange~~
 
 ```ts
-onorientationchange: ((this, ev) => any) | null;
+onorientationchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41319
@@ -2217,12 +2217,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41319
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/orientationchange_event)
 
-***
+---
 
 ### opener
 
 ```ts
-opener: any;
+opener: any
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41325
@@ -2231,7 +2231,7 @@ The Window interface's **`opener`** property returns a reference to the window t
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/opener)
 
-***
+---
 
 ### ~~orientation~~
 
@@ -2247,7 +2247,7 @@ Returns the **`orientation`** in degrees (in 90-degree increments) of the viewpo
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/orientation)
 
-***
+---
 
 ### originAgentCluster
 
@@ -2261,7 +2261,7 @@ The **`originAgentCluster`** read-only property of the Window interface returns 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/originAgentCluster)
 
-***
+---
 
 ### outerHeight
 
@@ -2275,7 +2275,7 @@ The **`Window.outerHeight`** read-only property returns the height in pixels of 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/outerHeight)
 
-***
+---
 
 ### outerWidth
 
@@ -2289,7 +2289,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41350
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/outerWidth)
 
-***
+---
 
 ### pageXOffset
 
@@ -2301,7 +2301,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41352
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/scrollX)
 
-***
+---
 
 ### pageYOffset
 
@@ -2313,7 +2313,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41354
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/scrollY)
 
-***
+---
 
 ### parent
 
@@ -2327,7 +2327,7 @@ The **`Window.parent`** property is a reference to the parent of the current win
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/parent)
 
-***
+---
 
 ### personalbar
 
@@ -2341,7 +2341,7 @@ Returns the **`personalbar`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/personalbar)
 
-***
+---
 
 ### screen
 
@@ -2355,7 +2355,7 @@ The Window property **`screen`** returns a reference to the screen object associ
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/screen)
 
-***
+---
 
 ### screenLeft
 
@@ -2369,7 +2369,7 @@ The **`Window.screenLeft`** read-only property returns the horizontal distance, 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/screenLeft)
 
-***
+---
 
 ### screenTop
 
@@ -2383,7 +2383,7 @@ The **`Window.screenTop`** read-only property returns the vertical distance, in 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/screenTop)
 
-***
+---
 
 ### screenX
 
@@ -2397,7 +2397,7 @@ The **`Window.screenX`** read-only property returns the horizontal distance, in 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/screenX)
 
-***
+---
 
 ### screenY
 
@@ -2411,7 +2411,7 @@ The **`Window.screenY`** read-only property returns the vertical distance, in CS
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/screenY)
 
-***
+---
 
 ### scrollX
 
@@ -2425,7 +2425,7 @@ The read-only **`scrollX`** property of the Window interface returns the number 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/scrollX)
 
-***
+---
 
 ### scrollY
 
@@ -2439,7 +2439,7 @@ The read-only **`scrollY`** property of the Window interface returns the number 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/scrollY)
 
-***
+---
 
 ### scrollbars
 
@@ -2453,7 +2453,7 @@ Returns the **`scrollbars`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/scrollbars)
 
-***
+---
 
 ### self
 
@@ -2467,7 +2467,7 @@ The **`Window.self`** read-only property returns the window itself, as a WindowP
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/self)
 
-***
+---
 
 ### speechSynthesis
 
@@ -2481,12 +2481,12 @@ The **`speechSynthesis`** read-only property of the Window object returns a Spee
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/speechSynthesis)
 
-***
+---
 
 ### ~~status~~
 
 ```ts
-status: string;
+status: string
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41433
@@ -2497,7 +2497,7 @@ The **`status`** property of the Window interface was originally intended to set
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/status)
 
-***
+---
 
 ### statusbar
 
@@ -2511,7 +2511,7 @@ Returns the **`statusbar`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/statusbar)
 
-***
+---
 
 ### toolbar
 
@@ -2525,7 +2525,7 @@ Returns the **`toolbar`** object.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/toolbar)
 
-***
+---
 
 ### top
 
@@ -2539,7 +2539,7 @@ Returns a reference to the **`top`**most window in the window hierarchy.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/top)
 
-***
+---
 
 ### visualViewport
 
@@ -2553,7 +2553,7 @@ The **`visualViewport`** read-only property of the Window interface returns a Vi
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/visualViewport)
 
-***
+---
 
 ### window
 
@@ -2567,12 +2567,12 @@ The **`window`** property of a Window object points to the window object itself.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/window)
 
-***
+---
 
 ### onafterprint
 
 ```ts
-onafterprint: ((this, ev) => any) | null;
+onafterprint: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41652
@@ -2585,12 +2585,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41652
 WindowEventHandlers.onafterprint
 ```
 
-***
+---
 
 ### onbeforeprint
 
 ```ts
-onbeforeprint: ((this, ev) => any) | null;
+onbeforeprint: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41654
@@ -2603,12 +2603,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41654
 WindowEventHandlers.onbeforeprint
 ```
 
-***
+---
 
 ### onbeforeunload
 
 ```ts
-onbeforeunload: ((this, ev) => any) | null;
+onbeforeunload: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41656
@@ -2621,12 +2621,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41656
 WindowEventHandlers.onbeforeunload
 ```
 
-***
+---
 
 ### ongamepadconnected
 
 ```ts
-ongamepadconnected: ((this, ev) => any) | null;
+ongamepadconnected: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41658
@@ -2639,12 +2639,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41658
 WindowEventHandlers.ongamepadconnected
 ```
 
-***
+---
 
 ### ongamepaddisconnected
 
 ```ts
-ongamepaddisconnected: ((this, ev) => any) | null;
+ongamepaddisconnected: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41660
@@ -2657,12 +2657,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41660
 WindowEventHandlers.ongamepaddisconnected
 ```
 
-***
+---
 
 ### onhashchange
 
 ```ts
-onhashchange: ((this, ev) => any) | null;
+onhashchange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41662
@@ -2675,12 +2675,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41662
 WindowEventHandlers.onhashchange
 ```
 
-***
+---
 
 ### onlanguagechange
 
 ```ts
-onlanguagechange: ((this, ev) => any) | null;
+onlanguagechange: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41664
@@ -2693,12 +2693,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41664
 WindowEventHandlers.onlanguagechange
 ```
 
-***
+---
 
 ### onmessage
 
 ```ts
-onmessage: ((this, ev) => any) | null;
+onmessage: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41666
@@ -2711,12 +2711,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41666
 WindowEventHandlers.onmessage
 ```
 
-***
+---
 
 ### onmessageerror
 
 ```ts
-onmessageerror: ((this, ev) => any) | null;
+onmessageerror: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41668
@@ -2729,12 +2729,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41668
 WindowEventHandlers.onmessageerror
 ```
 
-***
+---
 
 ### onoffline
 
 ```ts
-onoffline: ((this, ev) => any) | null;
+onoffline: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41670
@@ -2747,12 +2747,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41670
 WindowEventHandlers.onoffline
 ```
 
-***
+---
 
 ### ononline
 
 ```ts
-ononline: ((this, ev) => any) | null;
+ononline: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41672
@@ -2765,12 +2765,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41672
 WindowEventHandlers.ononline
 ```
 
-***
+---
 
 ### onpagehide
 
 ```ts
-onpagehide: ((this, ev) => any) | null;
+onpagehide: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41674
@@ -2783,12 +2783,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41674
 WindowEventHandlers.onpagehide
 ```
 
-***
+---
 
 ### onpagereveal
 
 ```ts
-onpagereveal: ((this, ev) => any) | null;
+onpagereveal: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41676
@@ -2801,12 +2801,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41676
 WindowEventHandlers.onpagereveal
 ```
 
-***
+---
 
 ### onpageshow
 
 ```ts
-onpageshow: ((this, ev) => any) | null;
+onpageshow: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41678
@@ -2819,12 +2819,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41678
 WindowEventHandlers.onpageshow
 ```
 
-***
+---
 
 ### onpageswap
 
 ```ts
-onpageswap: ((this, ev) => any) | null;
+onpageswap: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41680
@@ -2837,12 +2837,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41680
 WindowEventHandlers.onpageswap
 ```
 
-***
+---
 
 ### onpopstate
 
 ```ts
-onpopstate: ((this, ev) => any) | null;
+onpopstate: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41682
@@ -2855,12 +2855,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41682
 WindowEventHandlers.onpopstate
 ```
 
-***
+---
 
 ### onrejectionhandled
 
 ```ts
-onrejectionhandled: ((this, ev) => any) | null;
+onrejectionhandled: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41684
@@ -2873,12 +2873,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41684
 WindowEventHandlers.onrejectionhandled
 ```
 
-***
+---
 
 ### onstorage
 
 ```ts
-onstorage: ((this, ev) => any) | null;
+onstorage: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41686
@@ -2891,12 +2891,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41686
 WindowEventHandlers.onstorage
 ```
 
-***
+---
 
 ### onunhandledrejection
 
 ```ts
-onunhandledrejection: ((this, ev) => any) | null;
+onunhandledrejection: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41688
@@ -2909,12 +2909,12 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41688
 WindowEventHandlers.onunhandledrejection
 ```
 
-***
+---
 
 ### ~~onunload~~
 
 ```ts
-onunload: ((this, ev) => any) | null;
+onunload: ((this, ev) => any) | null
 ```
 
 Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41694
@@ -2931,7 +2931,7 @@ The unload event is not reliable, consider visibilitychange or pagehide events.
 WindowEventHandlers.onunload
 ```
 
-***
+---
 
 ### localStorage
 
@@ -2949,7 +2949,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41703
 WindowLocalStorage.localStorage
 ```
 
-***
+---
 
 ### caches
 
@@ -2969,7 +2969,7 @@ Available only in secure contexts.
 WindowOrWorkerGlobalScope.caches
 ```
 
-***
+---
 
 ### crossOriginIsolated
 
@@ -2987,7 +2987,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41714
 WindowOrWorkerGlobalScope.crossOriginIsolated
 ```
 
-***
+---
 
 ### crypto
 
@@ -3005,7 +3005,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41716
 WindowOrWorkerGlobalScope.crypto
 ```
 
-***
+---
 
 ### indexedDB
 
@@ -3023,7 +3023,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41718
 WindowOrWorkerGlobalScope.indexedDB
 ```
 
-***
+---
 
 ### isSecureContext
 
@@ -3041,7 +3041,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41720
 WindowOrWorkerGlobalScope.isSecureContext
 ```
 
-***
+---
 
 ### origin
 
@@ -3059,7 +3059,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41722
 WindowOrWorkerGlobalScope.origin
 ```
 
-***
+---
 
 ### performance
 
@@ -3077,7 +3077,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41724
 WindowOrWorkerGlobalScope.performance
 ```
 
-***
+---
 
 ### scheduler
 
@@ -3095,7 +3095,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41726
 WindowOrWorkerGlobalScope.scheduler
 ```
 
-***
+---
 
 ### sessionStorage
 
@@ -3207,7 +3207,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:1637
 AnimationFrameProvider.cancelAnimationFrame
 ```
 
-***
+---
 
 ### requestAnimationFrame()
 
@@ -3263,7 +3263,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:1639
 AnimationFrameProvider.requestAnimationFrame
 ```
 
-***
+---
 
 ### dispatchEvent()
 
@@ -3323,7 +3323,7 @@ The **`dispatchEvent()`** method of the EventTarget sends an Event to the object
 EventTarget.dispatchEvent
 ```
 
-***
+---
 
 ### alert()
 
@@ -3347,7 +3347,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41469
 
 `void`
 
-***
+---
 
 ### ~~blur()~~
 
@@ -3367,7 +3367,7 @@ The **`Window.blur()`** method does nothing.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/blur)
 
-***
+---
 
 ### cancelIdleCallback()
 
@@ -3391,7 +3391,7 @@ The **`window.cancelIdleCallback()`** method cancels a callback previously sched
 
 `void`
 
-***
+---
 
 ### ~~captureEvents()~~
 
@@ -3411,7 +3411,7 @@ The **`Window.captureEvents()`** method does nothing. Its original behavior has 
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/captureEvents)
 
-***
+---
 
 ### close()
 
@@ -3429,7 +3429,7 @@ The **`Window.close()`** method closes the current window, or the window on whic
 
 `void`
 
-***
+---
 
 ### confirm()
 
@@ -3453,7 +3453,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41501
 
 `boolean`
 
-***
+---
 
 ### focus()
 
@@ -3471,7 +3471,7 @@ Makes a request to bring the window to the front. It may fail due to user settin
 
 `void`
 
-***
+---
 
 ### getComputedStyle()
 
@@ -3499,7 +3499,7 @@ The **`Window.getComputedStyle()`** method returns a live read-only CSSStyleProp
 
 `CSSStyleDeclaration`
 
-***
+---
 
 ### getSelection()
 
@@ -3517,7 +3517,7 @@ The **`getSelection()`** method of the Window interface returns the Selection ob
 
 `Selection` \| `null`
 
-***
+---
 
 ### matchMedia()
 
@@ -3541,7 +3541,7 @@ The Window interface's **`matchMedia()`** method returns a new MediaQueryList ob
 
 `MediaQueryList`
 
-***
+---
 
 ### moveBy()
 
@@ -3569,7 +3569,7 @@ The **`moveBy()`** method of the Window interface moves the current window by a 
 
 `void`
 
-***
+---
 
 ### moveTo()
 
@@ -3597,14 +3597,14 @@ The **`moveTo()`** method of the Window interface moves the current window to th
 
 `void`
 
-***
+---
 
 ### open()
 
 ```ts
 open(
-   url?, 
-   target?, 
+   url?,
+   target?,
    features?
 ): Window | null;
 ```
@@ -3633,7 +3633,7 @@ The **`open()`** method of the Window interface loads a specified resource into 
 
 `Window` \| `null`
 
-***
+---
 
 ### postMessage()
 
@@ -3641,8 +3641,8 @@ The **`open()`** method of the Window interface loads a specified resource into 
 
 ```ts
 postMessage(
-   message, 
-   targetOrigin, 
+   message,
+   targetOrigin,
    transfer?
 ): void;
 ```
@@ -3693,7 +3693,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41550
 
 `void`
 
-***
+---
 
 ### print()
 
@@ -3711,7 +3711,7 @@ Opens the **`print`** dialog to print the current document.
 
 `void`
 
-***
+---
 
 ### prompt()
 
@@ -3739,7 +3739,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41562
 
 `string` \| `null`
 
-***
+---
 
 ### ~~releaseEvents()~~
 
@@ -3759,7 +3759,7 @@ Releases the window from trapping events of a specific type.
 
 [MDN Reference](https://developer.mozilla.org/docs/Web/API/Window/releaseEvents)
 
-***
+---
 
 ### requestIdleCallback()
 
@@ -3787,7 +3787,7 @@ The **`window.requestIdleCallback()`** method queues a function to be called dur
 
 `number`
 
-***
+---
 
 ### resizeBy()
 
@@ -3815,7 +3815,7 @@ The **`Window.resizeBy()`** method resizes the current window by a specified amo
 
 `void`
 
-***
+---
 
 ### resizeTo()
 
@@ -3843,7 +3843,7 @@ The **`Window.resizeTo()`** method dynamically resizes the window.
 
 `void`
 
-***
+---
 
 ### scroll()
 
@@ -3891,7 +3891,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41594
 
 `void`
 
-***
+---
 
 ### scrollBy()
 
@@ -3939,7 +3939,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41601
 
 `void`
 
-***
+---
 
 ### scrollTo()
 
@@ -3987,7 +3987,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:41608
 
 `void`
 
-***
+---
 
 ### stop()
 
@@ -4005,7 +4005,7 @@ The **`window.stop()`** stops further resource loading in the current browsing c
 
 `void`
 
-***
+---
 
 ### addEventListener()
 
@@ -4013,8 +4013,8 @@ The **`window.stop()`** stops further resource loading in the current browsing c
 
 ```ts
 addEventListener<K>(
-   type, 
-   listener, 
+   type,
+   listener,
    options?
 ): void;
 ```
@@ -4029,7 +4029,7 @@ The **`addEventListener()`** method of the EventTarget interface sets up a funct
 
 ###### K
 
-`K` *extends* keyof `WindowEventMap`
+`K` _extends_ keyof `WindowEventMap`
 
 ##### Parameters
 
@@ -4059,8 +4059,8 @@ EventTarget.addEventListener
 
 ```ts
 addEventListener(
-   type, 
-   listener, 
+   type,
+   listener,
    options?
 ): void;
 ```
@@ -4095,7 +4095,7 @@ The **`addEventListener()`** method of the EventTarget interface sets up a funct
 EventTarget.addEventListener
 ```
 
-***
+---
 
 ### removeEventListener()
 
@@ -4103,8 +4103,8 @@ EventTarget.addEventListener
 
 ```ts
 removeEventListener<K>(
-   type, 
-   listener, 
+   type,
+   listener,
    options?
 ): void;
 ```
@@ -4119,7 +4119,7 @@ The **`removeEventListener()`** method of the EventTarget interface removes an e
 
 ###### K
 
-`K` *extends* keyof `WindowEventMap`
+`K` _extends_ keyof `WindowEventMap`
 
 ##### Parameters
 
@@ -4149,8 +4149,8 @@ EventTarget.removeEventListener
 
 ```ts
 removeEventListener(
-   type, 
-   listener, 
+   type,
+   listener,
    options?
 ): void;
 ```
@@ -4185,7 +4185,7 @@ The **`removeEventListener()`** method of the EventTarget interface removes an e
 EventTarget.removeEventListener
 ```
 
-***
+---
 
 ### atob()
 
@@ -4241,7 +4241,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13834
 WindowOrWorkerGlobalScope.atob
 ```
 
-***
+---
 
 ### btoa()
 
@@ -4297,7 +4297,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13836
 WindowOrWorkerGlobalScope.btoa
 ```
 
-***
+---
 
 ### clearInterval()
 
@@ -4353,7 +4353,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13838
 WindowOrWorkerGlobalScope.clearInterval
 ```
 
-***
+---
 
 ### clearTimeout()
 
@@ -4409,7 +4409,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13840
 WindowOrWorkerGlobalScope.clearTimeout
 ```
 
-***
+---
 
 ### createImageBitmap()
 
@@ -4447,11 +4447,11 @@ WindowOrWorkerGlobalScope.createImageBitmap
 
 ```ts
 createImageBitmap(
-   image, 
-   sx, 
-   sy, 
-   sw, 
-   sh, 
+   image,
+   sx,
+   sy,
+   sw,
+   sh,
    options?
 ): Promise<ImageBitmap>;
 ```
@@ -4528,11 +4528,11 @@ WindowOrWorkerGlobalScope.createImageBitmap
 
 ```ts
 createImageBitmap(
-   image, 
-   sx, 
-   sy, 
-   sw, 
-   sh, 
+   image,
+   sx,
+   sy,
+   sw,
+   sh,
    options?
 ): Promise<ImageBitmap>;
 ```
@@ -4575,7 +4575,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13843
 WindowOrWorkerGlobalScope.createImageBitmap
 ```
 
-***
+---
 
 ### fetch()
 
@@ -4639,7 +4639,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13845
 WindowOrWorkerGlobalScope.fetch
 ```
 
-***
+---
 
 ### queueMicrotask()
 
@@ -4695,7 +4695,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13847
 WindowOrWorkerGlobalScope.queueMicrotask
 ```
 
-***
+---
 
 ### reportError()
 
@@ -4751,7 +4751,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13849
 WindowOrWorkerGlobalScope.reportError
 ```
 
-***
+---
 
 ### setInterval()
 
@@ -4759,8 +4759,8 @@ WindowOrWorkerGlobalScope.reportError
 
 ```ts
 setInterval(
-   handler, 
-   timeout?, 
+   handler,
+   timeout?,
    ...arguments
 ): number;
 ```
@@ -4797,8 +4797,8 @@ WindowOrWorkerGlobalScope.setInterval
 
 ```ts
 setInterval(
-   handler, 
-   timeout?, 
+   handler,
+   timeout?,
    ...arguments
 ): number;
 ```
@@ -4831,7 +4831,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13851
 WindowOrWorkerGlobalScope.setInterval
 ```
 
-***
+---
 
 ### setTimeout()
 
@@ -4839,8 +4839,8 @@ WindowOrWorkerGlobalScope.setInterval
 
 ```ts
 setTimeout(
-   handler, 
-   timeout?, 
+   handler,
+   timeout?,
    ...arguments
 ): number;
 ```
@@ -4877,8 +4877,8 @@ WindowOrWorkerGlobalScope.setTimeout
 
 ```ts
 setTimeout(
-   handler, 
-   timeout?, 
+   handler,
+   timeout?,
    ...arguments
 ): number;
 ```
@@ -4911,7 +4911,7 @@ Defined in: node\_modules/typescript/lib/lib.webworker.d.ts:13853
 WindowOrWorkerGlobalScope.setTimeout
 ```
 
-***
+---
 
 ### structuredClone()
 

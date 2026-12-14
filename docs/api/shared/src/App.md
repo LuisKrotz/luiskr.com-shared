@@ -30,6 +30,10 @@ Watches document height so onBottom/activeSection never go stale.
 
 Pending rAF coalescing burst scroll events into one checkScroll per frame.
 
+### `_docRaf`
+
+Pending rAF coalescing document-growth observer notifications out of the ResizeObserver task.
+
 ### `_bootCleanups`
 
 Singleton-scope subscription disposers armed by mountAppShell —

@@ -932,5 +932,6 @@ media should be.
 Installs the print hooks once: the native before/afterprint pair plus the
 matchMedia('print') change channel — some engines skip the events but
 always flip the media query, so both paths feed the same enter/exit.
-The media manifest decides every print source, so its fetch kicks here
-rather than waiting on the idle boot slot.
+Installing hooks must not fetch the multi-MB media inventory: the boot
+schedules that inventory after window load and the gated print path
+awaits it explicitly before upgrading sources.

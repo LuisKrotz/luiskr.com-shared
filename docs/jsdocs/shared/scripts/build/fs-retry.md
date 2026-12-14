@@ -2,9 +2,9 @@
 
 Bounded retry for fs operations that race Windows file locks.
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\build\fs-retry.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\build\fs-retry.mjs`                 |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -32,18 +32,21 @@ thread (browsers forbid it), giving a true synchronous sleep.
 
 Blocks the thread for `ms` via Atomics.wait; nothing ever notifies the
 slot so the call returns 'timed-out' after the full delay.
+
 - `@param` {number} ms milliseconds to block
 - `@returns` {string} Atomics.wait result — always 'timed-out'
 
 ### `retryable`
 
 Tells whether an fs error is a transient lock worth retrying.
+
 - `@param` {unknown} err caught error
 - `@returns` {boolean} true when the error code is retryable
 
 ### `backoffMs`
 
 Capped linear backoff for an attempt index — 50ms, 100ms, … up to the cap.
+
 - `@param` {number} attempt 1-based attempt number
 - `@returns` {number} milliseconds to wait before the next attempt
 
@@ -51,6 +54,7 @@ Capped linear backoff for an attempt index — 50ms, 100ms, … up to the cap.
 
 Runs a synchronous fs operation, retrying transient lock errors with
 capped linear backoff. Non-lock errors and exhausted retries rethrow.
+
 - `@param` {() => T} op synchronous fs call to attempt
 - `@returns` {T} the operation's result once it succeeds
 
@@ -58,5 +62,6 @@ capped linear backoff. Non-lock errors and exhausted retries rethrow.
 
 Async variant for fs-adjacent promises (rolldown bundle writes) — same
 retry policy, setTimeout backoff so the event loop stays free.
+
 - `@param` {() => Promise<T>} op async fs call to attempt
 - `@returns` {Promise<T>} the operation's result once it succeeds

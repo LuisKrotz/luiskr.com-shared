@@ -31,7 +31,7 @@ import { LANG_SLUGS } from '@core/i18n.js'
 import { CMS_KEYS } from '@core/tokens/data/cms-keys.js'
 import { SCHEMA_STRINGS } from '@core/tokens/strings/schema.js'
 import { PROJECT_ALIASES, MEDIA_SLUG_MAX_LENGTH } from '@core/tokens/routes/aliases.js'
-import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
+import { DB_PATHS, ROUTE_PATHS } from '@core/tokens/routes/paths.js'
 import { READER_CLASSES } from '@core/tokens/classes/reader.js'
 import { ROOT_DIR } from '@tests/fixtures/test-constants.js'
 import { scanManifest } from '../../build/docs/scan.mjs'
@@ -399,8 +399,19 @@ describe('SEO route parity', () => {
     expect(enSitemap).toContain(`<image:caption>${homeThemes[0]}`)
 
     const manifest = JSON.parse(read(path.join(META_DIR, 'media-manifest.json')))
+    const coverManifest = JSON.parse(read(path.join(META_DIR, 'cover-manifest.json')))
     const keys = new Set(manifest)
     const prefix = 'https://storage.googleapis.com/luiskr.com/public/_v3/'
+
+    // The runtime's critical cover probe must stay a strict covers-only
+    // subset of the full inventory — small enough to unblock the first
+    // cardstack paint without exposing unverifiable derivative keys.
+    expect(coverManifest.length).toBeGreaterThan(0)
+
+    for (const key of coverManifest) {
+      expect(key.startsWith(DB_PATHS.COVERS)).toBe(true)
+      expect(keys.has(key)).toBe(true)
+    }
 
     // <loc> URLs are RFC-3986-encoded (bucket keys can carry literal
     // spaces) while the manifest stores raw keys — decode before lookup.

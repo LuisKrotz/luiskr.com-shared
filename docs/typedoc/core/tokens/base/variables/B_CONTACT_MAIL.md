@@ -8,7 +8,7 @@
 const _B_CONTACT_MAIL: 'contact-mail'
 ```
 
-Defined in: core/tokens/base.ts:322
+Defined in: core/tokens/base.ts:317
 
 BEM block fragment "b contact mail" — the primary e-mail channel block in the
 redesigned contact band — composed by the token groups below into full class names.

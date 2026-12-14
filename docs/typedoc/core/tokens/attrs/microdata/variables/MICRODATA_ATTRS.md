@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/attrs/microdata](../README.md) / MICRODATA\_ATTRS
 
 ```ts
 const MICRODATA_ATTRS: Readonly<{
-  ITEMSCOPE: "itemscope";
-  ITEMTYPE: "itemtype";
-  ITEMPROP: "itemprop";
-}>;
+  ITEMSCOPE: 'itemscope'
+  ITEMTYPE: 'itemtype'
+  ITEMPROP: 'itemprop'
+}>
 ```
 
 Defined in: core/tokens/attrs/microdata.ts:19

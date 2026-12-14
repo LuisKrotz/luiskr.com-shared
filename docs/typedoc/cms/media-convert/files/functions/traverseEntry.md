@@ -1,14 +1,17 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/files](../README.md) / traverseEntry
 
 ```ts
-function traverseEntry(entry, prefix?): AsyncGenerator<{
-  file: File;
-  rel: string;
-}>;
+function traverseEntry(
+  entry,
+  prefix?
+): AsyncGenerator<{
+  file: File
+  rel: string
+}>
 ```
 
 Defined in: cms/media-convert/files.ts:17
@@ -32,6 +35,6 @@ until an empty batch signals the end.
 ## Returns
 
 `AsyncGenerator`\<\{
-  `file`: `File`;
-  `rel`: `string`;
+`file`: `File`;
+`rel`: `string`;
 \}\>

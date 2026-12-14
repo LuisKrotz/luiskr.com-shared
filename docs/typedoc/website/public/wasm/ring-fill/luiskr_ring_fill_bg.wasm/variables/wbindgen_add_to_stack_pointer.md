@@ -8,7 +8,7 @@
 const __wbindgen_add_to_stack_pointer: (a) => number
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:15
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:30
 
 ## Parameters
 

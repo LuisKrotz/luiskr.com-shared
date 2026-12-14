@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/scene/atmos-shells](../README.md) / AtmosShellsArgs
 
@@ -13,31 +13,31 @@ Dependencies injected by the scene assembler (keeps this module mockable).
 ### THREE
 
 ```ts
-THREE: __module;
+THREE: __module
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:18
 
 The three.js namespace — geometry/material/mesh constructors.
 
-***
+---
 
 ### TSL
 
 ```ts
-TSL: __module;
+TSL: __module
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:20
 
 The TSL node-graph namespace (compiled to WGSL/GLSL by the renderer).
 
-***
+---
 
 ### mats
 
 ```ts
-mats: object;
+mats: object
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:22
@@ -47,15 +47,15 @@ The node material constructor for the shell materials.
 #### MeshBasicNodeMaterial
 
 ```ts
-MeshBasicNodeMaterial: typeof MeshBasicNodeMaterial;
+MeshBasicNodeMaterial: typeof MeshBasicNodeMaterial
 ```
 
-***
+---
 
 ### sunDir
 
 ```ts
-sunDir: UniformNode<"vec3", Vector3>;
+sunDir: UniformNode<'vec3', Vector3>
 ```
 
 Defined in: experiments/earth-playground/earth/scene/atmos-shells.ts:24

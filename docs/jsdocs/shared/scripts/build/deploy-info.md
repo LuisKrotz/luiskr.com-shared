@@ -58,10 +58,12 @@ Recursive generator — yields every file path under `dir`.
 
 ### `fileSizes`
 
-Sizes for one emitted file: raw bytes plus compressed bytes — the
-build's precompressed .gz/.br siblings when they exist (vite's
-compression emits them next to every bundled asset), computed via
-zlib for smaller strays that ship uncompressed.
+Sizes for one emitted file: raw bytes plus the compressed sibling bytes
+actually emitted with it. Uncompressed strays report zero compressed
+bytes instead of paying a theoretical recompression pass over the
+~80k generated content replicas — that serial zlib tail previously
+dominated the production build even though no compressed artifact
+ships for those files.
 
 - `@param` {string} file Emitted file path.
 - `@returns` {{bytes:number,gzip:number,brotli:number}} Size triple.

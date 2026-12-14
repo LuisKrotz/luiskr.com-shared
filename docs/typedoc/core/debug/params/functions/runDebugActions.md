@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/debug/params](../README.md) / runDebugActions
 
 ```ts
-function runDebugActions(): void;
+function runDebugActions(): void
 ```
 
 Defined in: core/debug/params.ts:46

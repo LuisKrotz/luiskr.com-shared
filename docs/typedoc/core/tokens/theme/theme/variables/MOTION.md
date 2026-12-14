@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/theme/theme](../README.md) / MOTION
 
 ```ts
 const MOTION: Readonly<{
-  FULL: "full";
-  REDUCED: "reduced";
-}>;
+  FULL: 'full'
+  REDUCED: 'reduced'
+}>
 ```
 
 Defined in: core/tokens/theme/theme.ts:24

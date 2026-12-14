@@ -31,13 +31,17 @@ import '@core/store.js'
 import './App.js'
 import '@core/utils/wasm/wasm-css.js'
 import { detectLangFromPath, LANG_SLUGS } from '@core/i18n.js'
-import { warmBootstrap } from '@core/utils/data/db.js'
+import { warmBootstrap, warmBootstrapProjects } from '@core/utils/data/db.js'
+import { initCoverManifest } from '@core/utils/media/manifest.js'
 import { startRouteWarming } from '@core/utils/motion/route-warmer.js'
 import { initGlobalErrorHandlers } from '@core/utils/notify.js'
 import { runDebugActions } from '@core/debug/params.js'
 import { READER_CLASSES } from '@core/tokens/classes/reader.js'
+import { STATE_CLASSES } from '@core/tokens/classes/state.js'
 import { A11Y_CLASSES } from '@core/tokens/classes/a11y.js'
 import { demoteReaderH1 } from '@core/locale/reader-content.js'
+import { stampReaderHeroDims } from '@core/utils/reader-hero-dims.js'
+import { deferIdle } from './app/boot.js'
 
 /**
  * Absolute bound for waiting on the first-paint signal — a suppressed
@@ -56,7 +60,7 @@ const FIRST_PAINT_BOOT_MS = 800
  * @returns Promise settling once the deferred callback has run.
  */
 const afterFirstPaint = (cb: () => unknown): Promise<unknown> =>
-  new Promise((resolve, reject) => {
+  new Promise((resolve) => {
     let fired = false
     let observer: PerformanceObserver | undefined
 
@@ -69,14 +73,11 @@ const afterFirstPaint = (cb: () => unknown): Promise<unknown> =>
       // fired first; disconnect so nothing lingers past the deferral.
       observer?.disconnect()
 
-      try {
-        resolve(cb())
-      } catch (err) {
-        reject(err)
-      }
+      // Promise assimilation carries both sync throws and async rejections
+      // into the deferral promise; a local try/catch cannot observe the
+      // async boot callback's later rejection.
+      resolve(Promise.resolve().then(cb))
     }
-
-    let observing = false
 
     if (typeof PerformanceObserver !== TYPE_STRINGS.UNDEFINED) {
       observer = new PerformanceObserver((list) => {
@@ -87,25 +88,29 @@ const afterFirstPaint = (cb: () => unknown): Promise<unknown> =>
 
       try {
         observer.observe({ type: 'paint', buffered: true })
-
-        observing = true
       } catch {
         // 'paint' entry type unsupported — the frame/timer arms carry the boot.
       }
     }
 
-    if (!observing) requestAnimationFrame(() => requestAnimationFrame(run))
+    // Always keep the pre-observer double-frame arm active: WebKit can
+    // accept a paint observer without ever delivering first-contentful-paint,
+    // which would otherwise serialize the whole app mount behind the timer
+    // below and hold the intro veil past the mobile boot budget.
+    requestAnimationFrame(() => requestAnimationFrame(run))
 
     setTimeout(run, FIRST_PAINT_BOOT_MS)
   })
 
 /**
  * Warms the critical path — the locale's data snapshot and the likely
- * route chunk — once the first frame has painted. Pathname parsing runs
- * at eval (a missing slug map must still reject the boot promise); only
- * the fetches defer — they are not needed until mount (~600ms+), so
- * firing them during parse just floods the LCP-critical request queue.
- * Two rAFs puts the work after frame one instead of racing it.
+ * route chunk — as soon as the entry module evaluates. The core snapshot
+ * and route module are inputs every visible route needs; the full project
+ * snapshot warms only when the landing route renders project internals.
+ * Deferring these inputs behind
+ * the splash screen's first paint measured as a serialized multi-second
+ * waterfall before the mounted view could even request its media. They are
+ * small, parallel module requests, so they belong in the boot graph.
  * @param {string} locale - resolved locale slug for warmBootstrap
  * @param {string[]} segments - pathname segments minus the locale prefix
  * @param {string} aboutSlug - localized "about" route segment
@@ -120,10 +125,14 @@ const warmCriticalPath = (
   warmBootstrap(locale)
 
   if (!segments.length || segments[0] === aboutSlug || segments[0] === contactSlug) {
+    // Home cards render from the small HOME/related nodes; the full
+    // projects snapshot is paper-copy/detail data and warms after load.
     return import('@website/views/home/Home.js')
   }
 
   if (segments[0] === ROUTE_PATHS.PORTFOLIO_SEGMENT) {
+    warmBootstrapProjects(locale)
+
     return import('@website/views/project/Project.js')
   }
 
@@ -133,6 +142,9 @@ const warmCriticalPath = (
 /** Deferred warm chain — bootPromise awaits it so tests can't tear down mid-import. */
 let warmReady: Promise<unknown> = Promise.resolve()
 
+/** Locale-stripped route segments captured once for warm-up and reader handoff. */
+let bootRouteSegments: string[] = []
+
 if (typeof window !== TYPE_STRINGS.UNDEFINED) {
   // Browser env only — the module also evaluates under jsdom/SSR where
   // window may be absent; the warm chain stays a resolved noop there.
@@ -141,7 +153,7 @@ if (typeof window !== TYPE_STRINGS.UNDEFINED) {
   // Pathname → route segments: split on '/', drop empties (leading
   // slash + double slashes), drop the locale prefix itself — what
   // remains is the route the warm-up should guess at.
-  const segments = window.location.pathname
+  bootRouteSegments = window.location.pathname
     .split(CHAR_STRINGS.SLASH)
     .filter(Boolean)
     .filter((seg) => seg !== locale)
@@ -152,8 +164,16 @@ if (typeof window !== TYPE_STRINGS.UNDEFINED) {
   const aboutSlug = slugs.about
   const contactSlug = slugs.contact
 
-  // Defer the fetches until first paint (see warmCriticalPath's doc).
-  warmReady = afterFirstPaint(() => warmCriticalPath(locale, segments, aboutSlug, contactSlug))
+  // Start the data/route/cover-probe wave immediately — the splash veil
+  // owns the visual boot meanwhile, and the mounted view needs these bytes
+  // ready. The cover probe is only a few KiB, unlike the idle-deferred
+  // multi-MB full media inventory; without it the first visible cardstack
+  // cover waits seconds before it can even select its light derivative.
+  void initCoverManifest()
+
+  warmReady = Promise.resolve().then(() =>
+    warmCriticalPath(locale, bootRouteSegments, aboutSlug, contactSlug)
+  )
 }
 
 // Triple-probe Safari detection: vendor string is spoofable, so GestureEvent
@@ -183,14 +203,18 @@ const mount = () => {
 
   if (appContainer.querySelector(COMPONENT_TAGS.APP_ROOT)) return true
 
-  const article = appContainer.querySelector(`article.${READER_CLASSES.CONTENT}`)
+  const article = appContainer.querySelector<HTMLElement>(`article.${READER_CLASSES.CONTENT}`)
 
   // Hoist out of #app (never deleted): the parked-offscreen article
   // stays DOM-present for reader modes, no-JS crawlers and AI agents —
-  // Readability can't pierce the app's shadow DOM. Its <h1> demotes to
+  // Readability can't pierce the app's shadow DOM. First capture the
+  // hero media box it carries: the live skeleton reuses that exact ratio
+  // while route data resolves. Its <h1> demotes to
   // <h2>: the routed view owns the document's level-one heading, and the
   // mirror must not double it in the live outline.
   if (article) {
+    stampReaderHeroDims(article, bootRouteSegments)
+
     demoteReaderH1(article)
 
     document.body.appendChild(article)
@@ -238,13 +262,17 @@ const start = async () => {
   // canvas choke point and needs no action here)
   runDebugActions()
 
-  // Mount-path work waits for the first paint: router resolution pulls the
-  // route's view chunk and the mounted app starts its own fetch/eval wave —
-  // none of it is visible until the veil lifts anyway, and everything it
-  // fetches after the veil's LQIP paints stays out of the LCP request graph.
-  // Awaiting keeps bootPromise settled over the deferred wave, so a test's
-  // teardown can never race a pending dynamic import inside it.
-  await afterFirstPaint(async () => {
+  // Mount-path work waits for the first paint only while the intro veil is
+  // actually present: router resolution pulls the route's view chunk and the
+  // mounted app starts its own fetch/eval wave — none of it is visible until
+  // the veil lifts anyway, and everything it fetches after the veil's LQIP
+  // paints stays out of the LCP request graph. Reduced-motion sessions and
+  // repeat visits carry intro-skip: the veil is display:none there, so the
+  // same wait measured as a blank-page FOUC instead of protection and the
+  // mount starts immediately. Awaiting keeps bootPromise settled over the
+  // deferred wave, so a test's teardown can never race a pending dynamic
+  // import inside it.
+  const mountWork = async () => {
     if (isSafari) {
       await import('@core/safari/loader.js')
     }
@@ -258,15 +286,14 @@ const start = async () => {
     // subsequent navigations resolve from the module cache instantly.
     startRouteWarming()
 
-    // Print hooks — pure listeners, but the module only matters on paper,
-    // so it loads off the critical path with the rest of the deferrals.
-    // Awaited: a floating dynamic import can outlive the test's registry.
-    await import('@core/utils/print/print.js').then(({ initPrintSupport }) => initPrintSupport())
-
-    // Idle asset prefetch — warms the route's CDN media into the cache
-    // while the tab is hidden; pure listener, off the critical path.
-    await import('@core/utils/media/idle-prefetch.js').then(({ initIdlePrefetch }) =>
-      initIdlePrefetch()
+    // Print hooks — pure listeners, but the module only matters on paper.
+    // Its rcss-print dependency wave measured inside the LCP request graph,
+    // so even the dynamic import waits for an idle slice instead of
+    // competing with the route's first content fetch. Keep the promise so
+    // bootPromise still settles over the deferred wave, but do not let that
+    // idle wait stand in front of the interactive mount below.
+    const printReady = deferIdle(() =>
+      import('@core/utils/print/print.js').then(({ initPrintSupport }) => initPrintSupport())
     )
 
     // Mount custom element root
@@ -291,12 +318,32 @@ const start = async () => {
         setTimeout(() => clearInterval(retryTimer), 3000)
       }
     }
-  })
+
+    await printReady
+  }
+
+  if (
+    typeof document !== TYPE_STRINGS.UNDEFINED &&
+    document.documentElement.classList.contains(STATE_CLASSES.INTRO_SKIP)
+  ) {
+    await mountWork()
+  } else {
+    await afterFirstPaint(mountWork)
+  }
 }
 
 /**
  * Boot promise — resolves once the full start sequence (Safari lazy chunk,
- * router init, mount/retry arming) has run. Tests await this so async boot
- * work never continues past a test boundary into a torn-down registry.
+ * router init, mount/retry arming) has run. `allSettled` keeps a warm-chain
+ * rejection from settling the boot early while the mount path still owns a
+ * pending idle import; the first rejection is then rethrown so failure
+ * semantics stay unchanged. Tests await this so async boot work never
+ * continues past a test boundary into a torn-down registry.
  */
-export const bootPromise = Promise.all([start(), warmReady]).then(() => {})
+export const bootPromise = Promise.allSettled([start(), warmReady]).then((settled) => {
+  const failure = settled.find(
+    (result): result is PromiseRejectedResult => result.status === 'rejected'
+  )
+
+  if (failure) throw failure.reason
+})

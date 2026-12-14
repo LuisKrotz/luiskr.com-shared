@@ -8,7 +8,7 @@
 const _B_SPP_ROW: 'sp-panel-row'
 ```
 
-Defined in: core/tokens/base.ts:493
+Defined in: core/tokens/base.ts:484
 
 BEM block fragment `…` — declared once here; every domain class token composes from this
 fragment (zero-hardcoding rule 9).

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/carousel/awards-carousel/observer](../README.md) / disableClonesFocus
 
 ```ts
-function disableClonesFocus(host): void;
+function disableClonesFocus(host): void
 ```
 
 Defined in: website/components/carousel/awards-carousel/observer.ts:80

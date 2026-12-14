@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/about/types](../README.md) / MentionItem
 
@@ -13,31 +13,31 @@ One linkable mention entry (press/award link shown on the about page).
 ### description
 
 ```ts
-description: string;
+description: string
 ```
 
 Defined in: cms/about/types.ts:15
 
 Visible caption text.
 
-***
+---
 
 ### link
 
 ```ts
-link: string;
+link: string
 ```
 
 Defined in: cms/about/types.ts:17
 
 Destination URL.
 
-***
+---
 
 ### icon
 
 ```ts
-icon: string;
+icon: string
 ```
 
 Defined in: cms/about/types.ts:19

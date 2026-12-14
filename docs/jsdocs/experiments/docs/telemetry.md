@@ -2,9 +2,9 @@
 
 Copy-attempt telemetry for the docs source viewer.
 
-| | |
-|---|---|
-| **Source** | `src/experiments\docs\telemetry.ts` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\docs\telemetry.ts`                     |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -23,5 +23,6 @@ hints).
 
 Posts one copy-attempt record. Fire-and-forget: the guard never blocks
 the UI on the POST (beacon for unload safety, fetch keepalive fallback).
+
 - `@param` kind Which guard surface fired.
 - `@param` path The docs path being viewed (manifest-relative).

@@ -1,8 +1,8 @@
 # `core\utils\canvas\widgets\switch-slider\init.ts`
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\switch-slider\init.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\switch-slider\init.ts`     |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -27,6 +27,7 @@ Attempts the WebGPU wasm switch (~48KB artifact, own GPUDevice).
 MANUAL drive: this class keeps its own spring loop, so the bridge
 only initializes the surface. On any failure initRest() runs the
 exact previous path (WebGL → 2D → CSS).
+
 - `@param` host The switch whose canvas the wasm widget should claim.
 
 ### `initRest`
@@ -34,6 +35,7 @@ exact previous path (WebGL → 2D → CSS).
 The classic boot tail — WebGL attempt → 2D fallback → events +
 loop. Runs directly on no-WebGPU browsers and after a wasm mount
 failure.
+
 - `@param` host The switch to bring up on the classic path.
 
 ### `initWebGL`

@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/playground-editor/data](../README.md) / removeEpKey
 
 ```ts
-function removeEpKey(ed, key): void;
+function removeEpKey(ed, key): void
 ```
 
 Defined in: cms/playground-editor/data.ts:114

@@ -2,9 +2,9 @@
 
 ML super-resolution — when the manifest's highest proven
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\ml\super-res.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\ml\super-res.ts`                          |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -33,6 +33,7 @@ source. Pixel flow: scratch canvas → RGBA readback → NCHW float32
 `gpuAccel.processBitmapGPU`. Resolves null on every failure arm —
 missing canvas/2d, oversized input, no runtime, bad output length —
 so the caller's confirmed rung is never at risk.
+
 - `@param` img The best confirmed source element.
 - `@param` run Injectable model runner — defaults to the ORT engine.
 - `@returns` The 2× bitmap, or null when enhancement isn't possible.

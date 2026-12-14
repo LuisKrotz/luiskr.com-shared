@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [website/views/home/types](../README.md) / AboutNode
 
@@ -25,7 +25,7 @@ optional mentions?: string;
 
 Defined in: website/views/home/types.ts:34
 
-***
+---
 
 ### mention\_items?
 

@@ -98,6 +98,10 @@ only when the wall width or the item count actually changed.
 
 Host ResizeObserver driving repacks on real width changes.
 
+### `_roRaf`
+
+Pending rAF hop that keeps observer notifications write-free.
+
 ### `_openBeforePrint`
 
 Pre-print `_openGroups` snapshot — afterprint restores the user's

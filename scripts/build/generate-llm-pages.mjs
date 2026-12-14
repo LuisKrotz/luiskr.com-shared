@@ -40,7 +40,7 @@
  *
  * Per-page `<link rel="alternate" type="text/markdown|application/json">`
  * tags (injected by build-locale-pages' localize()) plus the llms.txt
- * section advertise the surface; `Content-Signal: ai-train=yes,
+ * section advertise the surface; `Content-Signal: ai-train=no,
  * search=yes, ai-input=yes` in firebase.json declares the usage policy.
  *
  * Replicas are crawler artifacts: they ship uncompressed (no .br/.gz
@@ -185,7 +185,7 @@ const starCatalogManifest = (() => {
  * header firebase.json emits on every response and the comment stamp
  * stamp-content-signal.mjs writes into deployed robots.txt files.
  */
-const CONTENT_POLICY = Object.freeze({ 'ai-train': 'yes', search: 'yes', 'ai-input': 'yes' })
+const CONTENT_POLICY = Object.freeze({ 'ai-train': 'no', search: 'yes', 'ai-input': 'yes' })
 
 /**
  * Decodes the named/numeric entities the CMS copy actually carries.
@@ -286,7 +286,7 @@ const frontMatter = (o) => {
     `markdown: ${scalar(o.md)}`,
     `json: ${scalar(o.json)}`,
     `generated: ${o.generated}`,
-    `policy: "ai-train=yes, search=yes, ai-input=yes"`,
+    `policy: "ai-train=no, search=yes, ai-input=yes"`,
   ]
 
   return `---\n${lines.join('\n')}\n---\n`
@@ -1585,7 +1585,7 @@ export async function buildLlmPages(distDir = path.join(ROOT, 'dist')) {
     '',
     `> Every public page of ${SITE_URL} in full-content Markdown and JSON, in all ${VALID_LANGS.length} site languages.`,
     '',
-    `- Policy: \`ai-train=yes, search=yes, ai-input=yes\` (see robots.txt and the Content-Signal header)`,
+    `- Policy: \`ai-train=no, search=yes, ai-input=yes\` (see robots.txt and the Content-Signal header)`,
     `- Machine index: ${SITE_URL}${LLM_TREE_ROOT}/index.json`,
     `- Per-locale route lists: ${VALID_LANGS.map((loc) => `[${loc}](${SITE_URL}${LLM_TREE_ROOT}/${loc}/routes.json)`).join(' · ')}`,
     `- Sibling convention: append \`.md\` or \`.json\` to any page URL — e.g. ${SITE_URL}/portfolio/metcha.md`,

@@ -8,6 +8,6 @@
 const _DATA: 'data-' = 'data-'
 ```
 
-Defined in: core/tokens/base.ts:674
+Defined in: core/tokens/base.ts:665
 
 Internal scalar token `data-` — composed by the token groups in this module.

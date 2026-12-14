@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/motion/notify](../README.md) / NOTIFY
 
 ```ts
 const NOTIFY: Readonly<{
-  TOAST_DURATION: 5000;
-  MAX_VISIBLE: 4;
-  DEDUPE_MS: 2500;
-  DEDUPE_CACHE_MAX: 64;
-}>;
+  TOAST_DURATION: 5000
+  MAX_VISIBLE: 4
+  DEDUPE_MS: 2500
+  DEDUPE_CACHE_MAX: 64
+}>
 ```
 
 Defined in: core/tokens/motion/notify.ts:11

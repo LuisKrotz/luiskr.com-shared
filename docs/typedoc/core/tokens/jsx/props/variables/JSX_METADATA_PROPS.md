@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/jsx/props](../README.md) / JSX\_METADATA\_PROPS
 
 ```ts
-const JSX_METADATA_PROPS: Readonly<Set<string>>;
+const JSX_METADATA_PROPS: Readonly<Set<string>>
 ```
 
 Defined in: core/tokens/jsx/props.ts:61

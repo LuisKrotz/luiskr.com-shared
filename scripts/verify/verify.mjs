@@ -27,10 +27,12 @@
  *
  * Escape hatch for local iteration: VERIFY_ONLY=lint,test limits the run.
  *
- * Steps run CONCURRENTLY — they are independent read-only checks (none
- * mutates another's inputs), so serial execution only wasted wall time.
- * Output is buffered per step and printed whole on completion, so
- * interleaved children never corrupt each other's report sections.
+ * Steps run CONCURRENTLY where they are independent read-only checks.
+ * The stored-gate test step is the one exception: it can regenerate the
+ * coverage summaries coverage-gate consumes in a fresh checkout, so those
+ * two form one sequential pipeline inside the parallel fan-out. Output is
+ * buffered per step and printed whole on completion, so interleaved
+ * children never corrupt each other's report sections.
  */
 
 import { spawn } from 'node:child_process'
@@ -101,7 +103,25 @@ const runStep = (name, cmd) =>
     })
   })
 
-await Promise.all(steps.map(([name, cmd]) => runStep(name, cmd)))
+const testStep = steps.find(([name]) => name === 'test')
+const coverageStep = steps.find(([name]) => name === 'coverage-gate')
+const independentSteps = steps.filter(([name]) => name !== 'test' && name !== 'coverage-gate')
+
+const pipelines = independentSteps.map(([name, cmd]) => runStep(name, cmd))
+
+if (testStep && coverageStep) {
+  pipelines.push(
+    (async () => {
+      await runStep(...testStep)
+      await runStep(...coverageStep)
+    })()
+  )
+} else {
+  if (testStep) pipelines.push(runStep(...testStep))
+  if (coverageStep) pipelines.push(runStep(...coverageStep))
+}
+
+await Promise.all(pipelines)
 
 if (failures.length) {
   console.error(`\n✗ verify FAILED: ${failures.join(', ')} — fix before building/committing`)

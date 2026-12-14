@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/locale/fallback](../README.md) / LoaderCopy
 
@@ -26,19 +26,19 @@ Defined in: core/locale/fallback.ts:15
 
 Legacy terminal-style spec lines (English tech log).
 
-***
+---
 
 ### title
 
 ```ts
-title: string;
+title: string
 ```
 
 Defined in: core/locale/fallback.ts:17
 
 Loader headline (brand mark, same across locales).
 
-***
+---
 
 ### stages
 

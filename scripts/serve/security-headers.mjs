@@ -15,7 +15,16 @@
  * `same-origin-allow-opener` semantics via `allow-popups` and its
  * third-party auth iframes cannot declare COEP, so /cms keeps the
  * default `unsafe-none` context — behavior identical to before.
+ *
+ * The module also carries the dist-file allowlist used by loopback
+ * verification servers. Keeping path containment lookup-based — rather
+ * than concatenating request paths into filesystem paths — prevents path
+ * traversal by construction instead of relying on fragile prefix checks.
  */
+
+import fs from 'node:fs'
+import path from 'node:path'
+
 export const COOP = 'Cross-Origin-Opener-Policy'
 
 /** Header name for the embedder policy — mirrors COOP above. */
@@ -64,4 +73,64 @@ export const siteSecurityHeadersMiddleware = (req, res, next) => {
   for (const [key, value] of Object.entries(headers)) res.setHeader(key, value)
 
   next()
+}
+
+/**
+ * Builds an exact URL-path → artifact-path allowlist for a generated dist
+ * tree. Verification servers use the map instead of resolving request input
+ * into a filesystem path, so traversal sequences have no route to a file:
+ * a request can only select a path the build already emitted.
+ *
+ * The traversal is recursive because dist is itself a nested directory tree;
+ * depth is bounded by the static route/layout hierarchy. Symlinks are not
+ * followed — verification serves the emitted artifact files themselves.
+ * @param {string} distDir absolute generated-artifact root
+ * @returns {Map<string, string>} leading-slash URL path to absolute file path
+ */
+export const indexDistFiles = (distDir) => {
+  const root = path.resolve(distDir)
+  const files = new Map()
+
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name)
+
+      if (entry.isDirectory()) {
+        walk(full)
+      } else if (entry.isFile()) {
+        const urlPath = `/${path.relative(root, full).split(path.sep).join('/')}`
+
+        files.set(urlPath, full)
+      }
+    }
+  }
+
+  walk(root)
+
+  return files
+}
+
+/**
+ * Looks up one decoded URL pathname in the dist allowlist. Exact asset paths
+ * win, then directory indexes, then the build's extensionless-page fallback.
+ * No user-controlled segment is concatenated into a filesystem path here —
+ * the input only chooses among keys already present in the allowlist.
+ * @param {Map<string, string>} files map returned by indexDistFiles
+ * @param {string} pathname decoded request pathname beginning with `/`
+ * @returns {string | null} allowlisted absolute artifact path, if present
+ */
+export const lookupDistFile = (files, pathname) => {
+  const direct = files.get(pathname)
+
+  if (direct) return direct
+
+  const trimmed = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
+  const directoryPrefix = trimmed === '/' ? '' : trimmed
+  const directoryIndex = files.get(`${directoryPrefix}/index.html`)
+
+  if (directoryIndex) return directoryIndex
+
+  if (trimmed === '/') return null
+
+  return files.get(`${trimmed}.html`) || null
 }

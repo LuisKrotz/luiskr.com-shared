@@ -1,16 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/scale](../README.md) / sfGalacticVec
 
 ```ts
-function sfGalacticVec(
-   xGal, 
-   yGal, 
-   zGal, 
-   tilt
-): [number, number, number];
+function sfGalacticVec(xGal, yGal, zGal, tilt): [number, number, number]
 ```
 
 Defined in: experiments/star-field/engine/scale.ts:113

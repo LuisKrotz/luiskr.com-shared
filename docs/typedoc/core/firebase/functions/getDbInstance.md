@@ -8,7 +8,7 @@
 function getDbInstance(): Promise<Database>
 ```
 
-Defined in: core/firebase.ts:208
+Defined in: core/firebase.ts:207
 
 Lazily imports firebase/database once and returns the shared RTDB
 instance. Only needed by the CMS write path — public reads use REST.

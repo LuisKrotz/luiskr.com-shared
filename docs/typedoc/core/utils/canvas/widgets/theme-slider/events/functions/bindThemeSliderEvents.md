@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/theme-slider/events](../README.md) / bindThemeSliderEvents
 
 ```ts
-function bindThemeSliderEvents(s): void;
+function bindThemeSliderEvents(s): void
 ```
 
 Defined in: core/utils/canvas/widgets/theme-slider/events.ts:14

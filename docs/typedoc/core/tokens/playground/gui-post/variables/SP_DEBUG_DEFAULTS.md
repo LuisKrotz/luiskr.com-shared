@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_DEBUG\_DEFAULTS
 
 ```ts
 const SP_DEBUG_DEFAULTS: Readonly<{
-  STATS: false;
-  RESOLUTION_SCALE: 2;
-}>;
+  STATS: false
+  RESOLUTION_SCALE: 2
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:94

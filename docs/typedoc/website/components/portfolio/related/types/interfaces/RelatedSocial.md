@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/portfolio/related/types](../README.md) / RelatedSocial
 
@@ -19,7 +19,7 @@ optional link?: string;
 
 Defined in: website/components/portfolio/related/types.ts:27
 
-***
+---
 
 ### network?
 

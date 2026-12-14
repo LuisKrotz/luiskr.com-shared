@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_VIGNETTE\_DEFAULTS
 
 ```ts
 const SP_VIGNETTE_DEFAULTS: Readonly<{
-  ENABLED: false;
-  DARKNESS: 1;
-  OFFSET: 0.5;
-}>;
+  ENABLED: false
+  DARKNESS: 1
+  OFFSET: 0.5
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:62

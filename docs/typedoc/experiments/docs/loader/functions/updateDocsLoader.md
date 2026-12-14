@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [experiments/docs/loader](../README.md) / updateDocsLoader
 
 ```ts
-function updateDocsLoader(
-   view, 
-   msg, 
-   pct
-): void;
+function updateDocsLoader(view, msg, pct): void
 ```
 
 Defined in: experiments/docs/loader.ts:27

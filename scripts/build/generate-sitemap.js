@@ -44,6 +44,7 @@ import { _B_DOCS } from '../../../core/tokens/base.ts'
 import { EARTH_SHARE, STAR_SHARE } from '../../../core/tokens/playground/share.ts'
 import { scanManifest } from '../../build/docs/scan.mjs'
 import { mediaItemsOf, mediaRowsOf } from './route-media.mjs'
+import { htmlToPlainText } from './html-text.mjs'
 import {
   fetchMediaManifest,
   loadMediaManifest,
@@ -88,12 +89,13 @@ for (const slugs of Object.values(LANG_SLUGS)) {
   EXPERIENCE_SEGMENTS.add(slugs.starField)
 }
 
-/** Escapes text for XML element bodies (media titles/descriptions). */
+/** Escapes text for XML element bodies and double-quoted attributes. */
 const escXml = (s) =>
   String(s || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
 
 /**
  * Percent-encodes a URL for sitemap loc emission — bucket keys can carry
@@ -128,14 +130,7 @@ const titleOf = (label, max = 100) => {
 }
 
 /** Strips CMS rich-text markup (tags, <br>, entities) to plain text. */
-const plain = (s) =>
-  String(s || '')
-    .replace(/<br\s*\/?>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/\s+/g, ' ')
-    .trim()
+const plain = (s) => htmlToPlainText(s)
 
 /** Localized search-theme list for one CMS node — every page/project
  *  carries `searchThemes` (patch-all-pages-search-themes.js); the list
@@ -216,7 +211,11 @@ async function run() {
   const manifest = remoteManifest || cachedManifest
 
   if (manifest) {
-    if (remoteManifest) persistMediaManifest(META_DIR, remoteManifest)
+    // Persist even when the listing came from cache: offline builds must
+    // still emit the covers-only probe alongside the full inventory, and
+    // a cache written before that split otherwise leaves the home probe
+    // missing despite already containing every cover key.
+    persistMediaManifest(META_DIR, manifest)
 
     console.log(`Media manifest: ${manifest.size} ${remoteManifest ? 'bucket' : 'cached'} objects`)
   } else {
@@ -618,7 +617,7 @@ async function run() {
     ]
   }
 
-  /** Aggregated media tags for a project page — cover + every item,
+  /** Aggregated media tags for a project page — every rendered item,
    * deduped by resolved asset URL. `loc` binds image:license to the
    * locale's own license page. */
   const projectPageTags = (folder, projectData, projectTitle, loc = 'en') => {
@@ -636,8 +635,6 @@ async function run() {
         ...mediaTagXml(folder, m, label || m?.label, projectTitle, themes, loc, projectData?.date)
       )
     }
-
-    if (projectData?.cover) pushMediaTag(projectData.cover)
 
     for (const m of mediaItemsOf(projectData)) pushMediaTag(m)
 
@@ -954,13 +951,7 @@ async function run() {
   /** Localized llms.txt — swaps the intro line for the locale's about text. */
   const localizedLlms = (loc) => {
     const raw = translations[loc]?.pages?.about?.col1?.[0]
-    const bio = String(raw || '')
-      .replace(/<br\s*\/?>/gi, ' ')
-      .replace(/<[^>]+>/g, '')
-      .replace(/&nbsp;/gi, ' ')
-      .replace(/&amp;/gi, '&')
-      .replace(/\s+/g, ' ')
-      .trim()
+    const bio = htmlToPlainText(raw)
 
     if (!bio) return llmsTemplate
 
@@ -980,9 +971,40 @@ async function run() {
     }
   }
 
+  /**
+   * China-operated AI/training crawlers. Search engines keep the normal
+   * `User-agent: *` crawl path below; these mixed search/training agents are
+   * excluded because their media fan-out creates object-storage egress cost.
+   * robots.txt is a policy signal, not edge enforcement — Cloudflare Bot
+   * Management/WAF remains the enforcing layer for non-compliant crawlers.
+   */
+  const CHINA_AI_CRAWLERS = [
+    'Bytespider',
+    'Bytedance',
+    'Doubao',
+    'Baiduspider',
+    'PetalBot',
+    'Kimi',
+    'Moonshot',
+    'DeepSeek',
+    'Qwen',
+    'Tongyi',
+    'ChatGLM',
+    'GLM',
+    'Pangu',
+    'Yuanbao',
+    'Hunyuan',
+    'YiBot',
+    'MiniMax',
+    'iFlytek',
+  ]
+
   /** Emits root or localized crawl policy with its sitemap discovery URLs. */
-  const robotsDoc = (sitemapUrl, extraUrls = []) =>
-    `User-agent: *\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
+  const robotsDoc = (sitemapUrl, extraUrls = []) => {
+    const chinaAiBlock = `${CHINA_AI_CRAWLERS.map((agent) => `User-agent: ${agent}`).join('\n')}\nDisallow: /\n\n`
+
+    return `${chinaAiBlock}User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=yes\nAllow: /\nDisallow: /cms\nDisallow: /admin\nDisallow: /langs/\nDisallow: /docs-content/\nDisallow: /deploy-info/\nDisallow: /meta/\nDisallow: /docs/coverage\n\nSitemap: ${sitemapUrl}${extraUrls.map((u) => `\nSitemap: ${u}`).join('')}\n`
+  }
 
   fs.writeFileSync(path.join(META_DIR, 'sitemap-en.xml'), sitemapDoc(enUrls), 'utf-8')
 

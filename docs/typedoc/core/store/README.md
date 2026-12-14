@@ -1,6 +1,6 @@
 [**luiskr.com**](../../README.md)
 
-***
+---
 
 [luiskr.com](../../README.md) / core/store
 
@@ -18,7 +18,7 @@
 
 Re-exports [StoreState](state/interfaces/StoreState.md)
 
-***
+---
 
 ### default
 

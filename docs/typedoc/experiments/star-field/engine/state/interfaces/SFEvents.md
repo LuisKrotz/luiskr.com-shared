@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/star-field/engine/state](../README.md) / SFEvents
 
@@ -22,7 +22,7 @@ Defined in: experiments/star-field/engine/state.ts:13
 
 `void`
 
-***
+---
 
 ### onProgress?
 
@@ -32,7 +32,7 @@ optional onProgress?: SFProgressFn;
 
 Defined in: experiments/star-field/engine/state.ts:14
 
-***
+---
 
 ### onSelect?
 
@@ -42,7 +42,7 @@ optional onSelect?: SFBodyFn;
 
 Defined in: experiments/star-field/engine/state.ts:15
 
-***
+---
 
 ### onApproach?
 
@@ -52,7 +52,7 @@ optional onApproach?: SFBodyFn;
 
 Defined in: experiments/star-field/engine/state.ts:16
 
-***
+---
 
 ### onHover?
 
@@ -72,7 +72,7 @@ Defined in: experiments/star-field/engine/state.ts:17
 
 `void`
 
-***
+---
 
 ### onHoverMove?
 
@@ -100,7 +100,7 @@ Defined in: experiments/star-field/engine/state.ts:18
 
 `void`
 
-***
+---
 
 ### onLost?
 

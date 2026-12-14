@@ -57,7 +57,7 @@ Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:9
 ### frame()
 
 ```ts
-frame(dt): boolean;
+frame(delta_seconds): boolean;
 ```
 
 Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:16
@@ -66,7 +66,7 @@ Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:16
 
 #### Parameters
 
-##### dt
+##### delta\_seconds
 
 `number`
 
@@ -115,20 +115,20 @@ Ok on a live surface, Err(JsValue) on failure.
 ### resize()
 
 ```ts
-resize(w, h): void;
+resize(width, height): void;
 ```
 
 Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:34
 
-`resize` — device px — the `res` uniform.
+`resize` — device px — the `resolution_dev` uniform.
 
 #### Parameters
 
-##### w
+##### width
 
 `number`
 
-##### h
+##### height
 
 `number`
 
@@ -144,84 +144,84 @@ Backing size in device pixels.
 
 ```ts
 set_colors(
-   tr,
-   tg,
-   tb,
-   ta,
-   fr,
-   fg,
-   fb,
-   fa,
-   hr,
-   hg,
-   hb,
-   ha,
-   hair
+   track_red,
+   track_green,
+   track_blue,
+   track_alpha,
+   fill_red,
+   fill_green,
+   fill_blue,
+   fill_alpha,
+   head_red,
+   head_green,
+   head_blue,
+   head_alpha,
+   hairline_half
 ): void;
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:44
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:47
 
 `set_colors` — push the live theme colors (computed style read
 once per theme flip — the shader never sees CSS vars).
 
 #### Parameters
 
-##### tr
+##### track\_red
 
 `number`
 
-##### tg
+##### track\_green
 
 `number`
 
-##### tb
+##### track\_blue
 
 `number`
 
-##### ta
+##### track\_alpha
 
 `number`
 
 Track ring rgba 0-1.
 
-##### fr
+##### fill\_red
 
 `number`
 
-##### fg
+##### fill\_green
 
 `number`
 
-##### fb
+##### fill\_blue
 
 `number`
 
-##### fa
+##### fill\_alpha
 
 `number`
 
 Progress arc rgba 0-1.
 
-##### hr
+##### head\_red
 
 `number`
 
-##### hg
+##### head\_green
 
 `number`
 
-##### hb
+##### head\_blue
 
 `number`
 
-##### ha
+##### head\_alpha
 
 `number`
 
 Arc-tip dot rgba 0-1.
 
-##### hair
+##### hairline\_half
 
 `number`
 
@@ -236,20 +236,20 @@ Hairline half-width in device px.
 ### set\_size()
 
 ```ts
-set_size(_w, _h): void;
+set_size(_width, _height): void;
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:50
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:67
 
 `set_size` — CSS px (contract parity; unused — device px only).
 
 #### Parameters
 
-##### \_w
+##### \_width
 
 `number`
 
-##### \_h
+##### \_height
 
 `number`
 
@@ -267,7 +267,7 @@ CSS size — unused.
 set_tiles(values): number;
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:58
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:75
 
 `set_tiles` — upload the per-button sheet (8 f32s per tile — see
 module doc). Recreates the storage buffer on growth, rebinds.

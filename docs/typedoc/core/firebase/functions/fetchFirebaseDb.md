@@ -8,7 +8,7 @@
 function fetchFirebaseDb(path): Promise<DbSnapshot>
 ```
 
-Defined in: core/firebase.ts:486
+Defined in: core/firebase.ts:485
 
 Lightweight HTTP REST reader for the Realtime Database: GETs
 `<db>/<path>.json` and wraps the payload in a snapshot-shaped

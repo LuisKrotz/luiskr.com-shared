@@ -245,10 +245,12 @@ text replaces the served one outright since it is a strict superset.
 
 Schedules the component's print-tier adoption. `?tiers` sheets keep
 their `@media print`/`@page` blocks out of `base` behind a lazy
-`rcss-print` chunk — importing during idle keeps paper rules off the
-mount path while landing them long before a real print snapshot. The
-adopted sheet is permanent: print rules match nothing on screen, so
-neither unmount nor tier growth ever removes them.
+`rcss-print` chunk. The idle fetch waits for window load first:
+requestIdleCallback's timeout can otherwise fire during the initial
+network waterfall and put paper-only CSS in the critical dependency
+chain. After load it still lands long before a real print snapshot.
+The adopted sheet is permanent: print rules match nothing on screen,
+so neither unmount nor tier growth ever removes them.
 - `@param` tiered the component's `?tiers` module.
 
 ### (module scope)

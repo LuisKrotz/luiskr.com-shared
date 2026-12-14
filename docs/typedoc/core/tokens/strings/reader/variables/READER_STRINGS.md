@@ -7,6 +7,7 @@
 ```ts
 const READER_STRINGS: Readonly<{
   STATIC_COPY_LABEL: 'Static page copy'
+  WINDOW_HERO_DIMS: '__LK_READER_HERO_DIMS'
 }>
 ```
 

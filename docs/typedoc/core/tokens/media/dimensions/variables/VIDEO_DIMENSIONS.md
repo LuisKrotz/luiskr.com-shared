@@ -11,7 +11,7 @@ const VIDEO_DIMENSIONS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/media/dimensions.ts:65
+Defined in: core/tokens/media/dimensions.ts:73
 
 Frozen video dimension map — sole declaration site for these tokens; consumers read
 members and never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes

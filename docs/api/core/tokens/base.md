@@ -96,11 +96,6 @@ BEM block fragment "b skeleton" — composed by the token groups below into full
 
 BEM block fragment "b carousel" — composed by the token groups below into full class names.
 
-### `_B_COOKIES`
-
-BEM block fragment `cookies` — declared once here; every domain class token composes from
-this fragment (zero-hardcoding rule 9).
-
 ### `_B_SITE_TOAST`
 
 BEM block fragment "b site toast" — composed by the token groups below into full class names.
@@ -416,10 +411,6 @@ fragment (zero-hardcoding rule 9).
 ### `_B_PREF_THEME_BTN`
 
 BEM block fragment "b pref theme btn" — composed by the token groups below into full class names.
-
-### `_B_COOKIES_BUTTONS`
-
-BEM block fragment "b cookies buttons" — composed by the token groups below into full class names.
 
 ### `_B_FLAG_CANVAS`
 

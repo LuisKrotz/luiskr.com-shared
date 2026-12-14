@@ -8,7 +8,7 @@
 function preparePrint(host): void
 ```
 
-Defined in: website/components/carousel/mentions-deck/print.ts:28
+Defined in: website/components/carousel/mentions-deck/print.ts:29
 
 Arms the printable form: freezes the posers so no measure/applyPoses
 call between the prepare event and the snapshot can restore the fan

@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [website/views/project/types](../README.md) / ProjectTranslations
 
-Defined in: website/views/project/types.ts:48
+Defined in: website/views/project/types.ts:49
 
 The project's translation node — `title`, `noindex` SEO flag,
 `folder` CDN prefix, `cover`, and `sections` (array of SectionChild arrays).
@@ -24,7 +24,7 @@ Index signature preserves CMS fields the view doesn't consume.
 optional title?: string;
 ```
 
-Defined in: website/views/project/types.ts:49
+Defined in: website/views/project/types.ts:50
 
 ---
 
@@ -34,7 +34,7 @@ Defined in: website/views/project/types.ts:49
 optional noindex?: boolean;
 ```
 
-Defined in: website/views/project/types.ts:50
+Defined in: website/views/project/types.ts:51
 
 ---
 
@@ -44,7 +44,7 @@ Defined in: website/views/project/types.ts:50
 optional folder?: string;
 ```
 
-Defined in: website/views/project/types.ts:51
+Defined in: website/views/project/types.ts:52
 
 ---
 
@@ -54,7 +54,7 @@ Defined in: website/views/project/types.ts:51
 optional cover?: CoverMedia;
 ```
 
-Defined in: website/views/project/types.ts:52
+Defined in: website/views/project/types.ts:53
 
 ---
 
@@ -64,4 +64,4 @@ Defined in: website/views/project/types.ts:52
 optional sections?: SectionChild[][];
 ```
 
-Defined in: website/views/project/types.ts:53
+Defined in: website/views/project/types.ts:54

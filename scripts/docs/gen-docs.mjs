@@ -14,7 +14,7 @@
  */
 
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
-import { join, relative, dirname, basename } from 'node:path'
+import { join, relative, dirname, basename, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
@@ -167,6 +167,9 @@ const areaMeta = (dir) => {
 }
 
 const files = SRC_DIRS.flatMap((d) => walk(d)).sort()
+
+/** Converts host filesystem separators to the portable URL/markdown form. */
+const portablePath = (value) => value.split(sep).join('/')
 
 // dir (root-relative) → [{rel, header, members}] — the grouping that
 // drives both the per-dir page folders and the index sections.
@@ -324,7 +327,7 @@ for (const [dir, entries] of areas) {
 
   for (const { rel, header } of entries) {
     // Link path is relative to the index — dir/ prefix when nested.
-    const page = `${dir ? `${dir}/` : ''}${basename(rel).replace(/\.(ts|tsx|js|mjs)$/, '')}.md`
+    const page = `${dir ? `${portablePath(dir)}/` : ''}${basename(rel).replace(/\.(ts|tsx|js|mjs)$/, '')}.md`
 
     idx.push(`| [\`${basename(rel)}\`](${page}) | ${esc(short(header?.desc || '—'))} |`)
   }

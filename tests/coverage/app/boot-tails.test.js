@@ -12,7 +12,8 @@ import { APP_CLASSES } from '@core/tokens/classes/app.js'
 import { ANIMATION_DURATIONS } from '@core/tokens/motion/animation.js'
 import { ROUTE_NAMES } from '@core/tokens/routes/names.js'
 import { VIEW_TAGS } from '@core/tokens/elements/views.js'
-import { POINTER_EVENTS } from '@core/tokens/events/dom.js'
+import { POINTER_EVENTS, WINDOW_EVENTS } from '@core/tokens/events/dom.js'
+import { STATE_STRINGS } from '@core/tokens/strings/state.js'
 
 /** Timer flush — yields one macrotask so deferred boot callbacks run. */
 const flush = (ms = 0) => new Promise((resolve) => setTimeout(resolve, ms))
@@ -29,8 +30,16 @@ describe('app boot tails', () => {
     // Capture the ResizeObserver callback so the body-growth path can be
     // driven deterministically instead of racing happy-dom's resize loop.
     const savedRO = globalThis.ResizeObserver
+    const savedRaf = globalThis.requestAnimationFrame
+    const rafCallbacks = []
     let roCb = null
     let observedEl = null
+
+    globalThis.requestAnimationFrame = (cb) => {
+      rafCallbacks.push(cb)
+
+      return rafCallbacks.length
+    }
 
     globalThis.ResizeObserver = class {
       constructor(cb) {
@@ -68,16 +77,77 @@ describe('app boot tails', () => {
       expect(c._updateViewContent).toHaveBeenCalled()
       expect(observedEl).toBe(document.body)
 
-      // Document growth re-runs the scroll bookkeeping — this is what
-      // keeps first-load nav ink correct once async content arrives.
+      // Document growth measures inside the post-layout observer delivery,
+      // while the nav-affecting scroll write still coalesces into one rAF.
+      const measureBaseline = c.updateSectionTops.mock.calls.length
+      const scrollBaseline = c.checkScroll.mock.calls.length
+      const rafBaseline = rafCallbacks.length
+
+      roCb()
       roCb()
 
-      expect(c.checkScroll).toHaveBeenCalled()
+      expect(rafCallbacks).toHaveLength(rafBaseline + 1)
+      expect(c.updateSectionTops).toHaveBeenCalledTimes(measureBaseline + 2)
+
+      rafCallbacks[rafBaseline]()
+
+      expect(c.updateSectionTops).toHaveBeenCalledTimes(measureBaseline + 2)
+      expect(c.checkScroll).toHaveBeenCalledTimes(scrollBaseline + 1)
     } finally {
       router.currentRoute = prevRoute
 
       if (savedRO === undefined) delete globalThis.ResizeObserver
       else globalThis.ResizeObserver = savedRO
+
+      if (savedRaf === undefined) delete globalThis.requestAnimationFrame
+      else globalThis.requestAnimationFrame = savedRaf
+    }
+  })
+
+  test('mountAppShell — skips a duplicate idle measure after the observer measured sections', async () => {
+    const savedRO = globalThis.ResizeObserver
+    const savedRic = window.requestIdleCallback
+
+    delete globalThis.ResizeObserver
+
+    window.requestIdleCallback = (cb) => {
+      cb()
+
+      return 1
+    }
+
+    const c = {
+      initInputListeners: jest.fn(),
+      loadData: jest.fn(),
+      subscribe: jest.fn(),
+      $: jest.fn(() => null),
+      addScopedListener: jest.fn(),
+      _updateViewContent: jest.fn(),
+      updateSectionTops: jest.fn(),
+      checkScroll: jest.fn(),
+      routeLoading: false,
+      currentViewTag: null,
+      _sectionsMeasured: true,
+    }
+
+    const prevRoute = router.currentRoute
+
+    router.currentRoute = null
+
+    try {
+      mountAppShell(c)
+
+      await flush()
+
+      expect(c.updateSectionTops).not.toHaveBeenCalled()
+    } finally {
+      router.currentRoute = prevRoute
+
+      if (savedRO === undefined) delete globalThis.ResizeObserver
+      else globalThis.ResizeObserver = savedRO
+
+      if (savedRic === undefined) delete window.requestIdleCallback
+      else window.requestIdleCallback = savedRic
     }
   })
 
@@ -176,6 +246,38 @@ describe('app boot tails', () => {
     } finally {
       router.currentRoute = prevRoute
       window.history.replaceState({}, '', prevUrl)
+    }
+  })
+
+  test('mountAppShell — defers the full media inventory until window load', () => {
+    const readyState = Object.getOwnPropertyDescriptor(document, 'readyState')
+
+    Object.defineProperty(document, 'readyState', {
+      configurable: true,
+      get: () => STATE_STRINGS.LOADING,
+    })
+
+    const c = {
+      initInputListeners: jest.fn(),
+      loadData: jest.fn(),
+      subscribe: jest.fn(),
+      $: jest.fn(() => null),
+      addScopedListener: jest.fn(),
+      _updateViewContent: jest.fn(),
+      updateSectionTops: jest.fn(),
+      checkScroll: jest.fn(),
+      routeLoading: false,
+      currentViewTag: null,
+    }
+
+    try {
+      mountAppShell(c)
+      window.dispatchEvent(new window.Event(WINDOW_EVENTS.LOAD))
+
+      expect(c.loadData).toHaveBeenCalled()
+    } finally {
+      if (readyState) Object.defineProperty(document, 'readyState', readyState)
+      else delete document.readyState
     }
   })
 

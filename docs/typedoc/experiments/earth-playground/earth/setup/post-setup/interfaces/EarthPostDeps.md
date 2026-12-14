@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/setup/post-setup](../README.md) / EarthPostDeps
 
@@ -13,27 +13,27 @@ earths post deps.
 ### TSL
 
 ```ts
-TSL: __module;
+TSL: __module
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:27
 
-***
+---
 
 ### RenderPipeline
 
 ```ts
-RenderPipeline: typeof RenderPipeline;
+RenderPipeline: typeof RenderPipeline
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:28
 
-***
+---
 
 ### bloom
 
 ```ts
-bloom: (node, strength?, radius?, threshold?) => BloomNode;
+bloom: (node, strength?, radius?, threshold?) => BloomNode
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:29
@@ -60,12 +60,12 @@ Defined in: experiments/earth-playground/earth/setup/post-setup.ts:29
 
 `BloomNode`
 
-***
+---
 
 ### chromaticAberration
 
 ```ts
-chromaticAberration: (node, strength?, center?, scale?) => ChromaticAberrationNode;
+chromaticAberration: (node, strength?, center?, scale?) => ChromaticAberrationNode
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:30
@@ -92,12 +92,12 @@ Defined in: experiments/earth-playground/earth/setup/post-setup.ts:30
 
 `ChromaticAberrationNode`
 
-***
+---
 
 ### film
 
 ```ts
-film: (inputNode, intensityNode?, uvNode?) => FilmNode;
+film: (inputNode, intensityNode?, uvNode?) => FilmNode
 ```
 
 Defined in: experiments/earth-playground/earth/setup/post-setup.ts:31

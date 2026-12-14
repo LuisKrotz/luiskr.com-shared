@@ -15,7 +15,7 @@ const SOCIAL_URLS: Readonly<{
 }>
 ```
 
-Defined in: core/tokens/media/urls.ts:27
+Defined in: core/tokens/media/urls.ts:29
 
 Frozen social URL map — sole declaration site for these tokens; consumers read members and
 never re-declare the strings (zero-hardcoding rules 4–5). Object.freeze makes the token

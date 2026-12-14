@@ -9,6 +9,7 @@
 import { describe, test, expect, jest } from '@jest/globals'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
 import { APP_IDS } from '@core/tokens/ids/app.js'
+import { STATE_CLASSES } from '@core/tokens/classes/state.js'
 
 jest.unstable_mockModule('@core/utils/service-worker.js', () => ({
   registerSiteServiceWorker: jest.fn(),
@@ -131,7 +132,35 @@ describe('main.js afterFirstPaint tails', () => {
     }
   })
 
-  test('non-paint entries leave the deferral armed until the bounded timer', async () => {
+  test('intro-skip mounts immediately instead of waiting for a hidden veil', async () => {
+    jest.useFakeTimers()
+    jest.resetModules()
+    ensureApp()
+    document.documentElement.classList.add(STATE_CLASSES.INTRO_SKIP)
+
+    const { instances, restore } = installFakePO()
+
+    try {
+      const { bootPromise } = await import('@/main.js')
+
+      await jest.advanceTimersByTimeAsync(0)
+
+      // No paint entry and nowhere near FIRST_PAINT_BOOT_MS — the skipped
+      // veil means the mount gate is already open.
+      expect(window.router).toBeTruthy()
+
+      await jest.advanceTimersByTimeAsync(800)
+      await bootPromise
+    } finally {
+      document.documentElement.classList.remove(STATE_CLASSES.INTRO_SKIP)
+      restore()
+      jest.useRealTimers()
+    }
+
+    expect(instances.length).toBe(0)
+  })
+
+  test('non-paint entries yield to the always-armed frame fallback', async () => {
     jest.useFakeTimers()
     jest.resetModules()
     ensureApp()
@@ -145,14 +174,14 @@ describe('main.js afterFirstPaint tails', () => {
 
       await jest.advanceTimersByTimeAsync(100)
 
-      expect(window.router).toBeUndefined()
+      // The observer did not fire, but the double-frame arm — not the
+      // 800ms paint-less ceiling — is the active-engine fallback.
+      expect(window.router).toBeTruthy()
+      expect(instances.every((ob) => ob.disconnected)).toBe(true)
 
       await jest.advanceTimersByTimeAsync(800)
 
       await bootPromise
-
-      expect(window.router).toBeTruthy()
-      expect(instances.every((ob) => ob.disconnected)).toBe(true)
     } finally {
       restore()
       jest.useRealTimers()
@@ -210,6 +239,7 @@ describe('main.js afterFirstPaint tails', () => {
       warmBootstrap: () => {
         throw warmError
       },
+      warmBootstrapProjects: () => {},
     }))
 
     const { instances, restore } = installFakePO()
@@ -229,6 +259,7 @@ describe('main.js afterFirstPaint tails', () => {
       restore()
       jest.unstable_mockModule('@core/utils/data/db.js', () => ({
         warmBootstrap: () => {},
+        warmBootstrapProjects: () => {},
       }))
     }
   })

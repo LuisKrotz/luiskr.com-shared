@@ -49,6 +49,8 @@ import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
 import puppeteer from 'puppeteer-core'
 
+import { indexDistFiles, lookupDistFile } from '../serve/security-headers.mjs'
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const DIST_DIR = path.join(ROOT, 'dist')
 const REPORT_DIR = path.join(ROOT, 'reports', 'print-check')
@@ -186,32 +188,37 @@ const MIME = {
   '.bin': 'application/octet-stream',
 }
 
+/**
+ * Starts the loopback static server for dist. Request paths select entries
+ * from the prebuilt artifact allowlist; they are never concatenated into
+ * filesystem paths, so traversal input has no file-system effect.
+ * @returns {Promise<{server: import('node:http').Server, port: number}>} listening server and port
+ */
 function serveDist() {
+  const files = indexDistFiles(DIST_DIR)
   const server = http.createServer((req, res) => {
     const url = decodeURIComponent((req.url || '/').split('?')[0])
-    let file = path.join(DIST_DIR, url)
-    if (!file.startsWith(DIST_DIR)) {
-      res.writeHead(403)
-      res.end()
-      return
-    }
-    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html')
-    if (!fs.existsSync(file) && fs.existsSync(`${file}.html`)) file = `${file}.html`
+    let file = lookupDistFile(files, url)
+
     // Mirrors firebase.json's rewrite ladder: a real 404 page wins when
     // the build emits one, else the `** → /index.html` SPA fallback —
     // an unmatched route boots the app and the router renders NotFound,
     // which is what production prints for /404.
-    if (!fs.existsSync(file)) file = path.join(DIST_DIR, '404', 'index.html')
-    if (!fs.existsSync(file)) file = path.join(DIST_DIR, 'index.html')
-    if (!fs.existsSync(file)) {
+    if (!file) file = lookupDistFile(files, '/404/')
+    if (!file) file = lookupDistFile(files, '/')
+
+    if (!file) {
       res.writeHead(404)
       res.end('not found')
       return
     }
+
     const ext = path.extname(file).toLowerCase()
+
     res.writeHead(200, { 'content-type': MIME[ext] || 'application/octet-stream' })
     fs.createReadStream(file).pipe(res)
   })
+
   return new Promise((resolve) =>
     server.listen(0, '127.0.0.1', () => resolve({ server, port: server.address().port }))
   )
@@ -321,7 +328,6 @@ try {
           'expand-modal',
           'media-expanded',
           'site-toast',
-          'cookie-banner',
           'stats-hud',
           'skip-link',
           'print-src',

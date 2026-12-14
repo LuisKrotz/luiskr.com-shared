@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/predictive-loader](../README.md) / predictiveLoader
 
 ```ts
-const predictiveLoader: PredictiveLoader;
+const predictiveLoader: PredictiveLoader
 ```
 
 Defined in: core/predictive-loader.ts:191

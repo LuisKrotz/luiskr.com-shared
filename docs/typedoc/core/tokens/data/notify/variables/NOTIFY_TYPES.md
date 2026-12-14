@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/data/notify](../README.md) / NOTIFY\_TYPES
 
 ```ts
 const NOTIFY_TYPES: Readonly<{
-  ERROR: "error";
-  INFO: "info";
-  SUCCESS: "success";
-}>;
+  ERROR: 'error'
+  INFO: 'info'
+  SUCCESS: 'success'
+}>
 ```
 
 Defined in: core/tokens/data/notify.ts:16

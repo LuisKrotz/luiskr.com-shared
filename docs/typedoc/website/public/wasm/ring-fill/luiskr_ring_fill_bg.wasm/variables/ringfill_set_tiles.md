@@ -8,7 +8,7 @@
 const ringfill_set_tiles: (a, b, c) => number
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:11
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:26
 
 ## Parameters
 

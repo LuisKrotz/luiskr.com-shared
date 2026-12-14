@@ -14,7 +14,7 @@
  *      inlined ES5 loader (scripts/build/browser-loader.js) + the tier/polyfill
  *      manifest, so every visitor downloads only the bundle their engine
  *      can execute. Modern browsers and Lighthouse get the default
- *      es2026/esnext bundle with zero polyfills and zero prefixes.
+ *      es2026 bundle with zero polyfills and zero prefixes.
  *
  * Invoked by `yarn build` AFTER the prebuild verify gate passes.
  */
@@ -47,6 +47,7 @@ import { genOnnxModels } from './gen-onnx-models.mjs'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..', '..', '..')
 const DIST = path.join(ROOT, 'dist')
+const VITE_BIN = path.join(ROOT, 'node_modules', 'vite', 'bin', 'vite.js')
 
 /**
  * Spawns a build step with inherited stdio and a 30s heartbeat on stderr —
@@ -133,9 +134,11 @@ const buildTier = (t, i, first) => {
   // below could pick the old index-*.js, pointing visitors at dead code.
   withFsRetry(() => fs.rmSync(path.join(DIST, 'v', t.name), { recursive: true, force: true }))
 
+  // Windows has no `yarn` executable on spawn()'s direct-exec path — only
+  // corepack shims — so invoke vite's own node entrypoint instead.
   return run(
-    'yarn',
-    ['vite', 'build'],
+    process.execPath,
+    [VITE_BIN, 'build'],
     {
       LK_TARGET: t.name,
       LK_EMPTY_OUTDIR: first && !process.env.LK_KEEP_DIST ? '1' : '0',
@@ -541,6 +544,33 @@ if (fs.existsSync(swPath)) {
     /\{url:"index\.html",revision:"[^"]+"\}/,
     `{url:"index.html",revision:"${htmlHash}"}`
   )
+
+  // Navigations must race the network before the precached shell: the
+  // default createHandlerBoundToURL route is cache-first, so after a
+  // deploy a returning tab can boot the old HTML, request chunks the new
+  // hosting revision no longer carries, and Chrome reports them as
+  // module-MIME failures when the SPA catch-all answers HTML. no-cache
+  // also bypasses the HTTP cache's legacy max-age shell — otherwise the
+  // network-first fetch can replay the same stale HTML without touching
+  // the network. Falling back to the precached shell preserves offline
+  // navigation without pinning online visitors to a stale deploy.
+  const navigationRouteRe =
+    /e\.registerRoute\(new e\.NavigationRoute\(e\.createHandlerBoundToURL\("index\.html"\),\{denylist:(\[[^\n]+?\])\}\)\)/
+
+  const navigationRoute = sw.match(navigationRouteRe)
+
+  const networkFirstNavigation = sw.includes('throw new Error("navigation "+(n?n.status:0))')
+
+  if (!navigationRoute && !networkFirstNavigation) {
+    throw new Error('could not locate generated navigation route')
+  }
+
+  if (navigationRoute) {
+    sw = sw.replace(
+      navigationRouteRe,
+      'e.registerRoute(new e.NavigationRoute((()=>{const r=e.createHandlerBoundToURL("index.html");return async t=>{try{const n=await fetch(t.request,{cache:"no-cache"});if(n&&n.ok)return n;throw new Error("navigation "+(n?n.status:0))}catch(o){return r(t)}}})(),{denylist:$1}))'
+    )
+  }
 
   // Only re-emit siblings that already exist — an uncompressed SW keeps
   // its served shape rather than gaining .br/.gz it never had.

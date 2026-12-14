@@ -2,9 +2,9 @@
 
 UI-state mutations: dialog open toggles, the genie-zoom
 
-| | |
-|---|---|
-| **Source** | `src/core\store\mutations\ui.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\store\mutations\ui.ts`                          |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

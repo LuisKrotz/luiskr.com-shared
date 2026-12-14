@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-scene](../README.md) / SP\_CLOUD\_SHADOW\_DEFAULTS
 
 ```ts
 const SP_CLOUD_SHADOW_DEFAULTS: Readonly<{
-  DISTANCE: 1.2;
-  INTENSITY: 0.8;
-  COLOR: 3358809;
-}>;
+  DISTANCE: 1.2
+  INTENSITY: 0.8
+  COLOR: 3358809
+}>
 ```
 
 Defined in: core/tokens/playground/gui-scene.ts:39

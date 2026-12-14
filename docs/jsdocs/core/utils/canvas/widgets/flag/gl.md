@@ -2,9 +2,9 @@
 
 GL lifecycle for the shared FlagRenderer: lazy context
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\flag\gl.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\flag\gl.ts`                |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

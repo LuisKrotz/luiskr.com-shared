@@ -12,6 +12,7 @@
 
 - [mediaBudget](functions/mediaBudget.md)
 - [videoAutoplayAllowed](functions/videoAutoplayAllowed.md)
+- [carouselThumbNeedsEager](functions/carouselThumbNeedsEager.md)
 - [smallMediaBox](functions/smallMediaBox.md)
 - [ladderCeiling](functions/ladderCeiling.md)
 - [prefersScaledVideo](functions/prefersScaledVideo.md)

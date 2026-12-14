@@ -1,19 +1,19 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/playground/gui-post](../README.md) / SP\_ANAMORPHIC\_DEFAULTS
 
 ```ts
 const SP_ANAMORPHIC_DEFAULTS: Readonly<{
-  ENABLED: false;
-  INTENSITY: 0.5;
-  THICKNESS: 2;
-  SIZE: 0.2;
-  COLOR: 16777215;
-  INNER_FADE: 0.08;
-  OUTER_FADE: 0.08;
-}>;
+  ENABLED: false
+  INTENSITY: 0.5
+  THICKNESS: 2
+  SIZE: 0.2
+  COLOR: 16777215
+  INNER_FADE: 0.08
+  OUTER_FADE: 0.08
+}>
 ```
 
 Defined in: core/tokens/playground/gui-post.ts:35

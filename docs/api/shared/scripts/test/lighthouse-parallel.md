@@ -33,6 +33,30 @@ report straight into .lighthouseci/ in lhci's lhr-* naming.
 - `@param` {string} outPath report destination
 - `@returns` {Promise<void>} resolves on exit 0
 
+### `ROBOTS_FETCH_EXPLANATION`
+
+Lighthouse explanation emitted only when the robots resource cannot be fetched.
+
+### `RETRY_BASE_DELAY_MS`
+
+Base delay before a retry; multiplied by the attempt number.
+
+### `RETRY_JITTER_MS`
+
+Random retry spread so simultaneous worker failures do not relaunch in lockstep.
+
+### `robotsFetchFailed`
+
+Detects a robots.txt probe failure in a completed Lighthouse report. The
+probe uses Chrome's `Network.loadNetworkResource` with a two-second cap;
+during the first cold parallel runs the preview can be compressing large
+sibling-less JSON payloads, so this is a retryable local-infrastructure
+flake rather than a page defect. A genuinely invalid robots file is not
+retried here: it reaches the configured assertion matrix unchanged.
+
+- `@param` {string} outPath report destination
+- `@returns` {boolean} true when the robots audit could not fetch the file
+
 ### `runJobWithRetry`
 
 Parallel Chrome launches flake intermittently (NO_NAVSTART trace

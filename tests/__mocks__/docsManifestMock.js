@@ -3,8 +3,9 @@
  * @description Jest stand-in for `virtual:docs-manifest` — a small
  * deterministic tree exercising every node kind (nested dirs, markdown,
  * code, json, html, media, oversized binary) plus a case-merged subtree
- * ('src/app' lists children whose real paths keep 'App/…' casing, as
- * mergeCaseCollisions produces) so the wire's rel-override arm hydrates.
+ * ('src/app' lists a mixed-case 'Sub/' child whose public path is the
+ * canonical lowercase 'sub/', as mergeCaseCollisions produces) so the
+ * wire's rel-override arm hydrates.
  * The fixture is written in the verbose scan shape for readability and
  * exported through the real shared encoder — the runtime hydrates it
  * back, so tests assert on the same DocsNode tree production sees.
@@ -123,13 +124,13 @@ const MANIFEST = {
           name: 'app',
           path: 'src/app',
           children: [
-            // Case-merge survivors — 'App/' was absorbed under 'app/' but
-            // these nodes keep their real rel path/id for the fetch URL.
+            // Case-merge survivors — 'App/' was absorbed under 'app/' and
+            // every public path/id uses the canonical lowercase directory.
             {
               type: 'file',
               name: 'x.ts',
-              path: 'src/App/x.ts',
-              id: 'src:App/x.ts',
+              path: 'src/app/x.ts',
+              id: 'src:app/x.ts',
               format: 'code',
               size: 10,
               mtime: '2024-06-01T12:00:00.000Z',
@@ -137,14 +138,14 @@ const MANIFEST = {
             },
             {
               type: 'dir',
-              name: 'sub',
-              path: 'src/App/sub',
+              name: 'Sub',
+              path: 'src/app/sub',
               children: [
                 {
                   type: 'file',
                   name: 'y.ts',
-                  path: 'src/App/sub/y.ts',
-                  id: 'src:App/sub/y.ts',
+                  path: 'src/app/sub/y.ts',
+                  id: 'src:app/sub/y.ts',
                   format: 'code',
                   size: 20,
                   mtime: '2024-06-01T12:00:00.000Z',

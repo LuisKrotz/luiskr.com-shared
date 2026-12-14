@@ -1,6 +1,6 @@
 # `website\tests\coverage\components\feedback\print-chrome-wrapup-tails.test.js`
 
-Coverage tails for feedback/CookieBanner.tsx +
+Coverage tails for feedback/SiteToast.tsx — the
 
 |                |                                                                                    |
 | -------------- | ---------------------------------------------------------------------------------- |

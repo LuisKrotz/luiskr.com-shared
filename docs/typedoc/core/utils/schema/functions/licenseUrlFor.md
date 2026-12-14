@@ -8,7 +8,7 @@
 function licenseUrlFor(lang?): string
 ```
 
-Defined in: core/utils/schema.ts:118
+Defined in: core/utils/schema.ts:119
 
 Absolute license-page URL for a locale — ImageObject.license /
 acquireLicensePage targets and the sitemap <image:license> all resolve

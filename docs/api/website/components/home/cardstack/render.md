@@ -17,6 +17,15 @@ One-word segments pass through untouched.
 - `@param` line A single title segment (no `<br>` markup left).
 - `@returns` The two half-lines, or the segment itself when it holds a
 
+### `coverProbeSettled`
+
+Whether the scoped cover probe has enough information to emit real cover
+URLs. Full-inventory arrival/failure is included in both cover states —
+the probe's job is only to keep the heavy original out of the DOM while
+a tiny manifest can still prove the light derivative ladder.
+
+- `@returns` true once cover variants are known or probing failed.
+
 ### `coverSrc`
 
 Emission-encoded original cover URL for one item stem.

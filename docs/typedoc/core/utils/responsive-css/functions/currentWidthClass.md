@@ -8,7 +8,7 @@
 function currentWidthClass(): 'mobile' | 'tablet' | 'desktop' | 'wide'
 ```
 
-Defined in: core/utils/responsive-css.ts:52
+Defined in: core/utils/responsive-css.ts:53
 
 The viewport's width class — evaluated widest → narrowest so the first
 satisfied gate names the smallest cumulative tier that still covers the

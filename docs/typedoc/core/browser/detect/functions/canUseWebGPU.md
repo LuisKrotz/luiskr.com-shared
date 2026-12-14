@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/browser/detect](../README.md) / canUseWebGPU
 
 ```ts
-function canUseWebGPU(): boolean;
+function canUseWebGPU(): boolean
 ```
 
 Defined in: core/browser/detect.ts:87

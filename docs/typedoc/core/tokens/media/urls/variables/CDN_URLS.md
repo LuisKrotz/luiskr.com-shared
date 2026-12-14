@@ -10,6 +10,7 @@ const CDN_URLS: Readonly<{
   FLAG_CDN: 'https://flagcdn.com/'
   FIREBASE_DB: 'https://luiskr-com.firebaseio.com'
   MEDIA_MANIFEST: '/meta/media-manifest.json'
+  COVER_MEDIA_MANIFEST: '/meta/cover-manifest.json'
 }>
 ```
 

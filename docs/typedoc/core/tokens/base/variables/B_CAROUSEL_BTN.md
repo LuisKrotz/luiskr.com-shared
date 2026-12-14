@@ -8,7 +8,7 @@
 const _B_CAROUSEL_BTN: 'carousel-btn'
 ```
 
-Defined in: core/tokens/base.ts:229
+Defined in: core/tokens/base.ts:224
 
 BEM block fragment `…` — declared once here; every domain class token composes from this
 fragment (zero-hardcoding rule 9).

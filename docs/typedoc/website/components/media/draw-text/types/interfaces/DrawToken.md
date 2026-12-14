@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/media/draw-text/types](../README.md) / DrawToken
 
@@ -15,12 +15,12 @@ markup, `chunks` nests child tokens so recursion walks one uniform shape.
 ### type
 
 ```ts
-type: string;
+type: string
 ```
 
 Defined in: website/components/media/draw-text/types.ts:21
 
-***
+---
 
 ### chars?
 
@@ -30,7 +30,7 @@ optional chars?: DrawChar[];
 
 Defined in: website/components/media/draw-text/types.ts:22
 
-***
+---
 
 ### tag?
 
@@ -40,7 +40,7 @@ optional tag?: string;
 
 Defined in: website/components/media/draw-text/types.ts:23
 
-***
+---
 
 ### attrStr?
 
@@ -50,7 +50,7 @@ optional attrStr?: string;
 
 Defined in: website/components/media/draw-text/types.ts:24
 
-***
+---
 
 ### inner?
 
@@ -60,7 +60,7 @@ optional inner?: string;
 
 Defined in: website/components/media/draw-text/types.ts:25
 
-***
+---
 
 ### chunks?
 

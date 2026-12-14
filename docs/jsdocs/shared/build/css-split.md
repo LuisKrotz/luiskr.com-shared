@@ -97,34 +97,45 @@ is small).
 - `@param` {{kind:string, query:string}} p top-level sheet part.
 - `@returns` {boolean} true when the part belongs in the lazy print sheet.
 
-### `laterKeptText`
+### `laterNonPrintText`
 
-Later-sheet text a moved part could reorder against. For width parts
-that is everything staying in base (non-media parts and media that is
-neither a moved min-width block nor a print part — a later print part
-still adopts after every width tier, so source order holds). For print
-parts every later non-print part hazards: base text and width-tier
-blocks alike adopt before the print sheet, while the print block
-originally sat earlier — a shared selector would flip the tie on paper
-(min-width rules can match the page box).
+Later non-print text a moved print part could reorder against. Base
+text and width-tier blocks alike adopt before the print sheet, while
+the print block originally sat earlier — a shared selector would flip
+the tie on paper (min-width rules can match the page box).
 
 - `@param` {Array} parts top-level sheet parts.
 - `@param` {number} i index of the part being tested.
-- `@param` {'width'|'print'} bucket which moved bucket `parts[i]` joins.
-- `@returns` {string} joined text of every later part not sharing the bucket.
+- `@returns` {string} joined text of every later part outside the print bucket.
+
+### `widthFixedFlags`
+
+Width parts whose cascade position is fixed in the synchronous base.
+Non-media/compound/mobile parts are fixed from the start; a wider part
+becomes fixed when any later fixed part shares one of its selectors,
+because adopting the wider part after base would invert that tie. The
+propagation repeats to a fixed point: once a wider part is pinned by a
+mobile/base rule, it too becomes fixed-position text that can pin an
+earlier wider block sharing another selector.
+
+- `@param` {Array} parts top-level sheet parts.
+- `@returns` {boolean[]} fixed-position flags aligned with `parts`.
 
 ### `splitComponentSheet`
 
 Splits a component `?inline`-style sheet into an embedded base plus
 lazily-delivered width-class tiers. Base keeps every part that is not a
-pure min-width media block; each tier string is the source-ordered join
-of moved media blocks up to that class — adopted after the base sheet,
-so the only relocation hazard is a later KEPT part sharing a selector:
-those blocks stay in base. Tiers whose cumulative content adds nothing
-over the previous class are omitted (the runtime falls back to the
-highest defined lower tier). `@media print`/`@page` parts move into
-`print` — fetched and adopted only for paper output — under the same
-selector guard.
+pure min-width media block, and mobile-class min-width blocks stay in
+their original positions there: those rules match every wider viewport
+too, so lazy delivery bought no bytes and cost a first-paint restyle.
+Each lazy tier string is the source-ordered join of moved media blocks
+from tablet up to that class — adopted after the base sheet, so the
+only relocation hazard is a later KEPT part sharing a selector: those
+blocks stay in base. Tiers whose cumulative content adds nothing over
+the previous class are omitted (the runtime falls back to the highest
+defined lower tier). `@media print`/`@page` parts move into `print` —
+fetched and adopted only for paper output — under the same selector
+guard.
 
 - `@param` {string} css compiled component stylesheet text.
 - `@returns` {{base:string, tiers:Record<string,string>, print:string, guarded:string[]}}

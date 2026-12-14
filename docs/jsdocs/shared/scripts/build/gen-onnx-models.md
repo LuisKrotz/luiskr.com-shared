@@ -2,9 +2,9 @@
 
 Emits the site's tiny ONNX models into
 
-| | |
-|---|---|
-| **Source** | `src/shared\scripts\build\gen-onnx-models.mjs` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/shared\scripts\build\gen-onnx-models.mjs`          |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -96,6 +96,7 @@ exponential average + quality uplift; output ≈ predicted frame ms/100.
 Catmull-Rom bicubic kernel weights for one 2× subpixel phase — the
 four taps of the cubic filter at the given fractional offset, exactly
 as a software bicubic resampler computes them.
+
 - `@param` off Fractional sample offset (−0.25 / +0.25 for 2× phases).
 - `@returns` Four filter taps for input rows {floor−1…floor+2}.
 
@@ -127,4 +128,5 @@ ORT binaries the webgpu bundle fetches from env.wasm.wasmPaths.
 Writes every model under `website/public/models/` and copies the ORT
 runtime binaries into `website/public/ort/` (skipping files that are
 already identical). Returns the list of files written — callers log.
+
 - `@returns` Paths (repo-relative) of emitted/copied files.

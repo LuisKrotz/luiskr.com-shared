@@ -17,8 +17,12 @@
  *     text with future-class media blocks dropped in place, so rule order
  *     is fully preserved — zero cascade risk by construction.
  *   - `splitComponentSheet(css)` → {base, tiers:{cls→css}, print} for
- *     ?tiers component modules: base keeps every non-bucketed part; each
- *     tier holds the source-ordered media blocks up to its class and is
+ *     ?tiers component modules: base keeps every non-bucketed part plus
+ *     the mobile-class min-width blocks IN PLACE. The mobile tier is
+ *     universal — every wider viewport also matches those nested
+ *     min-width rules — so lazy-adopting it only produced a predictable
+ *     first-paint restyle/CLS on phones. Each lazy tier holds the
+ *     source-ordered media blocks from tablet up to its class and is
  *     adopted AFTER the base sheet. A moved block whose selectors
  *     reappear in a later kept part stays in base — that is the only
  *     position where reordered adoption could flip a same-specificity
@@ -363,46 +367,91 @@ export const splitDocumentSheet = (css) => {
 const isPrintPart = (p) => p.kind === 'page' || (p.kind === 'media' && p.query === 'print')
 
 /**
- * Later-sheet text a moved part could reorder against. For width parts
- * that is everything staying in base (non-media parts and media that is
- * neither a moved min-width block nor a print part — a later print part
- * still adopts after every width tier, so source order holds). For print
- * parts every later non-print part hazards: base text and width-tier
- * blocks alike adopt before the print sheet, while the print block
- * originally sat earlier — a shared selector would flip the tie on paper
- * (min-width rules can match the page box).
+ * Later non-print text a moved print part could reorder against. Base
+ * text and width-tier blocks alike adopt before the print sheet, while
+ * the print block originally sat earlier — a shared selector would flip
+ * the tie on paper (min-width rules can match the page box).
  * @param {Array} parts top-level sheet parts.
  * @param {number} i index of the part being tested.
- * @param {'width'|'print'} bucket which moved bucket `parts[i]` joins.
- * @returns {string} joined text of every later part not sharing the bucket.
+ * @returns {string} joined text of every later part outside the print bucket.
  */
-const laterKeptText = (parts, i, bucket) =>
+const laterNonPrintText = (parts, i) =>
   parts
     .slice(i + 1)
-    .filter((q) => {
-      if (bucket === 'print') return !isPrintPart(q)
-      if (q.kind !== 'media') return true
-      return minWidthOf(q.query) === null && q.query !== 'print'
-    })
+    .filter((q) => !isPrintPart(q))
     .map((q) => q.text)
     .join('')
 
 /**
+ * Width parts whose cascade position is fixed in the synchronous base.
+ * Non-media/compound/mobile parts are fixed from the start; a wider part
+ * becomes fixed when any later fixed part shares one of its selectors,
+ * because adopting the wider part after base would invert that tie. The
+ * propagation repeats to a fixed point: once a wider part is pinned by a
+ * mobile/base rule, it too becomes fixed-position text that can pin an
+ * earlier wider block sharing another selector.
+ * @param {Array} parts top-level sheet parts.
+ * @returns {boolean[]} fixed-position flags aligned with `parts`.
+ */
+const widthFixedFlags = (parts) => {
+  const fixed = parts.map((p) => {
+    if (isPrintPart(p)) return false
+    if (p.kind !== 'media') return true
+
+    const px = minWidthOf(p.query)
+
+    if (px === null) return true
+
+    return classForMinWidth(px) === 'mobile'
+  })
+  let changed = true
+
+  while (changed) {
+    changed = false
+
+    for (let i = parts.length - 1; i >= 0; i--) {
+      if (fixed[i]) continue
+
+      const p = parts[i]
+
+      if (p.kind !== 'media' || minWidthOf(p.query) === null) continue
+
+      const later = parts
+        .slice(i + 1)
+        .filter((_, offset) => fixed[i + 1 + offset])
+        .map((q) => q.text)
+        .join('')
+
+      if (later && innerSelectors(p.body).some((sel) => sel && later.includes(sel))) {
+        fixed[i] = true
+        changed = true
+      }
+    }
+  }
+
+  return fixed
+}
+
+/**
  * Splits a component `?inline`-style sheet into an embedded base plus
  * lazily-delivered width-class tiers. Base keeps every part that is not a
- * pure min-width media block; each tier string is the source-ordered join
- * of moved media blocks up to that class — adopted after the base sheet,
- * so the only relocation hazard is a later KEPT part sharing a selector:
- * those blocks stay in base. Tiers whose cumulative content adds nothing
- * over the previous class are omitted (the runtime falls back to the
- * highest defined lower tier). `@media print`/`@page` parts move into
- * `print` — fetched and adopted only for paper output — under the same
- * selector guard.
+ * pure min-width media block, and mobile-class min-width blocks stay in
+ * their original positions there: those rules match every wider viewport
+ * too, so lazy delivery bought no bytes and cost a first-paint restyle.
+ * Each lazy tier string is the source-ordered join of moved media blocks
+ * from tablet up to that class — adopted after the base sheet, so the
+ * only relocation hazard is a later KEPT part sharing a selector: those
+ * blocks stay in base. Tiers whose cumulative content adds nothing over
+ * the previous class are omitted (the runtime falls back to the highest
+ * defined lower tier). `@media print`/`@page` parts move into `print` —
+ * fetched and adopted only for paper output — under the same selector
+ * guard.
  * @param {string} css compiled component stylesheet text.
  * @returns {{base:string, tiers:Record<string,string>, print:string, guarded:string[]}}
  */
 export const splitComponentSheet = (css) => {
   const parts = topLevelParts(css)
+  const widthFixed = widthFixedFlags(parts)
   const kept = []
   const moved = []
   const printParts = []
@@ -413,7 +462,7 @@ export const splitComponentSheet = (css) => {
     const px = p.kind === 'media' ? minWidthOf(p.query) : null
 
     if (isPrintPart(p)) {
-      const later = laterKeptText(parts, i, 'print')
+      const later = laterNonPrintText(parts, i)
 
       if (later && innerSelectors(p.body).some((sel) => sel && later.includes(sel))) {
         guarded.push(p.query || '@page')
@@ -430,21 +479,29 @@ export const splitComponentSheet = (css) => {
       continue
     }
 
-    // Later parts that deterministically stay in base ('other' parts and
-    // non-pure media) — a moved block lands after all of them at adoption
-    // time, so a shared selector means the tie flips and the block stays.
-    const later = laterKeptText(parts, i, 'width')
+    const rank = WIDTH_CLASSES.findIndex((c) => c.name === classForMinWidth(px))
 
-    if (later && innerSelectors(p.body).some((sel) => sel && later.includes(sel))) {
+    // Mobile-class min-width rules are universal in the cumulative
+    // cascade: tablet/desktop/wide viewports match them too. Keeping them
+    // in-place in the synchronous base preserves exact source order and
+    // removes the otherwise guaranteed phone restyle when the lazy sheet
+    // arrived after first paint.
+    if (rank === 0) {
+      kept.push(p.text)
+      continue
+    }
+
+    // A moved block lands after every fixed-position base part, so any
+    // shared selector would invert the source-order tie. widthFixedFlags
+    // includes transitive pins: a wider block immobilized by a later
+    // mobile/base rule can itself immobilize an earlier wider block.
+    if (widthFixed[i]) {
       guarded.push(p.query)
       kept.push(p.text)
       continue
     }
 
-    moved.push({
-      rank: WIDTH_CLASSES.findIndex((c) => c.name === classForMinWidth(px)),
-      text: p.text,
-    })
+    moved.push({ rank, text: p.text })
   }
 
   const tiers = {}

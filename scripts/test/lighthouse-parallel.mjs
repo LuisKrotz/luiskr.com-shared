@@ -11,8 +11,9 @@
  * Worker count is RAM/CPU-derived rather than "all cores": every job owns a
  * full Chrome instance (~0.5–1.5 GB) and shares the host's CPU, so uncapped
  * parallelism both OOMs the box AND inflates the observed main-thread times
- * Lantern simulates from. The cap leaves headroom so scores stay comparable
- * to the serial run. LK_LH_WORKERS overrides for other hosts.
+ * Lantern simulates from. The default pool stays at two workers because wider
+ * parallel Chrome launches intermittently lose the navstart trace even when
+ * the host has spare RAM; LK_LH_WORKERS overrides for hosts that tolerate it.
  *
  * Each job writes the same plain `lhr-<ts>-<idx>.json` shape `lhci collect`
  * emits; `lhci assert` (invoked right after by build.mjs) reads them
@@ -21,12 +22,29 @@
 
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
+import net from 'node:net'
 import os from 'node:os'
 import path from 'node:path'
 import { createRequire } from 'node:module'
+import puppeteer from 'puppeteer'
 import { fileURLToPath } from 'node:url'
 
 const require = createRequire(import.meta.url)
+
+// Windows development hosts do not register a system Chrome that
+// chrome-launcher can discover; Puppeteer's browser is already the
+// repository's headless-Chrome dependency, so expose it through
+// chrome-launcher's standard CHROME_PATH override when that managed browser
+// is actually installed. CI is deliberately excluded: the runner image
+// provides a system Chrome whose sandbox helper is provisioned by its
+// package, while Puppeteer's zip-extracted browser can fail sandbox setup on
+// restricted Ubuntu hosts.
+if (!process.env.CHROME_PATH && !process.env.CI) {
+  const executablePath = await puppeteer.executablePath()
+
+  if (fs.existsSync(executablePath)) process.env.CHROME_PATH = executablePath
+}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
 const OUT_DIR = path.join(ROOT, '.lighthouseci')
 const LH_BIN = path.join(ROOT, 'node_modules', 'lighthouse', 'cli', 'index.js')
@@ -47,18 +65,32 @@ const chromeFlags = ['--headless', collect.settings?.chromeFlags].filter(Boolean
  * @returns {Promise<{child: import('node:child_process').ChildProcess|null}>}
  */
 const ensureServer = async () => {
-  const probe = async () => {
-    try {
-      // NODE_TLS_REJECT_UNAUTHORIZED=0 is set on this process below — the
-      // preview serves a self-signed localhost cert, same as lhci's
-      // --ignore-certificate-errors chrome flag.
-      const res = await fetch('https://localhost:4173/', { signal: AbortSignal.timeout(2000) })
+  const previewUrl = new URL(urls[0])
 
-      return res.ok
-    } catch {
-      return false
-    }
-  }
+  // Readiness only means the preview listener accepts TCP connections; the
+  // self-signed TLS handshake is intentionally left to Chrome, which already
+  // receives the narrowly scoped ignore-certificate-errors flag.
+  const probe = () =>
+    new Promise((resolve) => {
+      const socket = net.connect({
+        host: previewUrl.hostname,
+        port: Number(previewUrl.port) || 443,
+        timeout: 2000,
+      })
+
+      socket.once('connect', () => {
+        socket.destroy()
+        resolve(true)
+      })
+      socket.once('timeout', () => {
+        socket.destroy()
+        resolve(false)
+      })
+      socket.once('error', () => {
+        socket.destroy()
+        resolve(false)
+      })
+    })
 
   if (await probe()) return { child: null }
 
@@ -100,14 +132,64 @@ const runJob = (url, outPath) =>
         `--output-path=${outPath}`,
         `--chrome-flags=${chromeFlags}`,
       ],
-      { cwd: ROOT, stdio: 'ignore', shell: false }
+      { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'], shell: false }
     )
 
+    let stdout = ''
+    let stderr = ''
+
+    const capture = (current, chunk) => `${current}${chunk}`.slice(-4096)
+
+    child.stdout.on('data', (chunk) => {
+      stdout = capture(stdout, chunk)
+    })
+    child.stderr.on('data', (chunk) => {
+      stderr = capture(stderr, chunk)
+    })
+
     child.on('error', reject)
-    child.on('exit', (code) =>
-      code === 0 ? resolve() : reject(new Error(`lighthouse ${url} exited ${code}`))
-    )
+    child.on('close', (code) => {
+      if (code === 0) {
+        resolve()
+
+        return
+      }
+
+      const detail = (stderr || stdout).trim().split('\n').slice(-12).join('\n')
+
+      reject(new Error(`lighthouse ${url} exited ${code}${detail ? `\n${detail}` : ''}`))
+    })
   })
+
+/** Lighthouse explanation emitted only when the robots resource cannot be fetched. */
+const ROBOTS_FETCH_EXPLANATION = 'Lighthouse was unable to download a robots.txt file'
+
+/** Base delay before a retry; multiplied by the attempt number. */
+const RETRY_BASE_DELAY_MS = 800
+
+/** Random retry spread so simultaneous worker failures do not relaunch in lockstep. */
+const RETRY_JITTER_MS = 700
+
+/**
+ * Detects a robots.txt probe failure in a completed Lighthouse report. The
+ * probe uses Chrome's `Network.loadNetworkResource` with a two-second cap;
+ * during the first cold parallel runs the preview can be compressing large
+ * sibling-less JSON payloads, so this is a retryable local-infrastructure
+ * flake rather than a page defect. A genuinely invalid robots file is not
+ * retried here: it reaches the configured assertion matrix unchanged.
+ * @param {string} outPath report destination
+ * @returns {boolean} true when the robots audit could not fetch the file
+ */
+const robotsFetchFailed = (outPath) => {
+  try {
+    const report = JSON.parse(fs.readFileSync(outPath, 'utf8'))
+    const audit = report.audits?.['robots-txt']
+
+    return audit?.score === 0 && audit?.explanation === ROBOTS_FETCH_EXPLANATION
+  } catch {
+    return false
+  }
+}
 
 /**
  * Parallel Chrome launches flake intermittently (NO_NAVSTART trace
@@ -118,19 +200,28 @@ const runJob = (url, outPath) =>
  * @param {number} attempts total attempts allowed
  * @returns {Promise<void>} resolves on the first successful attempt
  */
-const runJobWithRetry = async (url, outPath, attempts = 3) => {
+const runJobWithRetry = async (url, outPath, attempts = 4) => {
   for (let i = 1; i <= attempts; i++) {
     try {
       await runJob(url, outPath)
 
+      if (robotsFetchFailed(outPath)) {
+        throw new Error(`lighthouse ${url} could not fetch robots.txt`)
+      }
+
       return
     } catch (err) {
       if (i === attempts) throw err
+
+      // Immediate relaunches reproduce the same cold-start contention that
+      // caused NO_NAVSTART/renderer flakes. Back off per attempt and jitter
+      // the workers so retries do not stampede the preview/CPU together.
+      const delay = RETRY_BASE_DELAY_MS * i + Math.floor(Math.random() * RETRY_JITTER_MS)
+
+      await new Promise((resolve) => setTimeout(resolve, delay))
     }
   }
 }
-
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'
 
 const { child: server } = await ensureServer()
 
@@ -152,7 +243,7 @@ try {
       tasks.length,
       Math.floor(os.cpus().length / 2),
       Math.floor(os.freemem() / (2 * 1024 ** 3)),
-      Number.parseInt(process.env.LK_LH_WORKERS ?? '', 10) || 8
+      Number.parseInt(process.env.LK_LH_WORKERS ?? '', 10) || 2
     )
   )
 

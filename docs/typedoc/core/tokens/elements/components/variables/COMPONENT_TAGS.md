@@ -23,7 +23,6 @@ const COMPONENT_TAGS: Readonly<{
   LEGAL_FOOTER: 'legal-footer'
   PREFERENCES_MODAL: 'preferences-modal'
   LANG_DIALOG: 'lang-dialog'
-  COOKIE_BANNER: 'cookie-banner'
   SITE_TOAST: 'site-toast'
   APP_NAV: 'app-nav'
   APP_ROOT: 'app-root'

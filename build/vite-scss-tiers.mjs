@@ -7,9 +7,10 @@
  * lightningcss at build, plain sass output in dev), then runs the shared
  * splitter (build/css-split.mjs):
  *
- *   - `base` — the non-min-width part — is exported inline so components
- *     adopt it synchronously at mount, same as `?inline` before;
- *   - each width-class tier becomes a `virtual:rcss/<cls>/<file>` module
+ *   - `base` — the non-min-width part plus the universal mobile-class
+ *     blocks — is exported inline so components adopt the phone-correct
+ *     layout synchronously at mount, same as `?inline` before;
+ *   - each wider width-class tier becomes a `virtual:rcss/<cls>/<file>` module
  *     the generated code lazy-imports — rolldown emits these as their own
  *     chunks (grouped `rcss-<cls>` per entry set by codeSplitting.groups),
  *     so a viewport only downloads the cumulative media css matching its

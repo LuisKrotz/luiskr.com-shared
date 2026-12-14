@@ -2,9 +2,9 @@
 
 Round-robin dispatcher over a lazily-spawned pool of
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\wasm\wasm-pool.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\wasm\wasm-pool.ts`                        |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -80,6 +80,7 @@ and respawning the whole pool per dispatch is a spawn storm.
 Worker `message` handler — resolves the pending task matching the
 reply's correlation id and drops it from the map. Replies without an
 id are ignored (broadcast/telemetry messages).
+
 - `@param` e The worker MessageEvent.
 
 ### (module scope)
@@ -89,6 +90,7 @@ reply that never arrives (`REPLY_TIMEOUT_MS`). The worker is
 terminated, removed from the round-robin and every task it was
 holding resolves null so callers hit their JS fallback path rather
 than awaiting a reply that can never come.
+
 - `@param` worker The worker to drop.
 
 ### (module scope)
@@ -97,6 +99,7 @@ Scans a payload shallowly (top-level values + one array level deep)
 for ArrayBuffer / ImageBitmap instances — those can cross the worker
 boundary by ownership transfer instead of structured-clone copy, so
 large media payloads move zero-copy.
+
 - `@param` payload The dispatch payload object.
 - `@returns` Transferable instances found.
 
@@ -106,6 +109,7 @@ Posts { id, type, payload } to the next worker in round-robin order.
 Serializes the payload safely (zero-copy transferables → structuredClone
 → JSON fallback) and resolves the worker's reply — or null when no
 worker exists or posting throws.
+
 - `@param` type WASM_ACTIONS message type the worker dispatches on.
 - `@param` payload Serializable body — transferables are auto-extracted.
 - `@param` transferables Explicit transfer list; auto-scan only runs when empty.

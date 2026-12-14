@@ -13,7 +13,6 @@ const PREF_STORAGE_KEYS: Readonly<{
   THEME: 'theme'
   STATS_FOR_NERDS: 'statsForNerds'
   SHOW_GRID: 'showGrid'
-  COOKIE: 'cookie'
   SPACE_PLAYGROUND: 'spacePlayground'
 }>
 ```

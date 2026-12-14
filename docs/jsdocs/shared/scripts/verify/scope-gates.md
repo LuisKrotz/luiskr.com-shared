@@ -121,15 +121,23 @@ Stamps a passing gate run: `<module>/reports/gate-result.json` records
 the module HEAD and the checks that ran, so later parent-level pushes
 of the same commit validate instantly instead of re-running.
 
+### `NODE_BINS`
+
+Package binary entrypoints invoked through `node` directly. Hooks run on
+POSIX and Windows Git Bash; neither platform can `spawn` Yarn's shell/cmd
+shim consistently without a shell, while these package entrypoints are
+plain JavaScript and keep invocation shell-free on both. This mirrors the
+direct Jest binary invocation below — Yarn still owns installation and
+dependency resolution; the gate only executes its installed artifacts.
+
 ### `runScope`
 
-Runs the gate set for one scope and stamps the stored result. All checks
-are independent read-only runs, so they execute CONCURRENTLY — the lint
-trio (tsc/eslint/stylelint) plus the jest pair. When a scope runs both
-jest pools, each gets half the RAM-derived worker budget via
-JEST_MAX_WORKERS so the aggregate stays under the same ceiling a single
-full-size pool would use. A failed check rejects; Promise.allSettled
-lets the rest finish their buffered output before the error surfaces.
+Runs the gate set for one scope and stamps the stored result. The lint
+trio (tsc/eslint/stylelint) runs concurrently because those checks are
+deterministic static analysis. Jest suites then run one at a time: the
+governance suite contains wall-clock frame-budget measurements, and
+competing Jest workers can preempt a callback mid-measurement and turn
+CPU contention into a false performance failure.
 
 ### `runLink`
 
@@ -139,31 +147,52 @@ lets the rest finish their buffered output before the error surfaces.
 )
 }
 
+const lintResults = await Promise.allSettled(tasks)
+const lintFailed = lintResults.find((r) => r.status === 'rejected')
+
+if (lintFailed) throw lintFailed.reason
+
 const runJest = exists(def.jest)
 const runGov = def.governance
 
-// Two concurrent jest pools split the worker budget 50/50; a lone pool
-// keeps the full share.
-const jestShare = runJest && runGov ? 0.5 : 1
-
 if (runJest) {
 checks.push('jest')
-tasks.push(
-runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
-JEST_MAX_WORKERS: jestWorkerShare(jestShare),
-})
-)
+
+    if (scope === 'app') {
+      // Shared's module suite embeds the governance scans. Keep the
+      // wall-clock frame probe out of the parallel pool for the same reason
+      // runGovernance isolates it: sibling workers can preempt the measured
+      // callback and turn CPU contention into a false performance failure.
+      await runAsync(
+        `${scope} jest`,
+        'node',
+        [...JEST, '--config', def.jest, '--testPathIgnorePatterns=animation-frame-budget'],
+        { JEST_MAX_WORKERS: jestWorkerShare(1) }
+      )
+      await runAsync(
+        `${scope} jest frame budget`,
+        'node',
+        [
+          ...JEST,
+          '--config',
+          def.jest,
+          'shared/tests/governance/animation-frame-budget.test.js',
+          '--runInBand',
+        ],
+        { JEST_MAX_WORKERS: '1' }
+      )
+    } else {
+      await runAsync(`${scope} jest`, 'node', [...JEST, '--config', def.jest], {
+        JEST_MAX_WORKERS: jestWorkerShare(1),
+      })
+    }
+
 }
 
 if (runGov) {
 checks.push('governance')
-tasks.push(runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(jestShare) }))
+await runGovernance(scope, def.a11y, { JEST_MAX_WORKERS: jestWorkerShare(1) })
 }
-
-const results = await Promise.allSettled(tasks)
-const failed = results.find((r) => r.status === 'rejected')
-
-if (failed) throw failed.reason
 
 stamp(scope, checks)
 }

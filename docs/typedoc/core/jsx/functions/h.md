@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [core/jsx](../README.md) / h
 
 ```ts
-function h(
-   tag, 
-   props, 
-   ...children
-): HTMLElement | DocumentFragment | SVGElement;
+function h(tag, props, ...children): HTMLElement | DocumentFragment | SVGElement
 ```
 
 Defined in: core/jsx.ts:62
@@ -19,17 +15,18 @@ Creates real DOM nodes directly (no VDOM, no diffing): the element is
 built, props applied, children appended, and the live node returned.
 
 Prop routing, by key shape:
- - `onClick`/`onInput`/… (function) → `addEventListener(key[2:].toLowerCase(), fn)`
- - `className`/`class` → className (setAttribute for SVG, which lacks the prop)
- - `style` → cssText string, or object (camelCase props + `--*` custom props via setProperty)
- - `ref` (function) → called with the element after creation
- - `dangerouslySetInnerHTML={{__html}}` → sanitized innerHTML (DB HTML bodies)
- - `playsInline` → bare `playsinline` attribute (iOS Safari quirk)
- - boolean props (disabled/hidden/muted/…) → property + bare attribute
- - DOM props (value/checked/innerHTML/…) → property assignment + attribute mirror
- - everything else → `setAttribute(name, String(val))`
-`null`/`undefined`/`false` props are skipped entirely (conditional attrs) —
-a `false` must never emit `attr="false"`, which is truthy per HTML.
+
+- `onClick`/`onInput`/… (function) → `addEventListener(key[2:].toLowerCase(), fn)`
+- `className`/`class` → className (setAttribute for SVG, which lacks the prop)
+- `style` → cssText string, or object (camelCase props + `--*` custom props via setProperty)
+- `ref` (function) → called with the element after creation
+- `dangerouslySetInnerHTML={{__html}}` → sanitized innerHTML (DB HTML bodies)
+- `playsInline` → bare `playsinline` attribute (iOS Safari quirk)
+- boolean props (disabled/hidden/muted/…) → property + bare attribute
+- DOM props (value/checked/innerHTML/…) → property assignment + attribute mirror
+- everything else → `setAttribute(name, String(val))`
+  `null`/`undefined`/`false` props are skipped entirely (conditional attrs) —
+  a `false` must never emit `attr="false"`, which is truthy per HTML.
 
 ## Parameters
 

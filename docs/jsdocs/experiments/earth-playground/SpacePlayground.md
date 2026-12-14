@@ -2,9 +2,9 @@
 
 &lt;view-space-playground&gt; — the space/earth playground route:
 
-| | |
-|---|---|
-| **Source** | `src/experiments\earth-playground\SpacePlayground.tsx` |
+|                |                                                         |
+| -------------- | ------------------------------------------------------- |
+| **Source**     | `src/experiments\earth-playground\SpacePlayground.tsx`  |
 | **UX surface** | Boot surfaces: what the user sees first on each bundle. |
 
 ## Members
@@ -57,6 +57,7 @@ inputs are updated unless the user has an overriding saved setting.
 
 Mirrors engine bootstrap progress into the loader overlay — each node is
 optional because the loader can already be dismissed or re-rendered away.
+
 - `@param` {string} msg - progress label
 - `@param` {number} pct - 0-100 progress percent
 

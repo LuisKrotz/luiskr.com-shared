@@ -8,7 +8,7 @@
 function crumbsForPath(docsPath): object[]
 ```
 
-Defined in: experiments/docs/manifest.ts:316
+Defined in: experiments/docs/manifest.ts:329
 
 Breadcrumb segments for a resolved docs path — [{label, path}] from the
 portal root down to the node.

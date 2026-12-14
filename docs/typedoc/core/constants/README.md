@@ -150,12 +150,6 @@ Re-exports [CONTACT_CLASSES](../tokens/classes/contact/variables/CONTACT_CLASSES
 
 ---
 
-### COOKIE\_CLASSES
-
-Re-exports [COOKIE_CLASSES](../tokens/classes/cookies/variables/COOKIE_CLASSES.md)
-
----
-
 ### DRAW\_TEXT\_CLASSES
 
 Re-exports [DRAW_TEXT_CLASSES](../tokens/classes/draw-text/variables/DRAW_TEXT_CLASSES.md)
@@ -528,12 +522,6 @@ Re-exports [NAV_UI_KEYS](../tokens/data/ui-keys/variables/NAV_UI_KEYS.md)
 
 ---
 
-### COOKIE\_UI\_KEYS
-
-Re-exports [COOKIE_UI_KEYS](../tokens/data/ui-keys/variables/COOKIE_UI_KEYS.md)
-
----
-
 ### PREF\_UI\_KEYS
 
 Re-exports [PREF_UI_KEYS](../tokens/data/ui-keys/variables/PREF_UI_KEYS.md)
@@ -879,12 +867,6 @@ Re-exports [IDB_CONFIG](../tokens/media/cache/variables/IDB_CONFIG.md)
 ### CACHE\_CONFIG
 
 Re-exports [CACHE_CONFIG](../tokens/media/cache/variables/CACHE_CONFIG.md)
-
----
-
-### IDLE\_PREFETCH
-
-Re-exports [IDLE_PREFETCH](../tokens/media/cache/variables/IDLE_PREFETCH.md)
 
 ---
 
@@ -1395,12 +1377,6 @@ Re-exports [CAROUSEL_SELECTORS](../tokens/selectors/carousel/variables/CAROUSEL_
 ### COMMON\_SELECTORS
 
 Re-exports [COMMON_SELECTORS](../tokens/selectors/common/variables/COMMON_SELECTORS.md)
-
----
-
-### COOKIE\_SELECTORS
-
-Re-exports [COOKIE_SELECTORS](../tokens/selectors/cookies/variables/COOKIE_SELECTORS.md)
 
 ---
 

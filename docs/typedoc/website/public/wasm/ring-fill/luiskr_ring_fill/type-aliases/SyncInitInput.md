@@ -8,4 +8,4 @@
 type SyncInitInput = BufferSource | WebAssembly.Module
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:79
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:111

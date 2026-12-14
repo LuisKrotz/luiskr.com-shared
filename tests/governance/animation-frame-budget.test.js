@@ -202,7 +202,6 @@ const SURFACES = [
   () => import('@website/components/media/MediaFigure.js'),
   () => import('@website/components/media/MediaExpanded.js'),
   () => import('@website/components/media/DrawText.js'),
-  () => import('@website/components/feedback/CookieBanner.js'),
   () => import('@website/components/feedback/SiteToast.js'),
   () => import('@website/components/carousel/CustomCarousel.js'),
   () => import('@website/components/carousel/AwardsCarousel.js'),

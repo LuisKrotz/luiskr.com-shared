@@ -28,6 +28,10 @@ Registers the focus-restore closure for the current modal open.
 Runs the registered trigger-restore closure, then clears it — one-shot:
 a stale closure must never fire on the next unrelated modal close.
 
+### `writeMediaTitle`
+
+Writes the active document title into the tab and title-bearing social/DC metadata.
+
 ### `setMediaPageTitle`
 
 Appends the media label to document.title while its deep-link URL is
@@ -37,6 +41,8 @@ in the address bar — a /portfolio/<p>/<media> URL names its own asset
 never stacks suffixes) for restoreMediaPageTitle to hand back.
 
 - `@param` label — the media item's caption/label.
+- `@param` watchTitle — exact precomputed watch-page title, when available.
+- `@param` projectTitle — exact project title to restore on close.
 
 ### `restoreMediaPageTitle`
 

@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [website/components/dialogs/preferences/types](../README.md) / PrefThemeOption
 
@@ -13,7 +13,7 @@ One theme option's translated label (dark / system / light).
 ### label
 
 ```ts
-label: string;
+label: string
 ```
 
 Defined in: website/components/dialogs/preferences/types.ts:10

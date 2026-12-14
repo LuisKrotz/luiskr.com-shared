@@ -252,6 +252,30 @@ Re-exports [toMetaDescription](string/functions/toMetaDescription.md)
 
 ---
 
+### SEO\_TITLE\_MAX
+
+Re-exports [SEO_TITLE_MAX](string/variables/SEO_TITLE_MAX.md)
+
+---
+
+### fitSeoText
+
+Re-exports [fitSeoText](string/functions/fitSeoText.md)
+
+---
+
+### fitSeoMediaLabel
+
+Re-exports [fitSeoMediaLabel](string/functions/fitSeoMediaLabel.md)
+
+---
+
+### mediaTitleFor
+
+Re-exports [mediaTitleFor](string/functions/mediaTitleFor.md)
+
+---
+
 ### escapeHtml
 
 Re-exports [escapeHtml](string/functions/escapeHtml.md)

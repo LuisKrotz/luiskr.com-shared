@@ -80,6 +80,15 @@ Analytics event name for copy-guard attempts.
 
 JSON-LD description for the portal root/folder pages.
 
+### `TITLE_CONTEXT`
+
+SERP title segment that contextualizes short file/folder names.
+
+### `META_DESCRIPTION_PREFIX`
+
+Meta-description template pieces for file/folder nodes — the docs
+corpus is English-only, so these are not CMS translations.
+
 ### `LOADER_TITLE`
 
 Boot-loader overlay copy — mirrors the space playground's system

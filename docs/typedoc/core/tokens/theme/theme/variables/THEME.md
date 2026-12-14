@@ -1,15 +1,15 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/theme/theme](../README.md) / THEME
 
 ```ts
 const THEME: Readonly<{
-  DARK: "dark";
-  LIGHT: "light";
-  SYSTEM: "system";
-}>;
+  DARK: 'dark'
+  LIGHT: 'light'
+  SYSTEM: 'system'
+}>
 ```
 
 Defined in: core/tokens/theme/theme.ts:13

@@ -24,15 +24,17 @@
 
 import { createSecureServer } from 'node:http2'
 import { get as httpsGet } from 'node:https'
-import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { execSync } from 'node:child_process'
-import { brotliCompressSync, gzipSync } from 'node:zlib'
+import { brotliCompress, gzip } from 'node:zlib'
+import { promisify } from 'node:util'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { CMS_PATH_RE, CMS_SECURITY_HEADERS, SITE_SECURITY_HEADERS } from './security-headers.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const DIST_DIR = fileURLToPath(new URL('../../../dist', import.meta.url))
+const DIST_ROOT = path.resolve(DIST_DIR)
 const CERT_DIR = fileURLToPath(new URL('../../../cms/dev/https', import.meta.url))
 const KEY_FILE = path.join(CERT_DIR, 'localhost-key.pem')
 const CERT_FILE = path.join(CERT_DIR, 'localhost.pem')
@@ -46,8 +48,49 @@ const PORT = Number(process.env.PORT || process.argv.find((a) => /^\d{4,5}$/.tes
  */
 const PROBE_HEADER = 'x-preview-instance'
 
+/** Threadpool-bound compressors keep large dynamic encodes off the h2 event loop. */
+const brotliCompressAsync = promisify(brotliCompress)
+
+/** Threadpool-bound gzip compressor used when br is not accepted. */
+const gzipAsync = promisify(gzip)
+
 /** Per-process marker value; the probe compares it against PROBE_HEADER. */
 const INSTANCE_TOKEN = String(process.pid)
+
+/**
+ * Builds the clean-URL redirect table from the emitted dist tree itself.
+ * Keys are extensionless directory paths (`/portfolio/melissa`), values
+ * the canonical trailing-slash forms. Keeping the values server-generated
+ * — never string-manipulated request input — both constrains redirects to
+ * real prerendered routes and prevents a request path from becoming a
+ * Location header value.
+ * @param {string} root Absolute dist root.
+ * @returns {Map<string, string>} Slashless path → trailing-slash path.
+ */
+const scanCleanUrlRedirects = (root) => {
+  const redirects = new Map()
+
+  if (!existsSync(root)) return redirects
+
+  const walk = (dir, urlPath) => {
+    if (urlPath && existsSync(path.join(dir, 'index.html'))) {
+      redirects.set(urlPath, `${urlPath}/`)
+    }
+
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue
+
+      walk(path.join(dir, entry.name), `${urlPath}/${entry.name}`)
+    }
+  }
+
+  walk(root, '')
+
+  return redirects
+}
+
+/** Server-generated redirect table; request input selects a key only. */
+const CLEAN_URL_REDIRECTS = scanCleanUrlRedirects(DIST_ROOT)
 
 /**
  * Content-Types for every artifact class under dist/. Kept local to this
@@ -89,13 +132,38 @@ const ensureCert = () => {
 }
 
 /**
+ * Normalizes an origin-form URL path before it is allowed near the
+ * filesystem. Backslashes are rejected because Windows treats them as
+ * separators even though they are ordinary URL characters elsewhere.
+ * @param {string} reqPath Decoded pathname.
+ * @returns {string | null} Normalized absolute URL path, or null.
+ */
+const normalizeRequestPath = (reqPath) => {
+  if (!reqPath.startsWith('/') || reqPath.includes('\\') || reqPath.includes('\0')) return null
+  if (reqPath.split('/').includes('..')) return null
+
+  const normalized = path.posix.normalize(reqPath)
+
+  return /^\/[^/]/.test(normalized) || normalized === '/' ? normalized : null
+}
+
+/**
  * Resolves a request path to a dist file the way Firebase Hosting does:
- * `/dir/` → `/dir/index.html`. Returns null when nothing matches.
+ * `/dir/` → `/dir/index.html`. Returns null when nothing matches or the
+ * normalized path escapes the dist root.
  * @param {string} reqPath Decoded pathname.
  * @returns {string | null} Absolute file path, or null.
  */
 const resolveFile = (reqPath) => {
-  const candidate = path.join(DIST_DIR, reqPath.endsWith('/') ? `${reqPath}index.html` : reqPath)
+  const normalized = normalizeRequestPath(reqPath)
+
+  if (!normalized) return null
+
+  const withIndex = normalized.endsWith('/') ? `${normalized}index.html` : normalized
+  const relative = withIndex.replace(/^\/+/, '')
+  const candidate = path.resolve(DIST_ROOT, relative)
+
+  if (candidate !== DIST_ROOT && !candidate.startsWith(`${DIST_ROOT}${path.sep}`)) return null
 
   return existsSync(candidate) && statSync(candidate).isFile() ? candidate : null
 }
@@ -106,13 +174,15 @@ const resolveFile = (reqPath) => {
  * extensionless non-trailing-slash path 301s to `<path>/` when that
  * directory index exists on disk.
  * @param {string} reqPath Decoded pathname.
- * @returns {boolean} True when the request should redirect to `${reqPath}/`.
+ * @returns {string | null} Normalized path to redirect to, or null.
  */
-const shouldRedirect = (reqPath) => {
-  if (reqPath.length <= 1 || reqPath.endsWith('/')) return false
-  if ((reqPath.split('/').pop() || '').includes('.')) return false
+const redirectPath = (reqPath) => {
+  const normalized = normalizeRequestPath(reqPath)
 
-  return resolveFile(`${reqPath}/`) !== null
+  if (!normalized || normalized.length <= 1 || normalized.endsWith('/')) return null
+  if ((normalized.split('/').pop() || '').includes('.')) return null
+
+  return CLEAN_URL_REDIRECTS.get(normalized) || null
 }
 
 /**
@@ -144,6 +214,7 @@ const CACHE_RULES = [
   [/^\/(?:service-worker|registerSW)\.js$/, 'no-cache'],
   [/\.(?:png|jpe?g|gif|svg|webp|avif|ico)$/, 'public, max-age=31536000, immutable'],
   [/\.html$/, 'public, max-age=0, must-revalidate'],
+  [/^\/(?:|(?:[^/]+\/)*[^/.]+)$/, 'public, max-age=0, must-revalidate'],
   [/\/\.well-known\/|\/ai-catalog\.json$|\/llms\.txt$|\/auth\.md$/, 'public, max-age=3600'],
 ]
 
@@ -188,7 +259,14 @@ const reportPortConflict = (detail) => {
  */
 const selfCheckLocalhost = () => {
   const request = httpsGet(
-    { hostname: 'localhost', port: PORT, path: '/', rejectUnauthorized: false, timeout: 5000 },
+    {
+      hostname: 'localhost',
+      port: PORT,
+      path: '/',
+      ca: readFileSync(CERT_FILE),
+      servername: 'localhost',
+      timeout: 5000,
+    },
     (res) => {
       res.resume()
 
@@ -216,9 +294,21 @@ const server = () => {
       cert: readFileSync(CERT_FILE),
       allowHTTP1: true,
     },
-    (req, res) => {
+    async (req, res) => {
       const rawUrl = req.url || '/'
-      const reqPath = decodeURIComponent(rawUrl.split('?')[0])
+
+      let reqPath
+
+      try {
+        reqPath = decodeURIComponent(rawUrl.split('?')[0])
+      } catch {
+        // Malformed percent-encoding is a client error, not a reason to
+        // take down the preview process mid-run.
+        res.writeHead(400)
+        res.end()
+        return
+      }
+
       const headers = CMS_PATH_RE.test(reqPath) ? CMS_SECURITY_HEADERS : SITE_SECURITY_HEADERS
 
       for (const [key, value] of Object.entries(headers)) res.setHeader(key, value)
@@ -229,10 +319,12 @@ const server = () => {
 
       if (cacheControl) res.setHeader('Cache-Control', cacheControl)
 
-      if (shouldRedirect(reqPath)) {
+      const redirect = redirectPath(reqPath)
+
+      if (redirect) {
         const query = rawUrl.split('?')[1]
 
-        res.writeHead(301, { Location: `${reqPath}/${query ? `?${query}` : ''}` })
+        res.writeHead(301, { Location: `${redirect}${query ? `?${query}` : ''}` })
         res.end()
         return
       }
@@ -275,7 +367,7 @@ const server = () => {
         if (!compressed) {
           const body = readFileSync(filePath)
 
-          compressed = encoding === 'br' ? brotliCompressSync(body) : gzipSync(body)
+          compressed = await (encoding === 'br' ? brotliCompressAsync(body) : gzipAsync(body))
 
           DYNAMIC_COMPRESSION.set(key, compressed)
         }

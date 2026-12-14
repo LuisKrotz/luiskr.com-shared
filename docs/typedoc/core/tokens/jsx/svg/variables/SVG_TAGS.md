@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/jsx/svg](../README.md) / SVG\_TAGS
 
 ```ts
-const SVG_TAGS: Readonly<Set<string>>;
+const SVG_TAGS: Readonly<Set<string>>
 ```
 
 Defined in: core/tokens/jsx/svg.ts:18

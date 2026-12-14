@@ -8,7 +8,7 @@
 function applyIndexState(host): void
 ```
 
-Defined in: website/components/home/cardstack/interactions.ts:126
+Defined in: website/components/home/cardstack/interactions.ts:132
 
 Publishes indexOpen into the DOM without a re-render — the --index-open
 class on the section drives the deck dim + panel reveal, the panel's

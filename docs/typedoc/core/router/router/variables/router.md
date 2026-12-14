@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/router/router](../README.md) / router
 
 ```ts
-const router: Router;
+const router: Router
 ```
 
 Defined in: core/router/router.ts:157

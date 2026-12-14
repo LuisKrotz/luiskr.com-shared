@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [core/tokens/base](../README.md) / \_B\_ABOUT
 
 ```ts
-const _B_ABOUT: "about" = 'about';
+const _B_ABOUT: 'about' = 'about'
 ```
 
 Defined in: core/tokens/base.ts:16

@@ -8,7 +8,7 @@
 function bindProjectCarousels(view): void
 ```
 
-Defined in: website/views/project/carousels.ts:68
+Defined in: website/views/project/carousels.ts:121
 
 Binds project carousels.
 

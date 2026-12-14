@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/earth-playground/earth/runtime/frame](../README.md) / syncEarthSun
 
 ```ts
-function syncEarthSun(s): void;
+function syncEarthSun(s): void
 ```
 
 Defined in: experiments/earth-playground/earth/runtime/frame.ts:17

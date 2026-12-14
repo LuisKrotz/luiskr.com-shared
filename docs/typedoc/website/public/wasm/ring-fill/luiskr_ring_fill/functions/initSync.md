@@ -8,7 +8,7 @@
 function initSync(module): InitOutput
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:89
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:121
 
 Instantiates the given `module`, which can either be bytes or
 a precompiled `WebAssembly.Module`.

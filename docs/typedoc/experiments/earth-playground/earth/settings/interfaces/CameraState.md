@@ -1,6 +1,6 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [experiments/earth-playground/earth/settings](../README.md) / CameraState
 
@@ -13,7 +13,7 @@ Rounded camera pose used to persist/restore the view.
 ### position
 
 ```ts
-position: object;
+position: object
 ```
 
 Defined in: experiments/earth-playground/earth/settings.ts:15
@@ -21,27 +21,27 @@ Defined in: experiments/earth-playground/earth/settings.ts:15
 #### x
 
 ```ts
-x: number;
+x: number
 ```
 
 #### y
 
 ```ts
-y: number;
+y: number
 ```
 
 #### z
 
 ```ts
-z: number;
+z: number
 ```
 
-***
+---
 
 ### target
 
 ```ts
-target: object;
+target: object
 ```
 
 Defined in: experiments/earth-playground/earth/settings.ts:16
@@ -49,17 +49,17 @@ Defined in: experiments/earth-playground/earth/settings.ts:16
 #### x
 
 ```ts
-x: number;
+x: number
 ```
 
 #### y
 
 ```ts
-y: number;
+y: number
 ```
 
 #### z
 
 ```ts
-z: number;
+z: number
 ```

@@ -75,24 +75,56 @@ globalThis.cancelAnimationFrame = (id) => {
   clearTimeout(id)
 }
 
-// Unref every timer so component timeouts left pending past teardown
-// (menu close, teleport, autoplay) can't hold a jest worker alive — the
-// "worker failed to exit gracefully" warning under parallel load. The
+// Unref and track every timer so component timeouts left pending past
+// teardown (menu close, teleport, autoplay, intent warm-up) neither hold a
+// jest worker alive nor fire inside the next file's module registry. The
 // wrapper calls the impl captured at setup time; jest.useFakeTimers()
 // replaces globalThis.setTimeout entirely, so fake-timer tests bypass this
 // wrapper and are unaffected.
 const _realSetTimeout = globalThis.setTimeout
 const _realSetInterval = globalThis.setInterval
+const _realClearTimeout = globalThis.clearTimeout
+const _realClearInterval = globalThis.clearInterval
+const pendingTimeouts = new Set()
+const pendingIntervals = new Set()
 
 globalThis.setTimeout = (cb, ms, ...rest) => {
-  const t = _realSetTimeout(cb, ms, ...rest)
+  let t
+
+  t = _realSetTimeout(
+    (...args) => {
+      pendingTimeouts.delete(t)
+
+      cb(...args)
+    },
+    ms,
+    ...rest
+  )
+
+  pendingTimeouts.add(t)
+
   if (t && typeof t.unref === TYPE_STRINGS.FUNCTION) t.unref()
+
   return t
+}
+globalThis.clearTimeout = (t) => {
+  pendingTimeouts.delete(t)
+
+  _realClearTimeout(t)
 }
 globalThis.setInterval = (cb, ms, ...rest) => {
   const t = _realSetInterval(cb, ms, ...rest)
+
+  pendingIntervals.add(t)
+
   if (t && typeof t.unref === TYPE_STRINGS.FUNCTION) t.unref()
+
   return t
+}
+globalThis.clearInterval = (t) => {
+  pendingIntervals.delete(t)
+
+  _realClearInterval(t)
 }
 
 // Tear down the happy-dom window after each test file — its async-task
@@ -102,6 +134,14 @@ afterAll(async () => {
   for (const frame of pendingAnimationFrames) clearTimeout(frame)
 
   pendingAnimationFrames.clear()
+
+  for (const timeout of pendingTimeouts) _realClearTimeout(timeout)
+
+  pendingTimeouts.clear()
+
+  for (const interval of pendingIntervals) _realClearInterval(interval)
+
+  pendingIntervals.clear()
 
   try {
     // abort() is synchronous and cancels the async-task timers; close() is

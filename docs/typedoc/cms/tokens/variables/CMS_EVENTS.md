@@ -1,14 +1,14 @@
 [**luiskr.com**](../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../README.md) / [cms/tokens](../README.md) / CMS\_EVENTS
 
 ```ts
 const CMS_EVENTS: Readonly<{
-  NOTIFY: "notify";
-  AUTH_CHANGED: "cms-auth-changed";
-}>;
+  NOTIFY: 'notify'
+  AUTH_CHANGED: 'cms-auth-changed'
+}>
 ```
 
 Defined in: cms/tokens.ts:60

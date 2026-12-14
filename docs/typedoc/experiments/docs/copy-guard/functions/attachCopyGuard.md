@@ -1,16 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [experiments/docs/copy-guard](../README.md) / attachCopyGuard
 
 ```ts
-function attachCopyGuard(
-   root, 
-   isProtected, 
-   getPath, 
-   toastText
-): GuardDisposer;
+function attachCopyGuard(root, isProtected, getPath, toastText): GuardDisposer
 ```
 
 Defined in: experiments/docs/copy-guard.ts:64

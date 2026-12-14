@@ -1,16 +1,16 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/classes/app](../README.md) / APP\_CLASSES
 
 ```ts
 const APP_CLASSES: Readonly<{
-  PROGRESS_BAR: "progress-bar";
-  PROGRESS_BAR_ACTIVE: "progress-bar--active";
-  PROGRESS_BAR_DONE: "progress-bar--done";
-  VIEW_OUTLET: "view-outlet";
-}>;
+  PROGRESS_BAR: 'progress-bar'
+  PROGRESS_BAR_ACTIVE: 'progress-bar--active'
+  PROGRESS_BAR_DONE: 'progress-bar--done'
+  VIEW_OUTLET: 'view-outlet'
+}>
 ```
 
 Defined in: core/tokens/classes/app.ts:14

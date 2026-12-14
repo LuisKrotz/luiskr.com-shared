@@ -8,7 +8,7 @@
 function coverVariants(coverJpg): CoverVariants
 ```
 
-Defined in: core/utils/media/manifest.ts:262
+Defined in: core/utils/media/manifest.ts:378
 
 Resolves the progressive cover matrix for one `covers/<stem>.jpg` URL:
 the kodak LQIP blur-up (plus its 768px mobile tier and webp siblings)

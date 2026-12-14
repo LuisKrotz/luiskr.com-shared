@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [core/utils/media/manifest](../README.md) / CoverVariants
 
-Defined in: core/utils/media/manifest.ts:177
+Defined in: core/utils/media/manifest.ts:293
 
 Manifest-gated cover URL matrix — see coverVariants().
 
@@ -16,7 +16,7 @@ Manifest-gated cover URL matrix — see coverVariants().
 src: string
 ```
 
-Defined in: core/utils/media/manifest.ts:179
+Defined in: core/utils/media/manifest.ts:295
 
 URL for the LQIP <img src> — kodak blur thumb when proven, else the original.
 
@@ -28,7 +28,7 @@ URL for the LQIP <img src> — kodak blur thumb when proven, else the original.
 webp: string
 ```
 
-Defined in: core/utils/media/manifest.ts:181
+Defined in: core/utils/media/manifest.ts:297
 
 webp matching `src`, '' when not proven.
 
@@ -40,7 +40,7 @@ webp matching `src`, '' when not proven.
 mobileJpg: string
 ```
 
-Defined in: core/utils/media/manifest.ts:183
+Defined in: core/utils/media/manifest.ts:299
 
 ≤768px LQIP jpg for a media-scoped <source>, '' when not proven.
 
@@ -52,7 +52,7 @@ Defined in: core/utils/media/manifest.ts:183
 mobileWebp: string
 ```
 
-Defined in: core/utils/media/manifest.ts:185
+Defined in: core/utils/media/manifest.ts:301
 
 ≤768px LQIP webp — preferred over mobileJpg when both exist.
 
@@ -64,7 +64,7 @@ Defined in: core/utils/media/manifest.ts:185
 rungs: CoverRung[];
 ```
 
-Defined in: core/utils/media/manifest.ts:189
+Defined in: core/utils/media/manifest.ts:305
 
 Ascending display-quality rungs the high layer climbs (coverLadderStep
 walks them, highest proven quality last) — empty when no LQIP
@@ -78,7 +78,7 @@ exists, since `src` is then already the original.
 mobileRungs: CoverRung[];
 ```
 
-Defined in: core/utils/media/manifest.ts:194
+Defined in: core/utils/media/manifest.ts:310
 
 Ascending rungs on the 768px `{stem}-mobile` derivative ladder —
 the correct climb for boxes ≤768 CSS px (the same stem grammar, so

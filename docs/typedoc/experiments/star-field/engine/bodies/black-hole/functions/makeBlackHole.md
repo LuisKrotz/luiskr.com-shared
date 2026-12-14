@@ -1,16 +1,11 @@
 [**luiskr.com**](../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../README.md) / [experiments/star-field/engine/bodies/black-hole](../README.md) / makeBlackHole
 
 ```ts
-function makeBlackHole(
-   THREE, 
-   deps, 
-   def, 
-   glowTex
-): object;
+function makeBlackHole(THREE, deps, def, glowTex): object
 ```
 
 Defined in: experiments/star-field/engine/bodies/black-hole.ts:260
@@ -57,11 +52,11 @@ Shared radial-gradient glow texture (may be undefined).
 ### group
 
 ```ts
-group: Object3D;
+group: Object3D
 ```
 
 ### spin
 
 ```ts
-spin: Object3D;
+spin: Object3D
 ```

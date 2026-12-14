@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [shared/src/app/types](../README.md) / AppNavEl
 
 ```ts
-type AppNavEl = HTMLElement & object;
+type AppNavEl = HTMLElement & object
 ```
 
 Defined in: shared/src/app/types.ts:21
@@ -17,7 +17,7 @@ Defined in: shared/src/app/types.ts:21
 ### translations
 
 ```ts
-translations: AppTranslations | null;
+translations: AppTranslations | null
 ```
 
 ### updateScrollState

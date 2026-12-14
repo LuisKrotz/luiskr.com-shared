@@ -1,19 +1,19 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/tokens/layout/grid](../README.md) / LEGACY\_MOSAIC\_COLS
 
 ```ts
 const LEGACY_MOSAIC_COLS: Readonly<{
-  0: 1;
-  540: 2;
-  960: 3;
-  1440: 4;
-  1920: 5;
-  2100: 6;
-  2560: 7;
-}>;
+  0: 1
+  540: 2
+  960: 3
+  1440: 4
+  1920: 5
+  2100: 6
+  2560: 7
+}>
 ```
 
 Defined in: core/tokens/layout/grid.ts:58

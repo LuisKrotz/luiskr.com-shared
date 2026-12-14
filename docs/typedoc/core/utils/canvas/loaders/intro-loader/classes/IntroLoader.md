@@ -189,12 +189,20 @@ Steps percent + the localized stage line across the boot budget.
 ### finish()
 
 ```ts
-finish(): void;
+finish(fadeMs?): void;
 ```
 
-Defined in: core/utils/canvas/loaders/intro-loader.ts:272
+Defined in: core/utils/canvas/loaders/intro-loader.ts:288
 
 Completes the loader: fades the overlay, retires it, calls onComplete.
+
+#### Parameters
+
+##### fadeMs?
+
+`number` = `_FADE_MS`
+
+fade-out window before the veil is parked offscreen.
 
 #### Returns
 
@@ -208,7 +216,7 @@ Completes the loader: fades the overlay, retires it, calls onComplete.
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/intro-loader.ts:288
+Defined in: core/utils/canvas/loaders/intro-loader.ts:304
 
 Releases the rAF handle and retires the overlay (kept connected so a
 painted LQIP's LCP candidacy survives teardown — see retireVeil).

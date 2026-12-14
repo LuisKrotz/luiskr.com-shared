@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../README.md) / [core/firebase](../README.md) / DbSnapshot
 
-Defined in: core/firebase.ts:468
+Defined in: core/firebase.ts:467
 
 Snapshot-shaped result matching the SDK's DataSnapshot read API.
 
@@ -16,7 +16,7 @@ Snapshot-shaped result matching the SDK's DataSnapshot read API.
 exists: () => boolean
 ```
 
-Defined in: core/firebase.ts:469
+Defined in: core/firebase.ts:468
 
 #### Returns
 
@@ -30,7 +30,7 @@ Defined in: core/firebase.ts:469
 val: () => unknown
 ```
 
-Defined in: core/firebase.ts:470
+Defined in: core/firebase.ts:469
 
 #### Returns
 

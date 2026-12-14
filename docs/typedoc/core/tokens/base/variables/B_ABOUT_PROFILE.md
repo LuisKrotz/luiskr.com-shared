@@ -8,6 +8,6 @@
 const _B_ABOUT_PROFILE: 'about-profile'
 ```
 
-Defined in: core/tokens/base.ts:250
+Defined in: core/tokens/base.ts:245
 
 BEM block fragment "b about profile" — composed by the token groups below into full class names.

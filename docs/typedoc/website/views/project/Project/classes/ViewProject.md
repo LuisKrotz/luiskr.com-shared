@@ -20,7 +20,7 @@ The ViewProject — project class.
 new ViewProject(): ViewProject;
 ```
 
-Defined in: website/views/project/Project.tsx:62
+Defined in: website/views/project/Project.tsx:64
 
 #### Returns
 
@@ -40,7 +40,7 @@ protected _componentStyles:
   | TieredStyles;
 ```
 
-Defined in: core/Component.ts:100
+Defined in: core/Component.ts:102
 
 Component-local SCSS — either the `?inline` css text or a `?tiers`
 {base, tiers} module whose base is adopted synchronously while the
@@ -58,7 +58,7 @@ viewport's cumulative media tier loads lazily.
 protected _eventDisposers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:147
+Defined in: core/Component.ts:149
 
 Disposers for listeners added via addScopedListener(). Drained in
 disconnectedCallback so elements never leak listeners across mounts —
@@ -80,7 +80,7 @@ critical for elements that move in the DOM (carousel reorder, route swap).
 protected _storeUnsubscribers: () => void[] = [];
 ```
 
-Defined in: core/Component.ts:153
+Defined in: core/Component.ts:155
 
 Unsubscribe callbacks from store.subscribe(). Drained on disconnect so a
 detached element stops receiving store pushes and can be GC'd.
@@ -101,7 +101,7 @@ detached element stops receiving store pushes and can be GC'd.
 _isMounted: boolean = false
 ```
 
-Defined in: core/Component.ts:160
+Defined in: core/Component.ts:162
 
 Whether the element is currently connected. Read by the store-subscription
 wrapper to skip onStoreUpdate on detached elements (a store push arriving
@@ -119,7 +119,7 @@ between disconnect and GC must not re-render into a dead shadow root).
 protected _styleNode: Element | HTMLStyleElement | null = null;
 ```
 
-Defined in: core/Component.ts:163
+Defined in: core/Component.ts:165
 
 The `<style>` fallback node, only populated on engines without constructable stylesheets.
 
@@ -135,7 +135,7 @@ The `<style>` fallback node, only populated on engines without constructable sty
 _contentNode: Element | HTMLElement | null = null;
 ```
 
-Defined in: core/Component.ts:170
+Defined in: core/Component.ts:172
 
 Persistent content wrapper inside the shadow root. _updateDom swaps only
 this node's children — the style mechanism stays untouched (see file
@@ -153,7 +153,7 @@ header for why that split exists).
 state: ComponentState = {}
 ```
 
-Defined in: core/Component.ts:173
+Defined in: core/Component.ts:175
 
 Reactive state bag — written only through setState() so updates always re-render.
 
@@ -225,13 +225,33 @@ Defined in: website/views/project/Project.tsx:59
 
 ---
 
+### \_descFitRaf
+
+```ts
+_descFitRaf: number = 0
+```
+
+Defined in: website/views/project/Project.tsx:60
+
+---
+
 ### \_descFontsWired
 
 ```ts
 _descFontsWired: boolean = false
 ```
 
-Defined in: website/views/project/Project.tsx:60
+Defined in: website/views/project/Project.tsx:61
+
+---
+
+### \_postRenderPassesPending
+
+```ts
+_postRenderPassesPending: boolean = false
+```
+
+Defined in: website/views/project/Project.tsx:62
 
 ---
 
@@ -4292,7 +4312,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get modal(): ModalObject;
 ```
 
-Defined in: website/views/project/Project.tsx:68
+Defined in: website/views/project/Project.tsx:70
 
 The store's modal descriptor.
 
@@ -4476,7 +4496,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 optional onInit(): void;
 ```
 
-Defined in: core/Component.ts:180
+Defined in: core/Component.ts:182
 
 Lifecycle hooks — declared on the base so `?.()` calls are type-safe and
 subclasses get a documented override point. Order on first connect:
@@ -4498,7 +4518,7 @@ onInit → _renderInitial → onMounted → onUpdated.
 setState(updater): void;
 ```
 
-Defined in: core/Component.ts:219
+Defined in: core/Component.ts:221
 
 Set partial state and re-render content (NOT styles). Accepts either a
 patch object or a React-style updater function — the function form is
@@ -4532,7 +4552,7 @@ Partial state patch, or (prevState) => patch.
 connectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:237
+Defined in: core/Component.ts:239
 
 DOM insertion — runs onInit (data setup), the one-time style/content
 build (_renderInitial), then onMounted + onUpdated so a first render is
@@ -4557,7 +4577,7 @@ every branch below is written to be idempotent on re-mount.
 disconnectedCallback(): void;
 ```
 
-Defined in: core/Component.ts:253
+Defined in: core/Component.ts:255
 
 DOM removal — tears down in reverse order: scoped listeners, store
 subscriptions, the skeleton shimmer sync for this element, then the
@@ -4581,7 +4601,7 @@ subscribe() rather than rendering into a disconnecting root.
 $<T>(selector): T | null;
 ```
 
-Defined in: core/Component.ts:275
+Defined in: core/Component.ts:277
 
 Safe scoped querySelector inside Shadow Root. Returns null instead of
 throwing when the shadow root is absent (detached construction in tests).
@@ -4618,7 +4638,7 @@ First matching element or null.
 $$<T>(selector): T[];
 ```
 
-Defined in: core/Component.ts:286
+Defined in: core/Component.ts:288
 
 Safe scoped querySelectorAll inside Shadow Root — materialized into a
 real Array so callers get .map/.filter/forEach (NodeList lacks some
@@ -4661,7 +4681,7 @@ addScopedListener(
 ): void;
 ```
 
-Defined in: core/Component.ts:301
+Defined in: core/Component.ts:303
 
 Scoped event listener with automatic lifecycle cleanup.
 Prevents duplicate listeners: the DOM itself dedupes identical
@@ -4711,7 +4731,7 @@ Passive/capture/once options forwarded verbatim.
 subscribe(store): void;
 ```
 
-Defined in: core/Component.ts:322
+Defined in: core/Component.ts:324
 
 Subscribe to store changes with automatic lifecycle cleanup. The wrapper
 gates on _isMounted: a store push landing while the element is detached
@@ -4742,7 +4762,7 @@ Store-like object exposing subscribe(); null/invalid → no-op.
 protected _renderInitial(): void;
 ```
 
-Defined in: core/Component.ts:353
+Defined in: core/Component.ts:355
 
 Initial render: injects styles ONCE and creates the content node.
 Called exactly once from connectedCallback() — but on re-mount the shadow
@@ -4765,7 +4785,7 @@ paths reuse existing nodes instead of duplicating them.
 _updateDom(): void;
 ```
 
-Defined in: core/Component.ts:611
+Defined in: core/Component.ts:622
 
 Update content without touching the style node.
 Only the content wrapper is replaced — the <style> node
@@ -4790,7 +4810,7 @@ tracked element on every state change).
 protected _applyRenderOutput(output): void;
 ```
 
-Defined in: core/Component.ts:638
+Defined in: core/Component.ts:649
 
 Applies the render output (DOM Node, DocumentFragment, or HTML string) to the content wrapper.
 Three accepted shapes, resolved in priority order:
@@ -4825,7 +4845,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:74
+Defined in: website/views/project/Project.tsx:76
 
 Lifecycle: loads project data and binds observers.
 
@@ -4845,7 +4865,7 @@ Lifecycle: loads project data and binds observers.
 onDestroy(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:99
+Defined in: website/views/project/Project.tsx:101
 
 Lifecycle: tears down listeners + WebGL close widget.
 
@@ -4865,7 +4885,7 @@ Lifecycle: tears down listeners + WebGL close widget.
 updateRobotsMeta(noindex): void;
 ```
 
-Defined in: website/views/project/Project.tsx:109
+Defined in: website/views/project/Project.tsx:115
 
 Toggles the noindex meta for draft/hidden projects.
 
@@ -4887,7 +4907,7 @@ Toggles the noindex meta for draft/hidden projects.
 sectionItemHeight(section): string;
 ```
 
-Defined in: website/views/project/Project.tsx:120
+Defined in: website/views/project/Project.tsx:126
 
 Reserves a section's media height BEFORE the carousel mounts: the
 same formula the carousel uses — first item's aspect ratio × 100vw,
@@ -4913,7 +4933,7 @@ when the real carousel takes over.
 onRouteParamChange(to): void;
 ```
 
-Defined in: website/views/project/Project.tsx:126
+Defined in: website/views/project/Project.tsx:132
 
 Router hook — project→project navigations reload data without remounting.
 
@@ -4936,7 +4956,7 @@ Router hook — project→project navigations reload data without remounting.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:132
+Defined in: website/views/project/Project.tsx:138
 
 Re-syncs modal DOM + reloads on locale change.
 
@@ -4956,7 +4976,7 @@ Re-syncs modal DOM + reloads on locale change.
 _updateModalDOM(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:141
+Defined in: website/views/project/Project.tsx:147
 
 Syncs the expand dialog imperatively (store → DOM, no re-render —
 re-rendering would destroy every mounted carousel). See
@@ -4974,7 +4994,7 @@ project/modal-dom.tsx.
 initProject(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:147
+Defined in: website/views/project/Project.tsx:153
 
 Initializes the resolved project record for the current route.
 
@@ -4990,7 +5010,7 @@ Initializes the resolved project record for the current route.
 loadData(wait?): void;
 ```
 
-Defined in: website/views/project/Project.tsx:153
+Defined in: website/views/project/Project.tsx:159
 
 Fetches the project node for the route's slug via SWR (optionally deferred).
 
@@ -5012,7 +5032,7 @@ Fetches the project node for the route's slug via SWR (optionally deferred).
 textDelay(items): number;
 ```
 
-Defined in: website/views/project/Project.tsx:163
+Defined in: website/views/project/Project.tsx:169
 
 Per-character delay that makes the whole text block land in a fixed
 1500ms budget: delay = 1500ms ÷ totalChars (via calcDrawTextDelay),
@@ -5037,7 +5057,7 @@ window — long copy gets fast chars, short copy gets deliberate ones.
 textOffset(items, idx): number;
 ```
 
-Defined in: website/views/project/Project.tsx:173
+Defined in: website/views/project/Project.tsx:179
 
 Cumulative start offset for the idx-th paragraph: sums the character
 count of every preceding paragraph × the shared per-char delay, so
@@ -5066,7 +5086,7 @@ one continuous type-in across <h3>/<p> boundaries.
 isLandscapeGroup(group): boolean;
 ```
 
-Defined in: website/views/project/Project.tsx:179
+Defined in: website/views/project/Project.tsx:185
 
 Whether a media group renders in landscape layout.
 
@@ -5088,7 +5108,7 @@ Whether a media group renders in landscape layout.
 isMosaicGroup(group): boolean;
 ```
 
-Defined in: website/views/project/Project.tsx:185
+Defined in: website/views/project/Project.tsx:191
 
 Whether a media group's height variation swaps it to the mosaic wall.
 
@@ -5110,7 +5130,7 @@ Whether a media group's height variation swaps it to the mosaic wall.
 sectionMosaicHeight(section): string;
 ```
 
-Defined in: website/views/project/Project.tsx:194
+Defined in: website/views/project/Project.tsx:200
 
 Mosaic-wall height estimate for a section — published on the section
 wrapper as --media-mosaic-height so a deferred <media-mosaic> reserves
@@ -5134,7 +5154,7 @@ its final packed box (zero-CLS, same skyline math the component runs).
 _syncTitleMarquee(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:200
+Defined in: website/views/project/Project.tsx:206
 
 Post-render/resize pass: fits the title repetitions to the viewport and sizes the marquee duration.
 
@@ -5150,7 +5170,7 @@ Post-render/resize pass: fits the title repetitions to the viewport and sizes th
 _fitDescriptionSizes(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:210
+Defined in: website/views/project/Project.tsx:216
 
 Post-render/resize/reveal pass: stamps the single-paragraph
 description promotions (--xl one-liner / --md longer) from measured
@@ -5168,7 +5188,7 @@ line counts. See project/layout.ts.
 checkAutoOpenModal(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:220
+Defined in: website/views/project/Project.tsx:226
 
 Deep-link opener: /portfolio/<project>/<media-slug> URLs (written by
 MediaFigure.openModal) resolve the slug against every media item's
@@ -5187,7 +5207,7 @@ expanded image lands back on the expanded view.
 _bindCarousels(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:226
+Defined in: website/views/project/Project.tsx:232
 
 Initializes the section carousels after render.
 
@@ -5203,7 +5223,7 @@ Initializes the section carousels after render.
 render(): Element;
 ```
 
-Defined in: website/views/project/Project.tsx:232
+Defined in: website/views/project/Project.tsx:238
 
 JSX template for the view's shadow DOM.
 
@@ -5223,9 +5243,11 @@ JSX template for the view's shadow DOM.
 onUpdated(): void;
 ```
 
-Defined in: website/views/project/Project.tsx:238
+Defined in: website/views/project/Project.tsx:248
 
-Lifecycle: re-binds carousels/modal after re-render.
+Lifecycle: re-binds carousels/modal after re-render. Each layout pass
+gets its own frame so the combined reads/writes cannot monopolize a
+240Hz frame budget on large projects.
 
 #### Returns
 

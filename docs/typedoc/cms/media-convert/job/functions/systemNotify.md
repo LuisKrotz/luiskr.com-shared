@@ -1,11 +1,11 @@
 [**luiskr.com**](../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../README.md) / [cms/media-convert/job](../README.md) / systemNotify
 
 ```ts
-function systemNotify(title, body): void;
+function systemNotify(title, body): void
 ```
 
 Defined in: cms/media-convert/job.ts:148

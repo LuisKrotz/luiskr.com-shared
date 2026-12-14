@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/wasm/wasm-css](../README.md) / calcWasmSkeletonStyle
 
 ```ts
-function calcWasmSkeletonStyle(
-   w?, 
-   h?, 
-   r?
-): WasmSkeletonStyle;
+function calcWasmSkeletonStyle(w?, h?, r?): WasmSkeletonStyle
 ```
 
 Defined in: core/utils/wasm/wasm-css.ts:155

@@ -59,6 +59,59 @@ Pure ESM utility function, tree-shakeable.
 - `@param` max Character budget — defaults to the SERP limit.
 - `@returns` Plain-text description ≤ max chars.
 
+### `SEO_TITLE_MAX`
+
+SERP title budget — longer titles truncate in Google and trigger
+search-console length warnings.
+
+### `fitSeoText`
+
+Cuts plain text at a word boundary inside `max`, adding an ellipsis only
+when characters were dropped.
+
+- `@param` text Text to fit.
+- `@param` max Character budget.
+- `@returns` Text no longer than `max`.
+
+### `fitSeoMediaLabel`
+
+Middle-ellipsizes an over-budget media label, preserving both its
+subject-establishing head and its distinguishing tail. Long documentary
+captions commonly share either edge, so single-edge truncation made
+distinct watch pages collide in search.
+
+- `@param` text Media caption to fit.
+- `@param` max Character budget.
+- `@returns` Caption no longer than `max`.
+
+### `SEO_TITLE_PROJECT_MAX`
+
+Project-context budget inside a truncated watch title — long enough
+to keep portfolio names recognizable while preserving most of the SERP
+budget for the unique asset caption.
+
+### `mediaLabelWithoutProject`
+
+Removes a redundant project-name prefix from a long media caption before
+truncation — CMS captions often repeat the project title, spending the
+SERP budget twice and pushing the asset's distinguishing words out.
+
+- `@param` label Media asset caption.
+- `@param` projectName Project display name.
+- `@returns` Caption without the redundant prefix when present.
+
+### `mediaTitleFor`
+
+Builds a media watch-page title inside the SERP budget — asset first,
+project second, brand last. The brand is a luxury afford only when
+the complete title fits; long captions keep the project because it is
+the distinguishing context. Kept in lockstep with build-time mediaTitleOf.
+
+- `@param` projectName Project display name.
+- `@param` label Media asset caption.
+- `@param` brand Site brand suffix.
+- `@returns` Fitted document title.
+
 ### `escapeHtml`
 
 Escapes HTML-significant characters for safe insertion into innerHTML or

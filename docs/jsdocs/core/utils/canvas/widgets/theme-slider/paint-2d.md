@@ -2,9 +2,9 @@
 
 Canvas2D fallback renderer for ThemeSliderWebGL, extracted
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\theme-slider\paint-2d.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\theme-slider\paint-2d.ts`  |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members

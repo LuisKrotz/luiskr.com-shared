@@ -13,6 +13,8 @@ import { ROUTE_NAMES } from '@core/tokens/routes/names.js'
 import { MEDIA_QUERIES } from '@core/tokens/primitives.js'
 import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { STATE_STRINGS } from '@core/tokens/strings/state.js'
+import { PREFETCH_CONFIG } from '@core/tokens/motion/prefetch.js'
 import { THEME } from '@core/tokens/theme/theme.js'
 import store from '@core/store.js'
 import router from '@core/router/router.js'
@@ -23,7 +25,7 @@ import { webglPool } from '@core/utils/canvas/webgl-pool.js'
 import { onUserIntent } from '@core/utils/motion/intent.js'
 import { syncCyrillicFont } from '@core/locale/cyrillic-font.js'
 import { updateReaderContent } from '@core/locale/reader-content.js'
-import { initMediaManifest } from '@core/utils/media/manifest.js'
+import { initCoverManifest, initMediaManifest } from '@core/utils/media/manifest.js'
 import { applyAnimationDesc } from '@core/utils/a11y/animation-desc.js'
 import { ANIMATION_IDS } from '@core/tokens/data/animation-ids.js'
 import { IntroLoader } from '@core/utils/canvas/loaders/intro-loader.js'
@@ -34,18 +36,24 @@ import { viewportWidth } from '@core/utils/dom.js'
  * Schedules non-urgent work during idle time; falls back to a short
  * setTimeout on engines without requestIdleCallback. Evaluated per call
  * so the probe always reflects the live environment.
+ * @param cb Work to run in the idle slice.
+ * @returns Promise settling with the callback's completion.
  */
-export function deferIdle(cb: () => void): void {
-  // requestIdleCallback exists only on the window (and only in some
-  // engines); both conditions probe per call so hot-swapped test
-  // environments resolve the right arm.
-  if (typeof window !== TYPE_STRINGS.UNDEFINED && window.requestIdleCallback) {
-    window.requestIdleCallback(cb)
-  } else {
-    // Fallback — 100 ms approximates an idle slice without starving
-    // the work indefinitely on engines that lack the API.
-    setTimeout(cb, 100)
-  }
+export function deferIdle(cb: () => unknown): Promise<unknown> {
+  return new Promise<void>((resolve) => {
+    const run = () => resolve()
+
+    // requestIdleCallback exists only on the window (and only in some
+    // engines); both conditions probe per call so hot-swapped test
+    // environments resolve the right arm.
+    if (typeof window !== TYPE_STRINGS.UNDEFINED && window.requestIdleCallback) {
+      window.requestIdleCallback(run, { timeout: PREFETCH_CONFIG.IDLE_TIMEOUT })
+    } else {
+      // Fallback — the shared prefetch delay approximates an idle slice
+      // without starving the work indefinitely on engines that lack the API.
+      setTimeout(run, PREFETCH_CONFIG.FALLBACK_DELAY)
+    }
+  }).then(cb)
 }
 
 /**
@@ -63,12 +71,29 @@ export function mountAppShell(c: AppRoot): void {
   // Pointer/touch detection + media context-menu guards (see input.ts).
   c.initInputListeners()
 
-  // Warm the media-variant manifest at idle — it's ~430KB of bucket keys,
-  // and pulling it during boot steals the simulated-4G pipe from the
-  // LCP-critical requests on every route (including text pages that never
-  // consult it). Until it lands, renders omit webp <source>s and serve
-  // originals, which is always safe.
-  deferIdle(() => void initMediaManifest())
+  // Adopt the static veil before the rest of shell wiring: the loader is
+  // independent of the routed view, and every listener/subscription below
+  // is time the visitor would otherwise spend looking at a frozen 0% veil.
+  // Static import keeps adoption synchronous — the former dynamic fetch
+  // sat between mount and veil removal and stretched Speed Index.
+  c._introLoader = new IntroLoader(document.body)
+
+  // The covers-only manifest normally already entered the critical boot
+  // wave from main.ts; this call is the shell-level backstop and dedupes
+  // onto that fetch. The multi-MB full inventory waits for window load
+  // before even taking an idle slice: requestIdleCallback's timeout can
+  // otherwise fire in the middle of the initial waterfall and put the
+  // inventory ahead of LCP media/data. Figures, videos, print, and
+  // prefetch surfaces can tolerate that delay.
+  void initCoverManifest()
+
+  const scheduleInventory = () => deferIdle(() => void initMediaManifest())
+
+  if (document.readyState === STATE_STRINGS.COMPLETE) {
+    scheduleInventory()
+  } else {
+    window.addEventListener(WINDOW_EVENTS.LOAD, scheduleInventory, { once: true })
+  }
 
   // Kick the locale fetch — the shell renders its fallback text until
   // the snapshot lands (SWR — stale-while-revalidate).
@@ -264,7 +289,7 @@ export function mountAppShell(c: AppRoot): void {
     // here must not escape into the timer queue: the shell is already live,
     // so the failure boundary is this callback, not the boot itself.
     try {
-      c.updateSectionTops()
+      if (!c._sectionsMeasured) c.updateSectionTops()
 
       Promise.resolve(c.checkScroll()).catch(() => {})
     } catch {}
@@ -300,9 +325,21 @@ export function mountAppShell(c: AppRoot): void {
     // Document growth re-measures — image loads and locale fan-outs
     // push #contact further down after the initial measure.
     c._docObserver = new ResizeObserver(() => {
+      // ResizeObserver notifications arrive after layout and before paint,
+      // so this is the one point where the section-top read does not force
+      // a second layout pass. updateSectionTops writes only component
+      // fields; the nav-affecting checkScroll write still waits for rAF,
+      // keeping DOM mutation out of the observer callback that caused the
+      // "loop completed with undelivered notifications" class of errors.
       c.updateSectionTops()
 
-      c.checkScroll()
+      if (!c._docRaf) {
+        c._docRaf = requestAnimationFrame(() => {
+          c._docRaf = 0
+
+          c.checkScroll()
+        })
+      }
     })
 
     c._docObserver.observe(document.body)
@@ -351,10 +388,4 @@ export function mountAppShell(c: AppRoot): void {
       }
     )
   }
-
-  // Static import: the intro-loader chunk's dynamic fetch used to sit
-  // between mount and veil removal — the veil could only lift once that
-  // extra hop landed, stretching Speed Index under throttle. The ~1.4KB
-  // module rides the entry graph instead, so adoption is synchronous.
-  c._introLoader = new IntroLoader(document.body)
 }

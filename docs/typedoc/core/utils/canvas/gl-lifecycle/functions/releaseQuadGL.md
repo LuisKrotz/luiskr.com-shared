@@ -1,15 +1,11 @@
 [**luiskr.com**](../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../README.md) / [core/utils/canvas/gl-lifecycle](../README.md) / releaseQuadGL
 
 ```ts
-function releaseQuadGL(
-   canvas, 
-   host, 
-   onLost?
-): void;
+function releaseQuadGL(canvas, host, onLost?): void
 ```
 
 Defined in: core/utils/canvas/gl-lifecycle.ts:47

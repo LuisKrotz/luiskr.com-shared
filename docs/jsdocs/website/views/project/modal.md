@@ -19,6 +19,7 @@ behave identically.
 - `@param` folder Project folder segment for the media path.
 - `@param` label The resolved media label (both match passes require a
 - `@param` item The matched project media item.
+- `@param` projectTitle Project display title used for media watch pages.
 
 ### `checkAutoOpenModal`
 

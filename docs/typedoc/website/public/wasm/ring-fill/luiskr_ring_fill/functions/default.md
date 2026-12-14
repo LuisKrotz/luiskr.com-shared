@@ -8,7 +8,7 @@
 function default(module_or_path?): Promise<InitOutput>;
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:99
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill.d.ts:131
 
 If `module_or_path` is {RequestInfo} or {URL}, makes a request and
 for everything else, calls `WebAssembly.instantiate` directly.

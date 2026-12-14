@@ -2,7 +2,7 @@
  * @file app/types.ts
  * @description Shared structural types for the App shell — the APP
  * translation dictionary plus the augmented element types used when
- * reaching into nav/cookie/pref/lang children and routable views.
+ * reaching into nav/pref/lang children and routable views.
  */
 /* istanbul ignore file */
 
@@ -22,9 +22,6 @@ export type AppNavEl = HTMLElement & {
   translations: AppTranslations | null
   updateScrollState: (_section: string, onBottom: boolean) => void
 }
-
-/** <cookie-banner> reached through the shell — only the translations prop is used. */
-export type CookieBannerEl = HTMLElement & { translations: AppTranslations | null }
 
 /** <preferences-modal> reached through the shell — `pref` node + open flag. */
 export type PrefModalEl = HTMLElement & { pref: unknown; open: boolean }

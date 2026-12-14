@@ -15,13 +15,13 @@ order (last wins):
 token default  <  :root var  <  themed/contextual var  <  JS-published var  <  inline style
 ```
 
-| Layer                   | Example                                                                                                                 | Beaten by                           |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| Compile-time token      | `$space-md`, `CARD_W_MIN`                                                                                               | Everything — it is the default      |
-| `:root` custom property | `--space-md`, `--z-modal-*`, themed surface vars                                                                        | A contextual override or JS publish |
-| Contextual var          | `:host-context(.internal-extra-item)` vars, dark-theme surface vars                                                     | JS publish on the same element      |
-| JS-published var        | `--carousel-media-height`, `--about-picture-w`, `--rs-list-avail`, `--genie-x/y`, `--mf-natural-*`, `--cookie-banner-h` | Nothing below it except inline      |
-| Inline style            | `style.width`, `style.aspectRatio`, `style.transform`                                                                   | Final — JS owns it outright         |
+| Layer                   | Example                                                                                            | Beaten by                           |
+| ----------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| Compile-time token      | `$space-md`, `CARD_W_MIN`                                                                          | Everything — it is the default      |
+| `:root` custom property | `--space-md`, `--z-modal-*`, themed surface vars                                                   | A contextual override or JS publish |
+| Contextual var          | `:host-context(.internal-extra-item)` vars, dark-theme surface vars                                | JS publish on the same element      |
+| JS-published var        | `--carousel-media-height`, `--about-picture-w`, `--rs-list-avail`, `--genie-x/y`, `--mf-natural-*` | Nothing below it except inline      |
+| Inline style            | `style.width`, `style.aspectRatio`, `style.transform`                                              | Final — JS owns it outright         |
 
 Two rules keep the chain safe:
 

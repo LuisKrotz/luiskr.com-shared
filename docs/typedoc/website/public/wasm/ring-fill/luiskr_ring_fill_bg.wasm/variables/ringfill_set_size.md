@@ -8,7 +8,7 @@
 const ringfill_set_size: (a, b, c) => void
 ```
 
-Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:10
+Defined in: website/public/wasm/ring-fill/luiskr\_ring\_fill\_bg.wasm.d.ts:25
 
 ## Parameters
 

@@ -120,12 +120,6 @@ Re-exports [NAV_UI_KEYS](ui-keys/variables/NAV_UI_KEYS.md)
 
 ---
 
-### COOKIE\_UI\_KEYS
-
-Re-exports [COOKIE_UI_KEYS](ui-keys/variables/COOKIE_UI_KEYS.md)
-
----
-
 ### PREF\_UI\_KEYS
 
 Re-exports [PREF_UI_KEYS](ui-keys/variables/PREF_UI_KEYS.md)
