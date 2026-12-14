@@ -207,6 +207,15 @@ const changedFiles = (args) => {
 const exists = (p) => fs.existsSync(path.join(ROOT, p))
 
 /**
+ * Windows spawn needs the shell for shim-style executables — yarn/corepack
+ * install as `yarn`/`yarn.cmd` scripts, never a PE binary, and libuv's
+ * shell-less spawn only resolves real executables (ENOENT for every shim).
+ * Routing through cmd.exe restores PATHEXT resolution; gate argv is all
+ * constant flags/paths, so the shell round-trip is inert on the payload.
+ */
+const NEEDS_SHELL = process.platform === 'win32'
+
+/**
  * `run` — synchronous step runner with inherited stdio (serial steps
  * like the links fallback print straight through; a non-zero exit
  * throws and aborts the caller).
@@ -214,7 +223,7 @@ const exists = (p) => fs.existsSync(path.join(ROOT, p))
 const run = (label, cmd, args) => {
   process.stdout.write(`\n── ${label}: ${cmd} ${args.join(' ')} ──\n`)
 
-  execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', shell: false })
+  execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', shell: NEEDS_SHELL })
 }
 
 /**
@@ -235,7 +244,7 @@ const runAsync = (label, cmd, args, extraEnv = {}) =>
       cwd: ROOT,
       env: { ...process.env, ...extraEnv },
       stdio: ['ignore', 'pipe', 'pipe'],
-      shell: false,
+      shell: NEEDS_SHELL,
     })
 
     const chunks = []
