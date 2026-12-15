@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../README.md) / [website/components/home/CardStack](../README.md) / CardStack
 
-Defined in: website/components/home/CardStack.tsx:76
+Defined in: website/components/home/CardStack.tsx:75
 
 The CardStack — stacked featured-project deck.
 
@@ -20,7 +20,7 @@ The CardStack — stacked featured-project deck.
 new CardStack(): CardStack;
 ```
 
-Defined in: website/components/home/CardStack.tsx:139
+Defined in: website/components/home/CardStack.tsx:141
 
 #### Returns
 
@@ -169,7 +169,7 @@ Reactive state bag — written only through setState() so updates always re-rend
 _processedItems: CardStackItem[] = [];
 ```
 
-Defined in: website/components/home/CardStack.tsx:77
+Defined in: website/components/home/CardStack.tsx:76
 
 ---
 
@@ -179,7 +179,7 @@ Defined in: website/components/home/CardStack.tsx:77
 _itemsSig: string | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:78
+Defined in: website/components/home/CardStack.tsx:77
 
 ---
 
@@ -191,7 +191,7 @@ _translations:
   | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:79
+Defined in: website/components/home/CardStack.tsx:78
 
 ---
 
@@ -201,7 +201,7 @@ Defined in: website/components/home/CardStack.tsx:79
 _translationsSig: string | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:80
+Defined in: website/components/home/CardStack.tsx:79
 
 ---
 
@@ -211,7 +211,7 @@ Defined in: website/components/home/CardStack.tsx:80
 _printCopy: Map<string, string[]>
 ```
 
-Defined in: website/components/home/CardStack.tsx:81
+Defined in: website/components/home/CardStack.tsx:80
 
 ---
 
@@ -221,7 +221,7 @@ Defined in: website/components/home/CardStack.tsx:81
 activeIdx: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:82
+Defined in: website/components/home/CardStack.tsx:81
 
 ---
 
@@ -231,7 +231,7 @@ Defined in: website/components/home/CardStack.tsx:82
 indexOpen: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:83
+Defined in: website/components/home/CardStack.tsx:82
 
 ---
 
@@ -241,7 +241,7 @@ Defined in: website/components/home/CardStack.tsx:83
 ext: string = MEDIA.EXT
 ```
 
-Defined in: website/components/home/CardStack.tsx:84
+Defined in: website/components/home/CardStack.tsx:83
 
 ---
 
@@ -251,7 +251,7 @@ Defined in: website/components/home/CardStack.tsx:84
 _tier: CardStackTier
 ```
 
-Defined in: website/components/home/CardStack.tsx:85
+Defined in: website/components/home/CardStack.tsx:84
 
 ---
 
@@ -261,7 +261,7 @@ Defined in: website/components/home/CardStack.tsx:85
 _cardW: number = CARD_STACK_LAYOUT.CARD_W_FALLBACK
 ```
 
-Defined in: website/components/home/CardStack.tsx:86
+Defined in: website/components/home/CardStack.tsx:85
 
 ---
 
@@ -271,7 +271,7 @@ Defined in: website/components/home/CardStack.tsx:86
 _cardH: number
 ```
 
-Defined in: website/components/home/CardStack.tsx:87
+Defined in: website/components/home/CardStack.tsx:86
 
 ---
 
@@ -281,7 +281,7 @@ Defined in: website/components/home/CardStack.tsx:87
 _step: number
 ```
 
-Defined in: website/components/home/CardStack.tsx:88
+Defined in: website/components/home/CardStack.tsx:87
 
 ---
 
@@ -291,7 +291,7 @@ Defined in: website/components/home/CardStack.tsx:88
 _peek: number
 ```
 
-Defined in: website/components/home/CardStack.tsx:89
+Defined in: website/components/home/CardStack.tsx:88
 
 ---
 
@@ -301,7 +301,7 @@ Defined in: website/components/home/CardStack.tsx:89
 _dragX: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:90
+Defined in: website/components/home/CardStack.tsx:89
 
 ---
 
@@ -311,7 +311,7 @@ Defined in: website/components/home/CardStack.tsx:90
 _dragStartX: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:91
+Defined in: website/components/home/CardStack.tsx:90
 
 ---
 
@@ -321,7 +321,7 @@ Defined in: website/components/home/CardStack.tsx:91
 _dragStartY: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:92
+Defined in: website/components/home/CardStack.tsx:91
 
 ---
 
@@ -331,7 +331,7 @@ Defined in: website/components/home/CardStack.tsx:92
 _lastPX: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:93
+Defined in: website/components/home/CardStack.tsx:92
 
 ---
 
@@ -341,7 +341,7 @@ Defined in: website/components/home/CardStack.tsx:93
 _lastT: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:94
+Defined in: website/components/home/CardStack.tsx:93
 
 ---
 
@@ -351,7 +351,7 @@ Defined in: website/components/home/CardStack.tsx:94
 _velX: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:95
+Defined in: website/components/home/CardStack.tsx:94
 
 ---
 
@@ -361,7 +361,7 @@ Defined in: website/components/home/CardStack.tsx:95
 _dragActive: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:96
+Defined in: website/components/home/CardStack.tsx:95
 
 ---
 
@@ -371,7 +371,7 @@ Defined in: website/components/home/CardStack.tsx:96
 _gestureDead: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:97
+Defined in: website/components/home/CardStack.tsx:96
 
 ---
 
@@ -381,7 +381,7 @@ Defined in: website/components/home/CardStack.tsx:97
 _pointerId: number | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:98
+Defined in: website/components/home/CardStack.tsx:97
 
 ---
 
@@ -391,7 +391,7 @@ Defined in: website/components/home/CardStack.tsx:98
 _suppressClick: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:99
+Defined in: website/components/home/CardStack.tsx:98
 
 ---
 
@@ -401,7 +401,7 @@ Defined in: website/components/home/CardStack.tsx:99
 _rafId: number | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:100
+Defined in: website/components/home/CardStack.tsx:99
 
 ---
 
@@ -411,7 +411,7 @@ Defined in: website/components/home/CardStack.tsx:100
 _cardEls: Element[] = [];
 ```
 
-Defined in: website/components/home/CardStack.tsx:101
+Defined in: website/components/home/CardStack.tsx:100
 
 ---
 
@@ -421,7 +421,7 @@ Defined in: website/components/home/CardStack.tsx:101
 _deckEl: Element | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:102
+Defined in: website/components/home/CardStack.tsx:101
 
 ---
 
@@ -431,7 +431,7 @@ Defined in: website/components/home/CardStack.tsx:102
 _deckW: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:103
+Defined in: website/components/home/CardStack.tsx:102
 
 ---
 
@@ -441,7 +441,7 @@ Defined in: website/components/home/CardStack.tsx:103
 _deckH: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:104
+Defined in: website/components/home/CardStack.tsx:103
 
 ---
 
@@ -451,7 +451,7 @@ Defined in: website/components/home/CardStack.tsx:104
 _stageH: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:105
+Defined in: website/components/home/CardStack.tsx:104
 
 ---
 
@@ -461,7 +461,7 @@ Defined in: website/components/home/CardStack.tsx:105
 _resizeW: number = -1
 ```
 
-Defined in: website/components/home/CardStack.tsx:106
+Defined in: website/components/home/CardStack.tsx:105
 
 ---
 
@@ -471,7 +471,7 @@ Defined in: website/components/home/CardStack.tsx:106
 _resizeRaf: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:107
+Defined in: website/components/home/CardStack.tsx:106
 
 ---
 
@@ -481,7 +481,7 @@ Defined in: website/components/home/CardStack.tsx:107
 _autoStage: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:108
+Defined in: website/components/home/CardStack.tsx:107
 
 ---
 
@@ -491,7 +491,7 @@ Defined in: website/components/home/CardStack.tsx:108
 _deckRO: ResizeObserver | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:109
+Defined in: website/components/home/CardStack.tsx:108
 
 ---
 
@@ -501,7 +501,7 @@ Defined in: website/components/home/CardStack.tsx:109
 _deckRaf: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:111
+Defined in: website/components/home/CardStack.tsx:110
 
 ---
 
@@ -511,7 +511,7 @@ Defined in: website/components/home/CardStack.tsx:111
 _fitRO: ResizeObserver | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:112
+Defined in: website/components/home/CardStack.tsx:111
 
 ---
 
@@ -521,7 +521,7 @@ Defined in: website/components/home/CardStack.tsx:112
 _fitTimer: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:113
+Defined in: website/components/home/CardStack.tsx:112
 
 ---
 
@@ -531,7 +531,7 @@ Defined in: website/components/home/CardStack.tsx:113
 _fitFront: Element | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:114
+Defined in: website/components/home/CardStack.tsx:113
 
 ---
 
@@ -541,7 +541,7 @@ Defined in: website/components/home/CardStack.tsx:114
 _frontExtra: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:115
+Defined in: website/components/home/CardStack.tsx:114
 
 ---
 
@@ -551,7 +551,7 @@ Defined in: website/components/home/CardStack.tsx:115
 _loadedCovers: Map<string, string>
 ```
 
-Defined in: website/components/home/CardStack.tsx:116
+Defined in: website/components/home/CardStack.tsx:115
 
 ---
 
@@ -561,7 +561,7 @@ Defined in: website/components/home/CardStack.tsx:116
 _unsubManifest: (() => void) | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:117
+Defined in: website/components/home/CardStack.tsx:116
 
 ---
 
@@ -571,7 +571,7 @@ Defined in: website/components/home/CardStack.tsx:117
 _autoOn: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:118
+Defined in: website/components/home/CardStack.tsx:117
 
 ---
 
@@ -581,7 +581,7 @@ Defined in: website/components/home/CardStack.tsx:118
 _autoPaused: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:119
+Defined in: website/components/home/CardStack.tsx:118
 
 ---
 
@@ -591,7 +591,7 @@ Defined in: website/components/home/CardStack.tsx:119
 _autoHeld: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:120
+Defined in: website/components/home/CardStack.tsx:119
 
 ---
 
@@ -601,7 +601,7 @@ Defined in: website/components/home/CardStack.tsx:120
 _autoBank: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:121
+Defined in: website/components/home/CardStack.tsx:120
 
 ---
 
@@ -611,7 +611,7 @@ Defined in: website/components/home/CardStack.tsx:121
 _autoT0: number = 0
 ```
 
-Defined in: website/components/home/CardStack.tsx:122
+Defined in: website/components/home/CardStack.tsx:121
 
 ---
 
@@ -621,17 +621,47 @@ Defined in: website/components/home/CardStack.tsx:122
 _autoTimer: number | null = null;
 ```
 
+Defined in: website/components/home/CardStack.tsx:122
+
+---
+
+### \_autoOffscreen
+
+```ts
+_autoOffscreen: boolean = false
+```
+
 Defined in: website/components/home/CardStack.tsx:123
 
 ---
 
-### \_autoRaf
+### \_autoTabHidden
 
 ```ts
-_autoRaf: number = 0
+_autoTabHidden: boolean = false
 ```
 
 Defined in: website/components/home/CardStack.tsx:124
+
+---
+
+### \_autoOverlay
+
+```ts
+_autoOverlay: boolean = false
+```
+
+Defined in: website/components/home/CardStack.tsx:125
+
+---
+
+### \_autoLap
+
+```ts
+_autoLap: boolean = false
+```
+
+Defined in: website/components/home/CardStack.tsx:126
 
 ---
 
@@ -641,7 +671,7 @@ Defined in: website/components/home/CardStack.tsx:124
 _autoIO: IntersectionObserver | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:125
+Defined in: website/components/home/CardStack.tsx:127
 
 ---
 
@@ -651,7 +681,7 @@ Defined in: website/components/home/CardStack.tsx:125
 _burnHeld: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:126
+Defined in: website/components/home/CardStack.tsx:128
 
 ---
 
@@ -661,7 +691,7 @@ Defined in: website/components/home/CardStack.tsx:126
 _autoArmed: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:127
+Defined in: website/components/home/CardStack.tsx:129
 
 ---
 
@@ -671,7 +701,7 @@ Defined in: website/components/home/CardStack.tsx:127
 _printing: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:128
+Defined in: website/components/home/CardStack.tsx:130
 
 ---
 
@@ -681,7 +711,7 @@ Defined in: website/components/home/CardStack.tsx:128
 _settled: boolean
 ```
 
-Defined in: website/components/home/CardStack.tsx:129
+Defined in: website/components/home/CardStack.tsx:131
 
 ---
 
@@ -691,7 +721,7 @@ Defined in: website/components/home/CardStack.tsx:129
 _settleTimer: number | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:130
+Defined in: website/components/home/CardStack.tsx:132
 
 ---
 
@@ -701,7 +731,7 @@ Defined in: website/components/home/CardStack.tsx:130
 _firstPoseLanded: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:131
+Defined in: website/components/home/CardStack.tsx:133
 
 ---
 
@@ -711,7 +741,7 @@ Defined in: website/components/home/CardStack.tsx:131
 _fontsArmed: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:132
+Defined in: website/components/home/CardStack.tsx:134
 
 ---
 
@@ -721,7 +751,7 @@ Defined in: website/components/home/CardStack.tsx:132
 _fontsReady: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:133
+Defined in: website/components/home/CardStack.tsx:135
 
 ---
 
@@ -731,7 +761,7 @@ Defined in: website/components/home/CardStack.tsx:133
 _revealArmed: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:134
+Defined in: website/components/home/CardStack.tsx:136
 
 ---
 
@@ -741,7 +771,7 @@ Defined in: website/components/home/CardStack.tsx:134
 _fitMovedDeck: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:135
+Defined in: website/components/home/CardStack.tsx:137
 
 ---
 
@@ -751,7 +781,7 @@ Defined in: website/components/home/CardStack.tsx:135
 _revealForced: boolean = false
 ```
 
-Defined in: website/components/home/CardStack.tsx:136
+Defined in: website/components/home/CardStack.tsx:138
 
 ---
 
@@ -761,7 +791,7 @@ Defined in: website/components/home/CardStack.tsx:136
 _revealTimer: number | null = null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:137
+Defined in: website/components/home/CardStack.tsx:139
 
 ---
 
@@ -4822,7 +4852,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get processedItems(): CardStackItem[];
 ```
 
-Defined in: website/components/home/CardStack.tsx:188
+Defined in: website/components/home/CardStack.tsx:190
 
 ##### Returns
 
@@ -4834,7 +4864,7 @@ Defined in: website/components/home/CardStack.tsx:188
 set processedItems(val): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:164
+Defined in: website/components/home/CardStack.tsx:166
 
 Setter/getter — portfolio items pushed by the view.
 
@@ -4860,7 +4890,7 @@ get translations():
   | null;
 ```
 
-Defined in: website/components/home/CardStack.tsx:214
+Defined in: website/components/home/CardStack.tsx:216
 
 ##### Returns
 
@@ -4873,7 +4903,7 @@ Defined in: website/components/home/CardStack.tsx:214
 set translations(val): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:194
+Defined in: website/components/home/CardStack.tsx:196
 
 Setter/getter — locale strings for the section labels.
 
@@ -4898,7 +4928,7 @@ Setter/getter — locale strings for the section labels.
 get deckItems(): CardStackItem[];
 ```
 
-Defined in: website/components/home/CardStack.tsx:220
+Defined in: website/components/home/CardStack.tsx:222
 
 The featured subset the deck fans (whole list when none flagged).
 
@@ -4916,7 +4946,7 @@ The featured subset the deck fans (whole list when none flagged).
 get storage(): string;
 ```
 
-Defined in: website/components/home/CardStack.tsx:226
+Defined in: website/components/home/CardStack.tsx:228
 
 CDN base URL for card media.
 
@@ -4934,7 +4964,7 @@ CDN base URL for card media.
 get _t(): Required<CardStackTranslations>;
 ```
 
-Defined in: website/components/home/CardStack.tsx:233
+Defined in: website/components/home/CardStack.tsx:235
 
 Resolved copy — live translations over the build-time English
 snapshot, so every label renders text before Firebase resolves.
@@ -5112,30 +5142,6 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:13931
 [`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`style`](../../../../../core/Component/classes/BaseComponent.md#style)
 
 ## Methods
-
-### onStoreUpdate()?
-
-```ts
-optional onStoreUpdate(_store): void;
-```
-
-Defined in: core/Component.ts:183
-
-#### Parameters
-
-##### \_store
-
-`ScopedStore`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onStoreUpdate`](../../../../../core/Component/classes/BaseComponent.md#onstoreupdate)
-
----
 
 ### setState()
 
@@ -5470,7 +5476,7 @@ Render result from render().
 onInit(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:150
+Defined in: website/components/home/CardStack.tsx:152
 
 Pre-render sizing pass — measure() runs once before the very first
 render so the skeleton pile (and the real cards' first paint) draw
@@ -5496,7 +5502,7 @@ first fit's correction is a few px, not a visible reflow.
 _dragTick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:156
+Defined in: website/components/home/CardStack.tsx:158
 
 The one-rAF-per-frame pose write armed by the drag path — a bound
 field so the gesture loop allocates zero closures per frame.
@@ -5513,7 +5519,7 @@ field so the gesture loop allocates zero closures per frame.
 onMounted(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:239
+Defined in: website/components/home/CardStack.tsx:241
 
 #### Returns
 
@@ -5525,13 +5531,35 @@ Defined in: website/components/home/CardStack.tsx:239
 
 ---
 
+### onStoreUpdate()
+
+```ts
+onStoreUpdate(): void;
+```
+
+Defined in: website/components/home/CardStack.tsx:285
+
+Store updates — holds autoplay and card burns whenever any
+page-covering overlay (lang/preferences/search/nav-menu/expand-modal)
+is open, and stops autoplay if reduced motion turns on.
+
+#### Returns
+
+`void`
+
+#### Overrides
+
+[`BaseComponent`](../../../../../core/Component/classes/BaseComponent.md).[`onStoreUpdate`](../../../../../core/Component/classes/BaseComponent.md#onstoreupdate)
+
+---
+
 ### onDestroy()
 
 ```ts
 onDestroy(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:274
+Defined in: website/components/home/CardStack.tsx:297
 
 Teardown hook — invoked once per disconnect by the base
 `disconnectedCallback`. Declared as a concrete no-op (unlike the
@@ -5556,7 +5584,7 @@ method.
 onUpdated(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:377
+Defined in: website/components/home/CardStack.tsx:402
 
 Re-caches card nodes + re-measures after every render, then republishes
 poses/chrome/index state against the fresh DOM.
@@ -5577,7 +5605,7 @@ poses/chrome/index state against the fresh DOM.
 _observeDeck(deck): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:469
+Defined in: website/components/home/CardStack.tsx:496
 
 Re-points the deck ResizeObserver at a (re-rendered) deck node. The
 stylesheet owns the deck box — a grid row that grows/shrinks with
@@ -5607,7 +5635,7 @@ The fresh deck element (null on skeleton-less renders).
 _deckResize(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:499
+Defined in: website/components/home/CardStack.tsx:526
 
 Deferred deck-resize work — runs one rAF after the RO fires so size
 writes never land inside the observer delivery turn.
@@ -5624,7 +5652,7 @@ writes never land inside the observer delivery turn.
 _settleDeck(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:551
+Defined in: website/components/home/CardStack.tsx:578
 
 A measured pose pass landed — marks the reveal's measurement half
 and defers to _maybeReveal. _deckResize (RO delivery) and the
@@ -5642,7 +5670,7 @@ RO-less _settleTimer race here; whichever lands first wins.
 _maybeReveal(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:569
+Defined in: website/components/home/CardStack.tsx:596
 
 Lift the --pending gate — two stages behind the halves. ARM runs
 once both are in (a measured pose pass AND document.fonts.ready, or
@@ -5669,7 +5697,7 @@ RO/timer/promise edges all converge here.
 measure(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:635
+Defined in: website/components/home/CardStack.tsx:662
 
 Deck measurement — see cardstack/deck.ts.
 
@@ -5685,7 +5713,7 @@ Deck measurement — see cardstack/deck.ts.
 applyPoses(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:641
+Defined in: website/components/home/CardStack.tsx:668
 
 Fan pose write — see cardstack/deck.ts.
 
@@ -5701,7 +5729,7 @@ Fan pose write — see cardstack/deck.ts.
 updateChrome(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:647
+Defined in: website/components/home/CardStack.tsx:674
 
 Counter/dots/a11y refresh — see cardstack/deck.ts.
 
@@ -5717,7 +5745,7 @@ Counter/dots/a11y refresh — see cardstack/deck.ts.
 goTo(idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:653
+Defined in: website/components/home/CardStack.tsx:680
 
 Navigate the fan to a deck index — see cardstack/interactions.ts.
 
@@ -5739,7 +5767,7 @@ Navigate the fan to a deck index — see cardstack/interactions.ts.
 onPrevClick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:659
+Defined in: website/components/home/CardStack.tsx:686
 
 Prev control.
 
@@ -5755,7 +5783,7 @@ Prev control.
 onNextClick(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:665
+Defined in: website/components/home/CardStack.tsx:692
 
 Next control.
 
@@ -5771,7 +5799,7 @@ Next control.
 onDotClick(idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:671
+Defined in: website/components/home/CardStack.tsx:698
 
 Dot-nav click.
 
@@ -5793,7 +5821,7 @@ Dot-nav click.
 onCardClick(item, idx): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:677
+Defined in: website/components/home/CardStack.tsx:704
 
 Card activation — side cards reposition, front card navigates.
 
@@ -5819,7 +5847,7 @@ Card activation — side cards reposition, front card navigates.
 toggleIndex(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:683
+Defined in: website/components/home/CardStack.tsx:710
 
 Toggles the all-projects index overlay.
 
@@ -5835,7 +5863,7 @@ Toggles the all-projects index overlay.
 closeIndex(): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:689
+Defined in: website/components/home/CardStack.tsx:716
 
 Closes the index overlay.
 
@@ -5851,7 +5879,7 @@ Closes the index overlay.
 onKeyDown(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:695
+Defined in: website/components/home/CardStack.tsx:722
 
 Delegated keydown — arrows step the fan, Escape closes the index.
 
@@ -5873,7 +5901,7 @@ Delegated keydown — arrows step the fan, Escape closes the index.
 onPointerDown(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:701
+Defined in: website/components/home/CardStack.tsx:728
 
 Pointer-down drag arm — see cardstack/gestures.ts.
 
@@ -5895,7 +5923,7 @@ Pointer-down drag arm — see cardstack/gestures.ts.
 onPointerMove(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:707
+Defined in: website/components/home/CardStack.tsx:734
 
 Pointer-move drag tracking — see cardstack/gestures.ts.
 
@@ -5917,7 +5945,7 @@ Pointer-move drag tracking — see cardstack/gestures.ts.
 onPointerEnd(e): void;
 ```
 
-Defined in: website/components/home/CardStack.tsx:713
+Defined in: website/components/home/CardStack.tsx:740
 
 Pointer-up/cancel settle — see cardstack/gestures.ts.
 
@@ -5939,7 +5967,7 @@ Pointer-up/cancel settle — see cardstack/gestures.ts.
 render(): Element;
 ```
 
-Defined in: website/components/home/CardStack.tsx:719
+Defined in: website/components/home/CardStack.tsx:746
 
 JSX template for the component's shadow DOM.
 

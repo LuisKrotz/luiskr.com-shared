@@ -387,26 +387,6 @@ _Shared primitives every surface builds on — no direct UI._
 
 _Shared primitives every surface builds on — no direct UI._
 
-| File                                                                   | What it does |
-| ---------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](core\reports\coverage-run/block-navigation.md) | —            |
-| [`prettify.js`](core\reports\coverage-run/prettify.md)                 | —            |
-| [`sorter.js`](core\reports\coverage-run/sorter.md)                     | —            |
-
-## Core engine
-
-_Shared primitives every surface builds on — no direct UI._
-
-| File                                                                               | What it does |
-| ---------------------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](core\reports\coverage-run\lcov-report/block-navigation.md) | —            |
-| [`prettify.js`](core\reports\coverage-run\lcov-report/prettify.md)                 | —            |
-| [`sorter.js`](core\reports\coverage-run\lcov-report/sorter.md)                     | —            |
-
-## Core engine
-
-_Shared primitives every surface builds on — no direct UI._
-
 | File                                                               | What it does |
 | ------------------------------------------------------------------ | ------------ |
 | [`block-navigation.js`](core\reports\coverage/block-navigation.md) | —            |
@@ -1699,32 +1679,6 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                                                                                                                     | What it does |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [`onnxruntime-web_webgpu.js`](experiments\docs\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-REoVBtYN.js`](experiments\docs\node_modules.vite\deps/three.core-REoVBtYN.md)                                                                               | —            |
-| [`three.js`](experiments\docs\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](experiments\docs\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](experiments\docs\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](experiments\docs\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                               | What it does |
-| ---------------------------------------------------------------------------------- | ------------ |
-| [`block-navigation.js`](experiments\docs\reports\coverage-run/block-navigation.md) | —            |
-| [`prettify.js`](experiments\docs\reports\coverage-run/prettify.md)                 | —            |
-| [`sorter.js`](experiments\docs\reports\coverage-run/sorter.md)                     | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
 | File                                                                           | What it does |
 | ------------------------------------------------------------------------------ | ------------ |
 | [`block-navigation.js`](experiments\docs\reports\coverage/block-navigation.md) | —            |
@@ -2016,22 +1970,6 @@ _Boot surfaces: what the user sees first on each bundle._
 | ------------------------------------------------------------- | ------------------------------------------------------- |
 | [`fill.ts`](experiments\star-field\engine\spiral/fill.md)     | Deterministic point-cloud fills for galaxies — the math |
 | [`galaxy.ts`](experiments\star-field\engine\spiral/galaxy.md) | Spiral-galaxy assembly — `makeSpiralGalaxy` composes a  |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                                                                                                                           | What it does |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [`onnxruntime-web_webgpu.js`](experiments\star-field\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-REoVBtYN.js`](experiments\star-field\node_modules.vite\deps/three.core-REoVBtYN.md)                                                                               | —            |
-| [`three.js`](experiments\star-field\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](experiments\star-field\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](experiments\star-field\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](experiments\star-field\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
 
 ## Entry points
 
@@ -2724,22 +2662,6 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                                                                                                            | What it does |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| [`onnxruntime-web_webgpu.js`](website\node_modules.vite\deps/onnxruntime-web_webgpu.md)                                                                         | —            |
-| [`three.core-D58llBw2.js`](website\node_modules.vite\deps/three.core-D58llBw2.md)                                                                               | —            |
-| [`three.js`](website\node_modules.vite\deps/three.md)                                                                                                           | —            |
-| [`three_examples_jsm_controls_OrbitControls__js.js`](website\node_modules.vite\deps/three_examples_jsm_controls_OrbitControls__js.md)                           | —            |
-| [`three_examples_jsm_tsl_display_BloomNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_BloomNode__js.md)                             | —            |
-| [`three_examples_jsm_tsl_display_ChromaticAberrationNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_ChromaticAberrationNode__js.md) | —            |
-| [`three_examples_jsm_tsl_display_FilmNode__js.js`](website\node_modules.vite\deps/three_examples_jsm_tsl_display_FilmNode__js.md)                               | —            |
-| [`three_tsl.js`](website\node_modules.vite\deps/three_tsl.md)                                                                                                   | —            |
-| [`three_webgpu.js`](website\node_modules.vite\deps/three_webgpu.md)                                                                                             | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
 | File                                                                                           | What it does |
 | ---------------------------------------------------------------------------------------------- | ------------ |
 | [`ort-wasm-simd-threaded.asyncify.mjs`](website\public\ort/ort-wasm-simd-threaded.asyncify.md) | —            |
@@ -2846,22 +2768,6 @@ _Boot surfaces: what the user sees first on each bundle._
 
 _Boot surfaces: what the user sees first on each bundle._
 
-| File                                                                       | What it does |
-| -------------------------------------------------------------------------- | ------------ |
-| [`luiskr_nav_glyph.js`](website\public\wasm\nav-glyph/luiskr_nav_glyph.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                       | What it does |
-| -------------------------------------------------------------------------- | ------------ |
-| [`luiskr_ring_fill.js`](website\public\wasm\ring-fill/luiskr_ring_fill.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
 | File                                                                          | What it does |
 | ----------------------------------------------------------------------------- | ------------ |
 | [`luiskr_ring_sheen.js`](website\public\wasm\ring-sheen/luiskr_ring_sheen.md) | —            |
@@ -2897,16 +2803,6 @@ _Boot surfaces: what the user sees first on each bundle._
 | File                                                                                | What it does |
 | ----------------------------------------------------------------------------------- | ------------ |
 | [`luiskr_theme_slider.js`](website\public\wasm\theme-slider/luiskr_theme_slider.md) | —            |
-
-## Entry points
-
-_Boot surfaces: what the user sees first on each bundle._
-
-| File                                                                     | What it does |
-| ------------------------------------------------------------------------ | ------------ |
-| [`block-navigation.js`](website\reports\cov-html-rs/block-navigation.md) | —            |
-| [`prettify.js`](website\reports\cov-html-rs/prettify.md)                 | —            |
-| [`sorter.js`](website\reports\cov-html-rs/sorter.md)                     | —            |
 
 ## Entry points
 

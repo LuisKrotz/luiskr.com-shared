@@ -1,10 +1,10 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/flag/renderer](../README.md) / FlagRenderer
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:23
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:24
 
 One WebGL context for every flag on the page. Each FlagWebGL owns only a
 2D canvas; frames are rendered on the shared GL canvas and blitted over.
@@ -32,9 +32,9 @@ new FlagRenderer(): FlagRenderer;
 gl: WebGLRenderingContext | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:24
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:25
 
-***
+---
 
 ### canvas
 
@@ -42,9 +42,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:24
 canvas: HTMLCanvasElement | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:25
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:26
 
-***
+---
 
 ### program
 
@@ -52,9 +52,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:25
 program: WebGLProgram | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:26
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:27
 
-***
+---
 
 ### quadBuffer
 
@@ -62,83 +62,107 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:26
 quadBuffer: WebGLBuffer | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:27
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:28
 
-***
+---
 
 ### textures
 
 ```ts
-textures: Map<string, WebGLTexture>;
-```
-
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:28
-
-***
-
-### images
-
-```ts
-images: Map<string, HTMLImageElement>;
+textures: Map<string, WebGLTexture>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:29
 
-***
+---
+
+### images
+
+```ts
+images: Map<string, HTMLImageElement>
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:30
+
+---
 
 ### bitmaps
 
 ```ts
-bitmaps: Map<string, ImageBitmap>;
+bitmaps: Map<string, ImageBitmap>
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:31
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:32
 
 Worker-decoded flag bitmaps (WASM pool) — preferred texImage2D source.
 
-***
+---
 
 ### \_bitmapPending
 
 ```ts
-_bitmapPending: Set<string>;
-```
-
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:33
-
-Country codes with an in-flight worker decode — dedupes kickWasmDecode.
-
-***
-
-### refs
-
-```ts
-refs: number = 0;
+_bitmapPending: Set<string>
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:34
 
-***
+Country codes with an in-flight worker decode — dedupes kickWasmDecode.
 
-### lost
+---
 
-```ts
-lost: boolean = false;
-```
-
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:35
-
-***
-
-### aPos
+### \_uploadTick
 
 ```ts
-aPos: number = 0;
+_uploadTick: number = -1
 ```
 
 Defined in: core/utils/canvas/widgets/flag/renderer.ts:36
 
-***
+Coarse frame-bucket id for throttling cold SVG→GL uploads per frame.
+
+---
+
+### \_uploadsInTick
+
+```ts
+_uploadsInTick: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:38
+
+Number of cold texture uploads performed in `_uploadTick`.
+
+---
+
+### refs
+
+```ts
+refs: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:39
+
+---
+
+### lost
+
+```ts
+lost: boolean = false
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:40
+
+---
+
+### aPos
+
+```ts
+aPos: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:41
+
+---
 
 ### uResolution
 
@@ -146,9 +170,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:36
 uResolution: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:37
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:42
 
-***
+---
 
 ### uTime
 
@@ -156,9 +180,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:37
 uTime: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:38
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:43
 
-***
+---
 
 ### uHover
 
@@ -166,9 +190,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:38
 uHover: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:39
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:44
 
-***
+---
 
 ### uAnimType
 
@@ -176,9 +200,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:39
 uAnimType: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:40
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:45
 
-***
+---
 
 ### uIsSplit
 
@@ -186,9 +210,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:40
 uIsSplit: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:41
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:46
 
-***
+---
 
 ### uSplitX
 
@@ -196,9 +220,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:41
 uSplitX: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:42
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:47
 
-***
+---
 
 ### uTex1
 
@@ -206,9 +230,9 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:42
 uTex1: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:43
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:48
 
-***
+---
 
 ### uTex2
 
@@ -216,7 +240,7 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:43
 uTex2: WebGLUniformLocation | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:44
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:49
 
 ## Methods
 
@@ -226,7 +250,7 @@ Defined in: core/utils/canvas/widgets/flag/renderer.ts:44
 acquire(): FlagRenderer | null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:48
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:53
 
 Borrows (and lazily creates) the shared GL context.
 
@@ -234,7 +258,7 @@ Borrows (and lazily creates) the shared GL context.
 
 `FlagRenderer` \| `null`
 
-***
+---
 
 ### release()
 
@@ -242,7 +266,7 @@ Borrows (and lazily creates) the shared GL context.
 release(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:66
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:71
 
 Returns the shared context to the pool, disposing when refcount hits zero.
 
@@ -250,7 +274,7 @@ Returns the shared context to the pool, disposing when refcount hits zero.
 
 `void`
 
-***
+---
 
 ### \_init()
 
@@ -258,7 +282,7 @@ Returns the shared context to the pool, disposing when refcount hits zero.
 _init(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:74
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:79
 
 Creates the GL context, flag shaders and textures.
 
@@ -266,7 +290,7 @@ Creates the GL context, flag shaders and textures.
 
 `void`
 
-***
+---
 
 ### \_dispose()
 
@@ -274,7 +298,7 @@ Creates the GL context, flag shaders and textures.
 _dispose(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:80
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:85
 
 Frees GL program, textures and buffers.
 
@@ -282,7 +306,7 @@ Frees GL program, textures and buffers.
 
 `void`
 
-***
+---
 
 ### image()
 
@@ -290,7 +314,7 @@ Frees GL program, textures and buffers.
 image(cc): HTMLImageElement;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:91
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:96
 
 Builds (once) and caches the flag's composited <img> for country code
 cc — composite means the base flag plus any overlays (e.g. the EU
@@ -306,7 +330,7 @@ circle for split-locale flags) baked into one source image.
 
 `HTMLImageElement`
 
-***
+---
 
 ### texture()
 
@@ -314,7 +338,7 @@ circle for split-locale flags) baked into one source image.
 texture(cc): WebGLTexture | null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:97
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:102
 
 Builds/caches the GL texture for the flag image.
 
@@ -328,7 +352,7 @@ Builds/caches the GL texture for the flag image.
 
 `WebGLTexture` \| `null`
 
-***
+---
 
 ### draw()
 
@@ -336,7 +360,7 @@ Builds/caches the GL texture for the flag image.
 draw(flag, time): boolean;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:106
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:111
 
 Renders one wave-shader frame for a flag (or its split pair for dual
 flags like en-GB/en-US hybrids) onto the shared canvas, then blits
@@ -356,7 +380,7 @@ the result to the flag's own 2D canvas at time t.
 
 `boolean`
 
-***
+---
 
 ### \_initProgram()
 
@@ -364,7 +388,7 @@ the result to the flag's own 2D canvas at time t.
 _initProgram(gl): boolean;
 ```
 
-Defined in: core/utils/canvas/widgets/flag/renderer.ts:112
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:117
 
 Compiles the wave vertex/fragment shaders and resolves uniform locations.
 
@@ -377,3 +401,45 @@ Compiles the wave vertex/fragment shaders and resolves uniform locations.
 #### Returns
 
 `boolean`
+
+---
+
+### canUpload()
+
+```ts
+canUpload(tick): boolean;
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:127
+
+Returns true if a cold SVG→GL texture upload is within the current
+frame's `FLAG_UPLOADS_PER_FRAME` budget, resetting the counter when
+`tick` advances.
+
+#### Parameters
+
+##### tick
+
+`number`
+
+Coarse frame bucket id.
+
+#### Returns
+
+`boolean`
+
+---
+
+### noteUpload()
+
+```ts
+noteUpload(): void;
+```
+
+Defined in: core/utils/canvas/widgets/flag/renderer.ts:138
+
+Records one cold texture upload in the active frame bucket.
+
+#### Returns
+
+`void`

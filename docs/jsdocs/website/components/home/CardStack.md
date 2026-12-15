@@ -61,6 +61,12 @@ snapshot, so every label renders text before Firebase resolves.
 
 ### (module scope)
 
+Store updates — holds autoplay and card burns whenever any
+page-covering overlay (lang/preferences/search/nav-menu/expand-modal)
+is open, and stops autoplay if reduced motion turns on.
+
+### (module scope)
+
 Re-caches card nodes + re-measures after every render, then republishes
 poses/chrome/index state against the fresh DOM.
 

@@ -10,25 +10,19 @@
 ### `applyAutoChrome`
 
 Publishes the countdown state to the DOM: the section's --auto /
---auto-paused modifiers drive the border light's visibility and
-freeze, and the transport button's --armed class + aria-label swap
-the pause-bars/play-triangle glyph so it always shows the action it
-performs. Imperative (no re-render) — same contract as
-applyIndexState.
+--auto-paused / --auto-lap modifiers drive the SVG border light's
+visibility, freeze, and lap-rollover restart, --card-stack-timer-delay
+syncs the CSS stroke animation with the banked clock on arm/resume/lap
+edges (zero per-frame JS writes), and the transport button's --armed
+class + aria-label swap the pause-bars/play-triangle glyph.
 
 - `@param` host The CardStack element.
 
-### `paintAutoProgress`
+### `syncAutoHold`
 
-The DOM rings' progress writer — --card-stack-timer-p on the HOST's
-inline style inherits through the shadow boundary into the active
-card's conic-gradient border band and the transport's rim ring, so
-one write drives both lights off the same banked clock. A rAF loop
-repaints while the countdown runs (@property + keyframe animation is
-unusable — registered custom properties don't interpolate inside a
-shadow-adopted sheet, so the gradient stop must be written, not
-animated). Paused/held writes once and freezes; stopped removes the
-property entirely.
+Combines the three independent hold causes (offscreen IO, hidden tab,
+open page overlay) so releasing one cause never unfreezes autoplay or
+card burns while another hold cause is still active.
 
 - `@param` host The CardStack element.
 

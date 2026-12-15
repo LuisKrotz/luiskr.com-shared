@@ -29,7 +29,7 @@ new SwitchWebGL(
 ): SwitchWebGL;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:75
+Defined in: core/utils/canvas/widgets/switch-slider.ts:77
 
 #### Parameters
 
@@ -387,6 +387,18 @@ Defined in: core/utils/canvas/widgets/switch-slider.ts:73
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
+---
+
+### \_lastPaint
+
+```ts
+_lastPaint: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/switch-slider.ts:75
+
+Last painted timestamp — throttles settled ambient draws to AMBIENT_CANVAS_MS.
+
 ## Methods
 
 ### \_frameTick()
@@ -411,7 +423,7 @@ Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 _pToKnobX(p): number;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:122
+Defined in: core/utils/canvas/widgets/switch-slider.ts:124
 
 Progress 0–1 → knob pixel X. The knob (radius 11) is inset 14px from
 each end — exactly half the 28px track height — so it sits centered
@@ -437,7 +449,7 @@ CSS px
 _contextCode(): number;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:137
+Defined in: core/utils/canvas/widgets/switch-slider.ts:139
 
 Context → shader's u_context float id (0=stats, 1=grid/cyan/space,
 2=motion, 3=contrast). The fragment shader branches on ranges
@@ -456,7 +468,7 @@ grid animation.
 init(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:154
+Defined in: core/utils/canvas/widgets/switch-slider.ts:156
 
 Boot sequence: GL init → event binding → render start; fully degrades to the fallback path.
 
@@ -472,7 +484,7 @@ Boot sequence: GL init → event binding → render start; fully degrades to the
 _triggerFallback(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:160
+Defined in: core/utils/canvas/widgets/switch-slider.ts:162
 
 Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on context loss or init failure.
 
@@ -488,7 +500,7 @@ Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on co
 initWebGL(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:166
+Defined in: core/utils/canvas/widgets/switch-slider.ts:168
 
 Creates the WebGL context, compiles the shader program and sets up uniforms/buffers; falls back on any failure.
 
@@ -504,7 +516,7 @@ Creates the WebGL context, compiles the shader program and sets up uniforms/buff
 bindEvents(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:172
+Defined in: core/utils/canvas/widgets/switch-slider.ts:174
 
 Wires pointer/hover listeners that drive the widget's interactive state.
 
@@ -520,7 +532,7 @@ Wires pointer/hover listeners that drive the widget's interactive state.
 toggle(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:188
+Defined in: core/utils/canvas/widgets/switch-slider.ts:190
 
 Flips the switch and fires the onToggle callback.
 
@@ -536,7 +548,7 @@ Flips the switch and fires the onToggle callback.
 setActive(active): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:206
+Defined in: core/utils/canvas/widgets/switch-slider.ts:208
 
 Sets the knob position programmatically (animates the slide).
 
@@ -558,7 +570,7 @@ Sets the knob position programmatically (animates the slide).
 setReducedMotion(isReduced): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:225
+Defined in: core/utils/canvas/widgets/switch-slider.ts:227
 
 Applies prefers-reduced-motion: swaps the animation loop for one
 static frame render, or restarts the loop when motion is re-allowed.
@@ -581,7 +593,7 @@ static frame render, or restarts the loop when motion is re-allowed.
 _renderStatic(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:237
+Defined in: core/utils/canvas/widgets/switch-slider.ts:239
 
 Snap state to target and draw a single settled frame — used under
 reduced motion or when the loop is stopped.
@@ -598,7 +610,7 @@ reduced motion or when the loop is stopped.
 animate(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:243
+Defined in: core/utils/canvas/widgets/switch-slider.ts:245
 
 Starts the requestAnimationFrame render loop (skipped under reduced motion).
 
@@ -614,7 +626,7 @@ Starts the requestAnimationFrame render loop (skipped under reduced motion).
 _renderWebGL(now): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:249
+Defined in: core/utils/canvas/widgets/switch-slider.ts:251
 
 Per-frame WebGL render: updates time/knob uniforms and draws the quad.
 
@@ -636,7 +648,7 @@ Per-frame WebGL render: updates time/knob uniforms and draws the quad.
 _renderCanvas2D(now): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:255
+Defined in: core/utils/canvas/widgets/switch-slider.ts:257
 
 Per-frame Canvas2D fallback render — same visual language as the shader.
 
@@ -658,7 +670,7 @@ Per-frame Canvas2D fallback render — same visual language as the shader.
 purge(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:264
+Defined in: core/utils/canvas/widgets/switch-slider.ts:266
 
 webglPool hook — offscreen: stops the loop (GL or 2D) and force-loses
 the GL context so offscreen widgets hold no context slots; restore()
@@ -676,7 +688,7 @@ rebuilds the GL program or re-acquires the 2D context on re-entry.
 restore(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:291
+Defined in: core/utils/canvas/widgets/switch-slider.ts:293
 
 Recreates the GL context + program (or the 2D fallback) and resumes the loop after a purge.
 
@@ -692,7 +704,7 @@ Recreates the GL context + program (or the 2D fallback) and resumes the loop aft
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/switch-slider.ts:337
+Defined in: core/utils/canvas/widgets/switch-slider.ts:339
 
 Releases the context, buffers, listeners and rAF handle so the canvas can be GC'd.
 

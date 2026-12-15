@@ -6,7 +6,7 @@
 
 ```ts
 const CARD_STACK_CSS_PROPS: Readonly<{
-  CARD_STACK_TIMER_P: '--card-stack-timer-p'
+  CARD_STACK_TIMER_DELAY: '--card-stack-timer-delay'
 }>
 ```
 

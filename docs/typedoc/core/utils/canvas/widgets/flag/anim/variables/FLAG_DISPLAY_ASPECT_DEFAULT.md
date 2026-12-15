@@ -8,6 +8,6 @@
 const FLAG_DISPLAY_ASPECT_DEFAULT: 1.5 = FLAG_DIMENSIONS.FLAG_DEFAULT_ASPECT
 ```
 
-Defined in: core/utils/canvas/widgets/flag/anim.ts:137
+Defined in: core/utils/canvas/widgets/flag/anim.ts:139
 
 flags display aspect default.

@@ -1,18 +1,14 @@
 [**luiskr.com**](../../../../../../../README.md)
 
-***
+---
 
 [luiskr.com](../../../../../../../README.md) / [core/utils/canvas/widgets/flag/draw](../README.md) / drawFlag
 
 ```ts
-function drawFlag(
-   renderer, 
-   flag, 
-   time
-): boolean;
+function drawFlag(renderer, flag, time): boolean
 ```
 
-Defined in: core/utils/canvas/widgets/flag/draw.ts:17
+Defined in: core/utils/canvas/widgets/flag/draw.ts:39
 
 Renders one wave-shader frame for a flag (or its split pair for dual
 flags like en-GB/en-US hybrids) onto the shared canvas, then blits

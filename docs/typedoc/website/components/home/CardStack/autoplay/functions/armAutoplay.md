@@ -8,7 +8,7 @@
 function armAutoplay(host): void
 ```
 
-Defined in: website/components/home/cardstack/autoplay.ts:133
+Defined in: website/components/home/cardstack/autoplay.ts:110
 
 Arms the countdown from zero on the current card — the deck's
 auto-start on mount (gated on reduced-motion by the caller) and the

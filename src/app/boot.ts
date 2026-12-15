@@ -123,6 +123,7 @@ export function mountAppShell(c: AppRoot): void {
   onUserIntent(() => {
     import('@website/components/dialogs/PreferencesModal.js')
     import('@website/components/dialogs/LangDialog.js')
+    import('@website/components/dialogs/SearchModal.js')
     import('@website/components/feedback/StatsHud.js')
   })
 

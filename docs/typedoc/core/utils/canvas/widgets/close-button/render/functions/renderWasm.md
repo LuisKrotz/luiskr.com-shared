@@ -8,7 +8,7 @@
 function renderWasm(host, now): void
 ```
 
-Defined in: core/utils/canvas/widgets/close-button/render.ts:159
+Defined in: core/utils/canvas/widgets/close-button/render.ts:171
 
 Per-frame wasm render: pushes the three eased channels + one frame tick.
 

@@ -214,7 +214,11 @@ const exists = (p) => fs.existsSync(path.join(ROOT, p))
 const run = (label, cmd, args) => {
   process.stdout.write(`\n── ${label}: ${cmd} ${args.join(' ')} ──\n`)
 
-  execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', shell: false })
+  execFileSync(cmd, args, {
+    cwd: ROOT,
+    stdio: 'inherit',
+    shell: process.platform === 'win32' && cmd === 'yarn',
+  })
 }
 
 /**
@@ -235,7 +239,7 @@ const runAsync = (label, cmd, args, extraEnv = {}) =>
       cwd: ROOT,
       env: { ...process.env, ...extraEnv },
       stdio: ['ignore', 'pipe', 'pipe'],
-      shell: false,
+      shell: process.platform === 'win32' && cmd === 'yarn',
     })
 
     const chunks = []

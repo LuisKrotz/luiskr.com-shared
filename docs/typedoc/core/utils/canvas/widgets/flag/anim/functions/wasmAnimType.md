@@ -8,7 +8,7 @@
 function wasmAnimType(flag): number
 ```
 
-Defined in: core/utils/canvas/widgets/flag/anim.ts:100
+Defined in: core/utils/canvas/widgets/flag/anim.ts:102
 
 Picks the wasm flag shader's personality — locale code →
 `GPU_FLAG_ANIMS` discriminant. The WebGL shader's four extra anim

@@ -2,9 +2,9 @@
 
 Shared WebGL renderer for FlagWebGL. One GL context serves
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\flag\renderer.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\flag\renderer.ts`          |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
@@ -24,6 +24,14 @@ Worker-decoded flag bitmaps (WASM pool) — preferred texImage2D source.
 ### `_bitmapPending`
 
 Country codes with an in-flight worker decode — dedupes kickWasmDecode.
+
+### `_uploadTick`
+
+Coarse frame-bucket id for throttling cold SVG→GL uploads per frame.
+
+### `_uploadsInTick`
+
+Number of cold texture uploads performed in `_uploadTick`.
 
 ### `acquire`
 
@@ -46,6 +54,7 @@ Frees GL program, textures and buffers.
 Builds (once) and caches the flag's composited <img> for country code
 cc — composite means the base flag plus any overlays (e.g. the EU
 circle for split-locale flags) baked into one source image.
+
 - `@param` {string} cc
 - `@returns` {HTMLImageElement}
 
@@ -62,6 +71,18 @@ the result to the flag's own 2D canvas at time t.
 ### `_initProgram`
 
 Compiles the wave vertex/fragment shaders and resolves uniform locations.
+
+### `canUpload`
+
+Returns true if a cold SVG→GL texture upload is within the current
+frame's `FLAG_UPLOADS_PER_FRAME` budget, resetting the counter when
+`tick` advances.
+
+- `@param` tick Coarse frame bucket id.
+
+### `noteUpload`
+
+Records one cold texture upload in the active frame bucket.
 
 ### `flagRenderer`
 

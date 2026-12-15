@@ -44,6 +44,12 @@ the persistent element (its disposers only drain on disconnect, which
 never happens for a shell child). Handlers query the live shadow tree
 so stale-node captures are impossible.
 
+### `observeGridResize`
+
+Watches the options grid box so any post-paint size change (canvas
+fallback swap, font load, viewport resize) keeps the glass follower
+aligned with the active/hovered tile.
+
 ### `bindEvents`
 
 Repositions the follower after each open/re-render and binds the

@@ -8,7 +8,7 @@
 function autoplayAllowed(host): boolean
 ```
 
-Defined in: website/components/home/cardstack/autoplay.ts:109
+Defined in: website/components/home/cardstack/autoplay.ts:86
 
 The autoplay eligibility gate — the countdown is a fan-tier surface
 only: the stacked mobile/tablet layouts get no countdown, no border

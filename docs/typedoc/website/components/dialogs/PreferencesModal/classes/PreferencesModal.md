@@ -20,7 +20,7 @@ The PreferencesModal — modal class.
 new PreferencesModal(): PreferencesModal;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:48
+Defined in: website/components/dialogs/PreferencesModal.tsx:49
 
 #### Returns
 
@@ -246,6 +246,16 @@ _openedAt: number = 0
 ```
 
 Defined in: website/components/dialogs/PreferencesModal.tsx:46
+
+---
+
+### \_mountRaf
+
+```ts
+_mountRaf: number = 0
+```
+
+Defined in: website/components/dialogs/PreferencesModal.tsx:47
 
 ---
 
@@ -4306,7 +4316,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get pref(): PrefNode | null;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:59
+Defined in: website/components/dialogs/PreferencesModal.tsx:60
 
 ##### Returns
 
@@ -4318,7 +4328,7 @@ Defined in: website/components/dialogs/PreferencesModal.tsx:59
 set pref(val): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:54
+Defined in: website/components/dialogs/PreferencesModal.tsx:55
 
 Setter/getter — the pref.* translation node for labels.
 
@@ -4342,7 +4352,7 @@ Setter/getter — the pref.* translation node for labels.
 get open(): boolean;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:70
+Defined in: website/components/dialogs/PreferencesModal.tsx:71
 
 ##### Returns
 
@@ -4354,7 +4364,7 @@ Defined in: website/components/dialogs/PreferencesModal.tsx:70
 set open(val): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:65
+Defined in: website/components/dialogs/PreferencesModal.tsx:66
 
 Setter/getter — controls the modal's open state.
 
@@ -4378,7 +4388,7 @@ Setter/getter — controls the modal's open state.
 get t(): PrefNode;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:76
+Defined in: website/components/dialogs/PreferencesModal.tsx:77
 
 Convenience getter — pref translations shorthand used in render.
 
@@ -4396,7 +4406,7 @@ Convenience getter — pref translations shorthand used in render.
 get isOpen(): boolean;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:90
+Defined in: website/components/dialogs/PreferencesModal.tsx:91
 
 Whether the modal is shown.
 
@@ -4414,7 +4424,7 @@ Whether the modal is shown.
 get currentTheme(): string;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:96
+Defined in: website/components/dialogs/PreferencesModal.tsx:97
 
 The store's theme value (light/dark/system).
 
@@ -4432,7 +4442,7 @@ The store's theme value (light/dark/system).
 get reducedMotion(): boolean;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:102
+Defined in: website/components/dialogs/PreferencesModal.tsx:103
 
 Whether reduced motion is enabled.
 
@@ -4450,7 +4460,7 @@ Whether reduced motion is enabled.
 get highContrast(): boolean;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:108
+Defined in: website/components/dialogs/PreferencesModal.tsx:109
 
 Whether high contrast is enabled.
 
@@ -4468,7 +4478,7 @@ Whether high contrast is enabled.
 get npuAnalytics(): NpuAnalytics & object;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:114
+Defined in: website/components/dialogs/PreferencesModal.tsx:115
 
 Live analytics from the NPU predictor for the dev-tools readout.
 
@@ -4486,7 +4496,7 @@ Live analytics from the NPU predictor for the dev-tools readout.
 get npuStatus(): unknown;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:123
+Defined in: website/components/dialogs/PreferencesModal.tsx:124
 
 Human-readable acceleration tier for the dev-tools readout. Ordered
 best→fallback: NPU (neural inference available) → GPU → WASM — the
@@ -5021,7 +5031,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:129
+Defined in: website/components/dialogs/PreferencesModal.tsx:130
 
 #### Returns
 
@@ -5039,7 +5049,7 @@ Defined in: website/components/dialogs/PreferencesModal.tsx:129
 onDestroy(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:138
+Defined in: website/components/dialogs/PreferencesModal.tsx:139
 
 Teardown hook — invoked once per disconnect by the base
 `disconnectedCallback`. Declared as a concrete no-op (unlike the
@@ -5064,7 +5074,7 @@ method.
 _syncOpenState(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:144
+Defined in: website/components/dialogs/PreferencesModal.tsx:145
 
 Reflects the open flag into DOM/classes and runs the genie enter/leave.
 
@@ -5077,12 +5087,18 @@ Reflects the open flag into DOM/classes and runs the genie enter/leave.
 ### \_mountWebGLControls()
 
 ```ts
-_mountWebGLControls(): void;
+_mountWebGLControls(staggered?): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:150
+Defined in: website/components/dialogs/PreferencesModal.tsx:151
 
 Mounts the WebGL widgets onto the freshly rendered canvases.
+
+#### Parameters
+
+##### staggered?
+
+`boolean` = `false`
 
 #### Returns
 
@@ -5096,7 +5112,7 @@ Mounts the WebGL widgets onto the freshly rendered canvases.
 _destroyWebGLControls(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:156
+Defined in: website/components/dialogs/PreferencesModal.tsx:157
 
 Tears down the mounted GL widgets.
 
@@ -5112,7 +5128,7 @@ Tears down the mounted GL widgets.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:169
+Defined in: website/components/dialogs/PreferencesModal.tsx:170
 
 Store-driven sync. Two paths:
 open-state flipped → full re-render + mount widgets + genie-enter
@@ -5138,7 +5154,7 @@ widgets and re-derive switch/theme states without a re-render
 _updateThemeUI(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:217
+Defined in: website/components/dialogs/PreferencesModal.tsx:218
 
 Syncs the theme slider widget with the store's theme.
 
@@ -5154,7 +5170,7 @@ Syncs the theme slider widget with the store's theme.
 _updateSwitchesUI(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:223
+Defined in: website/components/dialogs/PreferencesModal.tsx:224
 
 Syncs each switch widget with its pref value.
 
@@ -5170,7 +5186,7 @@ Syncs each switch widget with its pref value.
 onUpdated(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:227
+Defined in: website/components/dialogs/PreferencesModal.tsx:228
 
 #### Returns
 
@@ -5188,7 +5204,7 @@ Defined in: website/components/dialogs/PreferencesModal.tsx:227
 _bindBackdropEvents(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:240
+Defined in: website/components/dialogs/PreferencesModal.tsx:241
 
 Wires Escape dismissal + the residual-input guard — both bound once on
 the persistent element; everything else is JSX onClick on rendered
@@ -5206,7 +5222,7 @@ controls.
 close(): void;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:258
+Defined in: website/components/dialogs/PreferencesModal.tsx:259
 
 Close flow: play the genie-leave shrink-back-to-trigger animation
 first, THEN commit the closed state — committing early would unmount
@@ -5227,7 +5243,7 @@ render():
   | null;
 ```
 
-Defined in: website/components/dialogs/PreferencesModal.tsx:278
+Defined in: website/components/dialogs/PreferencesModal.tsx:279
 
 JSX template (delegate — ./preferences/render.tsx).
 

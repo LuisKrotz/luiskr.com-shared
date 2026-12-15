@@ -8,7 +8,7 @@
 function renderCanvas2D(host): void
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider/render.ts:151
+Defined in: core/utils/canvas/widgets/theme-slider/render.ts:162
 
 Canvas2D fallback renderer — mirrors the shader's composition.
 NOTE: `host.ctx` is never assigned in this class — _triggerFallback()

@@ -9,6 +9,12 @@ Per-frame draw for the shared FlagRenderer: binds the wave
 
 ## Members
 
+### `resolveFlagTexture`
+
+Resolves a cached texture or performs a budgeted cold upload for `cc`.
+Returns null if the image isn't decoded yet or this frame's upload
+budget is exhausted (so the SVG fallback stays visible until next frame).
+
 ### `drawFlag`
 
 Renders one wave-shader frame for a flag (or its split pair for dual

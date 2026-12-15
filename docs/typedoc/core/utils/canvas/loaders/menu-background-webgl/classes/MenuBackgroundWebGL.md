@@ -23,7 +23,7 @@ unavailable or the shader fails to compile/link.
 new MenuBackgroundWebGL(canvas): MenuBackgroundWebGL;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:89
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:91
 
 #### Parameters
 
@@ -381,6 +381,18 @@ Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:87
 
 In-flight mount — restore() must not double-mount on re-entry.
 
+---
+
+### \_lastPaint
+
+```ts
+_lastPaint: number = 0
+```
+
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:89
+
+Last painted frame timestamp — throttles settled contour drift to AMBIENT_CANVAS_MS.
+
 ## Methods
 
 ### \_frameTick()
@@ -405,7 +417,7 @@ Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 _initGL(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:102
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:104
 
 Creates the WebGL context + shader program; falls back to the CSS/DOM path on failure.
 
@@ -421,7 +433,7 @@ Creates the WebGL context + shader program; falls back to the CSS/DOM path on fa
 _tryWasm(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:124
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:126
 
 Attempts the WebGPU wasm menu background (~50KB artifact, own
 GPUDevice). MANUAL drive: this class keeps its own reveal ease +
@@ -440,7 +452,7 @@ the WebGL path runs exactly as before.
 _triggerFallback(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:170
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:172
 
 Switches to the non-WebGL path (CSS moiré layer) — used on context loss or init failure.
 
@@ -456,7 +468,7 @@ Switches to the non-WebGL path (CSS moiré layer) — used on context loss or in
 _releaseGL(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:176
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:178
 
 Frees the quad program/buffer and force-loses the context (listener detached first).
 
@@ -472,7 +484,7 @@ Frees the quad program/buffer and force-loses the context (listener detached fir
 _parseCssColor(str): number[] | null;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:186
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:188
 
 Parses a CSS colour string (#rgb, #rrggbb, rgb(), rgba()) into a
 normalized [r,g,b] float triple for the shader uniform.
@@ -495,7 +507,7 @@ normalized [r,g,b] float triple for the shader uniform.
 _sampleTheme(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:192
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:194
 
 Samples --menu-ink / --menu-ink-2 into the shader ink colors.
 
@@ -511,7 +523,7 @@ Samples --menu-ink / --menu-ink-2 into the shader ink colors.
 start(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:198
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:200
 
 Begins the render loop on menu open (see menu-background-loop.ts).
 
@@ -527,7 +539,7 @@ Begins the render loop on menu open (see menu-background-loop.ts).
 release(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:208
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:210
 
 Eases the reveal back to 0 so the field dissolves on menu close.
 
@@ -543,7 +555,7 @@ Eases the reveal back to 0 so the field dissolves on menu close.
 purge(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:220
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:222
 
 webglPool hook — canvas scrolled offscreen (or the browser trimmed
 contexts): tears the GL resources down entirely instead of merely
@@ -562,7 +574,7 @@ recreates them on re-entry.
 restore(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:240
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:242
 
 Recreates the GL context + restarts the loop after an offscreen purge.
 
@@ -578,7 +590,7 @@ Recreates the GL context + restarts the loop after an offscreen purge.
 _animateReveal(target, dur): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:259
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:261
 
 Starts (or restarts mid-flight) a timed reveal ease.
 
@@ -604,7 +616,7 @@ Starts (or restarts mid-flight) a timed reveal ease.
 _tickReveal(now): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:265
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:267
 
 Advances the reveal ease to the current timestamp.
 
@@ -626,7 +638,7 @@ Advances the reveal ease to the current timestamp.
 stop(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:271
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:273
 
 Stops the rAF loop.
 
@@ -642,7 +654,7 @@ Stops the rAF loop.
 _handleResize(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:277
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:279
 
 Syncs buffer size + u_res uniform with the viewport.
 
@@ -658,7 +670,7 @@ Syncs buffer size + u_res uniform with the viewport.
 _loop(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:283
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:285
 
 rAF callback — draws the animated contour field each frame.
 
@@ -674,7 +686,7 @@ rAF callback — draws the animated contour field each frame.
 _renderFrame(staticTime?): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:289
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:291
 
 Renders the noise field; a fixed staticTime renders one settled frame.
 
@@ -696,7 +708,7 @@ Renders the noise field; a fixed staticTime renders one settled frame.
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:295
+Defined in: core/utils/canvas/loaders/menu-background-webgl.ts:297
 
 Releases the context, buffers, listeners and rAF handle so the canvas can be GC'd.
 

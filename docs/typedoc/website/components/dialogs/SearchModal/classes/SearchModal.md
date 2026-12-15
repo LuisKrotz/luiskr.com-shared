@@ -20,7 +20,7 @@ The <search-modal> element — search dialog facade.
 new SearchModal(): SearchModal;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:57
+Defined in: website/components/dialogs/SearchModal.tsx:60
 
 #### Returns
 
@@ -198,6 +198,18 @@ _closeBtn:
 Defined in: website/components/dialogs/SearchModal.tsx:55
 
 CloseButtonWebGL on the header ✕ canvas — liquid-fill, WebGL-first.
+
+---
+
+### \_mountRaf
+
+```ts
+_mountRaf: number = 0
+```
+
+Defined in: website/components/dialogs/SearchModal.tsx:58
+
+Pending rAF handle deferring CloseButtonWebGL shader compile past genieEnter.
 
 ---
 
@@ -4258,7 +4270,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get open(): boolean;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:68
+Defined in: website/components/dialogs/SearchModal.tsx:71
 
 ##### Returns
 
@@ -4270,7 +4282,7 @@ Defined in: website/components/dialogs/SearchModal.tsx:68
 set open(val): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:62
+Defined in: website/components/dialogs/SearchModal.tsx:65
 
 Setter/getter — drives the dialog's open state through the store.
 
@@ -4294,7 +4306,7 @@ Setter/getter — drives the dialog's open state through the store.
 get isOpen(): boolean;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:73
+Defined in: website/components/dialogs/SearchModal.tsx:76
 
 Open flag — store getter when available, local state otherwise.
 
@@ -4845,7 +4857,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:79
+Defined in: website/components/dialogs/SearchModal.tsx:82
 
 #### Returns
 
@@ -4863,7 +4875,7 @@ Defined in: website/components/dialogs/SearchModal.tsx:79
 onStoreUpdate(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:88
+Defined in: website/components/dialogs/SearchModal.tsx:91
 
 Store change → open/close the dialog and focus the input on open.
 
@@ -4883,7 +4895,7 @@ Store change → open/close the dialog and focus the input on open.
 onDestroy(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:116
+Defined in: website/components/dialogs/SearchModal.tsx:125
 
 Releases the WebGL ✕ context with the element.
 
@@ -4903,7 +4915,7 @@ Releases the WebGL ✕ context with the element.
 close(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:152
+Defined in: website/components/dialogs/SearchModal.tsx:172
 
 Dismisses the dialog — backdrop click, ✕ button or Escape. The
 genie-leave collapse back into the trigger plays first, THEN the
@@ -4924,7 +4936,7 @@ render():
   | Element;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:171
+Defined in: website/components/dialogs/SearchModal.tsx:191
 
 JSX template — backdrop + panel + the hosted route-search surface.
 

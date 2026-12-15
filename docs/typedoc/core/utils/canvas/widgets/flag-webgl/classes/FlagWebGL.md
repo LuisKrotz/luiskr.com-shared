@@ -4,7 +4,7 @@
 
 [luiskr.com](../../../../../../README.md) / [core/utils/canvas/widgets/flag-webgl](../README.md) / FlagWebGL
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:47
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:51
 
 WebGL Flag Animator for Language Selection Buttons
 Each flag has a completely unique animated kinetic effect and wave physics:
@@ -30,7 +30,7 @@ Each flag has a completely unique animated kinetic effect and wave physics:
 new FlagWebGL(canvas, langOption): FlagWebGL;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:77
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:85
 
 #### Parameters
 
@@ -165,7 +165,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:77
 canvas: HTMLCanvasElement
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:48
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:52
 
 ---
 
@@ -287,7 +287,7 @@ lang:
 };
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:49
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:53
 
 ---
 
@@ -297,7 +297,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:49
 height: number
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:50
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:54
 
 ---
 
@@ -307,7 +307,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:50
 aspect1: number
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:51
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:55
 
 ---
 
@@ -317,7 +317,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:51
 aspect2: number
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:52
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:56
 
 ---
 
@@ -327,7 +327,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:52
 width: number
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:53
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:57
 
 ---
 
@@ -337,7 +337,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:53
 isHovered: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:54
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:58
 
 ---
 
@@ -347,7 +347,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:54
 hoverLevel: number = 0
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:55
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:59
 
 ---
 
@@ -357,7 +357,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:55
 useWebGL: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:56
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:60
 
 ---
 
@@ -367,7 +367,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:56
 _paused: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:57
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:61
 
 ---
 
@@ -377,7 +377,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:57
 animId: number | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:58
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:62
 
 ---
 
@@ -387,7 +387,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:58
 startTime: number
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:61
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:65
 
 ---
 
@@ -397,7 +397,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:61
 ctx: CanvasRenderingContext2D | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:62
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:66
 
 ---
 
@@ -407,7 +407,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:62
 renderer: FlagRenderer | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:63
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:67
 
 ---
 
@@ -417,7 +417,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:63
 isLoaded: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:64
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:68
 
 ---
 
@@ -427,7 +427,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:64
 onMouseEnter: (() => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:65
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:69
 
 ---
 
@@ -437,7 +437,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:65
 onMouseLeave: (() => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:66
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:70
 
 ---
 
@@ -447,7 +447,7 @@ Defined in: core/utils/canvas/widgets/flag-webgl.ts:66
 boundTarget: HTMLElement | undefined
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:67
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:71
 
 ---
 
@@ -459,7 +459,7 @@ _wasm:
   | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:69
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:73
 
 Live WebGPU wasm handle — the preferred backend when it mounts.
 
@@ -471,7 +471,7 @@ Live WebGPU wasm handle — the preferred backend when it mounts.
 _wasmFailed: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:71
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:75
 
 Latch — a failed wasm mount never retries on this instance.
 
@@ -483,7 +483,7 @@ Latch — a failed wasm mount never retries on this instance.
 _wasmPending: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:73
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:77
 
 In-flight mount — restore() must not double-mount on re-entry.
 
@@ -495,9 +495,33 @@ In-flight mount — restore() must not double-mount on re-entry.
 _wasmT: number = 0
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:75
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:79
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
+
+---
+
+### \_lastPaint
+
+```ts
+_lastPaint: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:81
+
+Last painted frame timestamp — drives the ambient repaint cap.
+
+---
+
+### \_staggerSlot
+
+```ts
+_staggerSlot: number
+```
+
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:83
+
+Stagger slot within FLAG_STAGGER_SLOTS — spreads idle repaints across frames.
 
 ## Methods
 
@@ -507,7 +531,7 @@ Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 _frameTick(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:60
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:64
 
 Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 
@@ -523,7 +547,7 @@ Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 _displayAspect(): number;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:123
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:131
 
 Natural aspect ratio the flag should display at (from its source SVG).
 
@@ -539,7 +563,7 @@ Natural aspect ratio the flag should display at (from its source SVG).
 _splitPoint(): number;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:133
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:141
 
 Normalized 0–1 x where a hybrid flag's two halves meet: the first
 flag's share of the combined aspect widths (aspect1/(aspect1+aspect2))
@@ -557,7 +581,7 @@ so each half keeps its natural proportions instead of stretching 50/50.
 _resizeToNaturalAspect(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:139
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:147
 
 Sizes the canvas to the flag's natural aspect ratio.
 
@@ -573,7 +597,7 @@ Sizes the canvas to the flag's natural aspect ratio.
 _getAnimType(): number;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:145
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:153
 
 Picks the shader's animation mode (wave / gentle ripple / static).
 
@@ -589,7 +613,7 @@ Picks the shader's animation mode (wave / gentle ripple / static).
 init(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:151
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:159
 
 Boot sequence: wasm mount → GL init → event binding → render start; fully degrades to the fallback path.
 
@@ -605,7 +629,7 @@ Boot sequence: wasm mount → GL init → event binding → render start; fully 
 _tryWasm(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:180
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:188
 
 Attempts the WebGPU wasm flag (~52KB artifact, own GPUDevice).
 MANUAL drive: this class keeps its own loop + hover easing, so the
@@ -624,7 +648,7 @@ renderer 2D path runs exactly as before.
 loadWasmImages(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:228
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:236
 
 Decodes the locale's flag SVG(s) through the wasm image-decoder
 worker and uploads them as textures — the GPU→GPU bitmap path
@@ -643,7 +667,7 @@ bind the same bitmap twice (the shader's cheapest no-op).
 init2d(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:281
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:289
 
 The shared-renderer 2D boot — ran directly on no-WebGPU browsers
 and after a wasm mount failure.
@@ -660,7 +684,7 @@ and after a wasm mount failure.
 purge(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:318
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:326
 
 webglPool hook — offscreen: stops the loop and releases the shared
 renderer reference so the pooled GL context can be disposed once
@@ -678,7 +702,7 @@ every flag is out of view (or destroyed).
 restore(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:341
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:349
 
 Re-acquires the shared renderer and resumes the wave loop after a purge.
 
@@ -694,7 +718,7 @@ Re-acquires the shared renderer and resumes the wave loop after a purge.
 _triggerFallback(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:371
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:379
 
 Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on context loss or init failure.
 
@@ -710,7 +734,7 @@ Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on co
 loadImages(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:377
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:385
 
 Loads the flag's SVG source(s) into the texture cache.
 
@@ -726,7 +750,7 @@ Loads the flag's SVG source(s) into the texture cache.
 bindEvents(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:413
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:421
 
 Wires pointer/hover listeners that drive the widget's interactive state.
 
@@ -742,7 +766,7 @@ Wires pointer/hover listeners that drive the widget's interactive state.
 setHover(hovered): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:437
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:445
 
 Updates hover state — the shader renders the hover accent when true.
 
@@ -764,7 +788,7 @@ Updates hover state — the shader renders the hover accent when true.
 setReducedMotion(isReduced): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:447
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:455
 
 Applies prefers-reduced-motion: swaps the animation loop for one static frame render.
 
@@ -786,7 +810,7 @@ Applies prefers-reduced-motion: swaps the animation loop for one static frame re
 _renderStatic(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:460
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:468
 
 Draws a single settled frame — used under reduced motion or when the loop is stopped.
 
@@ -802,7 +826,7 @@ Draws a single settled frame — used under reduced motion or when the loop is s
 animate(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:466
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:474
 
 Starts the requestAnimationFrame render loop (skipped under reduced motion).
 
@@ -818,7 +842,7 @@ Starts the requestAnimationFrame render loop (skipped under reduced motion).
 _renderWebGL(now): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:472
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:480
 
 Per-frame WebGL render: updates time/hover uniforms and draws the quad.
 
@@ -840,7 +864,7 @@ Per-frame WebGL render: updates time/hover uniforms and draws the quad.
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/flag-webgl.ts:478
+Defined in: core/utils/canvas/widgets/flag-webgl.ts:486
 
 Releases the context, buffers, listeners and rAF handle so the canvas can be GC'd.
 

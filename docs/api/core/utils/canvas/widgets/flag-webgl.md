@@ -9,6 +9,10 @@ WebGL flag renderer for the language dialog: draws each
 
 ## Members
 
+### `_flagSlot`
+
+Monotonic phase counter so mounted flags stagger across ambient ticks.
+
 ### `FlagWebGL`
 
 WebGL Flag Animator for Language Selection Buttons
@@ -46,6 +50,14 @@ In-flight mount — restore() must not double-mount on re-entry.
 ### `_wasmT`
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
+
+### `_lastPaint`
+
+Last painted frame timestamp — drives the ambient repaint cap.
+
+### `_staggerSlot`
+
+Stagger slot within FLAG_STAGGER_SLOTS — spreads idle repaints across frames.
 
 ### (module scope)
 

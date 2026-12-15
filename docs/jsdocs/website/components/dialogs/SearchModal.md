@@ -31,6 +31,10 @@ Genie-leave in flight — blocks re-entry and mid-collapse re-renders.
 
 CloseButtonWebGL on the header ✕ canvas — liquid-fill, WebGL-first.
 
+### `_mountRaf`
+
+Pending rAF handle deferring CloseButtonWebGL shader compile past genieEnter.
+
 ### `open`
 
 Setter/getter — drives the dialog's open state through the store.
@@ -46,6 +50,10 @@ Store change → open/close the dialog and focus the input on open.
 ### (module scope)
 
 Releases the WebGL ✕ context with the element.
+
+### (module scope)
+
+Cancels any pending deferred close-button mount frame.
 
 ### (module scope)
 

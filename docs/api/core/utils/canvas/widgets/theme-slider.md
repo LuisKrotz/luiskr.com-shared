@@ -52,6 +52,10 @@ In-flight mount — restore() must not double-mount on re-entry.
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
+### `_lastPaint`
+
+Last painted timestamp — throttles settled ambient draws to AMBIENT_CANVAS_MS.
+
 ### `_themeToP`
 
 THEME → normalized track position. Positions are the integer stops

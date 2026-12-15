@@ -8,7 +8,7 @@
 function renderStatic(host): void
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider/render.ts:21
+Defined in: core/utils/canvas/widgets/theme-slider/render.ts:22
 
 Snap state to target and draw a single settled frame — used under
 reduced motion or when the loop is stopped, so theme changes still

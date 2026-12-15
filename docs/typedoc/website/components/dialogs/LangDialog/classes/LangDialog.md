@@ -20,7 +20,7 @@ The LangDialog — dialog class.
 new LangDialog(): LangDialog;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:43
+Defined in: website/components/dialogs/LangDialog.tsx:47
 
 #### Returns
 
@@ -232,6 +232,46 @@ _openedAt: number = 0
 ```
 
 Defined in: website/components/dialogs/LangDialog.tsx:41
+
+---
+
+### \_gridRO
+
+```ts
+_gridRO: ResizeObserver | null = null;
+```
+
+Defined in: website/components/dialogs/LangDialog.tsx:42
+
+---
+
+### \_gridEl
+
+```ts
+_gridEl: Element | null = null;
+```
+
+Defined in: website/components/dialogs/LangDialog.tsx:43
+
+---
+
+### \_gridRaf
+
+```ts
+_gridRaf: number = 0
+```
+
+Defined in: website/components/dialogs/LangDialog.tsx:44
+
+---
+
+### \_mountRaf
+
+```ts
+_mountRaf: number = 0
+```
+
+Defined in: website/components/dialogs/LangDialog.tsx:45
 
 ---
 
@@ -4292,7 +4332,7 @@ Defined in: node\_modules/typescript/lib/lib.dom.d.ts:35365
 get open(): boolean;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:60
+Defined in: website/components/dialogs/LangDialog.tsx:64
 
 ##### Returns
 
@@ -4304,7 +4344,7 @@ Defined in: website/components/dialogs/LangDialog.tsx:60
 set open(val): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:49
+Defined in: website/components/dialogs/LangDialog.tsx:53
 
 Setter/getter — controls the dialog's open state.
 
@@ -4328,7 +4368,7 @@ Setter/getter — controls the dialog's open state.
 get isOpen(): boolean;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:66
+Defined in: website/components/dialogs/LangDialog.tsx:70
 
 Whether the dialog is currently shown.
 
@@ -4861,7 +4901,7 @@ Render result from render().
 onMounted(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:72
+Defined in: website/components/dialogs/LangDialog.tsx:76
 
 #### Returns
 
@@ -4879,7 +4919,7 @@ Defined in: website/components/dialogs/LangDialog.tsx:72
 _syncOpenState(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:94
+Defined in: website/components/dialogs/LangDialog.tsx:98
 
 Reflects the open flag into DOM state (classes, genie enter/leave).
 
@@ -4892,12 +4932,18 @@ Reflects the open flag into DOM state (classes, genie enter/leave).
 ### \_mountWebGLControls()
 
 ```ts
-_mountWebGLControls(): void;
+_mountWebGLControls(staggered?): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:100
+Defined in: website/components/dialogs/LangDialog.tsx:104
 
 Mounts FlagWebGL widgets onto each language option + the close control.
+
+#### Parameters
+
+##### staggered?
+
+`boolean` = `false`
 
 #### Returns
 
@@ -4911,7 +4957,7 @@ Mounts FlagWebGL widgets onto each language option + the close control.
 _destroyWebGLControls(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:106
+Defined in: website/components/dialogs/LangDialog.tsx:110
 
 Tears down the mounted flag/close GL widgets.
 
@@ -4927,7 +4973,7 @@ Tears down the mounted flag/close GL widgets.
 onDestroy(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:110
+Defined in: website/components/dialogs/LangDialog.tsx:114
 
 Teardown hook — invoked once per disconnect by the base
 `disconnectedCallback`. Declared as a concrete no-op (unlike the
@@ -4952,7 +4998,7 @@ method.
 onStoreUpdate(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:114
+Defined in: website/components/dialogs/LangDialog.tsx:130
 
 #### Returns
 
@@ -4970,7 +5016,7 @@ Defined in: website/components/dialogs/LangDialog.tsx:114
 onUpdated(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:154
+Defined in: website/components/dialogs/LangDialog.tsx:170
 
 #### Returns
 
@@ -4988,7 +5034,7 @@ Defined in: website/components/dialogs/LangDialog.tsx:154
 _bindEvents(): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:166
+Defined in: website/components/dialogs/LangDialog.tsx:182
 
 Binds option clicks, backdrop click and keyboard dismissal.
 
@@ -5004,7 +5050,7 @@ Binds option clicks, backdrop click and keyboard dismissal.
 close(done?): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:172
+Defined in: website/components/dialogs/LangDialog.tsx:188
 
 Closes the dialog through the genie-leave animation, then runs done().
 
@@ -5026,7 +5072,7 @@ Closes the dialog through the genie-leave animation, then runs done().
 selectLang(newLang): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:203
+Defined in: website/components/dialogs/LangDialog.tsx:219
 
 Applies the chosen locale. Same-locale selection just dismisses; a
 real switch defers _applyLang to the genie-leave callback so the
@@ -5050,7 +5096,7 @@ dialog closes INTO the flag trigger before the locale swap re-renders.
 _applyLang(newLang): void;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:219
+Defined in: website/components/dialogs/LangDialog.tsx:235
 
 Locale URL rewrite + store commit (delegate — ./lang-dialog/locale.ts).
 
@@ -5074,7 +5120,7 @@ render():
   | null;
 ```
 
-Defined in: website/components/dialogs/LangDialog.tsx:225
+Defined in: website/components/dialogs/LangDialog.tsx:241
 
 JSX template (delegate — ./lang-dialog/render.tsx).
 

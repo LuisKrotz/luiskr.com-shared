@@ -8,7 +8,7 @@
 function renderFlagWasm(flag, now): void
 ```
 
-Defined in: core/utils/canvas/widgets/flag/loop.ts:53
+Defined in: core/utils/canvas/widgets/flag/loop.ts:54
 
 Per-frame wasm render: pushes hover/anim/split state + one frame tick.
 

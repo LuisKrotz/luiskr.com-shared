@@ -25,6 +25,14 @@ Worker-decoded flag bitmaps (WASM pool) — preferred texImage2D source.
 
 Country codes with an in-flight worker decode — dedupes kickWasmDecode.
 
+### `_uploadTick`
+
+Coarse frame-bucket id for throttling cold SVG→GL uploads per frame.
+
+### `_uploadsInTick`
+
+Number of cold texture uploads performed in `_uploadTick`.
+
 ### `acquire`
 
 Borrows (and lazily creates) the shared GL context.
@@ -63,6 +71,18 @@ the result to the flag's own 2D canvas at time t.
 ### `_initProgram`
 
 Compiles the wave vertex/fragment shaders and resolves uniform locations.
+
+### `canUpload`
+
+Returns true if a cold SVG→GL texture upload is within the current
+frame's `FLAG_UPLOADS_PER_FRAME` budget, resetting the counter when
+`tick` advances.
+
+- `@param` tick Coarse frame bucket id.
+
+### `noteUpload`
+
+Records one cold texture upload in the active frame bucket.
 
 ### `flagRenderer`
 

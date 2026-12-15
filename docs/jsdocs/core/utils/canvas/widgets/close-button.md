@@ -40,6 +40,10 @@ In-flight mount — restore() must not double-mount on re-entry.
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
+### `_animT`
+
+Last animate() timestamp — makes the channel easings frame-rate independent.
+
 ### `_fireOnFill`
 
 Pour-armed click — set by onClick, consumed by animate() once the

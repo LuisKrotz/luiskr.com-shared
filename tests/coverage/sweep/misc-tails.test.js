@@ -173,7 +173,10 @@ describe('utils tails', () => {
 
     const renderer = {
       gl,
-      canvas: {},
+      canvas: { width: 0, height: 0 },
+      textures: new Map(),
+      canUpload: () => true,
+      noteUpload: () => {},
       program: {},
       quadBuffer: {},
       aPos: 0,

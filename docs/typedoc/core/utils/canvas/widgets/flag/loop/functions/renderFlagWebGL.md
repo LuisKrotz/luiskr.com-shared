@@ -8,7 +8,7 @@
 function renderFlagWebGL(flag, now): void
 ```
 
-Defined in: core/utils/canvas/widgets/flag/loop.ts:73
+Defined in: core/utils/canvas/widgets/flag/loop.ts:74
 
 Per-frame WebGL render: updates time/hover uniforms and draws the quad.
 

@@ -164,6 +164,7 @@ export const makeConfig = ({ name, dir, tests = ['tests'] }) => ({
   // TS migration: `.js` specifiers may resolve to `.ts`/`.tsx` sources.
   resolver: path.join(TESTS_DIR, 'resolver.js'),
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx', 'json'],
+  modulePathIgnorePatterns: ['<rootDir>/dist'],
   transform: {
     '^.+\\.(mjs|[jt]sx?)$': path.join(TESTS_DIR, 'transformers/jsx-transformer.js'),
   },

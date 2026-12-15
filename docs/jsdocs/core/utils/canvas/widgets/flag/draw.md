@@ -2,12 +2,18 @@
 
 Per-frame draw for the shared FlagRenderer: binds the wave
 
-| | |
-|---|---|
-| **Source** | `src/core\utils\canvas\widgets\flag\draw.ts` |
+|                |                                                           |
+| -------------- | --------------------------------------------------------- |
+| **Source**     | `src/core\utils\canvas\widgets\flag\draw.ts`              |
 | **UX surface** | Shared primitives every surface builds on — no direct UI. |
 
 ## Members
+
+### `resolveFlagTexture`
+
+Resolves a cached texture or performs a budgeted cold upload for `cc`.
+Returns null if the image isn't decoded yet or this frame's upload
+budget is exhausted (so the SVG fallback stays visible until next frame).
 
 ### `drawFlag`
 

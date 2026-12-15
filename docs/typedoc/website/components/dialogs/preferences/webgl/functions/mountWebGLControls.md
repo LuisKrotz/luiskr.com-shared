@@ -5,18 +5,24 @@
 [luiskr.com](../../../../../../README.md) / [website/components/dialogs/preferences/webgl](../README.md) / mountWebGLControls
 
 ```ts
-function mountWebGLControls(host): void
+function mountWebGLControls(host, staggered?): void
 ```
 
-Defined in: website/components/dialogs/preferences/webgl.ts:146
+Defined in: website/components/dialogs/preferences/webgl.ts:210
 
-Mounts all WebGL widgets onto the freshly rendered canvases.
+Mounts WebGL widgets onto the freshly rendered canvases. Pass
+`staggered = true` on interactive opens so contexts compile across rAF
+frames after the genie entrance kicks off.
 
 ## Parameters
 
 ### host
 
 [`PreferencesModal`](../../../PreferencesModal/classes/PreferencesModal.md)
+
+### staggered?
+
+`boolean` = `false`
 
 ## Returns
 

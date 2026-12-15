@@ -97,11 +97,29 @@ describe('Layer 1 — bundle safety (dist/)', () => {
   test('index.html never embeds raw wasm bytes', () => {
     if (!requireDist()) return
 
-    for (const f of distFiles('.html')) {
-      const head = fs.readFileSync(f).subarray(0, 4)
+    const offenders = []
+    const head = Buffer.allocUnsafe(4)
 
-      expect([head[0], head[1], head[2], head[3]]).not.toEqual([0x00, 0x61, 0x73, 0x6d])
+    for (const f of distFiles('.html')) {
+      const fd = fs.openSync(f, 'r')
+
+      try {
+        const bytes = fs.readSync(fd, head, 0, 4, 0)
+
+        if (
+          bytes === 4 &&
+          head[0] === 0x00 &&
+          head[1] === 0x61 &&
+          head[2] === 0x73 &&
+          head[3] === 0x6d
+        )
+          offenders.push(path.relative(REPO_ROOT, f))
+      } finally {
+        fs.closeSync(fd)
+      }
     }
+
+    expect(offenders).toEqual([])
   })
 
   test('firebase hosting serves .wasm as application/wasm, never HTML fallback', () => {

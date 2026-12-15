@@ -8,7 +8,7 @@
 function animate(host): void
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider/render.ts:41
+Defined in: core/utils/canvas/widgets/theme-slider/render.ts:40
 
 Starts the shared-pool render loop (skipped under reduced motion).
 

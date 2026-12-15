@@ -49,6 +49,7 @@ const CHAR_STRINGS: Readonly<{
   ONE_EM: '1em'
   PX: 'px'
   REM: 'rem'
+  MS: 'ms'
   VW_100: '100vw'
   VH_100: '100vh'
   DVH_100: '100dvh'

@@ -49,6 +49,10 @@ In-flight mount — restore() must not double-mount on re-entry.
 
 Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
+### `_lastPaint`
+
+Last painted timestamp — throttles settled ambient draws to AMBIENT_CANVAS_MS.
+
 ### `_pToKnobX`
 
 Progress 0–1 → knob pixel X. The knob (radius 11) is inset 14px from

@@ -25,7 +25,7 @@ new ThemeSliderWebGL(
 ): ThemeSliderWebGL;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:89
+Defined in: core/utils/canvas/widgets/theme-slider.ts:91
 
 #### Parameters
 
@@ -435,13 +435,25 @@ Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
 ---
 
+### \_lastPaint
+
+```ts
+_lastPaint: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/theme-slider.ts:84
+
+Last painted timestamp — throttles settled ambient draws to AMBIENT_CANVAS_MS.
+
+---
+
 ### onPointerDown
 
 ```ts
 onPointerDown: ((_e) => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:83
+Defined in: core/utils/canvas/widgets/theme-slider.ts:85
 
 ---
 
@@ -451,7 +463,7 @@ Defined in: core/utils/canvas/widgets/theme-slider.ts:83
 onPointerMove: ((_e) => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:84
+Defined in: core/utils/canvas/widgets/theme-slider.ts:86
 
 ---
 
@@ -461,7 +473,7 @@ Defined in: core/utils/canvas/widgets/theme-slider.ts:84
 onPointerUp: ((_e) => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:85
+Defined in: core/utils/canvas/widgets/theme-slider.ts:87
 
 ---
 
@@ -471,7 +483,7 @@ Defined in: core/utils/canvas/widgets/theme-slider.ts:85
 onClick: ((_e) => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:86
+Defined in: core/utils/canvas/widgets/theme-slider.ts:88
 
 ---
 
@@ -481,7 +493,7 @@ Defined in: core/utils/canvas/widgets/theme-slider.ts:86
 onKeyDown: ((_e) => void) | undefined;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:87
+Defined in: core/utils/canvas/widgets/theme-slider.ts:89
 
 ## Methods
 
@@ -507,7 +519,7 @@ Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 _themeToP(theme): number;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:138
+Defined in: core/utils/canvas/widgets/theme-slider.ts:140
 
 THEME → normalized track position. Positions are the integer stops
 0/1/2 — fractional values only exist mid-animation.
@@ -530,7 +542,7 @@ THEME → normalized track position. Positions are the integer stops
 _pToTheme(p): string;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:144
+Defined in: core/utils/canvas/widgets/theme-slider.ts:146
 
 Maps a normalized track position back to the nearest THEME value.
 
@@ -552,7 +564,7 @@ Maps a normalized track position back to the nearest THEME value.
 _pToKnobX(p): number;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:152
+Defined in: core/utils/canvas/widgets/theme-slider.ts:154
 
 Normalized position → knob pixel X inside the track — see
 theme-slider-math.ts for the inset geometry.
@@ -575,7 +587,7 @@ theme-slider-math.ts for the inset geometry.
 init(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:158
+Defined in: core/utils/canvas/widgets/theme-slider.ts:160
 
 Boot sequence: GL init → event binding → render start; fully degrades to the fallback path.
 
@@ -591,7 +603,7 @@ Boot sequence: GL init → event binding → render start; fully degrades to the
 _triggerFallback(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:164
+Defined in: core/utils/canvas/widgets/theme-slider.ts:166
 
 Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on context loss or init failure.
 
@@ -607,7 +619,7 @@ Switches to the non-WebGL path (CSS class on the host / Canvas2D) — used on co
 initWebGL(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:170
+Defined in: core/utils/canvas/widgets/theme-slider.ts:172
 
 Creates the WebGL context, compiles the shader program and sets up uniforms/buffers; falls back on any failure.
 
@@ -623,7 +635,7 @@ Creates the WebGL context, compiles the shader program and sets up uniforms/buff
 bindEvents(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:176
+Defined in: core/utils/canvas/widgets/theme-slider.ts:178
 
 Wires pointer drag + tap-to-snap; supports keyboard arrows for a11y.
 
@@ -639,7 +651,7 @@ Wires pointer drag + tap-to-snap; supports keyboard arrows for a11y.
 _tapWasm(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:189
+Defined in: core/utils/canvas/widgets/theme-slider.ts:191
 
 Forwards the latest ripple stamp to the wasm widget's `tap()` —
 the crate's clock shares this.startTime's domain (its first
@@ -657,7 +669,7 @@ frame() absorbs the full elapsed t as dt).
 _xToContinuousP(x, rectWidth?): number;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:199
+Defined in: core/utils/canvas/widgets/theme-slider.ts:201
 
 Pointer pixel X → continuous (unclamped-drag) normalized position —
 see theme-slider-math.ts for the 12%–88% active band.
@@ -684,7 +696,7 @@ see theme-slider-math.ts for the 12%–88% active band.
 _xToP(x): number;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:207
+Defined in: core/utils/canvas/widgets/theme-slider.ts:209
 
 Pointer pixel X → normalized position using the fixed 32px insets
 (same span as _pToKnobX). Retained for non-drag hit paths.
@@ -707,7 +719,7 @@ Pointer pixel X → normalized position using the fixed 32px insets
 setTheme(theme): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:213
+Defined in: core/utils/canvas/widgets/theme-slider.ts:215
 
 Moves the knob to the given theme's stop (spring-animated).
 
@@ -729,7 +741,7 @@ Moves the knob to the given theme's stop (spring-animated).
 setReducedMotion(isReduced): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:232
+Defined in: core/utils/canvas/widgets/theme-slider.ts:234
 
 Applies prefers-reduced-motion: swaps the animation loop for one
 static frame render, or restarts the loop when motion is re-allowed.
@@ -752,7 +764,7 @@ static frame render, or restarts the loop when motion is re-allowed.
 _renderStatic(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:244
+Defined in: core/utils/canvas/widgets/theme-slider.ts:246
 
 Snap state to target and draw a single settled frame — used under
 reduced motion or when the loop is stopped.
@@ -769,7 +781,7 @@ reduced motion or when the loop is stopped.
 animate(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:250
+Defined in: core/utils/canvas/widgets/theme-slider.ts:252
 
 Starts the requestAnimationFrame render loop (skipped under reduced motion).
 
@@ -785,7 +797,7 @@ Starts the requestAnimationFrame render loop (skipped under reduced motion).
 _renderWebGL(now): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:256
+Defined in: core/utils/canvas/widgets/theme-slider.ts:258
 
 Per-frame WebGL render: updates time/knob uniforms and draws the quad.
 
@@ -807,7 +819,7 @@ Per-frame WebGL render: updates time/knob uniforms and draws the quad.
 _renderCanvas2D(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:265
+Defined in: core/utils/canvas/widgets/theme-slider.ts:267
 
 Canvas2D fallback renderer — dormant defensive code; the real
 fallback hides the canvas and activates the CSS/DOM fallback
@@ -825,7 +837,7 @@ fallback hides the canvas and activates the CSS/DOM fallback
 purge(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:274
+Defined in: core/utils/canvas/widgets/theme-slider.ts:276
 
 webglPool hook — offscreen: stops the loop and force-loses the GL
 context so offscreen widgets hold no context slots; restore()
@@ -843,7 +855,7 @@ rebuilds the program on re-entry.
 restore(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:299
+Defined in: core/utils/canvas/widgets/theme-slider.ts:301
 
 Recreates the GL context + program and resumes the loop after a purge.
 
@@ -859,7 +871,7 @@ Recreates the GL context + program and resumes the loop after a purge.
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/theme-slider.ts:335
+Defined in: core/utils/canvas/widgets/theme-slider.ts:337
 
 Releases the context, buffers, listeners and rAF handle so the canvas can be GC'd.
 

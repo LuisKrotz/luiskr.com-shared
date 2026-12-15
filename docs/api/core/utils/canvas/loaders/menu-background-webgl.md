@@ -40,6 +40,10 @@ Latch — a failed wasm mount never retries on this instance.
 
 In-flight mount — restore() must not double-mount on re-entry.
 
+### `_lastPaint`
+
+Last painted frame timestamp — throttles settled contour drift to AMBIENT_CANVAS_MS.
+
 ### `_initGL`
 
 Creates the WebGL context + shader program; falls back to the CSS/DOM path on failure.

@@ -8,7 +8,7 @@
 function getAnimType(flag): number
 ```
 
-Defined in: core/utils/canvas/widgets/flag/anim.ts:52
+Defined in: core/utils/canvas/widgets/flag/anim.ts:54
 
 Picks the shader's animation mode (wave / gentle ripple / static).
 

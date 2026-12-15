@@ -7,6 +7,7 @@
 ## Functions
 
 - [applyAutoChrome](functions/applyAutoChrome.md)
+- [syncAutoHold](functions/syncAutoHold.md)
 - [autoplayAllowed](functions/autoplayAllowed.md)
 - [armAutoplay](functions/armAutoplay.md)
 - [toggleAutoplay](functions/toggleAutoplay.md)

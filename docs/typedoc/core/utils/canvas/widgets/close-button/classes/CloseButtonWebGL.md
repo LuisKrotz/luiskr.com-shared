@@ -23,7 +23,7 @@ Features:
 new CloseButtonWebGL(canvas, onClickAction?): CloseButtonWebGL;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:116
+Defined in: core/utils/canvas/widgets/close-button.ts:118
 
 #### Parameters
 
@@ -367,13 +367,25 @@ Last wasm-painted t — frame(dt) consumes deltas, not absolutes.
 
 ---
 
+### \_animT
+
+```ts
+_animT: number = 0
+```
+
+Defined in: core/utils/canvas/widgets/close-button.ts:71
+
+Last animate() timestamp — makes the channel easings frame-rate independent.
+
+---
+
 ### \_fireOnFill
 
 ```ts
 _fireOnFill: boolean = false
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:78
+Defined in: core/utils/canvas/widgets/close-button.ts:80
 
 Pour-armed click — set by onClick, consumed by animate() once the
 liquid fill is visibly up. On touch there is no hover to warm the
@@ -390,7 +402,7 @@ decay it before the fire point.
 boundTarget: Element | null = null;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:79
+Defined in: core/utils/canvas/widgets/close-button.ts:81
 
 ## Methods
 
@@ -416,7 +428,7 @@ Bound per-frame tick — allocated once so the pooled re-arm never allocs.
 onMouseEnter(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:80
+Defined in: core/utils/canvas/widgets/close-button.ts:82
 
 #### Returns
 
@@ -430,7 +442,7 @@ Defined in: core/utils/canvas/widgets/close-button.ts:80
 onMouseLeave(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:83
+Defined in: core/utils/canvas/widgets/close-button.ts:85
 
 #### Returns
 
@@ -444,7 +456,7 @@ Defined in: core/utils/canvas/widgets/close-button.ts:83
 onClick(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:86
+Defined in: core/utils/canvas/widgets/close-button.ts:88
 
 #### Returns
 
@@ -458,7 +470,7 @@ Defined in: core/utils/canvas/widgets/close-button.ts:86
 init(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:153
+Defined in: core/utils/canvas/widgets/close-button.ts:155
 
 Boot sequence: GL init → event binding → render start; fully degrades to the fallback path.
 
@@ -474,7 +486,7 @@ Boot sequence: GL init → event binding → render start; fully degrades to the
 initWebGL(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:159
+Defined in: core/utils/canvas/widgets/close-button.ts:161
 
 Creates the WebGL context, compiles the shader program and sets up uniforms/buffers; falls back on any failure.
 
@@ -490,7 +502,7 @@ Creates the WebGL context, compiles the shader program and sets up uniforms/buff
 bindEvents(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:168
+Defined in: core/utils/canvas/widgets/close-button.ts:170
 
 Wires hover + click on the parent button (not the canvas) — the canvas
 is a decorative overlay so interaction belongs to the semantic button.
@@ -508,7 +520,7 @@ boundTarget is remembered for destroy().
 setHover(hovered): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:186
+Defined in: core/utils/canvas/widgets/close-button.ts:188
 
 Updates hover state — the shader renders the hover accent when true.
 
@@ -530,7 +542,7 @@ Updates hover state — the shader renders the hover accent when true.
 triggerClick(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:200
+Defined in: core/utils/canvas/widgets/close-button.ts:202
 
 Records the click timestamp — the shader reads u_click_time to expand
 the shockwave ring over its 0.4s window. The onClickAction callback is
@@ -548,7 +560,7 @@ invoked separately by the click handler, not here.
 setReducedMotion(isReduced): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:216
+Defined in: core/utils/canvas/widgets/close-button.ts:218
 
 Applies prefers-reduced-motion: swaps the animation loop for one
 static frame render, or restarts the loop when motion is re-allowed.
@@ -571,7 +583,7 @@ static frame render, or restarts the loop when motion is re-allowed.
 _renderStatic(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:228
+Defined in: core/utils/canvas/widgets/close-button.ts:230
 
 Draws one settled frame with the X fully drawn — used under reduced
 motion or when the loop is stopped.
@@ -588,7 +600,7 @@ motion or when the loop is stopped.
 animate(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:234
+Defined in: core/utils/canvas/widgets/close-button.ts:236
 
 Starts the requestAnimationFrame render loop (skipped under reduced motion).
 
@@ -604,7 +616,7 @@ Starts the requestAnimationFrame render loop (skipped under reduced motion).
 _renderWebGL(now): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:240
+Defined in: core/utils/canvas/widgets/close-button.ts:242
 
 Per-frame WebGL render: updates time/hover uniforms and draws the quad.
 
@@ -626,7 +638,7 @@ Per-frame WebGL render: updates time/hover uniforms and draws the quad.
 purge(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:249
+Defined in: core/utils/canvas/widgets/close-button.ts:251
 
 webglPool hook — offscreen: stops the loop and force-loses the GL
 context so offscreen widgets hold no context slots; restore()
@@ -644,7 +656,7 @@ rebuilds the program on re-entry.
 restore(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:274
+Defined in: core/utils/canvas/widgets/close-button.ts:276
 
 Recreates the GL context + program and resumes the loop after a purge.
 
@@ -660,7 +672,7 @@ Recreates the GL context + program and resumes the loop after a purge.
 destroy(): void;
 ```
 
-Defined in: core/utils/canvas/widgets/close-button.ts:306
+Defined in: core/utils/canvas/widgets/close-button.ts:308
 
 Releases the context, buffers, listeners and rAF handle so the canvas can be GC'd.
 
