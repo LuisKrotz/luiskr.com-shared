@@ -8,7 +8,7 @@
 function mountWebGLControls(host, staggered?): void
 ```
 
-Defined in: website/components/dialogs/preferences/webgl.ts:210
+Defined in: website/components/dialogs/preferences/webgl.ts:220
 
 Mounts WebGL widgets onto the freshly rendered canvases. Pass
 `staggered = true` on interactive opens so contexts compile across rAF

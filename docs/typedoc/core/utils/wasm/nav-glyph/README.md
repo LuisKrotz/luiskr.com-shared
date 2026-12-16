@@ -10,4 +10,5 @@
 
 ## Functions
 
+- [loadNavGlyphGlue](functions/loadNavGlyphGlue.md)
 - [mountNavGlyph](functions/mountNavGlyph.md)

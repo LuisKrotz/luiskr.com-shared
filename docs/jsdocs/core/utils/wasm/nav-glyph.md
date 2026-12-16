@@ -30,10 +30,13 @@ A live glyph animation — destroy() detaches listeners, loop and wasm memory.
 Cached runtime-load promise — null until first glyph mount, resolves
 once so concurrent mounts share a single wasm instantiation.
 
-### `loadGlueModule`
+### `loadNavGlyphGlue`
 
-Default glue loader — dynamic-imports the wasm-pack module from the
-public artifacts dir (never resolvable under jest).
+Default glue loader — probes the wasm-pack URL with HEAD first so an
+absent artifact (SPA HTML fallback) rejects cleanly instead of triggering
+a browser strict-MIME console error on dynamic `import()`.
+
+- `@returns` loaded wasm-bindgen glue module
 
 ### `loadRuntime`
 

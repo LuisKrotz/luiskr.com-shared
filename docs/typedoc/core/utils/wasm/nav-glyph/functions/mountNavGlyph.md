@@ -8,7 +8,7 @@
 function mountNavGlyph(host, kind, colorProps, loadModule?): Promise<NavGlyphSession | null>
 ```
 
-Defined in: core/utils/wasm/nav-glyph.ts:87
+Defined in: core/utils/wasm/nav-glyph.ts:100
 
 Mounts the animated glyph on an icon element: finds its canvas in the
 shadow root, wakes the emitter on the owning chip's pointer/focus, and

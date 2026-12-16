@@ -31,7 +31,8 @@ const runNode = (script, args = []) => execFileSync(process.execPath, [script, .
  * @param {string[]} args Yarn command arguments.
  * @returns {Buffer | string | null} Child-process result.
  */
-const runYarn = (args) => execFileSync('yarn', args, inherited)
+const runYarn = (args) =>
+  execFileSync('yarn', args, { ...inherited, shell: process.platform === 'win32' })
 
 runNode('shared/scripts/build/stamp-content-signal.mjs')
 runYarn(['lhci', 'autorun'])

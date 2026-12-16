@@ -8,7 +8,7 @@
 function destroyWebGLControls(host): void
 ```
 
-Defined in: website/components/dialogs/preferences/webgl.ts:233
+Defined in: website/components/dialogs/preferences/webgl.ts:243
 
 Tears down the mounted GL widgets and cancels any pending mount queue.
 

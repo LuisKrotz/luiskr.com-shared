@@ -4895,7 +4895,7 @@ Store change → open/close the dialog and focus the input on open.
 onDestroy(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:125
+Defined in: website/components/dialogs/SearchModal.tsx:139
 
 Releases the WebGL ✕ context with the element.
 
@@ -4915,7 +4915,7 @@ Releases the WebGL ✕ context with the element.
 close(): void;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:172
+Defined in: website/components/dialogs/SearchModal.tsx:186
 
 Dismisses the dialog — backdrop click, ✕ button or Escape. The
 genie-leave collapse back into the trigger plays first, THEN the
@@ -4936,7 +4936,7 @@ render():
   | Element;
 ```
 
-Defined in: website/components/dialogs/SearchModal.tsx:191
+Defined in: website/components/dialogs/SearchModal.tsx:205
 
 JSX template — backdrop + panel + the hosted route-search surface.
 
